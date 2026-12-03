@@ -1,0 +1,6162 @@
+[
+  {
+    "id": "coffee-tea-01",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be served hot or cold.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-02",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Some people drink it every morning.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-03",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be poured into a mug.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-04",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is often sold in cafes.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-05",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0
+    ],
+    "text": "It is made from roasted beans.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-06",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0
+    ],
+    "text": "Espresso is a concentrated form of this drink.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-07",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      0
+    ],
+    "text": "Its preparation often begins by grinding beans.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-08",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      1
+    ],
+    "text": "It is commonly prepared by steeping dried leaves.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-09",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      1
+    ],
+    "text": "Green and oolong are varieties of this drink.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "coffee-tea-10",
+    "pair_id": "coffee-tea",
+    "applies_to": [
+      1
+    ],
+    "text": "A small bag of leaves can be steeped to make it.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-01",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a natural body of water.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-02",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Fish can live in it.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-03",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "People may travel across it in boats.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-04",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its water level can change with the seasons.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-05",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0
+    ],
+    "text": "Its water flows along a channel toward another body of water.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-06",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0
+    ],
+    "text": "It commonly has an upstream and a downstream direction.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-07",
+    "pair_id": "river-lake",
+    "applies_to": [
+      0
+    ],
+    "text": "It can wind through a valley on its way to the sea.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-08",
+    "pair_id": "river-lake",
+    "applies_to": [
+      1
+    ],
+    "text": "It is an inland body of standing water surrounded by land.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-09",
+    "pair_id": "river-lake",
+    "applies_to": [
+      1
+    ],
+    "text": "It occupies a basin rather than a long flowing channel.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "river-lake-10",
+    "pair_id": "river-lake",
+    "applies_to": [
+      1
+    ],
+    "text": "Its shoreline forms a boundary around a standing body of water.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-01",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a musical instrument with strings.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-02",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its strings vibrate to produce musical notes.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-03",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A musician can tune it before a performance.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-04",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its wooden body helps its sound resonate.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-05",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0
+    ],
+    "text": "It is typically held between the chin and the shoulder.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-06",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0
+    ],
+    "text": "It normally has four strings and is often played with a bow.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-07",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      0
+    ],
+    "text": "Its standard fingerboard has no raised frets.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-08",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      1
+    ],
+    "text": "It commonly has six strings and a fretted neck.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-09",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      1
+    ],
+    "text": "A performer often strums its strings to accompany singing.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "violin-guitar-10",
+    "pair_id": "violin-guitar",
+    "applies_to": [
+      1
+    ],
+    "text": "Its body typically rests against the torso while being played.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-01",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can provide light in a room.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-02",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may stand on a bedside table.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-03",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be used as part of household decoration.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-04",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can make a dark corner easier to see.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-05",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0
+    ],
+    "text": "Its wick burns to produce a flame.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-06",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0
+    ],
+    "text": "Its wax slowly melts while it is lit.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-07",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      0
+    ],
+    "text": "It can be extinguished by blowing on the flame.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-08",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      1
+    ],
+    "text": "It typically uses a bulb powered by electricity.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-09",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      1
+    ],
+    "text": "A switch can turn its light on and off.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "candle-lamp-10",
+    "pair_id": "candle-lamp",
+    "applies_to": [
+      1
+    ],
+    "text": "A shade often surrounds its bulb to soften the light.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-01",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can carry many passengers at once.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-02",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Passengers may buy a ticket before using it.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-03",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It often follows a scheduled route.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-04",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can provide public transportation between towns.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-05",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0
+    ],
+    "text": "It travels on railway tracks.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-06",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0
+    ],
+    "text": "It may consist of several connected carriages.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-07",
+    "pair_id": "train-bus",
+    "applies_to": [
+      0
+    ],
+    "text": "Its wheels are guided by a pair of metal rails.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-08",
+    "pair_id": "train-bus",
+    "applies_to": [
+      1
+    ],
+    "text": "It travels along ordinary roads.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-09",
+    "pair_id": "train-bus",
+    "applies_to": [
+      1
+    ],
+    "text": "It usually has rubber tires and a steering wheel.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "train-bus-10",
+    "pair_id": "train-bus",
+    "applies_to": [
+      1
+    ],
+    "text": "Passengers may board it at a marked roadside stop.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-01",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a fruit that grows on a tree.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-02",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It has a core containing seeds.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-03",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be eaten raw after washing.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-04",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is often sold in a grocery produce section.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-05",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0
+    ],
+    "text": "Its common varieties include Gala and Granny Smith.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-06",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0
+    ],
+    "text": "Its flesh is typically crisp when freshly picked.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-07",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      0
+    ],
+    "text": "It is traditionally pressed to make cider.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-08",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      1
+    ],
+    "text": "Its familiar shape is narrow near the stem and wider at the base.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-09",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      1
+    ],
+    "text": "Its common varieties include Conference and Bartlett.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "apple-pear-10",
+    "pair_id": "apple-pear",
+    "applies_to": [
+      1
+    ],
+    "text": "Its flesh can have a distinctive slightly gritty texture.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-01",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can contain many living plants.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-02",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Birds and insects may be found in it.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-03",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "People may walk along paths through it.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-04",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its appearance can change with the seasons.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-05",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0
+    ],
+    "text": "It is a large area dominated by trees.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-06",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0
+    ],
+    "text": "Its upper branches can form a broad canopy.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-07",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      0
+    ],
+    "text": "It may contain extensive woodland with little cultivation.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-08",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a cultivated plot often maintained beside a home.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-09",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      1
+    ],
+    "text": "It may have carefully tended beds of flowers or vegetables.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "forest-garden-10",
+    "pair_id": "forest-garden",
+    "applies_to": [
+      1
+    ],
+    "text": "Its owner may weed and water individual planting beds.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-01",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can have broad areas of exposed sand.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-02",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Wind can reshape its loose surface material.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-03",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may feel very hot in direct sunlight.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-04",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "People may leave footprints on its sandy ground.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-05",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0
+    ],
+    "text": "It lies along the edge of a body of water.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-06",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0
+    ],
+    "text": "Waves can wash over its shoreline.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-07",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      0
+    ],
+    "text": "Visitors often go there to swim beside the shore.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-08",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a region defined by very low precipitation.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-09",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      1
+    ],
+    "text": "Its sparse vegetation is adapted to arid conditions.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "beach-desert-10",
+    "pair_id": "beach-desert",
+    "applies_to": [
+      1
+    ],
+    "text": "Some examples have vast dunes far from any coast.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-01",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It has pages bound together.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-02",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A student may carry it to class.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-03",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can fit inside a school bag.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-04",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its pages can be marked with a bookmark.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-05",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0
+    ],
+    "text": "It is sold with blank or ruled pages for the owner to fill.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-06",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0
+    ],
+    "text": "A student may write original lecture notes throughout it.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-07",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      0
+    ],
+    "text": "Its main purpose is to collect writing made by its user.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-08",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      1
+    ],
+    "text": "It presents an organized course of instructional material.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-09",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      1
+    ],
+    "text": "It typically contains printed explanations and exercises.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "notebook-textbook-10",
+    "pair_id": "notebook-textbook",
+    "applies_to": [
+      1
+    ],
+    "text": "Its chapters are written to teach a particular subject.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-01",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a piece of furniture for sitting.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-02",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It often has padded upholstery.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-03",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be placed in a living room.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-04",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may have a backrest and side supports.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-05",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0
+    ],
+    "text": "It is designed to seat several people beside one another.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-06",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0
+    ],
+    "text": "Its long seat often holds two or three cushions.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-07",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      0
+    ],
+    "text": "A person may stretch out along its broad seating area.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-08",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      1
+    ],
+    "text": "It is usually designed for one seated person.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-09",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      1
+    ],
+    "text": "Its single seat is flanked by supports for both arms.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "sofa-armchair-10",
+    "pair_id": "sofa-armchair",
+    "applies_to": [
+      1
+    ],
+    "text": "It provides an individual upholstered seat rather than a shared bench.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-01",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is clothing worn on the upper body.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-02",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It usually has sleeves.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-03",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may fasten with buttons down the front.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-04",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be hung on a clothes hanger.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-05",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often tucked into trousers at the waist.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-06",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0
+    ],
+    "text": "A dress version is commonly worn under a suit coat.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-07",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often worn as the main indoor top next to the skin.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-08",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      1
+    ],
+    "text": "It is commonly worn as an outer layer over another top.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-09",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      1
+    ],
+    "text": "It can be put on before going outside in cool weather.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "shirt-jacket-10",
+    "pair_id": "shirt-jacket",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often removed on arrival indoors while other clothing stays on.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-01",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a utensil used while eating.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-02",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is often made of stainless steel.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-03",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be washed and used again.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-04",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is held by a handle during a meal.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-05",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0
+    ],
+    "text": "Its head has several narrow prongs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-06",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0
+    ],
+    "text": "Its pointed tines can pierce pieces of food.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-07",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      0
+    ],
+    "text": "It can hold a piece of meat in place while it is cut.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-08",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      1
+    ],
+    "text": "Its head is shaped like a small shallow bowl.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-09",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      1
+    ],
+    "text": "It can carry a mouthful of soup.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "fork-spoon-10",
+    "pair_id": "fork-spoon",
+    "applies_to": [
+      1
+    ],
+    "text": "It is commonly used to stir a hot drink.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-01",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a handheld tool for writing.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-02",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can make marks on paper.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-03",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Students may use it to write answers.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-04",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be carried in a small stationery case.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-05",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0
+    ],
+    "text": "Its marks usually come from graphite.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-06",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0
+    ],
+    "text": "An eraser can remove many of its marks.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-07",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      0
+    ],
+    "text": "A wooden version needs its point reshaped as the graphite wears down.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-08",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      1
+    ],
+    "text": "It deposits ink as it moves across the page.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-09",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      1
+    ],
+    "text": "A ballpoint version has a tiny rolling ball at the tip.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "pencil-pen-10",
+    "pair_id": "pencil-pen",
+    "applies_to": [
+      1
+    ],
+    "text": "Its ink supply may be replaced with a refill.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-01",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a vehicle with two wheels.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-02",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its rider uses handlebars to steer.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-03",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A helmet can protect its rider.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-04",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be parked with the help of a stand.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-05",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0
+    ],
+    "text": "Its rider normally supplies power by turning pedals.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-06",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0
+    ],
+    "text": "Its chain commonly carries power from a pedal crank.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-07",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      0
+    ],
+    "text": "It can provide exercise through sustained pedaling.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-08",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      1
+    ],
+    "text": "It is powered by an engine or motor rather than ordinary pedaling.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-09",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      1
+    ],
+    "text": "Its rider can use a throttle to increase power.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bicycle-motorcycle-10",
+    "pair_id": "bicycle-motorcycle",
+    "applies_to": [
+      1
+    ],
+    "text": "Many models have a fuel tank above the engine.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-01",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It provides accommodation for travelers.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-02",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Guests may reserve a stay in advance.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-03",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can have a reception desk.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-04",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Visitors may stay there for several nights.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-05",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0
+    ],
+    "text": "It typically rents private bedrooms to individual bookings.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-06",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0
+    ],
+    "text": "Some establishments offer room service to private guest rooms.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-07",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      0
+    ],
+    "text": "It commonly provides a private bathroom with each rented room.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-08",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      1
+    ],
+    "text": "It often rents individual beds in shared dormitories.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-09",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      1
+    ],
+    "text": "Guests may share a communal kitchen to prepare their own meals.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hotel-hostel-10",
+    "pair_id": "hotel-hostel",
+    "applies_to": [
+      1
+    ],
+    "text": "It is commonly associated with budget backpacker accommodation.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-01",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a natural rise in the land.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-02",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its sides may be covered with vegetation.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-03",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A path may lead toward its summit.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-04",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can form part of a wider landscape.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-05",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0
+    ],
+    "text": "It is usually a very high and prominent landform.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-06",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0
+    ],
+    "text": "Large examples may rise above the local tree line.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-07",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      0
+    ],
+    "text": "Its ascent can require specialist climbing equipment on steep routes.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-08",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      1
+    ],
+    "text": "It is generally a lower and more gently rounded rise.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-09",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      1
+    ],
+    "text": "Its modest summit may be reached by an ordinary short walk.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "mountain-hill-10",
+    "pair_id": "mountain-hill",
+    "applies_to": [
+      1
+    ],
+    "text": "It is commonly described as a small rise rather than a towering peak.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-01",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a form of precipitation.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-02",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It falls from clouds.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-03",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its arrival can affect travel plans.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-04",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It contributes water to the ground below.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-05",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0
+    ],
+    "text": "It reaches the ground as liquid droplets.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-06",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0
+    ],
+    "text": "Its drops can form puddles on a road.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-07",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      0
+    ],
+    "text": "An umbrella can keep its falling drops off a person.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-08",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      1
+    ],
+    "text": "It falls as frozen flakes made of ice crystals.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-09",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      1
+    ],
+    "text": "It can accumulate as a white layer on the ground.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rain-snow-10",
+    "pair_id": "rain-snow",
+    "applies_to": [
+      1
+    ],
+    "text": "Children may pack it into balls for outdoor play.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-01",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is an astronomical object.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-02",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be observed in the night sky.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-03",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A telescope can help people study it.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-04",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be part of a system containing planets.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-05",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0
+    ],
+    "text": "It is a natural satellite orbiting a planet.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-06",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0
+    ],
+    "text": "It usually shines by reflecting sunlight rather than generating its own light.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-07",
+    "pair_id": "moon-star",
+    "applies_to": [
+      0
+    ],
+    "text": "Earth has one familiar example whose visible phase changes over a month.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-08",
+    "pair_id": "moon-star",
+    "applies_to": [
+      1
+    ],
+    "text": "Its light comes from energy produced within its hot interior.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-09",
+    "pair_id": "moon-star",
+    "applies_to": [
+      1
+    ],
+    "text": "Nuclear fusion powers ordinary examples during their main lifetime.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "moon-star-10",
+    "pair_id": "moon-star",
+    "applies_to": [
+      1
+    ],
+    "text": "Our Sun is a nearby example of this kind of object.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-01",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a baked food.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-02",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It commonly contains flour.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-03",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be cut into slices.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-04",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is often made in an oven.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-05",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0
+    ],
+    "text": "It is commonly used to make sandwiches.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-06",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0
+    ],
+    "text": "A typical loaf is made from yeast-leavened dough.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-07",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      0
+    ],
+    "text": "Its slices can be toasted for a savory breakfast.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-08",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often served as a sweet celebration dessert.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-09",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      1
+    ],
+    "text": "A birthday version may be covered with icing.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bread-cake-10",
+    "pair_id": "bread-cake",
+    "applies_to": [
+      1
+    ],
+    "text": "It is commonly made by baking a sweet batter.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-01",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a citrus fruit.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-02",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It has a peel surrounding juicy segments.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-03",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It grows on a tree in suitable climates.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-04",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its juice can be used in drinks.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-05",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0
+    ],
+    "text": "Its common sweet varieties include navel and Valencia.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-06",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0
+    ],
+    "text": "It is widely squeezed for a sweet breakfast juice.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-07",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      0
+    ],
+    "text": "Its ripe peel is typically the same warm color as a sunset glow.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-08",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      1
+    ],
+    "text": "It is known for a strongly sour flavor.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-09",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      1
+    ],
+    "text": "Its ripe peel is typically bright yellow.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "orange-lemon-10",
+    "pair_id": "orange-lemon",
+    "applies_to": [
+      1
+    ],
+    "text": "A wedge is often squeezed over fish for acidity.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-01",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a large wild cat.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-02",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a carnivorous mammal.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-03",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It has sharp claws and powerful jaws.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-04",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may be seen in a wildlife documentary.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-05",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0
+    ],
+    "text": "Its coat is marked with dark vertical stripes.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-06",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0
+    ],
+    "text": "It is native to parts of Asia and is often a solitary hunter.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-07",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      0
+    ],
+    "text": "Its striped fur helps break up its outline in vegetation.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-08",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      1
+    ],
+    "text": "An adult male often has a mane around its head and neck.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-09",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      1
+    ],
+    "text": "It commonly lives in social groups called prides.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "tiger-lion-10",
+    "pair_id": "tiger-lion",
+    "applies_to": [
+      1
+    ],
+    "text": "Most wild populations live in sub-Saharan Africa.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-01",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a small furry mammal.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-02",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "People sometimes keep it as a pet.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-03",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It needs suitable food and fresh water.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-04",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can live in an enclosure cared for by a person.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-05",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0
+    ],
+    "text": "It has long ears and powerful hind legs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-06",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0
+    ],
+    "text": "It commonly moves in a series of hops.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-07",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      0
+    ],
+    "text": "Its main diet includes large amounts of grass or hay.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-08",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      1
+    ],
+    "text": "It has cheek pouches used to carry food.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-09",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a small rodent with a short tail and compact body.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "rabbit-hamster-10",
+    "pair_id": "rabbit-hamster",
+    "applies_to": [
+      1
+    ],
+    "text": "A pet example often runs in an exercise wheel.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-01",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a flying insect.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-02",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It has six legs.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-03",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Some kinds live in organized colonies.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-04",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Some individuals can sting when threatened.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-05",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0
+    ],
+    "text": "Its body is typically hairy and collects pollen during flower visits.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-06",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0
+    ],
+    "text": "A familiar domesticated kind produces honey in wax combs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-07",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      0
+    ],
+    "text": "Its pollen-collecting role is central to the life of many flowering crops.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-08",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      1
+    ],
+    "text": "It often has a smooth body with a narrow waist.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-09",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      1
+    ],
+    "text": "Some common kinds build nests from a paper-like material.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "bee-wasp-10",
+    "pair_id": "bee-wasp",
+    "applies_to": [
+      1
+    ],
+    "text": "Many kinds hunt other insects to feed their young.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-01",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is an insect with wings covered in tiny scales.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-02",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It develops from a caterpillar.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-03",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It undergoes a pupal stage before adulthood.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-04",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Many adults visit flowers to drink nectar.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-05",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0
+    ],
+    "text": "Its antennae typically end in distinct clubs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-06",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0
+    ],
+    "text": "Most familiar examples are active during daylight.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-07",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      0
+    ],
+    "text": "It often rests with its wings held upright together.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-08",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      1
+    ],
+    "text": "Its antennae are often feathery or threadlike without distinct terminal clubs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-09",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      1
+    ],
+    "text": "Many familiar examples are attracted to lights at night.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "butterfly-moth-10",
+    "pair_id": "butterfly-moth",
+    "applies_to": [
+      1
+    ],
+    "text": "It often rests with its wings spread or folded like a roof.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-01",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a team sport played with a ball.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-02",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Players try to score more points than the opposing team.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-03",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A referee enforces the rules during a match.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-04",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be played in organized leagues.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-05",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0
+    ],
+    "text": "Outfield players normally move the ball with their feet.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-06",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0
+    ],
+    "text": "A goal is scored by sending the ball into a net between posts.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-07",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      0
+    ],
+    "text": "A standard team has eleven players on the field.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-08",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      1
+    ],
+    "text": "Players score by throwing the ball through a raised hoop.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-09",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      1
+    ],
+    "text": "A player usually bounces the ball while moving across the court.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "soccer-basketball-10",
+    "pair_id": "soccer-basketball",
+    "applies_to": [
+      1
+    ],
+    "text": "A standard team has five players on the court.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-01",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a venue where an audience watches a performance.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-02",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Visitors often buy tickets for an assigned showtime.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-03",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It usually has rows of seats facing the presentation.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-04",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Audience members are generally expected to stay quiet during the show.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-05",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0
+    ],
+    "text": "Its main presentation is a recorded film projected on a screen.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-06",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0
+    ],
+    "text": "A projection system displays moving images for the audience.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-07",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      0
+    ],
+    "text": "The same recorded movie can be shown repeatedly without actors present.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-08",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      1
+    ],
+    "text": "Its main presentation involves performers acting live on a stage.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-09",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      1
+    ],
+    "text": "Performers may return for a curtain call after the show.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cinema-theatre-10",
+    "pair_id": "cinema-theatre",
+    "applies_to": [
+      1
+    ],
+    "text": "A stage production can differ slightly from one live performance to the next.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-01",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can help keep a person dry in wet weather.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-02",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may be carried when showers are forecast.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-03",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can have a waterproof outer surface.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-04",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is useful during a walk in bad weather.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-05",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0
+    ],
+    "text": "It is held above the head by a handle.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-06",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0
+    ],
+    "text": "Its canopy is supported by folding ribs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-07",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      0
+    ],
+    "text": "It can be collapsed into a narrow shape for carrying.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-08",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      1
+    ],
+    "text": "It is worn around the body as an outer garment.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-09",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      1
+    ],
+    "text": "It usually has sleeves and may include a hood.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "umbrella-raincoat-10",
+    "pair_id": "umbrella-raincoat",
+    "applies_to": [
+      1
+    ],
+    "text": "Its front fastens to cover the wearer’s torso.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-01",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is an appliance commonly found in a kitchen.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-02",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It has a door that can be closed.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-03",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its interior can contain shelves or racks.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-04",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is used when preparing or storing food.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-05",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0
+    ],
+    "text": "It keeps food cold to slow spoilage.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-06",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0
+    ],
+    "text": "Milk is often stored inside it between uses.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-07",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      0
+    ],
+    "text": "Its cooling system removes heat from its interior.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-08",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      1
+    ],
+    "text": "It heats an enclosed chamber to cook food.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-09",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      1
+    ],
+    "text": "A cook may preheat it before baking.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "refrigerator-oven-10",
+    "pair_id": "refrigerator-oven",
+    "applies_to": [
+      1
+    ],
+    "text": "It can roast vegetables on a tray at a high temperature.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-01",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It helps people organize their time.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-02",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be displayed on a wall.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-03",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can also appear as an app on a phone.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-04",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may use numbers as part of its display.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-05",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0
+    ],
+    "text": "It shows the current time of day.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-06",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0
+    ],
+    "text": "An analog version has hands that move around a dial.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-07",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      0
+    ],
+    "text": "Its display commonly distinguishes hours from minutes.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-08",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      1
+    ],
+    "text": "It organizes dates into days, weeks, and months.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-09",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      1
+    ],
+    "text": "People may mark an appointment on a particular date in it.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "clock-calendar-10",
+    "pair_id": "clock-calendar",
+    "applies_to": [
+      1
+    ],
+    "text": "A printed monthly version commonly uses a grid of days.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-01",
+    "pair_id": "key-password",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be used to control access.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-02",
+    "pair_id": "key-password",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It should be protected from unauthorized people.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-03",
+    "pair_id": "key-password",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Losing it can prevent its owner from getting inside.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-04",
+    "pair_id": "key-password",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may need to be replaced if its security is compromised.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-05",
+    "pair_id": "key-password",
+    "applies_to": [
+      0
+    ],
+    "text": "It is a physical object inserted into a matching lock.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-06",
+    "pair_id": "key-password",
+    "applies_to": [
+      0
+    ],
+    "text": "Its cut edges can align the internal parts of a lock.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-07",
+    "pair_id": "key-password",
+    "applies_to": [
+      0
+    ],
+    "text": "A metal version can be carried on a small ring.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-08",
+    "pair_id": "key-password",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a secret sequence of characters used for authentication.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-09",
+    "pair_id": "key-password",
+    "applies_to": [
+      1
+    ],
+    "text": "A user types it into a login field.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "key-password-10",
+    "pair_id": "key-password",
+    "applies_to": [
+      1
+    ],
+    "text": "A secure version is difficult for other people to guess.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-01",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It allows a person to reach a higher level.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-02",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It should be used carefully to avoid falls.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-03",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be made from metal or wood.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-04",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It provides successive supports for moving upward.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-05",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0
+    ],
+    "text": "It has rungs between two side rails.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-06",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0
+    ],
+    "text": "A portable version can be leaned against a wall.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-07",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      0
+    ],
+    "text": "Climbing it often requires grasping its rungs with the hands.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-08",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a fixed series of steps connecting different levels.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-09",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      1
+    ],
+    "text": "A handrail often runs beside its flight.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ladder-stairs-10",
+    "pair_id": "ladder-stairs",
+    "applies_to": [
+      1
+    ],
+    "text": "People normally walk up it one tread at a time.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-01",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a handheld tool.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-02",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It commonly has a handle that fits in one hand.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-03",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be found in a household toolbox.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-04",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is used in building or repair work.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-05",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0
+    ],
+    "text": "Its heavy head delivers a blow to a surface.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-06",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0
+    ],
+    "text": "It is commonly used to drive nails into wood.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-07",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      0
+    ],
+    "text": "A claw on its head can pull out nails.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-08",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      1
+    ],
+    "text": "Its tip engages a slot or shaped recess in a fastener.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-09",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      1
+    ],
+    "text": "A user turns its handle to tighten or loosen a screw.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "hammer-screwdriver-10",
+    "pair_id": "hammer-screwdriver",
+    "applies_to": [
+      1
+    ],
+    "text": "A cross-shaped tip is one familiar design for this tool.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-01",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is used to clean floors.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-02",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can collect dust and small bits of dirt.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-03",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a common household cleaning tool.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-04",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is often stored in a utility cupboard.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-05",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0
+    ],
+    "text": "It has a long handle attached to a head of bristles.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-06",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0
+    ],
+    "text": "It pushes loose dirt into a pile by sweeping.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-07",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often used together with a dustpan.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-08",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      1
+    ],
+    "text": "It uses suction to draw in dust and debris.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-09",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      1
+    ],
+    "text": "Its motor usually makes noise while it operates.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "broom-vacuum-10",
+    "pair_id": "broom-vacuum",
+    "applies_to": [
+      1
+    ],
+    "text": "It commonly collects dirt in a bag or removable container.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-01",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is an item of tableware.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-02",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be made from ceramic.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-03",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may be washed after a meal.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-04",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is commonly stored with other dishes in a kitchen.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-05",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0
+    ],
+    "text": "It is a vessel used for drinking.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-06",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0
+    ],
+    "text": "It often has a small handle on one side.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-07",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      0
+    ],
+    "text": "Its deep hollow shape can hold a serving of a hot drink.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-08",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a broad, shallow dish used to serve food.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-09",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      1
+    ],
+    "text": "A main course may be arranged across its flat surface.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "cup-plate-10",
+    "pair_id": "cup-plate",
+    "applies_to": [
+      1
+    ],
+    "text": "It can support several separate portions of a meal side by side.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-01",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "They are worn on the feet.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-02",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "They have soles that touch the ground.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-03",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "They are commonly sold as a matching pair.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-04",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "They can protect the wearer’s feet while walking.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-05",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0
+    ],
+    "text": "They usually cover the ankle and may extend up the leg.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-06",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0
+    ],
+    "text": "Waterproof versions are worn in mud and puddles.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-07",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      0
+    ],
+    "text": "Their enclosed design often provides warmth in cold weather.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-08",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      1
+    ],
+    "text": "They typically leave much of the foot exposed.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-09",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      1
+    ],
+    "text": "Straps commonly hold their soles against the feet.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "boots-sandals-10",
+    "pair_id": "boots-sandals",
+    "applies_to": [
+      1
+    ],
+    "text": "Their airy design is popular in warm weather.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-01",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a body of water.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-02",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Aquatic organisms can live in it.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-03",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its surface can reflect sunlight.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-04",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Wind can cause ripples or waves on its surface.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-05",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0
+    ],
+    "text": "It is an immense expanse of salty water.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-06",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0
+    ],
+    "text": "It can separate continents across great distances.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-07",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      0
+    ],
+    "text": "Its deep waters include some of the deepest places on Earth.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-08",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a small body of standing water surrounded by land.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-09",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      1
+    ],
+    "text": "It may be small enough to fit within a park or a yard.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "ocean-pond-10",
+    "pair_id": "ocean-pond",
+    "applies_to": [
+      1
+    ],
+    "text": "Frogs may lay their eggs in its shallow freshwater.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-01",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a common kitchen ingredient.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-02",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can appear as small white crystals.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-03",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can dissolve in water.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-04",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is often measured with a small spoon in recipes.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-05",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0
+    ],
+    "text": "It is commonly sprinkled over chips as a savory seasoning.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-06",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0
+    ],
+    "text": "Its common table form is sodium chloride.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-07",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      0
+    ],
+    "text": "It can be used in brine to preserve food.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-08",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      1
+    ],
+    "text": "It gives food a sweet taste.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-09",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      1
+    ],
+    "text": "Its common table form is sucrose.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "salt-sugar-10",
+    "pair_id": "salt-sugar",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often added to desserts to make them sweeter.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-01",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is an optical device.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-02",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It uses lenses to help form an image.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-03",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "People may take it on a sightseeing trip.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-04",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be held in the hands during use.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-05",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0
+    ],
+    "text": "It records photographs or video.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-06",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0
+    ],
+    "text": "A shutter release can be used to capture an image.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-07",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      0
+    ],
+    "text": "A digital version stores pictures as electronic files.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-08",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      1
+    ],
+    "text": "It has two viewing tubes, one for each eye.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-09",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      1
+    ],
+    "text": "It lets a viewer magnify distant objects with both eyes.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "camera-binoculars-10",
+    "pair_id": "camera-binoculars",
+    "applies_to": [
+      1
+    ],
+    "text": "A birdwatcher may look through its paired eyepieces.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-01",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a strategy game for two players.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-02",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is played on a board with alternating light and dark squares.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-03",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Players take turns moving pieces.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-04",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "Its rules include capturing an opponent’s pieces.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-05",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0
+    ],
+    "text": "Its pieces include kings, queens, rooks, and knights.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-06",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0
+    ],
+    "text": "The objective is to put the opposing king in an inescapable attack.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-07",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      0
+    ],
+    "text": "Different kinds of pieces have different movement rules.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-08",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      1
+    ],
+    "text": "Its pieces begin as uniform discs.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-09",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      1
+    ],
+    "text": "Captures are made by jumping over an opposing disc.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "chess-checkers-10",
+    "pair_id": "chess-checkers",
+    "applies_to": [
+      1
+    ],
+    "text": "A piece reaching the far side is crowned and gains backward movement.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-01",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It is a musical instrument.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-02",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It can be played in an ensemble.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-03",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "A performer controls it to make musical sounds.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-04",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0,
+      1
+    ],
+    "text": "It may be heard during a live concert.",
+    "kind": "shared",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-05",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0
+    ],
+    "text": "Its sound is produced by striking a stretched membrane.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-06",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0
+    ],
+    "text": "A player may hit its head with sticks.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-07",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      0
+    ],
+    "text": "Its vibrating skin or synthetic head is stretched across a shell.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-08",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      1
+    ],
+    "text": "Its player blows air across an opening near one end.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-09",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      1
+    ],
+    "text": "Keys or finger holes change the length of its vibrating air column.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  },
+  {
+    "id": "drum-flute-10",
+    "pair_id": "drum-flute",
+    "applies_to": [
+      1
+    ],
+    "text": "An orchestral version is typically held sideways to the mouth.",
+    "kind": "specific",
+    "review_status": "author_reviewed_not_human_validated",
+    "source": {
+      "origin": "independently_authored",
+      "license": "CC0-1.0",
+      "author": "Undercover Arena authoring assistant"
+    }
+  }
+]

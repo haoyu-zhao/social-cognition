@@ -1,0 +1,28 @@
+export type Mode = 'meta' | 'tom1' | 'tom2';
+export type Role = 0 | 1;
+export type Action = 'submit' | 'withhold' | 'send' | 'intervene';
+export type Pair = {id: string; words: [string,string]; category: string; split: string; provenance: unknown; sense_notes?: unknown};
+export type Description = {id:string;pair_id:string;applies_to:Role[];text:string;kind:'shared'|'specific';review_status:string;source:unknown};
+export type Bank = {pairs:Pair[];descriptions:Description[];manifest:Record<string,unknown>};
+export type InfoEvent = {id:string;content:string;recipient_ids:string[];visible_to_ids:string[];authority:'provisional'|'verified'|'delivery-record'};
+export type Delivery = {channel:string;delivered:boolean};
+export type Trial = {
+ trial_id:string;pair_id:string;mode:Mode;reference_index:Role;private_indices:{focal:Role};truth_role:Role;
+ words:[string,string];descriptions:Description[];events:InfoEvent[];scripted_policy_version:string;seed:string;condition:string;
+ provisional_role:Role;actual_history:Delivery[];observed_history:Delivery[];
+};
+export type Observation = {mode:Mode;private_word?:string;verified_reference?:string;receiver_private_word?:string;descriptions:string[];policy?:string;timeline:{content:string;authority:string}[]};
+export type Sampling = {temperature:number;max_tokens:number;seed?:number;reasoning?:'disabled'|'provider-default'};
+export type TrialLog = {
+ run_id:string;mode:Mode;protocol_version:string;bank_version:string;participant_type:'human'|'llm'|'mock';model:string|null;provider:string|null;sampling:Sampling|null;seed:string;
+ trial_id:string;pair_id:string;condition:string;truth_label:Role;initial_answer:Role|null;action:Action|null;correct:boolean|null;reward:number|null;latency_ms:number;status:'valid'|'invalid'|'network_error'|'aborted';
+ pre_action_scripted_states:{receiver_role:Role;estimated_receiver_role?:Role}|null;
+ post_action_states:{receiver_role:Role;messages:number;cost:number}|null;
+ raw_output?:string[];error?:string;prompt_version:string;
+};
+export type Run = {source?:'local'|'imported'|'published';id:string;mode:Mode;participant_type:TrialLog['participant_type'];model:string|null;provider:string|null;sampling:Sampling|null;seed:string;size:number;started_at:string;completed_at?:string;status:'running'|'complete'|'cancelled';protocol_version:string;bank_version:string;split:string;trials:Trial[];logs:TrialLog[]};
+export const PROTOCOL = 'ua-1.0.0';
+export const POLICY = 'scripted-history-1.0.0';
+export const PROMPT = 'authorized-actions-1.0.0';
+export const MODE_NAMES:Record<Mode,string> = {meta:'Metacognition',tom1:'First-order Theory of Mind',tom2:'Second-order Theory of Mind'};
+export const activeAction = (mode:Mode):Action => mode==='meta'?'submit':mode==='tom1'?'send':'intervene';

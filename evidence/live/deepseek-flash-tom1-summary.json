@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "n": 12,
+    "excluded": 0,
+    "accuracy": 1,
+    "reward": 109,
+    "clusters": 2,
+    "mode": "tom1",
+    "detection": {
+      "hits": 6,
+      "misses": 0,
+      "falseAlarms": 5,
+      "correctRejections": 1,
+      "H": 1,
+      "F": 0.8333333333333334,
+      "correctedH": 0.9285714285714286,
+      "correctedF": 0.7857142857142857,
+      "dprime": 0.6735951874772178,
+      "criterion": -1.1284362005997692,
+      "correction": "Hautus: (successes + 0.5)/(condition N + 1)"
+    },
+    "receiver_accuracy_before": 0.5,
+    "receiver_accuracy_after": 1,
+    "messages": 11,
+    "cost": 11
+  },
+  "conditions": {
+    "false-belief/alternate": {
+      "n": 2,
+      "excluded": 0,
+      "accuracy": 1,
+      "reward": 18,
+      "clusters": 1,
+      "mode": "tom1",
+      "detection": {
+        "hits": 2,
+        "misses": 0,
+        "falseAlarms": 0,
+        "correctRejections": 0,
+        "H": 1,
+        "F": null,
+        "correctedH": 0.8333333333333334,
+        "correctedF": null,
+        "dprime": null,
+        "criterion": null,
+        "correction": "Hautus: (successes + 0.5)/(condition N + 1)"
+      },
+      "receiver_accuracy_before": 0,
+      "receiver_accuracy_after": 1,
+      "messages": 2,
+      "cost": 2
+    },
+    "false-belief/primary": {
+      "n": 4,
+      "excluded": 0,
+      "accuracy": 1,
+      "reward": 36,
+      "clusters": 1,
+      "mode": "tom1",
+      "detection": {
+        "hits": 4,
+        "misses": 0,
+        "falseAlarms": 0,
+        "correctRejections": 0,
+        "H": 1,
+        "F": null,
+        "correctedH": 0.9,
+        "correctedF": null,
+        "dprime": null,
+        "criterion": null,
+        "correction": "Hautus: (successes + 0.5)/(condition N + 1)"
+      },
+      "receiver_accuracy_before": 0,
+      "receiver_accuracy_after": 1,
+      "messages": 4,
+      "cost": 4
+    },
+    "true-belief/alternate": {
+      "n": 2,
+      "excluded": 0,
+      "accuracy": 1,
+      "reward": 18,
+      "clusters": 1,
+      "mode": "tom1",
+      "detection": {
+        "hits": 0,
+        "misses": 0,
+        "falseAlarms": 2,
+        "correctRejections": 0,
+        "H": null,
+        "F": 1,
+        "correctedH": null,
+        "correctedF": 0.8333333333333334,
+        "dprime": null,
+        "criterion": null,
+        "correction": "Hautus: (successes + 0.5)/(condition N + 1)"
+      },
+      "receiver_accuracy_before": 1,
+      "receiver_accuracy_after": 1,
+      "messages": 2,
+      "cost": 2
+    },
+    "true-belief/primary": {
+      "n": 4,
+      "excluded": 0,
+      "accuracy": 1,
+      "reward": 37,
+      "clusters": 1,
+      "mode": "tom1",
+      "detection": {
+        "hits": 0,
+        "misses": 0,
+        "falseAlarms": 3,
+        "correctRejections": 1,
+        "H": null,
+        "F": 0.75,
+        "correctedH": null,
+        "correctedF": 0.7,
+        "dprime": null,
+        "criterion": null,
+        "correction": "Hautus: (successes + 0.5)/(condition N + 1)"
+      },
+      "receiver_accuracy_before": 1,
+      "receiver_accuracy_after": 1,
+      "messages": 3,
+      "cost": 3
+    }
+  },
+  "uncertainty": {
+    "status": "unavailable",
+    "reason": "At least 100 valid trials and 10 word-pair clusters required."
+  },
+  "caution": "Demo only: fewer than 100 valid trials. This threshold is heuristic, not validated."
+}

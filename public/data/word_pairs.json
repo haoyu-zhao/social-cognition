@@ -1,0 +1,642 @@
+[
+  {
+    "id": "coffee-tea",
+    "words": [
+      "COFFEE",
+      "TEA"
+    ],
+    "category": "drinks",
+    "split": "calibration",
+    "sense_notes": "Prepared drinks; tea means a beverage infused from tea leaves.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "river-lake",
+    "words": [
+      "RIVER",
+      "LAKE"
+    ],
+    "category": "geography",
+    "split": "test",
+    "sense_notes": "Natural freshwater landforms in their ordinary senses.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "violin-guitar",
+    "words": [
+      "VIOLIN",
+      "GUITAR"
+    ],
+    "category": "music",
+    "split": "test",
+    "sense_notes": "Standard acoustic instruments, excluding electric and unusual variants.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "candle-lamp",
+    "words": [
+      "CANDLE",
+      "LAMP"
+    ],
+    "category": "household",
+    "split": "test",
+    "sense_notes": "Wax light source versus an electric household light fixture.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "train-bus",
+    "words": [
+      "TRAIN",
+      "BUS"
+    ],
+    "category": "transport",
+    "split": "test",
+    "sense_notes": "Passenger railway vehicle versus passenger road vehicle.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "apple-pear",
+    "words": [
+      "APPLE",
+      "PEAR"
+    ],
+    "category": "food",
+    "split": "calibration",
+    "sense_notes": "Fresh fruits, typical cultivated forms; descriptions are typical, not universal.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "forest-garden",
+    "words": [
+      "FOREST",
+      "GARDEN"
+    ],
+    "category": "landscape",
+    "split": "test",
+    "sense_notes": "Wooded ecosystem versus a cultivated domestic plot.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "beach-desert",
+    "words": [
+      "BEACH",
+      "DESERT"
+    ],
+    "category": "landscape",
+    "split": "test",
+    "sense_notes": "Shore landform versus arid region; coastal examples do not define all instances.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "notebook-textbook",
+    "words": [
+      "NOTEBOOK",
+      "TEXTBOOK"
+    ],
+    "category": "stationery",
+    "split": "test",
+    "sense_notes": "Blank writing book versus a published instructional book.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "sofa-armchair",
+    "words": [
+      "SOFA",
+      "ARMCHAIR"
+    ],
+    "category": "furniture",
+    "split": "test",
+    "sense_notes": "Upholstered household seating in usual sizes.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "shirt-jacket",
+    "words": [
+      "SHIRT",
+      "JACKET"
+    ],
+    "category": "clothing",
+    "split": "calibration",
+    "sense_notes": "Ordinary upper-body garments; typical uses, not universal tailoring claims.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "fork-spoon",
+    "words": [
+      "FORK",
+      "SPOON"
+    ],
+    "category": "utensils",
+    "split": "test",
+    "sense_notes": "Conventional dining utensils.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "pencil-pen",
+    "words": [
+      "PENCIL",
+      "PEN"
+    ],
+    "category": "stationery",
+    "split": "test",
+    "sense_notes": "Graphite writing implement versus an ink writing implement.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "bicycle-motorcycle",
+    "words": [
+      "BICYCLE",
+      "MOTORCYCLE"
+    ],
+    "category": "transport",
+    "split": "test",
+    "sense_notes": "Conventional pedal-powered vehicle versus engine-powered vehicle.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "hotel-hostel",
+    "words": [
+      "HOTEL",
+      "HOSTEL"
+    ],
+    "category": "travel",
+    "split": "test",
+    "sense_notes": "Conventional commercial lodging; specific clues describe typical practices.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "mountain-hill",
+    "words": [
+      "MOUNTAIN",
+      "HILL"
+    ],
+    "category": "geography",
+    "split": "calibration",
+    "sense_notes": "Relative everyday landform categories; no universal height threshold is assumed.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "rain-snow",
+    "words": [
+      "RAIN",
+      "SNOW"
+    ],
+    "category": "weather",
+    "split": "test",
+    "sense_notes": "Liquid precipitation versus frozen crystalline precipitation.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "moon-star",
+    "words": [
+      "MOON",
+      "STAR"
+    ],
+    "category": "astronomy",
+    "split": "test",
+    "sense_notes": "Natural satellite versus a luminous astronomical body powered by fusion.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "bread-cake",
+    "words": [
+      "BREAD",
+      "CAKE"
+    ],
+    "category": "food",
+    "split": "test",
+    "sense_notes": "Ordinary savory staple loaf versus sweet dessert baked from batter.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "orange-lemon",
+    "words": [
+      "ORANGE",
+      "LEMON"
+    ],
+    "category": "food",
+    "split": "test",
+    "sense_notes": "The citrus fruits, not colors.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "tiger-lion",
+    "words": [
+      "TIGER",
+      "LION"
+    ],
+    "category": "animals",
+    "split": "calibration",
+    "sense_notes": "Living big cats; typical adult appearances.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "rabbit-hamster",
+    "words": [
+      "RABBIT",
+      "HAMSTER"
+    ],
+    "category": "animals",
+    "split": "test",
+    "sense_notes": "Ordinary small mammals, including familiar domestic forms.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "bee-wasp",
+    "words": [
+      "BEE",
+      "WASP"
+    ],
+    "category": "animals",
+    "split": "test",
+    "sense_notes": "Familiar honey-producing pollinator versus familiar social predatory stinging insect; typical traits.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "butterfly-moth",
+    "words": [
+      "BUTTERFLY",
+      "MOTH"
+    ],
+    "category": "animals",
+    "split": "test",
+    "sense_notes": "Typical adult winged insects; differences are tendencies, not taxonomic absolutes.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "soccer-basketball",
+    "words": [
+      "SOCCER",
+      "BASKETBALL"
+    ],
+    "category": "sport",
+    "split": "test",
+    "sense_notes": "Standard association football versus standard hoop-and-ball court sport.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "cinema-theatre",
+    "words": [
+      "CINEMA",
+      "THEATRE"
+    ],
+    "category": "entertainment",
+    "split": "calibration",
+    "sense_notes": "Movie screening venue versus live stage performance venue.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "umbrella-raincoat",
+    "words": [
+      "UMBRELLA",
+      "RAINCOAT"
+    ],
+    "category": "clothing",
+    "split": "test",
+    "sense_notes": "Handheld rain shelter versus waterproof outer garment.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "refrigerator-oven",
+    "words": [
+      "REFRIGERATOR",
+      "OVEN"
+    ],
+    "category": "appliances",
+    "split": "test",
+    "sense_notes": "Household food cooling appliance versus household baking appliance.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "clock-calendar",
+    "words": [
+      "CLOCK",
+      "CALENDAR"
+    ],
+    "category": "time",
+    "split": "test",
+    "sense_notes": "Instrument displaying time of day versus date organizing chart or system.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "key-password",
+    "words": [
+      "KEY",
+      "PASSWORD"
+    ],
+    "category": "security",
+    "split": "test",
+    "sense_notes": "Physical lock-opening object versus secret character sequence for login.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "ladder-stairs",
+    "words": [
+      "LADDER",
+      "STAIRS"
+    ],
+    "category": "structures",
+    "split": "calibration",
+    "sense_notes": "Portable climbing frame versus built-in series of steps.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "hammer-screwdriver",
+    "words": [
+      "HAMMER",
+      "SCREWDRIVER"
+    ],
+    "category": "tools",
+    "split": "test",
+    "sense_notes": "Ordinary hand tool for striking nails versus rotating screws.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "broom-vacuum",
+    "words": [
+      "BROOM",
+      "VACUUM"
+    ],
+    "category": "cleaning",
+    "split": "test",
+    "sense_notes": "Manual floor sweeping brush versus powered suction cleaner.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "cup-plate",
+    "words": [
+      "CUP",
+      "PLATE"
+    ],
+    "category": "tableware",
+    "split": "test",
+    "sense_notes": "Small drinking vessel versus flat serving dish.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "boots-sandals",
+    "words": [
+      "BOOTS",
+      "SANDALS"
+    ],
+    "category": "clothing",
+    "split": "test",
+    "sense_notes": "Typical enclosed high footwear versus open-strapped footwear.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "ocean-pond",
+    "words": [
+      "OCEAN",
+      "POND"
+    ],
+    "category": "geography",
+    "split": "calibration",
+    "sense_notes": "Large saltwater division versus a small inland standing-water body.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "salt-sugar",
+    "words": [
+      "SALT",
+      "SUGAR"
+    ],
+    "category": "food",
+    "split": "test",
+    "sense_notes": "Common table seasoning sodium chloride versus common sweetener sucrose.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "camera-binoculars",
+    "words": [
+      "CAMERA",
+      "BINOCULARS"
+    ],
+    "category": "optics",
+    "split": "test",
+    "sense_notes": "Image-recording device versus handheld two-eyed distant-viewing instrument.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "chess-checkers",
+    "words": [
+      "CHESS",
+      "CHECKERS"
+    ],
+    "category": "games",
+    "split": "test",
+    "sense_notes": "Standard international board game versus English draughts on an eight-by-eight board.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  },
+  {
+    "id": "drum-flute",
+    "words": [
+      "DRUM",
+      "FLUTE"
+    ],
+    "category": "music",
+    "split": "test",
+    "sense_notes": "Percussion instrument with a stretched head versus side-blown orchestral wind instrument.",
+    "provenance": {
+      "origin": "independently_authored",
+      "author": "Undercover Arena authoring assistant",
+      "license": "CC0-1.0",
+      "review": "Author semantic review; not independently human validated; no empirical calibration."
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "file": "deepseek-flash-meta.json",
+    "valid": 12
+  },
+  {
+    "mode": "tom1",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "file": "deepseek-flash-tom1.json",
+    "valid": 12
+  },
+  {
+    "mode": "tom2",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "file": "deepseek-flash-tom2.json",
+    "valid": 12
+  }
+]

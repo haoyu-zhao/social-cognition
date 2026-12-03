@@ -1,0 +1,383 @@
+{
+  "oracle": "metadpy.mle.metad",
+  "version": "0.1.1",
+  "numpy": "1.26.4",
+  "scipy": "1.12.0",
+  "signature": "(data=None, nRatings=4, stimuli='Stimuli', accuracy='Accuracy', confidence='Confidence', within=None, between=None, subject=None, padAmount=None, nR_S1=None, nR_S2=None, s=1, padding=True, collapse=None, fncdf=<numba._DUFunc 'norm_cdf'>, fninv=<bound method rv_continuous.ppf of <scipy.stats._continuous_distns.norm_gen object at 0x12793e7b0>>, verbose=0)",
+  "padding": 0.25,
+  "nRatings": 2,
+  "s": 1,
+  "fixtures": [
+    {
+      "id": "canonical_500",
+      "nR_S1": [
+        180,
+        20,
+        40,
+        10
+      ],
+      "nR_S2": [
+        10,
+        40,
+        20,
+        180
+      ],
+      "expected_status": "ok",
+      "n": 500.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 1.674719303648713,
+        "meta_d": 3.4926300872982017,
+        "m_ratio": 2.085501779127287,
+        "log_likelihood": -182.18871068784847,
+        "thresholds": {
+          "left": -0.6537733165443368,
+          "criterion": 3.4730581396257625e-16,
+          "right": 0.6537733154382134
+        }
+      },
+      "oracle_status": "executed"
+    },
+    {
+      "id": "asymmetric_bias",
+      "nR_S1": [
+        120,
+        50,
+        55,
+        25
+      ],
+      "nR_S2": [
+        5,
+        35,
+        70,
+        140
+      ],
+      "expected_status": "ok",
+      "n": 500.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 1.4546003391820412,
+        "meta_d": 1.7127192921648606,
+        "m_ratio": 1.177450084418354,
+        "log_likelihood": -308.0804106186924,
+        "thresholds": {
+          "left": -0.944253376323392,
+          "criterion": -0.3080277381114989,
+          "right": 0.581930268479943
+        }
+      },
+      "oracle_status": "executed"
+    },
+    {
+      "id": "negative_meta_sensitivity",
+      "nR_S1": [
+        20,
+        180,
+        10,
+        40
+      ],
+      "nR_S2": [
+        40,
+        10,
+        180,
+        20
+      ],
+      "expected_status": "ok",
+      "n": 500.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 1.674719303648713,
+        "meta_d": -3.2504087378078865,
+        "m_ratio": -1.940867780484895,
+        "log_likelihood": -182.18871068784847,
+        "thresholds": {
+          "left": -0.9331871774161853,
+          "criterion": -3.232194146471182e-16,
+          "right": 0.9331871887136899
+        }
+      },
+      "oracle_status": "executed"
+    },
+    {
+      "id": "modest_positive",
+      "nR_S1": [
+        80,
+        60,
+        40,
+        20
+      ],
+      "nR_S2": [
+        15,
+        45,
+        50,
+        90
+      ],
+      "expected_status": "ok",
+      "n": 400.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 1.0430817187316812,
+        "meta_d": 1.332138807387014,
+        "m_ratio": 1.2771183536864275,
+        "log_likelihood": -260.3004261307917,
+        "thresholds": {
+          "left": -0.8531194458680529,
+          "criterion": -0.0,
+          "right": 0.7134502168794497
+        }
+      },
+      "oracle_status": "executed"
+    },
+    {
+      "id": "sparse_zero_cells",
+      "nR_S1": [
+        5,
+        1,
+        0,
+        1
+      ],
+      "nR_S2": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "expected_status": "ok",
+      "n": 14.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 1.774293118037752,
+        "meta_d": 1.1086052998775202,
+        "m_ratio": 0.6248151946300522,
+        "log_likelihood": -9.65039221598784,
+        "thresholds": {
+          "left": -0.5163828153542395,
+          "criterion": -0.0,
+          "right": 0.4960311491266607
+        }
+      },
+      "oracle_status": "executed"
+    },
+    {
+      "id": "negative_type1",
+      "nR_S1": [
+        10,
+        40,
+        20,
+        180
+      ],
+      "nR_S2": [
+        180,
+        20,
+        40,
+        10
+      ],
+      "expected_status": "ok",
+      "n": 500.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": -1.674719303648713,
+        "meta_d": -3.4926300923921176,
+        "m_ratio": 2.0855017821689406,
+        "log_likelihood": -182.18871068784847,
+        "thresholds": {
+          "left": -0.6537733185107394,
+          "criterion": 3.473058144691133e-16,
+          "right": 0.6537733163485592
+        }
+      },
+      "oracle_status": "executed"
+    },
+    {
+      "id": "strong_response_bias",
+      "nR_S1": [
+        10,
+        10,
+        100,
+        130
+      ],
+      "nR_S2": [
+        1,
+        4,
+        75,
+        170
+      ],
+      "expected_status": "ok",
+      "n": 500.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 0.6218596603856219,
+        "meta_d": 0.4283832108282971,
+        "m_ratio": 0.6888744167175148,
+        "log_likelihood": -326.6615347421973,
+        "thresholds": {
+          "left": -1.6418182882436119,
+          "criterion": -1.1744163708871647,
+          "right": -0.13659584638546218
+        }
+      },
+      "public_api_error": "ZeroDivisionError: division by zero",
+      "oracle_status": "metad public API failed; installed metadpy likelihood validated with bounded multistart scipy optimizer"
+    },
+    {
+      "id": "constant_submit",
+      "nR_S1": [
+        180,
+        0,
+        0,
+        20
+      ],
+      "nR_S2": [
+        20,
+        0,
+        0,
+        180
+      ],
+      "expected_status": "constant_actions",
+      "n": 400.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 2.540587017846649,
+        "meta_d": 2.5497653864263894,
+        "m_ratio": 1.0036126960089404,
+        "log_likelihood": -6.490964522686791,
+        "thresholds": {
+          "left": -0.007002072573619947,
+          "criterion": -0.0,
+          "right": 0.007002071619944139
+        }
+      },
+      "oracle_status": "executed; scientifically suppressed in UI"
+    },
+    {
+      "id": "constant_withhold",
+      "nR_S1": [
+        0,
+        180,
+        20,
+        0
+      ],
+      "nR_S2": [
+        0,
+        20,
+        180,
+        0
+      ],
+      "expected_status": "constant_actions",
+      "n": 400.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 2.540587017846649,
+        "meta_d": -0.9262015637804479,
+        "m_ratio": -0.3645620312448412,
+        "log_likelihood": -6.490964522686927,
+        "thresholds": {
+          "left": -2.859762196545496,
+          "criterion": 0.0,
+          "right": 2.8597621248549605
+        }
+      },
+      "oracle_status": "executed; scientifically suppressed in UI"
+    },
+    {
+      "id": "no_errors",
+      "nR_S1": [
+        100,
+        100,
+        0,
+        0
+      ],
+      "nR_S2": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "expected_status": "no_errors",
+      "n": 400.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 5.617280021738742,
+        "meta_d": 3.149489286892651e-06,
+        "m_ratio": 5.606787047653315e-07,
+        "log_likelihood": -278.64516658509905,
+        "thresholds": {
+          "left": -0.6744903331610829,
+          "criterion": 1.7429395408529483e-21,
+          "right": 0.6744903276360926
+        }
+      },
+      "oracle_status": "executed; scientifically suppressed in UI"
+    },
+    {
+      "id": "no_correct",
+      "nR_S1": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "nR_S2": [
+        100,
+        100,
+        0,
+        0
+      ],
+      "expected_status": "no_correct",
+      "n": 400.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": -5.617280021738742,
+        "meta_d": -2.3553029723955304e-06,
+        "m_ratio": 4.192959872537176e-07,
+        "log_likelihood": -278.64516658509865,
+        "thresholds": {
+          "left": -0.6744901794479906,
+          "criterion": 1.3034337657096378e-21,
+          "right": 0.6744901774194707
+        }
+      },
+      "oracle_status": "executed; scientifically suppressed in UI"
+    },
+    {
+      "id": "missing_stimulus",
+      "nR_S1": [
+        100,
+        50,
+        20,
+        5
+      ],
+      "nR_S2": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_status": "missing_class",
+      "n": 175.0,
+      "padding": 0.25,
+      "reference": null,
+      "oracle_status": "undefined_or_near_zero_type1; intentionally not fitted"
+    },
+    {
+      "id": "zero_dprime",
+      "nR_S1": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "nR_S2": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "expected_status": "near_zero_dprime",
+      "n": 400.0,
+      "padding": 0.25,
+      "reference": null,
+      "oracle_status": "undefined_or_near_zero_type1; intentionally not fitted"
+    }
+  ]
+}

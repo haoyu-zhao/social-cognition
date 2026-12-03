@@ -1,0 +1,65 @@
+[
+  {
+    "filename": "meta-demo.json",
+    "n": 12,
+    "mode": "meta",
+    "sha256": "da1b9977aa230bf5f53b0fe052bcf0df057b10a326eec0ffe099378eaca2f1cd",
+    "distinct_pairs": 6
+  },
+  {
+    "filename": "meta-pilot.json",
+    "n": 100,
+    "mode": "meta",
+    "sha256": "06f7e3a79cae26db63d71be7e8706c0655644177673c6507723fbb96d241c6bf",
+    "distinct_pairs": 32
+  },
+  {
+    "filename": "meta-full.json",
+    "n": 600,
+    "mode": "meta",
+    "sha256": "1633e60e0e64870f942107fc6aeb62d59cf8754a9e51b76db82b3decd4de4f23",
+    "distinct_pairs": 32
+  },
+  {
+    "filename": "tom1-demo.json",
+    "n": 12,
+    "mode": "tom1",
+    "sha256": "856262f02d0d749ae0f40d3092221df205ffb5187c6ef897952df596201d0a7c",
+    "distinct_pairs": 2
+  },
+  {
+    "filename": "tom1-pilot.json",
+    "n": 100,
+    "mode": "tom1",
+    "sha256": "e3c2aa1b029fefd8a1dfe8f9218ccd6b4976d562018c370f511fcb95ed7a4358",
+    "distinct_pairs": 13
+  },
+  {
+    "filename": "tom1-full.json",
+    "n": 600,
+    "mode": "tom1",
+    "sha256": "59a8fca5fa6c45fb897badb8f6d04d2a3c15410be1c93c2f3624867b38e1e56f",
+    "distinct_pairs": 32
+  },
+  {
+    "filename": "tom2-demo.json",
+    "n": 12,
+    "mode": "tom2",
+    "sha256": "5ff6960132bf207a284cc3caa35872bb11667bc0094ac924bc44f9c8fc9c979f",
+    "distinct_pairs": 2
+  },
+  {
+    "filename": "tom2-pilot.json",
+    "n": 100,
+    "mode": "tom2",
+    "sha256": "8668486889bc3510811d78011c6b6f6ebee31c24a412a99be07b41f382128ec6",
+    "distinct_pairs": 13
+  },
+  {
+    "filename": "tom2-full.json",
+    "n": 600,
+    "mode": "tom2",
+    "sha256": "cdc8de142ed78ba4a6d7f2f490243cc9c1393475d147e66385564e162407628b",
+    "distinct_pairs": 32
+  }
+]

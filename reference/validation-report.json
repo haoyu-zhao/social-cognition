@@ -1,0 +1,60 @@
+{
+  "oracle_version": "0.1.1",
+  "eligible_fixtures": 7,
+  "maximum_absolute_error": {
+    "dprime": 1.728023946157009e-9,
+    "meta_d": 0.000001645541075401269,
+    "m_ratio": 9.277830933518416e-7
+  },
+  "fixtures": [
+    {
+      "id": "canonical_500",
+      "dprime_error": 1.728023946157009e-9,
+      "meta_d_error": 4.1112440740675993e-7,
+      "m_ratio_error": 2.476404277196309e-7,
+      "reference_status": "executed"
+    },
+    {
+      "id": "asymmetric_bias",
+      "dprime_error": 1.1163923119283936e-9,
+      "meta_d_error": 5.201620574268873e-7,
+      "m_ratio_error": 3.566942388122385e-7,
+      "reference_status": "executed"
+    },
+    {
+      "id": "negative_meta_sensitivity",
+      "dprime_error": 1.728023946157009e-9,
+      "meta_d_error": 5.327180034875312e-7,
+      "m_ratio_error": 3.160912618316303e-7,
+      "reference_status": "executed"
+    },
+    {
+      "id": "modest_positive",
+      "dprime_error": 1.1251941600676219e-9,
+      "meta_d_error": 3.596887288015438e-7,
+      "m_ratio_error": 3.434550868153252e-7,
+      "reference_status": "executed"
+    },
+    {
+      "id": "sparse_zero_cells",
+      "dprime_error": 9.892224817065198e-10,
+      "meta_d_error": 0.000001645541075401269,
+      "m_ratio_error": 9.277830933518416e-7,
+      "reference_status": "executed"
+    },
+    {
+      "id": "negative_type1",
+      "dprime_error": 1.728023946157009e-9,
+      "meta_d_error": 1.1651963705006096e-7,
+      "m_ratio_error": 7.17275030481801e-8,
+      "reference_status": "executed"
+    },
+    {
+      "id": "strong_response_bias",
+      "dprime_error": 9.800393829806353e-10,
+      "meta_d_error": 3.4156133632556873e-7,
+      "m_ratio_error": 5.481722558098312e-7,
+      "reference_status": "metad public API failed; installed metadpy likelihood validated with bounded multistart scipy optimizer"
+    }
+  ]
+}
