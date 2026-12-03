@@ -14,6 +14,9 @@ Date: 2026-12-03 UTC. Final development verification ran on `huawei-uk`, using p
 | `npm run build` | TypeScript and Vite production build passed; relative assets and scoring worker emitted |
 | `npm run test:e2e` | **22 passed**, desktop and 390 px mobile Chromium, 38.6 seconds on the final development run |
 | Credential-value scan | No configured secret values found in project files, including live test artifacts |
+| Production dependency audit | 0 reported vulnerabilities |
+| GitHub Actions | Python oracle, data validation, deterministic manifests, 65 unit tests, 22 browser tests, build and Pages deployment all passed |
+| Independent public-site check | HTTP 200 assets; three complete 12-trial human sessions; result replay and mobile layout passed |
 
 Browser tests complete all three 12-trial human sessions and independently check expected rewards. They verify locked answers, preservation of withheld judgments, state reset, cancellation, JSON downloads, import validation, replay, deletion, local source labels, all three mock batches, API-key non-persistence, responsive overflow, appearance switching, and published real-result replay. Production service-worker tests reload offline, complete a human session and calculate results in the worker without network access.
 

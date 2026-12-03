@@ -1,0 +1,64 @@
+{
+  "verified_at": "2026-12-03T23:50:11.245Z",
+  "url": "https://haoyu-zhao.github.io/undercover-arena/",
+  "status": "passed",
+  "http_status": 200,
+  "human_runs": [
+    {
+      "mode": "meta",
+      "valid": 12,
+      "reward": 0
+    },
+    {
+      "mode": "tom1",
+      "valid": 12,
+      "reward": 60
+    },
+    {
+      "mode": "tom2",
+      "valid": 12,
+      "reward": 72
+    }
+  ],
+  "published_real_run_replay": "passed",
+  "mobile_overflow": false,
+  "js_errors": [],
+  "resources": [
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/assets/index-rCOu_OH5.css",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/assets/index-Cpx4KnHA.js",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/data/word_pairs.json",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/data/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/data/descriptions.json",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/assets/scoring.worker-CMGF3VDz.js",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/results/index.json",
+      "status": 200
+    },
+    {
+      "url": "https://haoyu-zhao.github.io/undercover-arena/results/deepseek-flash-meta.json",
+      "status": 200
+    }
+  ]
+}

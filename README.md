@@ -2,6 +2,8 @@
 
 A static behavioural research demo for metacognition, first-order Theory of Mind, and second-order Theory of Mind. Human play, deterministic stimuli, scoring, local results, and replay require no backend. React + TypeScript + Vite; GitHub Pages deployment; browser worker for numerical fits.
 
+**[Open the live arena](https://haoyu-zhao.github.io/undercover-arena/)** · [Verified deployment](docs/DEPLOYMENT.md) · [Executed test report](docs/TEST_REPORT.md)
+
 ## Run locally
 
 Node 22+ is recommended.
