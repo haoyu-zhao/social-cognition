@@ -1,0 +1,11 @@
+
+Running 6 tests using 2 workers
+
+  ✓  2 [desktop-chromium] › tests/e2e/replay-words.spec.ts:12:1 › the reported CAR / TRACTOR record reveals both words, clue annotations and unambiguous correctness (3.7s)
+  ✓  1 [mobile-chromium] › tests/e2e/replay-words.spec.ts:12:1 › the reported CAR / TRACTOR record reveals both words, clue annotations and unambiguous correctness (4.1s)
+  ✓  3 [desktop-chromium] › tests/e2e/replay-words.spec.ts:25:1 › civilian replay separates candidate pair from actual identical word assignments (1.6s)
+  ✓  4 [mobile-chromium] › tests/e2e/replay-words.spec.ts:25:1 › civilian replay separates candidate pair from actual identical word assignments (1.7s)
+  ✓  5 [desktop-chromium] › tests/e2e/replay-words.spec.ts:32:1 › the result reveal stays absent during both locked and unlocked human judgments (2.9s)
+  ✓  6 [mobile-chromium] › tests/e2e/replay-words.spec.ts:32:1 › the result reveal stays absent during both locked and unlocked human judgments (2.6s)
+
+  6 passed (13.9s)

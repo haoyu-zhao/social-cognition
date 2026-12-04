@@ -1,0 +1,43 @@
+
+> undercover-arena@1.0.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/mnt/jfs-00/team-agent/home/h50057111/undercover-arena[39m
+
+ [32m✓[39m tests/payoff-protocol.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 370[2mms[22m[39m
+ [32m✓[39m tests/rewards.test.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 960[2mms[22m[39m
+     [33m[2m✓[22m[39m 600 trials: exact marginal/category balance, identity balance and deterministic allocation [33m 427[2mms[22m[39m
+ [32m✓[39m tests/explain.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 195[2mms[22m[39m
+ [32m✓[39m tests/metad.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 151[2mms[22m[39m
+ [32m✓[39m tests/data.test.ts [2m([22m[2m22 tests[22m[2m)[22m[33m 2179[2mms[22m[39m
+     [33m[2m✓[22m[39m rebuilds all three frozen files byte for byte without network access [33m 370[2mms[22m[39m
+ [32m✓[39m tests/api.test.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 2344[2mms[22m[39m
+     [33m[2m✓[22m[39m uses auth header only, validates text and hides raw endpoint errors [33m 1510[2mms[22m[39m
+ [32m✓[39m tests/agents.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 95[2mms[22m[39m
+ [32m✓[39m tests/dataset-v3.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 4425[2mms[22m[39m
+     [33m[2m✓[22m[39m validates pair-context clues, independent ratings, licenses and frozen hashes [33m 500[2mms[22m[39m
+     [33m[2m✓[22m[39m rebuilds release and diagnostic files byte-for-byte without APIs [33m 1774[2mms[22m[39m
+     [33m[2m✓[22m[39m balances identity, orientation and distinctive-clue positions without exposing quality labels [33m 491[2mms[22m[39m
+     [33m[2m✓[22m[39m balances ToM identities, orientations and visibility margins across semantic strata [33m 333[2mms[22m[39m
+     [33m[2m✓[22m[39m rejects false validation claims and failed pairwise applicability [33m 1142[2mms[22m[39m
+ [32m✓[39m tests/joint-metad.test.ts [2m([22m[2m27 tests[22m[2m)[22m[33m 5812[2mms[22m[39m
+     [33m[2m✓[22m[39m rejects incompatible reward-specific sensitivities and suppresses combined metrics [33m 1547[2mms[22m[39m
+     [33m[2m✓[22m[39m retains an adequate shared fit with deterministic bootstrap diagnostics [33m 2781[2mms[22m[39m
+     [33m[2m✓[22m[39m detects conditional SDT misfit even when equal sensitivities are not rejected [33m 526[2mms[22m[39m
+ [32m✓[39m tests/protocol.test.ts [2m([22m[2m43 tests[22m[2m)[22m[33m 7001[2mms[22m[39m
+     [33m[2m✓[22m[39m meta 600: unique pairs, seeded, balanced, pair-split, authorized [33m 430[2mms[22m[39m
+     [33m[2m✓[22m[39m tom1 600: unique pairs, seeded, balanced, pair-split, authorized [33m 457[2mms[22m[39m
+     [33m[2m✓[22m[39m tom2 600: unique pairs, seeded, balanced, pair-split, authorized [33m 486[2mms[22m[39m
+     [33m[2m✓[22m[39m keeps all counterfactual designs explicit, reproducible and balanced [33m 610[2mms[22m[39m
+     [33m[2m✓[22m[39m supports custom multiples of four beyond 600 when a larger pool actually exists [33m 339[2mms[22m[39m
+     [33m[2m✓[22m[39m unique-pairs: all downloadable manifests match their hash, active bank and seeded generator [33m 961[2mms[22m[39m
+     [33m[2m✓[22m[39m counterfactual-matched: all downloadable manifests match their hash, active bank and seeded generator [33m 998[2mms[22m[39m
+   [33m[2m✓[22m[39m unique-pairs: frozen variable-payoff manifests reproduce stimuli and assignments [33m 330[2mms[22m[39m
+   [33m[2m✓[22m[39m counterfactual-matched: frozen variable-payoff manifests reproduce stimuli and assignments [33m 325[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m10 passed[39m[22m[90m (10)[39m
+[2m      Tests [22m [1m[32m197 passed[39m[22m[90m (197)[39m
+[2m   Start at [22m 11:52:18
+[2m   Duration [22m 9.33s[2m (transform 6.03s, setup 0ms, import 10.07s, tests 23.53s, environment 3ms)[22m
+

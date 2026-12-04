@@ -5,6 +5,7 @@ import './styles.css';
 import './mindfold.css';
 import './research.css';
 import './protocol-demo.css';
+import './replay.css';
 import {LocaleProvider} from './i18n/Locale';
 createRoot(document.getElementById('root')!).render(<React.StrictMode><LocaleProvider><App/></LocaleProvider></React.StrictMode>);
 

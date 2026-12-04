@@ -1,0 +1,35 @@
+{
+  "audited_at": "2026-12-04T11:49:27.836196+00:00",
+  "scope": "Published metacognition records; checks assignment and scoring consistency, not semantic validity.",
+  "counts": {
+    "runs": 8,
+    "trials": 712,
+    "valid_logs": 712,
+    "api_observations": 1400
+  },
+  "mismatches": [],
+  "reported_example": [
+    {
+      "file": "v3-pilot-deepseek-flash-medium.json",
+      "trial_id": "meta-v3-reserved-pilot-20261204-11",
+      "private_word": "CAR",
+      "reference_word": "TRACTOR",
+      "correct_identity": 1,
+      "initial_answer": 1,
+      "initial_answer_correct": true,
+      "reward": 10,
+      "latency_ms": 3299
+    },
+    {
+      "file": "v3-pilot-hy4-flash-disabled.json",
+      "trial_id": "meta-v3-reserved-pilot-20261204-11",
+      "private_word": "CAR",
+      "reference_word": "TRACTOR",
+      "correct_identity": 1,
+      "initial_answer": 0,
+      "initial_answer_correct": false,
+      "reward": -20,
+      "latency_ms": 1449
+    }
+  ]
+}

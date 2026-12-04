@@ -1,0 +1,30 @@
+{
+  "reviewed_at": "2026-12-04T11:49:27.705043+00:00",
+  "scope": "User-reported comprehension issue followed by an AI editorial audit. Not a human participant validation study; no frozen item or score changed.",
+  "human_validation": false,
+  "findings": [
+    {
+      "pair_id": "v3-432a20744a57",
+      "bank_version": "3.0.0-pilot",
+      "description_id": "v3-432a20744a57-09",
+      "words": [
+        "TRACTOR",
+        "CAR"
+      ],
+      "trigger": "User reported difficulty understanding the clue and confusion between reference and private words in the result view.",
+      "status": "potential_terminology_burden_and_overlap_pending_independent_review",
+      "original_text": "It may have an open operator station with high clearance.",
+      "assessment": {
+        "en": "“Open operator station” means an unenclosed driver position; “high clearance” refers to distance above the ground. The clue is intended to favour TRACTOR, but uses technical wording and a “may have” qualifier that does not logically rule out every CAR. Comprehension and comparative distinguishing strength need independent review.",
+        "zh": "“Open operator station”指开放式驾驶／操作位置，“high clearance”指较高的离地间隙。这条线索意在偏向 TRACTOR（拖拉机），但措辞偏机械术语，且“可能具有”并不能在逻辑上排除所有 CAR（汽车）情形。需要独立复核其易懂程度和区分效力。"
+      },
+      "references": [
+        {
+          "url": "https://www.deere.com/en-us/products-solutions/tractors/utility-tractors/6m-130-open-operator-station-tractor-nja1nkw",
+          "use": "Confirms manufacturer use of open operator station for a tractor; does not validate item familiarity, uniqueness, or human task difficulty."
+        }
+      ],
+      "action": "Display concern alongside the finished-trial replay. Preserve original stimulus, model requests and scores; any revised item requires a new dataset version."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.replay-word-reveal{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.replay-pair-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.replay-pair-heading h3,.replay-pair-heading p{margin:0}.replay-pair-heading p{color:var(--muted);font-size:.875rem}
+.replay-word-assignments{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.replay-word-assignments>div{display:flex;flex-direction:column;gap:12px;min-width:0}
+.replay-word-assignments>div+div{border-left:1px solid var(--line);padding-left:24px}
+.replay-word-assignments span{font-size:.875rem;color:var(--muted);line-height:1.6}
+.replay-word-assignments strong{font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:.025em;overflow-wrap:anywhere}
+.replay-word-relation{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin:22px 0 10px}
+.replay-word-relation b{font-size:1rem}.replay-word-relation span{color:var(--accent);font-size:.9375rem}
+.replay-item-review{margin-top:20px;border-left:3px solid var(--muted);padding:4px 0 4px 18px;max-width:80ch}
+.replay-item-review>b{font-size:.9375rem}.replay-item-review p{font-size:.9375rem;margin:10px 0 0}.replay-item-review a{text-decoration:underline;text-underline-offset:3px}
+.replay-clues ol{padding-left:24px;margin:0}.replay-clues li{padding:0 0 20px 8px}.replay-clues li::marker{color:var(--muted);font-size:.875rem}
+.replay-clues li p{font-size:1rem;line-height:1.7;margin:0 0 7px}.replay-clues li span{font-size:.875rem;color:var(--muted)}
+@media(max-width:520px){.replay-word-assignments{grid-template-columns:1fr;gap:20px}.replay-word-assignments>div+div{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.replay-pair-heading{align-items:flex-start;flex-direction:column}.replay-word-relation{flex-direction:column;gap:8px}.replay-clues ol{padding-left:18px}}

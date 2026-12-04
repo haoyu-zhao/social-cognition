@@ -3,6 +3,7 @@
  * This file does not change stimuli, prompts, finite actions, scoring or cautions.
  */
 export const zhPolish: Record<string, string> = {
+  'Their word is hidden now and revealed alongside yours in the results.': '其他玩家的词目前隐藏；实验结束后，会在结果中与你的词并排展示。',
   // The three existing headline fragments read together as 机器能否觉察自己的判断？
   'Can machines': '机器能否',
   'think about': '觉察自己的',
