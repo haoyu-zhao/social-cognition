@@ -70,8 +70,8 @@ describe('joint reward-condition conditional SDT extension',()=>{
    [two([0,0,10,10],[10,10,0,0]),'no_correct'],
    [two([20,0,0,5],[5,0,0,20]),'constant_actions'],
    [two([5,5,5,5],[5,5,5,5]),'near_zero_dprime'],
-   [two([10,10,1,0],[0,1,10,10]),'insufficient_correct_or_error_responses'],
-   [[{id:'R1',a:[20,0,0,5],b:[5,0,0,20]},{id:'R2',a:[15,5,2,3],b:[2,3,5,15]}],'insufficient_action_variation'],
+   [two([10,10,1,0],[0,1,10,10]),'unidentifiable'],
+   [[{id:'R1',a:[20,0,0,5],b:[5,0,0,20]},{id:'R2',a:[15,5,2,3],b:[2,3,5,15]}],'insufficient_data_for_model_comparison'],
    [[{id:'R1',a:[0,0,0,0],b:[0,0,0,0]},{id:'R2',a:[15,5,2,3],b:[2,3,5,15]}],'missing_condition'],
    [two([4,1,1,1],[1,1,1,4]),'insufficient_data_for_model_comparison'],
   ];
@@ -90,6 +90,7 @@ describe('joint reward-condition conditional SDT extension',()=>{
 
  it('does not turn an explicitly unchecked shared model into a passed comparison',()=>{
   const fit=fitJointMeta(fixture('heterogeneous').conditions,unchecked);
+  expect(fit.reporting.status).toBe('exploratory');
   expect(fit.comparison.status).toBe('not_evaluated');
   expect(fit.comparison.p_value).toBeNull();
   expect(fit.comparison.reason).toContain('unchecked');
@@ -110,6 +111,8 @@ describe('joint reward-condition conditional SDT extension',()=>{
  it('rejects incompatible reward-specific sensitivities and suppresses combined metrics',()=>{
   const fit=fitJointMeta(fixture('heterogeneous').conditions,{seed:'heterogeneous-test',bootstrapReplicates:39});
   expect(fit.fit_status).toBe('poor_model_fit');
+  expect(fit.reporting.status).toBe('rejected');
+  expect(fit.numerical_fit).not.toBeNull();
   expect(fit.comparison.status).toBe('rejected');
   expect(fit.meta_d).toBeNull();expect(fit.m_ratio).toBeNull();
   expect(fit.comparison.p_value).toBeLessThanOrEqual(.025);

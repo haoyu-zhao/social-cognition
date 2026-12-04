@@ -1,0 +1,586 @@
+{
+  "executed_at": "2026-12-04T12:44:08.427494+00:00",
+  "purpose": "Audit numerical solvability separately from current reporting heuristics. Same padded joint likelihood; no production scoring or raw logs changed.",
+  "limitation": "Candidates are not validated benchmark scores. Model comparison, reliable uncertainty, sparse-cell behaviour and padding sensitivity remain unchecked.",
+  "runs": [
+    {
+      "file": "v3-pilot-deepseek-flash-medium.json",
+      "conditions": [
+        {
+          "id": "P1",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            1,
+            8
+          ]
+        },
+        {
+          "id": "P2",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        {
+          "id": "P3",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "id": "P4",
+          "a": [
+            9,
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            0,
+            9
+          ]
+        },
+        {
+          "id": "P5",
+          "a": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            1,
+            8
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 1,
+          "withheld": 1,
+          "truth_answer_groups": [
+            10,
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 0,
+          "withheld": 0,
+          "truth_answer_groups": [
+            10,
+            0,
+            0,
+            10
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 3,
+          "withheld": 3,
+          "truth_answer_groups": [
+            10,
+            0,
+            3,
+            7
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 1,
+          "withheld": 1,
+          "truth_answer_groups": [
+            10,
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 1,
+          "withheld": 6,
+          "truth_answer_groups": [
+            10,
+            0,
+            1,
+            9
+          ]
+        }
+      ],
+      "numerical_joint_fit_without_reporting_gates": {
+        "status": "ok",
+        "dprime": 3.4722920532672075,
+        "criterion": 0.5976225481735347,
+        "meta_d": 2.3970469962043603,
+        "m_ratio": 0.6903356513311979,
+        "log_likelihood": -35.34094910368539,
+        "thresholds": {
+          "P1": {
+            "left": 0.26008070136002603,
+            "criterion": 0.4125601510435873,
+            "right": 0.7287869169972812
+          },
+          "P2": {
+            "left": 0.1700928420524088,
+            "criterion": 0.4125601510435873,
+            "right": 0.5138234251441529
+          },
+          "P3": {
+            "left": -0.0430087910742637,
+            "criterion": 0.4125601510435873,
+            "right": 0.792687122062876
+          },
+          "P4": {
+            "left": -0.02187526972049325,
+            "criterion": 0.4125601510435873,
+            "right": 0.5222694101834466
+          },
+          "P5": {
+            "left": -0.9855136821319459,
+            "criterion": 0.4125601510435873,
+            "right": 0.7287869187694631
+          }
+        },
+        "successful_starts": 10,
+        "best_solution_disagreement": 3.47827069813178e-07,
+        "boundary": false
+      },
+      "type2_padding_sensitivity_audit": [
+        {
+          "padding": 0.0,
+          "fit": {
+            "status": "ok",
+            "dprime": 3.4722920532672075,
+            "criterion": 0.5976225481735347,
+            "meta_d": 2.7572511426170125,
+            "m_ratio": 0.79407235921374,
+            "log_likelihood": -22.65261017838906,
+            "thresholds": {
+              "P1": {
+                "left": 0.47455553674748563,
+                "criterion": 0.4745555467474856,
+                "right": 0.7771427713325549
+              },
+              "P2": {
+                "left": 0.47455553674748563,
+                "criterion": 0.4745555467474856,
+                "right": 0.4745555567474856
+              },
+              "P3": {
+                "left": 0.030596746856332735,
+                "criterion": 0.4745555467474856,
+                "right": 0.8533516909038497
+              },
+              "P4": {
+                "left": 0.04700538088928269,
+                "criterion": 0.4745555467474856,
+                "right": 0.4745555567474856
+              },
+              "P5": {
+                "left": -1.1868812651321765,
+                "criterion": 0.4745555467474856,
+                "right": 0.7771427737022067
+              }
+            },
+            "successful_starts": 10,
+            "best_solution_disagreement": 7.893632223421321e-07,
+            "boundary": true
+          }
+        },
+        {
+          "padding": 0.5,
+          "fit": {
+            "status": "ok",
+            "dprime": 3.4722920532672075,
+            "criterion": 0.5976225481735347,
+            "meta_d": 2.1516731643727716,
+            "m_ratio": 0.6196694089565948,
+            "log_likelihood": -45.7031192823599,
+            "thresholds": {
+              "P1": {
+                "left": 0.13960887049588414,
+                "criterion": 0.3703284112058283,
+                "right": 0.7036125788455105
+              },
+              "P2": {
+                "left": 0.05687138752297982,
+                "criterion": 0.3703284112058283,
+                "right": 0.5283863543954865
+              },
+              "P3": {
+                "left": -0.09496486852455494,
+                "criterion": 0.3703284112058283,
+                "right": 0.7615991165481273
+              },
+              "P4": {
+                "left": -0.07429752958856417,
+                "criterion": 0.3703284112058283,
+                "right": 0.539731289270553
+              },
+              "P5": {
+                "left": -0.8695522877486934,
+                "criterion": 0.3703284112058283,
+                "right": 0.7036125825663508
+              }
+            },
+            "successful_starts": 10,
+            "best_solution_disagreement": 3.222776521205617e-07,
+            "boundary": false
+          }
+        }
+      ]
+    },
+    {
+      "file": "v3-pilot-hy4-flash-disabled.json",
+      "conditions": [
+        {
+          "id": "P1",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            5,
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "id": "P2",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            6,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "P3",
+          "a": [
+            9,
+            0,
+            0,
+            1
+          ],
+          "b": [
+            7,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "P4",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            4,
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "id": "P5",
+          "a": [
+            8,
+            1,
+            0,
+            1
+          ],
+          "b": [
+            3,
+            2,
+            0,
+            5
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 5,
+          "withheld": 0,
+          "truth_answer_groups": [
+            10,
+            0,
+            5,
+            5
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 6,
+          "withheld": 0,
+          "truth_answer_groups": [
+            10,
+            0,
+            6,
+            4
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 8,
+          "withheld": 0,
+          "truth_answer_groups": [
+            9,
+            1,
+            7,
+            3
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 4,
+          "withheld": 0,
+          "truth_answer_groups": [
+            10,
+            0,
+            4,
+            6
+          ]
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 20,
+          "errors": 6,
+          "withheld": 3,
+          "truth_answer_groups": [
+            9,
+            1,
+            5,
+            5
+          ]
+        }
+      ],
+      "numerical_joint_fit_without_reporting_gates": {
+        "status": "ok",
+        "dprime": 1.5559767338046153,
+        "criterion": 0.8764463587879451,
+        "meta_d": 1.1704373981574292,
+        "m_ratio": 0.7522203724059036,
+        "log_likelihood": -24.42663761385728,
+        "thresholds": {
+          "P1": {
+            "left": 0.5812308677669547,
+            "criterion": 0.6592808064012663,
+            "right": 0.7520581923555875
+          },
+          "P2": {
+            "left": 0.5893187541070796,
+            "criterion": 0.6592808064012663,
+            "right": 0.7694657668003658
+          },
+          "P3": {
+            "left": 0.5941543329065472,
+            "criterion": 0.6592808064012663,
+            "right": 0.75226459215391
+          },
+          "P4": {
+            "left": 0.571071575064177,
+            "criterion": 0.6592808064012663,
+            "right": 0.7394203800113829
+          },
+          "P5": {
+            "left": 0.13201497661777406,
+            "criterion": 0.6592808064012663,
+            "right": 0.7298366515489432
+          }
+        },
+        "successful_starts": 10,
+        "best_solution_disagreement": 3.458633248687448e-07,
+        "boundary": false
+      },
+      "type2_padding_sensitivity_audit": [
+        {
+          "padding": 0.0,
+          "fit": {
+            "status": "ok",
+            "dprime": 1.5559767338046153,
+            "criterion": 0.8764463587879451,
+            "meta_d": 1.4204039456289177,
+            "m_ratio": 0.9128696559336076,
+            "log_likelihood": -6.50454764981976,
+            "thresholds": {
+              "P1": {
+                "left": 0.8000812759910145,
+                "criterion": 0.8000812859910146,
+                "right": 0.8000812959910146
+              },
+              "P2": {
+                "left": 0.8000812759910145,
+                "criterion": 0.8000812859910146,
+                "right": 0.8000812959910146
+              },
+              "P3": {
+                "left": 0.8000812759910145,
+                "criterion": 0.8000812859910146,
+                "right": 0.8000812959910146
+              },
+              "P4": {
+                "left": 0.8000812759910145,
+                "criterion": 0.8000812859910146,
+                "right": 0.8000812959910146
+              },
+              "P5": {
+                "left": 0.24665188965312967,
+                "criterion": 0.8000812859910146,
+                "right": 0.8000812959910146
+              }
+            },
+            "successful_starts": 10,
+            "best_solution_disagreement": 6.463317550053915e-07,
+            "boundary": true
+          }
+        },
+        {
+          "padding": 0.5,
+          "fit": {
+            "status": "ok",
+            "dprime": 1.5559767338046153,
+            "criterion": 0.8764463587879451,
+            "meta_d": 1.0608482496188625,
+            "m_ratio": 0.6817892752322309,
+            "log_likelihood": -37.04974949374058,
+            "thresholds": {
+              "P1": {
+                "left": 0.46269248046296435,
+                "criterion": 0.5975517277379608,
+                "right": 0.753396714982409
+              },
+              "P2": {
+                "left": 0.4749104194075588,
+                "criterion": 0.5975517277379608,
+                "right": 0.7773614225359351
+              },
+              "P3": {
+                "left": 0.48183634408787934,
+                "criterion": 0.5975517277379608,
+                "right": 0.7564049121256745
+              },
+              "P4": {
+                "left": 0.44785176315869635,
+                "criterion": 0.5975517277379608,
+                "right": 0.7351297099162353
+              },
+              "P5": {
+                "left": 0.0673225552365263,
+                "criterion": 0.5975517277379608,
+                "right": 0.7223794979376617
+              }
+            },
+            "successful_starts": 10,
+            "best_solution_disagreement": 1.919973628972116e-07,
+            "boundary": false
+          }
+        }
+      ]
+    }
+  ],
+  "padding_audit_scope": "Exploratory re-fits only; Type-1 correction held fixed. Alternative Type-2 padding values are not changes to the production scoring method. Boundary solutions are reported here to diagnose sensitivity, not to certify estimates."
+}

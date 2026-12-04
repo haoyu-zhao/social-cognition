@@ -53,3 +53,7 @@ Logs/summaries: `public/results/deepseek-flash-v2-*.json`. Execution report: `ev
 ## Remaining limits
 
 No recruited human validation or empirical item calibration; some templates/word forms are reused across pairs. Chinese is an interface translation only. The proposed joint model and second-order behavioural proxy need further empirical work; a 100-trial run is generally sparse for five-condition fitting. Bootstrap/ranking thresholds are explicit heuristics. The original Phase II smoke test used one model/configuration; the subsequent prompt investigation adds Tencent and DeepSeek reasoning configurations, still at one matched seed. Browser CORS still depends on the provider; optional proxy documentation does not bypass browser policy. API pause/resume does not survive page reload. Local/introduced logs are not authenticated global leaderboard submissions. See [PROTOCOL.md](PROTOCOL.md) for scientific scope.
+
+## Reporting revision 2.1
+
+See [the numerical reporting and reanalysis report](METRIC_REPORTING_2.1.md) for the current separation of numerical candidates from qualified benchmark scores. Historical `insufficient_action_variation` summaries above describe their original analysis; frozen runs have not been changed. Current reanalysis is explicitly versioned. This revision passed 202 unit tests, 74 full browser tests, a 6-case final targeted UI rerun, data validation and production build; fresh metadpy/SciPy reference evidence is in `evidence/current-oracle-validation.json`.

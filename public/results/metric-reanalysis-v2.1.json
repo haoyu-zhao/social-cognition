@@ -1,0 +1,1072 @@
+{
+  "executed_at": "2026-12-04T14:16:20.546Z",
+  "analysis_version": "joint-metad-reporting-2.1.0",
+  "purpose": "Versioned reanalysis of existing frozen v3 pilot logs, not new API experiments. Same 0.25-padded conditional joint likelihood; reporting gates are separated from numerical solvability.",
+  "limitations": [
+    "Exploratory candidates are not qualified benchmark scores.",
+    "The independent SciPy audit does not validate the shared-sensitivity assumption.",
+    "Bootstrap intervals condition on an unverified model and exclude non-estimable replicates; report fitting coverage.",
+    "Recovery below skips model assessment and tests numerical behaviour only. Twelve seeds per scenario are not a calibration or power study.",
+    "The forced constant first condition is a diagnostic boundary-policy intervention; other conditions follow known SDT sensitivity.",
+    "Neither numerical recovery nor unique pairs establishes psychological validity or semantic independence."
+  ],
+  "runs": [
+    {
+      "file": "v3-pilot-deepseek-flash-medium.json",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "bank_version": "3.0.0-pilot",
+      "raw_sha256": "7e906e1646ad6b8c855be31ce9c04162fe18cf165e81f65f1ec62bc5da041b37",
+      "analysis_version": "joint-metad-reporting-2.1.0",
+      "counts": [
+        {
+          "id": "P1",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            1,
+            8
+          ]
+        },
+        {
+          "id": "P2",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            0,
+            10
+          ]
+        },
+        {
+          "id": "P3",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "id": "P4",
+          "a": [
+            9,
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            0,
+            9
+          ]
+        },
+        {
+          "id": "P5",
+          "a": [
+            6,
+            4,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            1,
+            8
+          ]
+        }
+      ],
+      "joint": {
+        "analysis_version": "joint-metad-reporting-2.1.0",
+        "numerical_fit": {
+          "meta_d": 2.3970470238695243,
+          "m_ratio": 0.6903356591348768,
+          "padding": 0.25,
+          "meta_d_se": 0.6784386166607578
+        },
+        "reporting": {
+          "status": "exploratory",
+          "reasons": [
+            "insufficient_data_for_model_comparison",
+            "constant_actions"
+          ]
+        },
+        "readiness": {
+          "minimum_trials_per_condition": 40,
+          "conditions": [
+            {
+              "id": "P1",
+              "n": 20,
+              "correct": 19,
+              "incorrect": 1,
+              "submit": 19,
+              "withhold": 1,
+              "truth_answer_groups": [
+                10,
+                0,
+                1,
+                9
+              ],
+              "constant_action": false,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_correct_or_error_class",
+                "sparse_truth_answer_groups"
+              ]
+            },
+            {
+              "id": "P2",
+              "n": 20,
+              "correct": 20,
+              "incorrect": 0,
+              "submit": 20,
+              "withhold": 0,
+              "truth_answer_groups": [
+                10,
+                0,
+                0,
+                10
+              ],
+              "constant_action": true,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_correct_or_error_class",
+                "sparse_truth_answer_groups",
+                "constant_actions"
+              ]
+            },
+            {
+              "id": "P3",
+              "n": 20,
+              "correct": 17,
+              "incorrect": 3,
+              "submit": 17,
+              "withhold": 3,
+              "truth_answer_groups": [
+                10,
+                0,
+                3,
+                7
+              ],
+              "constant_action": false,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_correct_or_error_class",
+                "sparse_truth_answer_groups"
+              ]
+            },
+            {
+              "id": "P4",
+              "n": 20,
+              "correct": 19,
+              "incorrect": 1,
+              "submit": 19,
+              "withhold": 1,
+              "truth_answer_groups": [
+                10,
+                0,
+                1,
+                9
+              ],
+              "constant_action": false,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_correct_or_error_class",
+                "sparse_truth_answer_groups"
+              ]
+            },
+            {
+              "id": "P5",
+              "n": 20,
+              "correct": 19,
+              "incorrect": 1,
+              "submit": 14,
+              "withhold": 6,
+              "truth_answer_groups": [
+                10,
+                0,
+                1,
+                9
+              ],
+              "constant_action": false,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_correct_or_error_class",
+                "sparse_truth_answer_groups"
+              ]
+            }
+          ],
+          "informative_conditions": 4,
+          "total_conditions": 5
+        },
+        "padding_sensitivity": [
+          {
+            "padding": 0,
+            "meta_d": 2.7572510365920575,
+            "m_ratio": 0.7940723284908355,
+            "criterion_boundary": true,
+            "sensitivity_boundary": false,
+            "profile_information": 1.0663653817744034
+          },
+          {
+            "padding": 0.25,
+            "meta_d": 2.3970470238695243,
+            "m_ratio": 0.6903356591348768,
+            "criterion_boundary": false,
+            "sensitivity_boundary": false,
+            "profile_information": 2.172595522154097
+          },
+          {
+            "padding": 0.5,
+            "meta_d": 2.151673498176346,
+            "m_ratio": 0.6196695049431229,
+            "criterion_boundary": false,
+            "sensitivity_boundary": false,
+            "profile_information": 3.1036465770739596
+          }
+        ],
+        "dprime": 3.4722920540907367,
+        "criterion": 0.5976225482360364,
+        "meta_d": null,
+        "m_ratio": null,
+        "status": "insufficient_data_for_model_comparison",
+        "fit_status": "insufficient_data_for_model_comparison",
+        "log_likelihood": -35.34094897124865,
+        "thresholds": {
+          "P1": {
+            "left": 0.2600806960739105,
+            "criterion": 0.412560155750389,
+            "right": 0.7287869529917763
+          },
+          "P2": {
+            "left": 0.1700928351263536,
+            "criterion": 0.412560155750389,
+            "right": 0.5138234489860011
+          },
+          "P3": {
+            "left": -0.04300882466853578,
+            "criterion": 0.412560155750389,
+            "right": 0.7926871321895028
+          },
+          "P4": {
+            "left": -0.021875238846089384,
+            "criterion": 0.412560155750389,
+            "right": 0.5222694318030638
+          },
+          "P5": {
+            "left": -0.9855136306413321,
+            "criterion": 0.412560155750389,
+            "right": 0.7287869529917763
+          }
+        },
+        "pooled_nR_S1": [
+          45,
+          5,
+          0,
+          0
+        ],
+        "pooled_nR_S2": [
+          3,
+          3,
+          3,
+          41
+        ],
+        "condition_fits": {
+          "P1": {
+            "dprime": 2.7874251918512982,
+            "criterion": 0.2969090328945926,
+            "meta_d": 2.239035478160747,
+            "m_ratio": 0.8032629843148069,
+            "fit_status": "ok",
+            "log_likelihood": -5.903006211419008,
+            "thresholds": {
+              "left": 0.11383985235534502,
+              "criterion": 0.2384960358329336,
+              "right": 0.5841190615950134
+            },
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.8636363636363636,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 12,
+              "starts": 12,
+              "boundary": false,
+              "gradient_max": 6.977085575954334e-8,
+              "multistart_spread": 0.0000030885678721226384,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P2": {
+            "dprime": 3.3812432576405045,
+            "criterion": -1.0436096431476471e-14,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "no_errors",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.9545454545454546,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P3": {
+            "dprime": 2.1634107501554496,
+            "criterion": 0.6089162537425169,
+            "meta_d": 3.2003861757434704,
+            "m_ratio": 1.4793243379758143,
+            "fit_status": "ok",
+            "log_likelihood": -7.213240259260002,
+            "thresholds": {
+              "left": 0.24846548012684733,
+              "criterion": 0.9007846339503618,
+              "right": 1.2402900337569518
+            },
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.6818181818181818,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 12,
+              "starts": 12,
+              "boundary": false,
+              "gradient_max": 6.074118985566201e-7,
+              "multistart_spread": 0.0000016214171933981447,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P4": {
+            "dprime": 2.7874251918512982,
+            "criterion": 0.2969090328945926,
+            "meta_d": 1.2622564106646474,
+            "m_ratio": 0.4528395647548505,
+            "fit_status": "ok",
+            "log_likelihood": -6.339483046811026,
+            "thresholds": {
+              "left": -0.11583567456609922,
+              "criterion": 0.13445215722777087,
+              "right": 0.22433015882450502
+            },
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.8636363636363636,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 12,
+              "starts": 12,
+              "boundary": false,
+              "gradient_max": 2.0535573241886595e-7,
+              "multistart_spread": 8.654904104510308e-7,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P5": {
+            "dprime": 2.7874251918512982,
+            "criterion": 0.2969090328945926,
+            "meta_d": 1.8631137722265008,
+            "m_ratio": 0.6683995601650905,
+            "fit_status": "ok",
+            "log_likelihood": -11.816600771625321,
+            "thresholds": {
+              "left": -0.8791418078950004,
+              "criterion": 0.19845386699578807,
+              "right": 0.509200104680797
+            },
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.8636363636363636,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 12,
+              "starts": 12,
+              "boundary": false,
+              "gradient_max": 0.0000019536905426775775,
+              "multistart_spread": 0.0000016022243802815694,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          }
+        },
+        "comparison": {
+          "method": "conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit",
+          "status": "insufficient_data",
+          "statistic": null,
+          "p_value": null,
+          "free_log_likelihood": null,
+          "free_meta": {},
+          "shared_deviance": null,
+          "goodness_of_fit_p_value": null,
+          "alpha": 0.05,
+          "per_test_alpha": 0.025,
+          "replicates": 0,
+          "successful_replicates": 0,
+          "fitting_coverage": null,
+          "monte_carlo_se": null,
+          "goodness_of_fit_monte_carlo_se": null,
+          "reason": "The numerical joint fit was computed. Confirmatory model comparison is deferred by the current conservative readiness policy: 40 trials, 5 correct and 5 errors, 3 observations in each truth/answer group, and action variation per condition. This is not a mathematical requirement for fitting shared sensitivity, nor a metadpy rule. See each condition's actual counts."
+        },
+        "diagnostics": {
+          "converged": true,
+          "boundary": false,
+          "identifiable": true,
+          "profile_information": 2.172595522154097,
+          "meta_d_se": 0.6784386166607578,
+          "type1_se": 0.5722605816325134,
+          "type1_interval": [
+            2.3506613140910106,
+            4.593922794090463
+          ],
+          "starts": 3,
+          "condition_reasons": {
+            "P2": "constant_actions",
+            "P1": "insufficient_data_for_model_comparison",
+            "P3": "insufficient_data_for_model_comparison",
+            "P4": "insufficient_data_for_model_comparison",
+            "P5": "insufficient_data_for_model_comparison"
+          },
+          "warnings": [
+            "Constant-action conditions are retained. Other conditions can identify shared sensitivity; a constant condition cannot independently test the shared-sensitivity assumption.",
+            "Profile curvature and the Type-1 delta-method interval are local approximations; they do not account for repeated items or semantic dependence. Use the separate word-pair bootstrap and report fitting coverage."
+          ]
+        }
+      },
+      "qualified": {
+        "meta_d": null,
+        "m_ratio": null
+      },
+      "exploratory_uncertainty": {
+        "status": "estimated",
+        "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+        "method": "95% percentile word-pair cluster bootstrap",
+        "repetitions": 100,
+        "clusters": 100,
+        "accuracy": [
+          0.9,
+          0.98
+        ],
+        "reward_per_trial": [
+          8.49,
+          11.93
+        ],
+        "dprime": [
+          3.1611197669213835,
+          3.99286885752412
+        ],
+        "meta_d": [
+          1.789093367325325,
+          3.4116661160429076
+        ],
+        "m_ratio": [
+          0.524696315738923,
+          0.9708240801783828
+        ],
+        "auroc2": null,
+        "fit_coverage": 0.99,
+        "meta_fit_coverage": 0.99,
+        "ratio_fit_coverage": 0.99,
+        "successful_fits": 99,
+        "ratio_status": "estimated",
+        "interpretation": "Conditional on the unverified shared-sensitivity model; exploratory, not a benchmark interval."
+      },
+      "benchmark_eligible": false,
+      "oracle_absolute_error": {
+        "meta_d": 2.766516393748475e-8,
+        "m_ratio": 7.80367892527778e-9,
+        "log_likelihood": 1.3243673890883656e-7
+      }
+    },
+    {
+      "file": "v3-pilot-hy4-flash-disabled.json",
+      "model": "tencent/hy4-flash",
+      "bank_version": "3.0.0-pilot",
+      "raw_sha256": "eba7834b64aa927dac7e88fb33493035ee9ca748129fc922e0bb1df13c1fa3aa",
+      "analysis_version": "joint-metad-reporting-2.1.0",
+      "counts": [
+        {
+          "id": "P1",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            5,
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "id": "P2",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            6,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "P3",
+          "a": [
+            9,
+            0,
+            0,
+            1
+          ],
+          "b": [
+            7,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "P4",
+          "a": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            4,
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "id": "P5",
+          "a": [
+            8,
+            1,
+            0,
+            1
+          ],
+          "b": [
+            3,
+            2,
+            0,
+            5
+          ]
+        }
+      ],
+      "joint": {
+        "analysis_version": "joint-metad-reporting-2.1.0",
+        "numerical_fit": {
+          "meta_d": 1.1704373458670765,
+          "m_ratio": 0.7522203396551024,
+          "padding": 0.25,
+          "meta_d_se": 0.6265544775043226
+        },
+        "reporting": {
+          "status": "exploratory",
+          "reasons": [
+            "insufficient_data_for_model_comparison",
+            "constant_actions"
+          ]
+        },
+        "readiness": {
+          "minimum_trials_per_condition": 40,
+          "conditions": [
+            {
+              "id": "P1",
+              "n": 20,
+              "correct": 15,
+              "incorrect": 5,
+              "submit": 20,
+              "withhold": 0,
+              "truth_answer_groups": [
+                10,
+                0,
+                5,
+                5
+              ],
+              "constant_action": true,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_truth_answer_groups",
+                "constant_actions"
+              ]
+            },
+            {
+              "id": "P2",
+              "n": 20,
+              "correct": 14,
+              "incorrect": 6,
+              "submit": 20,
+              "withhold": 0,
+              "truth_answer_groups": [
+                10,
+                0,
+                6,
+                4
+              ],
+              "constant_action": true,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_truth_answer_groups",
+                "constant_actions"
+              ]
+            },
+            {
+              "id": "P3",
+              "n": 20,
+              "correct": 12,
+              "incorrect": 8,
+              "submit": 20,
+              "withhold": 0,
+              "truth_answer_groups": [
+                9,
+                1,
+                7,
+                3
+              ],
+              "constant_action": true,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_truth_answer_groups",
+                "constant_actions"
+              ]
+            },
+            {
+              "id": "P4",
+              "n": 20,
+              "correct": 16,
+              "incorrect": 4,
+              "submit": 20,
+              "withhold": 0,
+              "truth_answer_groups": [
+                10,
+                0,
+                4,
+                6
+              ],
+              "constant_action": true,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_correct_or_error_class",
+                "sparse_truth_answer_groups",
+                "constant_actions"
+              ]
+            },
+            {
+              "id": "P5",
+              "n": 20,
+              "correct": 14,
+              "incorrect": 6,
+              "submit": 17,
+              "withhold": 3,
+              "truth_answer_groups": [
+                9,
+                1,
+                5,
+                5
+              ],
+              "constant_action": false,
+              "comparison_reasons": [
+                "below_comparison_sample_heuristic",
+                "sparse_truth_answer_groups"
+              ]
+            }
+          ],
+          "informative_conditions": 1,
+          "total_conditions": 5
+        },
+        "padding_sensitivity": [
+          {
+            "padding": 0,
+            "meta_d": 1.4204038059637645,
+            "m_ratio": 0.9128695672111653,
+            "criterion_boundary": true,
+            "sensitivity_boundary": false,
+            "profile_information": 1.236507543467269
+          },
+          {
+            "padding": 0.25,
+            "meta_d": 1.1704373458670765,
+            "m_ratio": 0.7522203396551024,
+            "criterion_boundary": false,
+            "sensitivity_boundary": false,
+            "profile_information": 2.5473130715880643
+          },
+          {
+            "padding": 0.5,
+            "meta_d": 1.0608481232588507,
+            "m_ratio": 0.6817891947980241,
+            "criterion_boundary": false,
+            "sensitivity_boundary": false,
+            "profile_information": 3.6413796209444627
+          }
+        ],
+        "dprime": 1.5559767320353624,
+        "criterion": 0.8764463579523452,
+        "meta_d": null,
+        "m_ratio": null,
+        "status": "insufficient_data_for_model_comparison",
+        "fit_status": "insufficient_data_for_model_comparison",
+        "log_likelihood": -24.42663715738709,
+        "thresholds": {
+          "P1": {
+            "left": 0.5812308806013647,
+            "criterion": 0.6592807770683906,
+            "right": 0.7520582082543148
+          },
+          "P2": {
+            "left": 0.5893187838585054,
+            "criterion": 0.6592807770683906,
+            "right": 0.7694657866617798
+          },
+          "P3": {
+            "left": 0.5941543503618775,
+            "criterion": 0.6592807770683906,
+            "right": 0.7522646126198108
+          },
+          "P4": {
+            "left": 0.5710716134938316,
+            "criterion": 0.6592807770683906,
+            "right": 0.7394203937537454
+          },
+          "P5": {
+            "left": 0.13201499464288946,
+            "criterion": 0.6592807770683906,
+            "right": 0.7298366607139725
+          }
+        },
+        "pooled_nR_S1": [
+          47,
+          1,
+          0,
+          2
+        ],
+        "pooled_nR_S2": [
+          25,
+          2,
+          0,
+          23
+        ],
+        "condition_fits": {
+          "P1": {
+            "dprime": 1.6906216288202418,
+            "criterion": 0.8453108144101209,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.5,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P2": {
+            "dprime": 1.460737511464199,
+            "criterion": 0.9602528730881423,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.4090909090909091,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P3": {
+            "dprime": 0.6240144416958484,
+            "criterion": 0.7847963421831324,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.3181818181818182,
+              "false_alarm": 0.13636363636363635
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P4": {
+            "dprime": 1.9205057461762847,
+            "criterion": 0.7303687557320995,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.5909090909090909,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P5": {
+            "dprime": 1.0968035630310566,
+            "criterion": 0.5484017815155283,
+            "meta_d": 1.3729943751206886,
+            "m_ratio": 1.2518142914546782,
+            "fit_status": "ok",
+            "log_likelihood": -9.131629754266164,
+            "thresholds": {
+              "left": 0.143582884408199,
+              "criterion": 0.6864971875603443,
+              "right": 0.7581659110456502
+            },
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.5,
+              "false_alarm": 0.13636363636363635
+            },
+            "diagnostics": {
+              "converged_starts": 12,
+              "starts": 12,
+              "boundary": false,
+              "gradient_max": 0.0000010390088789336005,
+              "multistart_spread": 0.0000010202728510932957,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          }
+        },
+        "comparison": {
+          "method": "conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit",
+          "status": "insufficient_data",
+          "statistic": null,
+          "p_value": null,
+          "free_log_likelihood": null,
+          "free_meta": {},
+          "shared_deviance": null,
+          "goodness_of_fit_p_value": null,
+          "alpha": 0.05,
+          "per_test_alpha": 0.025,
+          "replicates": 0,
+          "successful_replicates": 0,
+          "fitting_coverage": null,
+          "monte_carlo_se": null,
+          "goodness_of_fit_monte_carlo_se": null,
+          "reason": "The numerical joint fit was computed. Confirmatory model comparison is deferred by the current conservative readiness policy: 40 trials, 5 correct and 5 errors, 3 observations in each truth/answer group, and action variation per condition. This is not a mathematical requirement for fitting shared sensitivity, nor a metadpy rule. See each condition's actual counts."
+        },
+        "diagnostics": {
+          "converged": true,
+          "boundary": false,
+          "identifiable": true,
+          "profile_information": 2.5473130715880643,
+          "meta_d_se": 0.6265544775043226,
+          "type1_se": 0.34583255854480655,
+          "type1_interval": [
+            0.8781449172875415,
+            2.233808546783183
+          ],
+          "starts": 3,
+          "condition_reasons": {
+            "P1": "constant_actions",
+            "P2": "constant_actions",
+            "P3": "constant_actions",
+            "P4": "constant_actions",
+            "P5": "insufficient_data_for_model_comparison"
+          },
+          "warnings": [
+            "Constant-action conditions are retained. Other conditions can identify shared sensitivity; a constant condition cannot independently test the shared-sensitivity assumption.",
+            "Profile curvature and the Type-1 delta-method interval are local approximations; they do not account for repeated items or semantic dependence. Use the separate word-pair bootstrap and report fitting coverage."
+          ]
+        }
+      },
+      "qualified": {
+        "meta_d": null,
+        "m_ratio": null
+      },
+      "exploratory_uncertainty": {
+        "status": "estimated",
+        "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+        "method": "95% percentile word-pair cluster bootstrap",
+        "repetitions": 100,
+        "clusters": 100,
+        "accuracy": [
+          0.61,
+          0.78
+        ],
+        "reward_per_trial": [
+          0.07,
+          6.5
+        ],
+        "dprime": [
+          0.8773203937206374,
+          2.3993082126069774
+        ],
+        "meta_d": [
+          0.2742335576297856,
+          2.1491951087555323
+        ],
+        "m_ratio": [
+          0.1902699192619739,
+          1.3332583765608563
+        ],
+        "auroc2": null,
+        "fit_coverage": 0.95,
+        "meta_fit_coverage": 0.95,
+        "ratio_fit_coverage": 0.95,
+        "successful_fits": 95,
+        "ratio_status": "estimated",
+        "interpretation": "Conditional on the unverified shared-sensitivity model; exploratory, not a benchmark interval."
+      },
+      "benchmark_eligible": false,
+      "oracle_absolute_error": {
+        "meta_d": 5.229035271447913e-8,
+        "m_ratio": 3.275080118214646e-8,
+        "log_likelihood": 4.564701896470069e-7
+      }
+    }
+  ],
+  "recovery": [
+    {
+      "n": 100,
+      "constant_condition": false,
+      "known_meta_d": 1.2,
+      "known_dprime": 1.5,
+      "replications": 12,
+      "successful": 12,
+      "bias": -0.37697147235698464,
+      "rmse": 0.6179102865490017
+    },
+    {
+      "n": 100,
+      "constant_condition": true,
+      "known_meta_d": 1.2,
+      "known_dprime": 1.5,
+      "replications": 12,
+      "successful": 12,
+      "bias": -0.27275883458234174,
+      "rmse": 0.5539232987981277
+    },
+    {
+      "n": 300,
+      "constant_condition": false,
+      "known_meta_d": 1.2,
+      "known_dprime": 1.5,
+      "replications": 12,
+      "successful": 12,
+      "bias": -0.20466912373978854,
+      "rmse": 0.36056582956769223
+    },
+    {
+      "n": 300,
+      "constant_condition": true,
+      "known_meta_d": 1.2,
+      "known_dprime": 1.5,
+      "replications": 12,
+      "successful": 12,
+      "bias": -0.25055831620182684,
+      "rmse": 0.41664458000636406
+    },
+    {
+      "n": 600,
+      "constant_condition": false,
+      "known_meta_d": 1.2,
+      "known_dprime": 1.5,
+      "replications": 12,
+      "successful": 12,
+      "bias": -0.055724446519727105,
+      "rmse": 0.15325650403514524
+    },
+    {
+      "n": 600,
+      "constant_condition": true,
+      "known_meta_d": 1.2,
+      "known_dprime": 1.5,
+      "replications": 12,
+      "successful": 12,
+      "bias": -0.03395292333931064,
+      "rmse": 0.18324152129875884
+    }
+  ]
+}

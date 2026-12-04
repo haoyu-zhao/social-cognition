@@ -3,7 +3,15 @@ import {fitMeta,logNormalCDF,normalCDF,normalQuantile,type MetaFit} from './meta
 export type JointConditionCounts={id:string;a:number[];b:number[]};
 export type JointMetaOptions={seed?:string;comparison?:'auto'|'none';bootstrapReplicates?:number;alpha?:number;minimumTrialsPerCondition?:number};
 export type JointThresholds={left:number;criterion:number;right:number};
+export const JOINT_ANALYSIS_VERSION='joint-metad-reporting-2.1.0';
+export type JointCandidate={meta_d:number;m_ratio:number|null;padding:number;meta_d_se:number|null};
+export type ConditionReadiness={id:string;n:number;correct:number;incorrect:number;submit:number;withhold:number;truth_answer_groups:number[];constant_action:boolean;comparison_reasons:string[]};
 export interface JointMetaFit {
+ analysis_version:string;
+ numerical_fit:JointCandidate|null;
+ reporting:{status:'unavailable'|'exploratory'|'eligible'|'rejected';reasons:string[]};
+ readiness:{minimum_trials_per_condition:number;conditions:ConditionReadiness[];informative_conditions:number;total_conditions:number};
+ padding_sensitivity:{padding:number;meta_d:number;m_ratio:number;criterion_boundary:boolean;sensitivity_boundary:boolean;profile_information:number|null}[];
  dprime:number|null;criterion:number|null;meta_d:number|null;m_ratio:number|null;
  status:string;fit_status:string;log_likelihood:number|null;
  thresholds:Record<string,JointThresholds>|null;
@@ -17,14 +25,16 @@ const sum=(a:number[])=>a.reduce((n,x)=>n+x,0);
 const LOG_SQRT_2PI=Math.log(2*Math.PI)/2;
 const MIN_GAP=1e-8,MAX_GAP=20,MAX_META=10;
 const lp=(z:number,g:number)=>Math.min(-Number.EPSILON,logNormalCDF(z-g)-logNormalCDF(z));
-type Optimized={meta:number;loss:number;gaps:[number,number][];converged:boolean;boundary:boolean;information:number|null;starts:number};
+type Optimized={meta:number;loss:number;gaps:[number,number][];converged:boolean;boundary:boolean;sensitivityBoundary:boolean;criterionBoundary:boolean;information:number|null;starts:number};
 
 /** Maximize each threshold's concave likelihood at fixed m, in the raw gap. */
-function bestGap(counts:JointConditionCounts,answer:0|1,m:number,cm:number){
+function bestGap(counts:JointConditionCounts,answer:0|1,m:number,cm:number,padding=.25){
  const terms=[counts.a,counts.b].map((a,s)=>{
   const mu=s?m/2:-m/2,z=answer?mu-cm:cm-mu;
-  return {z,base:logNormalCDF(z),submit:a[answer?3:0]+.25,withhold:a[answer?2:1]+.25};
- });
+  return {z,base:logNormalCDF(z),submit:a[answer?3:0]+padding,withhold:a[answer?2:1]+padding};
+ }).filter(t=>t.submit+t.withhold>0);
+ // An empty raw response group contributes no likelihood, for any criterion.
+ if(!terms.length)return {gap:1,loss:0};
  const derivative=(gap:number)=>terms.reduce((total,t)=>{
   const v=t.z-gap,logCdf=logNormalCDF(v),logP=Math.min(-Number.EPSILON,logCdf-t.base);
   const inverseMills=Math.exp(-v*v/2-LOG_SQRT_2PI-logCdf);
@@ -39,12 +49,12 @@ function bestGap(counts:JointConditionCounts,answer:0|1,m:number,cm:number){
  return {gap,loss};
 }
 
-function optimize(conditions:JointConditionCounts[],dprime:number,criterion:number):Optimized{
+function optimize(conditions:JointConditionCounts[],dprime:number,criterion:number,padding=.25):Optimized{
  const cache=new Map<number,{loss:number;gaps:[number,number][]}>();
  const evaluate=(m:number)=>{
   const cached=cache.get(m);if(cached)return cached;
   let loss=0;const gaps:[number,number][]=[];const cm=m*criterion/dprime;
-  for(const c of conditions){const left=bestGap(c,0,m,cm),right=bestGap(c,1,m,cm);loss+=left.loss+right.loss;gaps.push([left.gap,right.gap]);}
+  for(const c of conditions){const left=bestGap(c,0,m,cm,padding),right=bestGap(c,1,m,cm,padding);loss+=left.loss+right.loss;gaps.push([left.gap,right.gap]);}
   const value={loss,gaps};cache.set(m,value);return value;
  };
  const grid=Array.from({length:11},(_,i)=>-MAX_META+2*i);
@@ -57,11 +67,14 @@ function optimize(conditions:JointConditionCounts[],dprime:number,criterion:numb
   const meta=(low+high)/2;return {meta,...evaluate(meta)};
  });
  const best=[...candidates,...ranked].sort((a,b)=>a.loss-b.loss)[0];
- const boundary=Math.abs(best.meta)>9.99||best.gaps.some(g=>g.some(v=>v<1e-5||v>19.99));
+ const sensitivityBoundary=Math.abs(best.meta)>9.99,criterionBoundary=best.gaps.some(g=>g.some(v=>v<1e-5||v>19.99));
+ const boundary=sensitivityBoundary||criterionBoundary;
  const h=.002;
- const information=boundary?null:(evaluate(best.meta+h).loss+evaluate(best.meta-h).loss-2*best.loss)/(h*h);
+ // A nuisance criterion at its boundary does not itself imply a flat m profile.
+ // This curvature is descriptive, not a regular-theory confidence interval.
+ const information=sensitivityBoundary?null:(evaluate(best.meta+h).loss+evaluate(best.meta-h).loss-2*best.loss)/(h*h);
  const disagree=candidates.some(c=>Math.abs(c.loss-best.loss)<1e-5&&Math.abs(c.meta-best.meta)>.01);
- return {...best,converged:Number.isFinite(best.loss)&&!disagree,boundary,information,starts:candidates.length};
+ return {...best,converged:Number.isFinite(best.loss)&&!disagree,boundary,sensitivityBoundary,criterionBoundary,information,starts:candidates.length};
 }
 
 function saturatedLoss(conditions:JointConditionCounts[]){return -conditions.reduce((total,c)=>total+[c.a,c.b].reduce((subtotal,a)=>subtotal+[0,1].reduce((v,answer)=>{const ns=a[answer?3:0]+.25,nw=a[answer?2:1]+.25;return v+ns*Math.log(ns/(ns+nw))+nw*Math.log(nw/(ns+nw));},0),0),0);}
@@ -86,15 +99,29 @@ function bootstrapCounts(conditions:JointConditionCounts[],fit:Optimized,dprime:
  */
 export function fitJointMeta(conditions:JointConditionCounts[],options:JointMetaOptions={}):JointMetaFit{
  const alpha=options.alpha??.05;
- const result:JointMetaFit={dprime:null,criterion:null,meta_d:null,m_ratio:null,status:'invalid_input',fit_status:'invalid_input',log_likelihood:null,thresholds:null,pooled_nR_S1:[0,0,0,0],pooled_nR_S2:[0,0,0,0],condition_fits:{},comparison:{method:'conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit',status:'not_evaluated',statistic:null,p_value:null,free_log_likelihood:null,free_meta:{},shared_deviance:null,goodness_of_fit_p_value:null,alpha,per_test_alpha:alpha/2,replicates:0,successful_replicates:0,fitting_coverage:null,monte_carlo_se:null,goodness_of_fit_monte_carlo_se:null,reason:''},diagnostics:{converged:false,boundary:false,identifiable:false,profile_information:null,meta_d_se:null,type1_se:null,type1_interval:null,starts:0,condition_reasons:{},warnings:[]}};
- const finish=(status:string)=>{result.status=result.fit_status=status;return result;};
+ const result:JointMetaFit={analysis_version:JOINT_ANALYSIS_VERSION,numerical_fit:null,reporting:{status:'unavailable',reasons:[]},readiness:{minimum_trials_per_condition:options.minimumTrialsPerCondition??40,conditions:[],informative_conditions:0,total_conditions:conditions.length},padding_sensitivity:[],dprime:null,criterion:null,meta_d:null,m_ratio:null,status:'invalid_input',fit_status:'invalid_input',log_likelihood:null,thresholds:null,pooled_nR_S1:[0,0,0,0],pooled_nR_S2:[0,0,0,0],condition_fits:{},comparison:{method:'conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit',status:'not_evaluated',statistic:null,p_value:null,free_log_likelihood:null,free_meta:{},shared_deviance:null,goodness_of_fit_p_value:null,alpha,per_test_alpha:alpha/2,replicates:0,successful_replicates:0,fitting_coverage:null,monte_carlo_se:null,goodness_of_fit_monte_carlo_se:null,reason:''},diagnostics:{converged:false,boundary:false,identifiable:false,profile_information:null,meta_d_se:null,type1_se:null,type1_interval:null,starts:0,condition_reasons:{},warnings:[]}};
+ const finish=(status:string)=>{
+  result.status=result.fit_status=status;
+  result.reporting.status=status==='poor_model_fit'?'rejected':status==='ok'&&(result.comparison.status==='not_rejected'||result.comparison.status==='not_applicable')?'eligible':result.numerical_fit&& !['boundary','unidentifiable','numerical_failure','no_informative_conditions'].includes(status)?'exploratory':'unavailable';
+  result.reporting.reasons=[...new Set([...(status==='ok'?[]:[status]),...Object.values(result.diagnostics.condition_reasons),...(result.comparison.status==='not_evaluated'?['shared_model_not_assessed']:[])])];
+  return result;
+ };
  if(!conditions.length||new Set(conditions.map(c=>c.id)).size!==conditions.length||conditions.some(c=>!c.id||c.a.length!==4||c.b.length!==4||[...c.a,...c.b].some(v=>!Number.isFinite(v)||v<0))||!Number.isFinite(alpha)||alpha<=0||alpha>=1||(options.minimumTrialsPerCondition!==undefined&&(!Number.isFinite(options.minimumTrialsPerCondition)||options.minimumTrialsPerCondition<1)))return finish('invalid_input');
  for(const c of conditions){result.condition_fits[c.id]=fitMeta(c.a,c.b);for(let i=0;i<4;i++){result.pooled_nR_S1[i]+=c.a[i];result.pooled_nR_S2[i]+=c.b[i];}}
  const a=result.pooled_nR_S1,b=result.pooled_nR_S2,N0=sum(a),N1=sum(b),N=N0+N1;
+ result.readiness.conditions=conditions.map(c=>{
+  const n=sum(c.a)+sum(c.b),correct=c.a[0]+c.a[1]+c.b[2]+c.b[3],submit=c.a[0]+c.a[3]+c.b[0]+c.b[3];
+  const groups=[c.a[0]+c.a[1],c.a[2]+c.a[3],c.b[0]+c.b[1],c.b[2]+c.b[3]];
+  const reasons=[...(n<result.readiness.minimum_trials_per_condition?['below_comparison_sample_heuristic']:[]),...(Math.min(correct,n-correct)<5?['sparse_correct_or_error_class']:[]),...(groups.some(g=>g<3)?['sparse_truth_answer_groups']:[]),...(!submit||submit===n?['constant_actions']:[])];
+  return {id:c.id,n,correct,incorrect:n-correct,submit,withhold:n-submit,truth_answer_groups:groups,constant_action:!submit||submit===n,comparison_reasons:reasons};
+ });
+ result.readiness.informative_conditions=result.readiness.conditions.filter(c=>c.correct>0&&c.incorrect>0&&!c.constant_action).length;
+
  if(conditions.length===1){
   const c=conditions[0],fit=result.condition_fits[c.id];
   result.dprime=fit.dprime;result.criterion=fit.criterion;result.meta_d=fit.meta_d;result.m_ratio=fit.m_ratio;result.log_likelihood=fit.log_likelihood;result.thresholds=fit.thresholds?{[c.id]:fit.thresholds}:null;
   result.diagnostics={...result.diagnostics,converged:fit.fit_status==='ok',boundary:fit.diagnostics.boundary,identifiable:fit.fit_status==='ok',starts:fit.diagnostics.starts,warnings:[...fit.diagnostics.warnings]};
+  result.numerical_fit=fit.meta_d===null?null:{meta_d:fit.meta_d,m_ratio:fit.m_ratio,padding:fit.padding,meta_d_se:null};
   result.comparison.status='not_applicable';result.comparison.reason='A single condition is exactly the existing static fit; there is no between-condition equality restriction to test.';
   return finish(fit.fit_status);
  }
@@ -105,10 +132,11 @@ export function fitJointMeta(conditions:JointConditionCounts[],options:JointMeta
  if(!correct||correct===N)return finish(correct?'no_errors':'no_correct');
  if(!submit||submit===N)return finish('constant_actions');
  if(Math.abs(dprime)<.05)return finish('near_zero_dprime');
- if(Math.min(correct,N-correct)<5)return finish('insufficient_correct_or_error_responses');
+ if(Math.min(correct,N-correct)<5)result.diagnostics.warnings.push('Fewer than five correct or incorrect responses overall. Any numerical fit is exploratory; pseudocounts may dominate sparse observations.');
  for(const c of conditions){const total=sum(c.a)+sum(c.b),s=c.a[0]+c.a[3]+c.b[0]+c.b[3];if(!total)result.diagnostics.condition_reasons[c.id]='missing_condition';else if(!s||s===total)result.diagnostics.condition_reasons[c.id]='constant_actions';}
  if(Object.values(result.diagnostics.condition_reasons).includes('missing_condition'))return finish('missing_condition');
- if(Object.keys(result.diagnostics.condition_reasons).length)return finish('insufficient_action_variation');
+ if(!result.readiness.informative_conditions)return finish('no_informative_conditions');
+ if(Object.keys(result.diagnostics.condition_reasons).length)result.diagnostics.warnings.push('Constant-action conditions are retained. Other conditions can identify shared sensitivity; a constant condition cannot independently test the shared-sensitivity assumption.');
  if(N<100)result.diagnostics.warnings.push('Fewer than 100 total trials; the small-sample threshold is a heuristic, not a validated precision guarantee.');
  const fit=optimize(conditions,dprime,criterion),cm=fit.meta*criterion/dprime;
  result.log_likelihood=-fit.loss;
@@ -122,11 +150,26 @@ export function fitJointMeta(conditions:JointConditionCounts[],options:JointMeta
  const phi=(z:number)=>Math.exp(-z*z/2-LOG_SQRT_2PI);
  const type1se=Math.sqrt(H*(1-H)/(N1+1)/phi(zH)**2+F*(1-F)/(N0+1)/phi(zF)**2);
  result.diagnostics.type1_se=type1se;result.diagnostics.type1_interval=[dprime-1.96*type1se,dprime+1.96*type1se];
+ const ratioStable=Math.abs(dprime)>1.96*type1se;
+ result.numerical_fit={meta_d:fit.meta,m_ratio:ratioStable?fit.meta/dprime:null,padding:.25,meta_d_se:se};
+ if(options.comparison!=='none'){
+  for(const padding of [0,.25,.5]){
+   const sensitivity=padding===.25?fit:optimize(conditions,dprime,criterion,padding);
+   if(sensitivity.converged)result.padding_sensitivity.push({padding,meta_d:sensitivity.meta,m_ratio:sensitivity.meta/dprime,criterion_boundary:sensitivity.criterionBoundary,sensitivity_boundary:sensitivity.sensitivityBoundary,profile_information:sensitivity.information});
+  }
+  const raw=result.padding_sensitivity.find(p=>p.padding===0);
+  if(!raw||raw.sensitivity_boundary||raw.profile_information===null||raw.profile_information<=1e-6){
+   result.diagnostics.identifiable=false;
+   result.diagnostics.warnings.push('The unpadded sensitivity profile is flat, at its bound, or numerically unresolved. A padded point is not sufficient evidence of identification.');
+   return finish('unidentifiable');
+  }
+ }
+
  result.diagnostics.warnings.push('Profile curvature and the Type-1 delta-method interval are local approximations; they do not account for repeated items or semantic dependence. Use the separate word-pair bootstrap and report fitting coverage.');
  if(options.comparison!=='none'){
   const minimum=options.minimumTrialsPerCondition??40;
-  for(const c of conditions){const groups=[c.a[0]+c.a[1],c.a[2]+c.a[3],c.b[0]+c.b[1],c.b[2]+c.b[3]],correct=c.a[0]+c.a[1]+c.b[2]+c.b[3],n=sum(c.a)+sum(c.b);if(n<minimum||Math.min(correct,n-correct)<5||groups.some(g=>g<3))result.diagnostics.condition_reasons[c.id]='insufficient_data_for_model_comparison';}
-  if(Object.keys(result.diagnostics.condition_reasons).length){result.comparison.status='insufficient_data';result.comparison.reason=`Comparison requires at least ${minimum} trials, 5 correct and 5 errors, and 3 observations in each stimulus/answer group per condition. These are conservative heuristics, not validated sample-size guarantees.`;return finish('insufficient_data_for_model_comparison');}
+  for(const c of result.readiness.conditions)if(c.comparison_reasons.length)result.diagnostics.condition_reasons[c.id]=c.constant_action?'constant_actions':'insufficient_data_for_model_comparison';
+  if(Object.keys(result.diagnostics.condition_reasons).length){result.comparison.status='insufficient_data';result.comparison.reason=`The numerical joint fit was computed. Confirmatory model comparison is deferred by the current conservative readiness policy: ${minimum} trials, 5 correct and 5 errors, 3 observations in each truth/answer group, and action variation per condition. This is not a mathematical requirement for fitting shared sensitivity, nor a metadpy rule. See each condition's actual counts.`;return finish('insufficient_data_for_model_comparison');}
   const free=conditions.map(c=>optimize([c],dprime,criterion));
   if(free.some(f=>!f.converged||f.boundary)){result.comparison.status='unavailable';result.comparison.reason='At least one reward-specific sensitivity fit failed or reached a bound.';return finish('model_comparison_unavailable');}
   const freeLoss=free.reduce((total,f)=>total+f.loss,0),statistic=Math.max(0,2*(fit.loss-freeLoss)),deviance=Math.max(0,2*(fit.loss-saturatedLoss(conditions)));

@@ -1,0 +1,160 @@
+{
+  "executed_at": "2026-12-04T14:20:40.833Z",
+  "static_oracle": {
+    "name": "metadpy.mle.metad",
+    "version": "0.1.1",
+    "fixtures": [
+      {
+        "id": "canonical_500",
+        "status": "ok",
+        "error": {
+          "dprime": 1.728023946157009e-9,
+          "meta_d": 4.204731856027877e-7,
+          "m_ratio": 2.532227232343587e-7,
+          "log_likelihood": 1.7905676941154525e-12
+        }
+      },
+      {
+        "id": "asymmetric_bias",
+        "status": "ok",
+        "error": {
+          "dprime": 1.1163923119283936e-9,
+          "meta_d": 5.544477348351506e-7,
+          "m_ratio": 3.80264752797288e-7,
+          "log_likelihood": 3.2962765317279263e-7
+        }
+      },
+      {
+        "id": "negative_meta_sensitivity",
+        "status": "ok",
+        "error": {
+          "dprime": 1.728023946157009e-9,
+          "meta_d": 4.947543814637356e-7,
+          "m_ratio": 2.934226142059515e-7,
+          "log_likelihood": 4.291678123991005e-12
+        }
+      },
+      {
+        "id": "modest_positive",
+        "status": "ok",
+        "error": {
+          "dprime": 1.1251941600676219e-9,
+          "meta_d": 3.7927001161897067e-7,
+          "m_ratio": 3.6222761679027826e-7,
+          "log_likelihood": 7.422966064041248e-8
+        }
+      },
+      {
+        "id": "sparse_zero_cells",
+        "status": "ok",
+        "error": {
+          "dprime": 9.892224817065198e-10,
+          "meta_d": 0.0000016144466405965119,
+          "m_ratio": 9.102581226549944e-7,
+          "log_likelihood": 1.5063967850892368e-8
+        }
+      },
+      {
+        "id": "negative_type1",
+        "status": "ok",
+        "error": {
+          "dprime": 1.728023946157009e-9,
+          "meta_d": 1.2078398814452385e-7,
+          "m_ratio": 7.427381110147735e-8,
+          "log_likelihood": 5.6843418860808015e-12
+        }
+      },
+      {
+        "id": "strong_response_bias",
+        "status": "ok",
+        "error": {
+          "dprime": 9.800393829806353e-10,
+          "meta_d": 3.4156133632556873e-7,
+          "m_ratio": 5.481722558098312e-7,
+          "log_likelihood": 1.1297055380055099e-7
+        }
+      },
+      {
+        "id": "constant_submit",
+        "status": "constant_actions",
+        "error": null
+      },
+      {
+        "id": "constant_withhold",
+        "status": "constant_actions",
+        "error": null
+      },
+      {
+        "id": "no_errors",
+        "status": "no_errors",
+        "error": null
+      },
+      {
+        "id": "no_correct",
+        "status": "no_correct",
+        "error": null
+      },
+      {
+        "id": "missing_stimulus",
+        "status": "missing_class",
+        "error": null
+      },
+      {
+        "id": "zero_dprime",
+        "status": "near_zero_dprime",
+        "error": null
+      }
+    ]
+  },
+  "joint_oracle": {
+    "name": "Independent SciPy full-dimensional bounded likelihood optimization; proposed extension, not metadpy validation",
+    "environment": {
+      "python": "3.12.3",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0"
+    },
+    "fixtures": [
+      {
+        "id": "shared_positive",
+        "status": "ok",
+        "error": {
+          "dprime": 2.518998343248313e-10,
+          "meta_d": 2.5491586330694815e-7,
+          "m_ratio": 1.6925021573133137e-7,
+          "log_likelihood": 0.00001577410330355633
+        }
+      },
+      {
+        "id": "shared_negative",
+        "status": "ok",
+        "error": {
+          "dprime": 8.065728085426827e-10,
+          "meta_d": 1.1429896917825033e-8,
+          "m_ratio": 7.28739946165291e-9,
+          "log_likelihood": 0.0000073043447628151625
+        }
+      },
+      {
+        "id": "biased",
+        "status": "ok",
+        "error": {
+          "dprime": 7.975728966158613e-10,
+          "meta_d": 5.087254972835353e-8,
+          "m_ratio": 4.065429726196612e-8,
+          "log_likelihood": 0.0000016433295968454331
+        }
+      },
+      {
+        "id": "heterogeneous",
+        "status": "ok",
+        "error": {
+          "dprime": 1.0286438367757e-11,
+          "meta_d": 2.0137285838828234e-7,
+          "m_ratio": 1.3577082502713722e-7,
+          "log_likelihood": 0.00021755642592324875
+        }
+      }
+    ]
+  },
+  "interpretation": "Numerical cross-check only. The joint extension is independently verified with SciPy, not a native metadpy procedure."
+}
