@@ -30,7 +30,7 @@ try{
  await page.getByLabel('Concurrent trials',{exact:true}).selectOption('2');
  await page.getByLabel('Timeout per request (seconds)',{exact:true}).fill('90');
  for(const mode of ['meta','tom1','tom2'] as Mode[]){
-  const before=calls;await page.getByRole('link',{name:'Arena',exact:true}).click();await page.locator(`a[href="#/llm/${mode}"]`).click();
+  const before=calls;await page.getByRole('link',{name:'The game',exact:true}).click();await page.locator(`a[href="#/llm/${mode}"]`).click();
   await page.getByRole('button',{name:'Start API batch',exact:true}).click();
   await page.getByRole('heading',{name:'Actions, made visible.'}).waitFor({timeout:900000});
   await page.getByText('Fitting and calculating metrics in a browser worker…').waitFor({state:'hidden',timeout:60000});

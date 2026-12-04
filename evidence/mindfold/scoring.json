@@ -1,0 +1,14 @@
+{
+  "verified_at": "2026-12-04T00:22:02.399Z",
+  "oracle": "metadpy.mle.metad",
+  "version": "0.1.1",
+  "fixtures": 13,
+  "compared": 7,
+  "status": "passed",
+  "maximum_absolute_error": {
+    "dprime": 1.728023946157009e-9,
+    "meta_d": 0.0000016144466405965119,
+    "m_ratio": 9.102581226549944e-7,
+    "log_likelihood": 3.2962765317279263e-7
+  }
+}

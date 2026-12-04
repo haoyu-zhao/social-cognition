@@ -20,7 +20,7 @@ export type TrialLog = {
  post_action_states:{receiver_role:Role;messages:number;cost:number}|null;
  raw_output?:string[];error?:string;prompt_version:string;
 };
-export type Run = {source?:'local'|'imported'|'published';id:string;mode:Mode;participant_type:TrialLog['participant_type'];model:string|null;provider:string|null;sampling:Sampling|null;seed:string;size:number;started_at:string;completed_at?:string;status:'running'|'complete'|'cancelled';protocol_version:string;bank_version:string;split:string;trials:Trial[];logs:TrialLog[]};
+export type Run = {stimulus_language?:'en';prompt_language?:'en';interface_language_history?:{language:'en'|'zh';at:string}[];source?:'local'|'imported'|'published';id:string;mode:Mode;participant_type:TrialLog['participant_type'];model:string|null;provider:string|null;sampling:Sampling|null;seed:string;size:number;started_at:string;completed_at?:string;status:'running'|'complete'|'cancelled';protocol_version:string;bank_version:string;split:string;trials:Trial[];logs:TrialLog[]};
 export const PROTOCOL = 'ua-1.0.0';
 export const POLICY = 'scripted-history-1.0.0';
 export const PROMPT = 'authorized-actions-1.0.0';

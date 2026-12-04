@@ -1,8 +1,12 @@
-# Undercover Arena
+# MINDFOLD — A Game of Hidden Beliefs
 
 A static behavioural research demo for metacognition, first-order Theory of Mind, and second-order Theory of Mind. Human play, deterministic stimuli, scoring, local results, and replay require no backend. React + TypeScript + Vite; GitHub Pages deployment; browser worker for numerical fits.
 
-**[Open the live arena](https://haoyu-zhao.github.io/undercover-arena/)** · [Verified deployment](docs/DEPLOYMENT.md) · [Executed test report](docs/TEST_REPORT.md)
+**[Play MINDFOLD](https://haoyu-zhao.github.io/undercover-arena/)** · [Verified deployment](docs/DEPLOYMENT.md) · [Executed test report](docs/TEST_REPORT.md) · [MINDFOLD update](docs/MINDFOLD_UPDATE.md)
+
+## Interface and language
+
+The site defaults to a light appearance and follows the browser language (English or Simplified Chinese). Language and theme choices persist locally. Switching language keeps the current trial and locked answer. Human runs record timestamped interface-language changes. Words, scored clues, API prompts, underlying enums and exports retain the original English protocol; Chinese instructions are a translated interface, not a validated Chinese stimulus bank. The original `ua-1.0.0` protocol identifiers and existing replay files remain compatible.
 
 ## Run locally
 
