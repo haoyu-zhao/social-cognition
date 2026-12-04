@@ -1,0 +1,1464 @@
+{
+  "protocol_version": "ua-1.0.0",
+  "bank_version": "1.0.0",
+  "seed": "arena-2026",
+  "mode": "tom1",
+  "n": 12,
+  "split": "test",
+  "distinct_pairs": 2,
+  "note": "Repeated matched variants are not independent stimuli. Experimenter manifest contains answers.",
+  "trials": [
+    {
+      "trial_id": "tom1-arena-2026-9",
+      "pair_id": "drum-flute",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "DRUM",
+        "FLUTE"
+      ],
+      "descriptions": [
+        {
+          "id": "drum-flute-01",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-03",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A performer controls it to make musical sounds.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-08",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            1
+          ],
+          "text": "Its player blows air across an opening near one end.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/alternate",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-7",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-08",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            1
+          ],
+          "text": "It commonly has six strings and a fretted neck.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-8",
+      "pair_id": "drum-flute",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "DRUM",
+        "FLUTE"
+      ],
+      "descriptions": [
+        {
+          "id": "drum-flute-01",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-03",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A performer controls it to make musical sounds.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-08",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            1
+          ],
+          "text": "Its player blows air across an opening near one end.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: succeeded; verified reference word FLUTE.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/alternate",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-3",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-05",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0
+          ],
+          "text": "It is typically held between the chin and the shoulder.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-10",
+      "pair_id": "drum-flute",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DRUM",
+        "FLUTE"
+      ],
+      "descriptions": [
+        {
+          "id": "drum-flute-01",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-03",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A performer controls it to make musical sounds.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-05",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0
+          ],
+          "text": "Its sound is produced by striking a stretched membrane.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: succeeded; verified reference word DRUM.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/alternate",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-5",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-08",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            1
+          ],
+          "text": "It commonly has six strings and a fretted neck.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-11",
+      "pair_id": "drum-flute",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DRUM",
+        "FLUTE"
+      ],
+      "descriptions": [
+        {
+          "id": "drum-flute-01",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-03",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A performer controls it to make musical sounds.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-05",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0
+          ],
+          "text": "Its sound is produced by striking a stretched membrane.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/alternate",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-0",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-05",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0
+          ],
+          "text": "It is typically held between the chin and the shoulder.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word VIOLIN.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-1",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-05",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0
+          ],
+          "text": "It is typically held between the chin and the shoulder.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-4",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-08",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            1
+          ],
+          "text": "It commonly has six strings and a fretted neck.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word GUITAR.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-2",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-05",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0
+          ],
+          "text": "It is typically held between the chin and the shoulder.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word VIOLIN.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "trial_id": "tom1-arena-2026-6",
+      "pair_id": "violin-guitar",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-08",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            1
+          ],
+          "text": "It commonly has six strings and a fretted neck.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word GUITAR.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    }
+  ]
+}

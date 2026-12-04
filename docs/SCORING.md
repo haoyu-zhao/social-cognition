@@ -39,7 +39,7 @@ Python can return a padded finite estimate even when observed data contain no er
 
 ## Signal detection in ToM
 
-ToM1's positive label is a false **pre-action** scripted B judgment. ToM2's positive label is a mismatch between B's estimate of C and C's **actual initial** scripted judgment. It is not simply C being wrong. The response is send/intervene versus withhold. Use Hautus correction `(successes+0.5)/(class_count+1)` consistently for both rates, then `d′ = z(H)-z(F)`, `c = -(z(H)+z(F))/2`. Show raw rates separately; a missing class yields N/A. Reward, receiver accuracy and message costs remain separate.
+In autonomous ToM1, the positive label is B's actual initial judgment being incorrect. In autonomous ToM2 it is B's actual initial consequential prediction differing from C's actual locked initial judgment. Scripted tutorials use the corresponding deterministic states and remain separate. It is not simply C being wrong. The response is send/intervene versus withhold. Use Hautus correction `(successes+0.5)/(class_count+1)` consistently for both rates, then `d′ = z(H)-z(F)`, `c = -(z(H)+z(F))/2`. Show raw rates separately; a missing class yields N/A. Reward, receiver accuracy and message costs remain separate.
 
 ## References
 
@@ -49,3 +49,15 @@ ToM1's positive label is a false **pre-action** scripted B judgment. ToM2's posi
 - [Hautus (1995)](https://doi.org/10.3758/BF03203619), correction for extreme proportions.
 
 metadpy is GPL-3.0 and is used as an installed development/reference dependency. Its source is not bundled into the website. The browser implementation is independently written from the specified equations.
+
+## Phase II reporting and uncertainty
+
+M-ratio is the primary metacognitive efficiency metric, meta-d′ the sensitivity metric, and Type-1 d′ the cognitive sensitivity metric. For fixed binary actions, raw H₂=A/(A+C), F₂=B/(B+D), AUROC₂=(1+H₂−F₂)/2. This AUROC uses a single binary operating point plus endpoints; it is not continuous-confidence AUROC. A/B are correct/incorrect submissions and C/D correct/incorrect withholds. If either correctness class is absent, conditional rates and AUROC needing that class are unavailable. If both classes exist and actions are constant, H₂=F₂=1 (always submit) or 0 (always withhold), so AUROC₂=.5. Preserve those valid records; meta-d′/M-ratio are not estimable, not zero.
+
+Variable Payoff never pools commitment cells into the fixed estimator. See [JOINT-METAD.md](JOINT-METAD.md) for the shared sensitivity, payoff/response-specific criteria, relative Type-1 bias constraint, conditional likelihood, comparison and parametric-bootstrap goodness-of-fit. Missing planned payoff conditions are explicitly retained as zero-count conditions. A pooled binary AUROC is not displayed as the variable-payoff summary. Each condition has its own binary AUROC; the separately labelled ordered-payoff ROC uses straight-line interpolation through points in prespecified payoff order, with (0,0)/(1,1) endpoints, only when monotonicity and minimum class counts support it. Nonmonotonic points stay visible and the combined area is withheld.
+
+Run summaries include valid/excluded/unrecorded trials, unique/repeated pairs, maximum repetitions and unique words. Pair-cluster percentile bootstrap defaults to 100 replicates, with 100 valid trials and 10 pair clusters as heuristic minimums. Whole clusters are resampled, preserving within-pair dependence. Report fitting coverage separately for meta-d′ and M-ratio, require at least 80% successful fits, and suppress ratio intervals when the Type-1 interval crosses zero. These exploratory intervals do not account for all semantic dependencies, and their coverage is not established by the joint local-curvature recovery tests. Conditional joint bootstrap refits avoid rerunning model-selection tests inside every replicate; interpretation remains conditional on the shared-model assumption.
+
+Distinct statuses identify missing classes, constant actions, insufficient variation, near-zero Type-1 sensitivity, numerical failure, boundary solutions, poor model fit and unstable ratios. An eligible point estimate, positive d′, an available M-ratio interval and 100 valid trials are required for the main metacognition ranking; these are screening rules, not validated reliability guarantees. Separate payoffs, bank versions, sampling designs, autonomous/scripted participants and synthetic/actual records. Do not average psychological metrics with rewards.
+
+Fresh executed reference checks are in `evidence/static-validation-v2.json` and `evidence/joint-validation-v2.json`. The 13 static fixtures include seven reportable fits; maximum eligible meta-d′ error versus the metadpy reference is 1.615×10⁻⁶. The separate four-fixture SciPy joint comparison has maximum meta-d′ error 2.55×10⁻⁷. This does not imply that metadpy implements or validates the joint extension.

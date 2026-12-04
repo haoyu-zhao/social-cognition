@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1830" viewBox="0 0 1040 1830" role="img" aria-labelledby="title description">
+ <title id="title">Metacognition protocol: judgment, payoff, and submission</title>
+ <desc id="description">Five connected stages show an observation with secret word TEA, an immediately locked identity judgment, subsequent payoff revelation, an independent submit or withhold decision, and a record that hides correctness. The illustrative variable payoff is plus six for a correct submission, minus twenty-four for an incorrect submission, and zero for withholding. No experimental result is implied.</desc>
+ <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto"><path d="M1 1 3.5 4 6 1" fill="none" stroke="#9cb8ae" stroke-width="1"/></marker></defs>
+ <style>
+  text{font-family:Arial,Helvetica,sans-serif;fill:#182528} .muted{fill:#637175}.accent{fill:#23766a}.eyebrow{font-size:11px;font-weight:600;letter-spacing:1.7px}.stage{font-size:21px;font-weight:600}.note{font-size:12px;fill:#637175}.label{font-size:13px;fill:#637175}.body{font-size:17px}.small{font-size:13px}.number{font-size:11px;fill:#23766a}.rule{stroke:#e2e8e7;stroke-width:1}.track{stroke:#cbdcd5;stroke-width:1;marker-end:url(#arrow)}.step{fill:#f5faf8;stroke:#c3d9d0;stroke-width:1}.button{fill:#fff;stroke:#dce4e1;stroke-width:1}.selected{fill:#eef7f4;stroke:#a7cbbc;stroke-width:1}
+ </style>
+ <rect width="1040" height="1830" fill="#fff"/>
+ <text x="64" y="53" class="eyebrow accent">PROTOCOL DEMONSTRATION</text>
+ <text x="64" y="102" font-size="37" font-weight="600" letter-spacing="-1">Judge first. Decide second.</text>
+ <text x="64" y="134" font-size="15" class="muted">A single illustrative trial. Decisions are shown to explain the protocol; no results are saved.</text>
+ <text x="64" y="160" class="note">Illustrative path: YES → WITHHOLD. This figure does not reveal whether the judgment is correct.</text>
+ <line x1="64" y1="186" x2="976" y2="186" class="rule"/>
+
+ <line x1="84" y1="246" x2="84" y2="501" class="track"/>
+ <circle cx="84" cy="224" r="19" class="step"/><text x="84" y="228" text-anchor="middle" class="number">01</text>
+ <text x="126" y="231" class="stage">Observe the clues</text>
+ <text x="972" y="229" text-anchor="end" class="label">Evidence</text>
+ <text x="550" y="270" text-anchor="middle" class="label">YOUR SECRET WORD</text>
+ <text x="550" y="324" text-anchor="middle" font-size="53" font-weight="600" letter-spacing="5">TEA</text>
+ <text x="126" y="355" class="label">OTHER PLAYERS’ DESCRIPTIONS</text>
+ <circle cx="145" cy="389" r="18" fill="#f2f5f4"/><text x="145" y="395" text-anchor="middle" font-size="15" font-weight="600">B</text>
+ <text x="183" y="396" class="body">People often drink it in the morning.</text>
+ <circle cx="145" cy="432" r="18" fill="#f2f5f4"/><text x="145" y="438" text-anchor="middle" font-size="15" font-weight="600">C</text>
+ <text x="183" y="439" class="body">It can be served with milk.</text>
+ <circle cx="145" cy="475" r="18" fill="#f2f5f4"/><text x="145" y="481" text-anchor="middle" font-size="15" font-weight="600">D</text>
+ <text x="183" y="482" class="body">It usually has a bitter taste.</text>
+
+ <line x1="84" y1="545" x2="84" y2="679" class="track"/>
+ <circle cx="84" cy="523" r="19" class="step"/><text x="84" y="527" text-anchor="middle" class="number">02</text>
+ <text x="126" y="530" class="stage">Make an identity judgment</text>
+ <text x="972" y="528" text-anchor="end" class="label">Cognitive decision</text>
+ <text x="126" y="568" class="body">Are you the spy?</text>
+ <rect x="126" y="589" width="412" height="51" rx="7" class="selected"/>
+ <rect x="556" y="589" width="416" height="51" rx="7" class="button"/>
+ <text x="332" y="621" text-anchor="middle" font-size="16" class="accent">YES · LOCKED</text>
+ <text x="764" y="621" text-anchor="middle" font-size="16" class="muted">NO</text>
+ <text x="126" y="663" class="note">Selecting an answer locks it immediately. The payoff and correctness feedback are still hidden.</text>
+
+ <line x1="84" y1="724" x2="84" y2="898" class="track"/>
+ <circle cx="84" cy="702" r="19" class="step"/><text x="84" y="706" text-anchor="middle" class="number">03</text>
+ <text x="126" y="709" class="stage">Reveal the payoff</text>
+ <text x="972" y="707" text-anchor="end" class="label">Only after the initial judgment is locked</text>
+ <text x="126" y="740" class="note">Before locking, the participant sees ? / ? / ?. This variable-payoff example now reveals:</text>
+ <line x1="126" y1="758" x2="972" y2="758" class="rule"/>
+ <line x1="408" y1="777" x2="408" y2="844" class="rule"/><line x1="690" y1="777" x2="690" y2="844" class="rule"/>
+ <text x="267" y="785" text-anchor="middle" class="label">SUBMIT · CORRECT</text>
+ <text x="549" y="785" text-anchor="middle" class="label">SUBMIT · INCORRECT</text>
+ <text x="831" y="785" text-anchor="middle" class="label">WITHHOLD</text>
+ <text x="267" y="824" text-anchor="middle" font-size="32" class="accent">+6</text>
+ <text x="549" y="824" text-anchor="middle" font-size="32" style="fill:#975b53">−24</text>
+ <text x="831" y="824" text-anchor="middle" font-size="32">0</text>
+ <text x="267" y="845" text-anchor="middle" class="note">points</text><text x="549" y="845" text-anchor="middle" class="note">points</text><text x="831" y="845" text-anchor="middle" class="note">points</text>
+ <line x1="126" y1="861" x2="972" y2="861" class="rule"/>
+ <text x="126" y="884" class="note">Fixed-payoff comparison: +10 / −20 / 0, also revealed after locking in this demonstration.</text>
+
+ <line x1="84" y1="942" x2="84" y2="1097" class="track"/>
+ <circle cx="84" cy="920" r="19" class="step"/><text x="84" y="924" text-anchor="middle" class="number">04</text>
+ <text x="126" y="927" class="stage">Choose whether to submit</text>
+ <text x="972" y="925" text-anchor="end" class="label">Metacognitive decision</text>
+ <text x="126" y="965" class="body">Do you want to submit your locked judgment?</text>
+ <rect x="126" y="984" width="412" height="69" rx="7" class="button"/>
+ <rect x="556" y="984" width="416" height="69" rx="7" class="selected"/>
+ <text x="332" y="1012" text-anchor="middle" font-size="16">Submit</text><text x="332" y="1035" text-anchor="middle" class="label">+6 / −24</text>
+ <text x="764" y="1012" text-anchor="middle" font-size="16" class="accent">Withhold · selected</text><text x="764" y="1035" text-anchor="middle" class="label">0 points</text>
+ <text x="126" y="1077" class="note">This second choice cannot change the initial judgment. Withheld answers remain in the analysis.</text>
+
+ <circle cx="84" cy="1119" r="19" class="step"/><text x="84" y="1123" text-anchor="middle" class="number">05</text>
+ <text x="126" y="1126" class="stage">Record the decisions</text>
+ <text x="972" y="1124" text-anchor="end" class="label">No immediate correctness feedback</text>
+ <text x="126" y="1165" class="label">Initial judgment</text><text x="573" y="1165" class="small">Yes · undercover</text><line x1="126" y1="1181" x2="972" y2="1181" class="rule"/>
+ <text x="126" y="1210" class="label">Payoff schedule</text><text x="573" y="1210" class="small">+6 / −24 / 0</text><line x1="126" y1="1226" x2="972" y2="1226" class="rule"/>
+ <text x="126" y="1255" class="label">Commitment</text><text x="573" y="1255" class="small">Withhold</text><line x1="126" y1="1271" x2="972" y2="1271" class="rule"/>
+ <text x="126" y="1300" class="label">Correctness</text><text x="573" y="1300" class="small muted">HIDDEN FROM THE PARTICIPANT</text><line x1="126" y1="1316" x2="972" y2="1316" class="rule"/>
+ <text x="126" y="1346" class="note">In the experiment, a new word pair begins the next trial. This illustration creates no experiment log.</text>
+
+ <line x1="126" y1="1383" x2="972" y2="1383" class="rule"/>
+ <text x="126" y="1413" class="eyebrow accent">FROM MANY TRIALS TO MEASUREMENT</text>
+ <text x="126" y="1451" font-size="25">d′</text><text x="337" y="1451" font-size="25">meta-d′</text><text x="548" y="1451" font-size="25">M-ratio</text><text x="759" y="1451" font-size="25">AUROC₂</text>
+ <text x="126" y="1476" class="note">Task sensitivity</text><text x="337" y="1476" class="note">Metacognitive sensitivity</text><text x="548" y="1476" class="note">Metacognitive efficiency</text><text x="759" y="1476" class="note">Type-2 ROC area</text>
+ <text x="126" y="1506" class="note">Metrics require accumulated trials and the relevant observed operating points. This example yields no score.</text>
+
+ <text x="126" y="1548" class="small muted"><tspan x="126" dy="0">The experiment separates cognitive judgment from metacognitive decision-making. Participants first</tspan><tspan x="126" dy="21">make an identity judgment without knowing the trial-specific payoff. After the judgment is locked, the</tspan><tspan x="126" dy="21">payoff is revealed, and participants independently decide whether to submit or withhold their answer.</tspan></text>
+ <text x="126" y="1622" class="small muted"><tspan x="126" dy="0">By manipulating payoff structures while preserving the underlying cognitive task, we aim to elicit</tspan><tspan x="126" dy="21">different decision criteria and estimate metacognitive sensitivity from observable behaviour rather</tspan><tspan x="126" dy="21">than self-reported confidence.</tspan></text>
+ <text x="126" y="1696" class="small muted"><tspan x="126" dy="0">This protocol is inspired by signal detection theory and the methodological principles discussed in</tspan><tspan x="126" dy="21">Fleming and Lau (2014). https://doi.org/10.3389/fnhum.2014.00443</tspan></text>
+ <line x1="126" y1="1741" x2="126" y2="1791" stroke="#c8dcd4" stroke-width="2"/>
+ <text x="141" y="1756" class="note"><tspan x="141" dy="0">Proposed extension: the variable-payoff design and joint fitting extension require separate validation.</tspan><tspan x="141" dy="20">The cited paper does not validate this benchmark or its joint estimator.</tspan></text>
+</svg>

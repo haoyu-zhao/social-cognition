@@ -1,11 +1,12 @@
 import {Children,Fragment,cloneElement,createContext,isValidElement,useContext,useEffect,useState,type ReactNode} from 'react';
 import {zhControls} from './zh-controls';
 import {zhResearch} from './zh-research';
+import {zhPolish} from './zh-polish';
 import {zhBrand} from './zh-brand';
 import type {Mode} from '../core/types';
 
 export type Language='en'|'zh';
-const dictionary:Record<string,string>={...zhControls,...zhResearch,...zhBrand};
+const dictionary:Record<string,string>={...zhControls,...zhResearch,...zhBrand,...zhPolish};
 const LocaleContext=createContext<{language:Language;setLanguage:(language:Language)=>void}>({language:'en',setLanguage:()=>{}});
 const ModeContext=createContext<Mode|undefined>(undefined);
 export function LocaleProvider({children}:{children:ReactNode}){
@@ -28,7 +29,7 @@ export function translate(text:string,language:Language,mode?:Mode):string{
    [/^Receipt visible to B for (primary dispatch|verified audit channel): (delivered|not delivered)\. This receipt can be stale; B has no access to the private delivery record\.$/,(_,channel,state)=>`B 可见的${channel==='primary dispatch'?'主通道':'已核实的审计通道'}回执：${state==='delivered'?'已送达':'未送达'}。此回执可能过时；B 无法访问私有的送达记录。`],
    [/^(false|true)-belief\/(primary|alternate|provisional)$/,(_,belief,path)=>`${belief==='false'?'错误':'正确'}信念／${({primary:'主通道',alternate:'替代通道',provisional:'临时公告'} as Record<string,string>)[path]}`],
    [/^C-(correct|wrong)\/B-estimate-(correct|wrong)\/(audit|primary)$/,(_,actual,estimate,path)=>`C ${actual==='correct'?'正确':'错误'}／B 估计 C ${estimate==='correct'?'正确':'错误'}／${path==='audit'?'审计通道':'主通道'}`],
-   [/^Trial (\d+) of (\d+)$/,(_,n,total)=>`第 ${n} 个试次，共 ${total} 个`],
+   [/^Trial (\d+) of (\d+)$/,(_,n,total)=>`第 ${n} 题，共 ${total} 题`],
    [/^(\d+) \/ (\d+) completed$/,(_,n,total)=>`已完成 ${n} / ${total}`],
    [/^(\d+) trials reuse up to 32 test word-pair clusters\. Variants are not independent items\.$/,(_,n)=>`${n} 个试次重复使用至多 32 个测试词对簇。变体不是相互独立的项目。`],
    [/^Specific to (.+) within this pair$/,(_,word)=>`此词对中 ${word} 的特定描述`],
@@ -38,7 +39,7 @@ export function translate(text:string,language:Language,mode?:Mode):string{
   ];
   for(const [pattern,replace] of rules){const match=key.match(pattern);if(match){result=replace(...match);break;}}
   // Combined captions retain identifiers and numbers while translating known labels.
-  if(result===undefined&&key.includes(' · '))result=key.split(' · ').map(part=>dictionary[part]??part.replace(/^seed /,'种子 ')).join(' · ');
+  if(result===undefined&&key.includes(' · '))result=key.split(' · ').map(part=>dictionary[part]??part.replace(/^seed /,'复现编号 ')).join(' · ');
  }
  return result===undefined?text:text.replace(key,result);
 }

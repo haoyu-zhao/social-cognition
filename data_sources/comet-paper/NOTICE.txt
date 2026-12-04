@@ -1,0 +1,28 @@
+CoMet word pairs reproduced from the licensed article
+
+Attribution: Shuhang Xu and Fangwei Zhong (2025).
+CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games.
+arXiv:2505.18218v1, Figures 20 and 21.
+https://arxiv.org/html/2505.18218v1#A7.F20
+https://arxiv.org/html/2505.18218v1#A7.F21
+Also published in ACL 2025: https://aclanthology.org/2025.acl-long.389/
+DOI: 10.18653/v1/2025.acl-long.389
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+The official arXiv abstract's 'view license' link points to this license, and the
+HTML article explicitly labels itself 'License: CC BY 4.0'. Those source pages
+are retained as abstract.html and article.html. The legal text is license.txt.
+
+Material redistributed here: the authors' word lists contained in the article,
+and the article source/figure files necessary to reproduce the extraction.
+The separate GitHub repository does not specify a license; its word-bank JSON
+and code are not redistributed or treated as covered by the article's license.
+
+Changes: the figure PDFs were converted to text; pair rows were assigned exact
+figure/grid locators; Unicode, case, and whitespace are normalized for matching;
+unordered duplicates are merged while preserving every source occurrence.
+The active benchmark selects suitable pairs and authors new descriptions.
+New descriptions and psychological evaluation protocols are not those of CoMet.
+No human-participant validation, empirical difficulty calibration, affiliation,
+or author endorsement is implied by this import.

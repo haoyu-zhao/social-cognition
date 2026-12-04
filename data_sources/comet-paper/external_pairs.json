@@ -1,0 +1,4207 @@
+{
+  "source_id": "comet-paper",
+  "source_name": "CoMet arXiv article, Figures 20–21",
+  "attribution": "Shuhang Xu and Fangwei Zhong (2025). CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games. arXiv:2505.18218v1, Figures 20–21. https://arxiv.org/html/2505.18218v1 . CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Changes: extracted and normalized word pairs; new descriptions authored independently.",
+  "license": "CC-BY-4.0",
+  "revision": "arXiv:2505.18218v1",
+  "source_url": "https://arxiv.org/html/2505.18218v1",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "normalization": "Unicode NFKC, casefold, collapse whitespace, sort unordered pair",
+  "input_rows": 200,
+  "unique_pairs": 197,
+  "duplicates_removed": 3,
+  "files": [
+    {
+      "path": "raw/latex/words1.pdf",
+      "figure": 20,
+      "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+      "extracted_rows": 100
+    },
+    {
+      "path": "raw/latex/words2.pdf",
+      "figure": 21,
+      "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+      "extracted_rows": 100
+    }
+  ],
+  "validation": {
+    "scope": "Source PDF text extraction checked against rendered figure pages; normalized unordered deduplication.",
+    "semantic_validation": "Not established by extraction; active subset and newly authored descriptions reviewed separately.",
+    "human_participant_validation": false
+  },
+  "pairs": [
+    {
+      "words": [
+        "vinegar",
+        "aged vinegar"
+      ],
+      "normalized_key": "aged vinegar|vinegar",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 79,
+          "visual_locator": "bottom band, column 3 from left, row 10 from top",
+          "words": [
+            "vinegar",
+            "aged vinegar"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Albatross",
+        "Petrel"
+      ],
+      "normalized_key": "albatross|petrel",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 92,
+          "visual_locator": "bottom band, column 4 from left, row 3 from top",
+          "words": [
+            "Albatross",
+            "Petrel"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "apricot",
+        "almond"
+      ],
+      "normalized_key": "almond|apricot",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 95,
+          "visual_locator": "bottom band, column 5 from left, row 6 from top",
+          "words": [
+            "apricot",
+            "almond"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "almond",
+        "hazelnut"
+      ],
+      "normalized_key": "almond|hazelnut",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 98,
+          "visual_locator": "bottom band, column 5 from left, row 9 from top",
+          "words": [
+            "almond",
+            "hazelnut"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "starfish",
+        "anemone"
+      ],
+      "normalized_key": "anemone|starfish",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 35,
+          "visual_locator": "top band, column 4 from left, row 6 from top",
+          "words": [
+            "starfish",
+            "anemone"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ant",
+        "bee"
+      ],
+      "normalized_key": "ant|bee",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 29,
+          "visual_locator": "top band, column 3 from left, row 10 from top",
+          "words": [
+            "ant",
+            "bee"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "termite",
+        "ant"
+      ],
+      "normalized_key": "ant|termite",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 44,
+          "visual_locator": "top band, column 5 from left, row 5 from top",
+          "words": [
+            "termite",
+            "ant"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "monkey",
+        "ape"
+      ],
+      "normalized_key": "ape|monkey",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 13,
+          "visual_locator": "top band, column 2 from left, row 4 from top",
+          "words": [
+            "monkey",
+            "ape"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "apple",
+        "pear"
+      ],
+      "normalized_key": "apple|pear",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 12,
+          "visual_locator": "top band, column 2 from left, row 3 from top",
+          "words": [
+            "apple",
+            "pear"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Badger",
+        "Honey Badger"
+      ],
+      "normalized_key": "badger|honey badger",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 50,
+          "visual_locator": "bottom band, column 5 from left, row 1 from top",
+          "words": [
+            "Badger",
+            "Honey Badger"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "baijiu",
+        "vodka"
+      ],
+      "normalized_key": "baijiu|vodka",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 59,
+          "visual_locator": "bottom band, column 1 from left, row 10 from top",
+          "words": [
+            "baijiu",
+            "vodka"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "baijiu",
+        "whiskey"
+      ],
+      "normalized_key": "baijiu|whiskey",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 31,
+          "visual_locator": "top band, column 4 from left, row 2 from top",
+          "words": [
+            "baijiu",
+            "whiskey"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "banana",
+        "mango"
+      ],
+      "normalized_key": "banana|mango",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 91,
+          "visual_locator": "bottom band, column 5 from left, row 2 from top",
+          "words": [
+            "banana",
+            "mango"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Bass",
+        "Sea Bream"
+      ],
+      "normalized_key": "bass|sea bream",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 97,
+          "visual_locator": "bottom band, column 4 from left, row 8 from top",
+          "words": [
+            "Bass",
+            "Sea Bream"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bat",
+        "owl"
+      ],
+      "normalized_key": "bat|owl",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 28,
+          "visual_locator": "top band, column 3 from left, row 9 from top",
+          "words": [
+            "bat",
+            "owl"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "soy milk",
+        "bean milk"
+      ],
+      "normalized_key": "bean milk|soy milk",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 45,
+          "visual_locator": "top band, column 5 from left, row 6 from top",
+          "words": [
+            "soy milk",
+            "bean milk"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "beef",
+        "mutton"
+      ],
+      "normalized_key": "beef|mutton",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 17,
+          "visual_locator": "top band, column 2 from left, row 8 from top",
+          "words": [
+            "beef",
+            "mutton"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "beer",
+        "light beer"
+      ],
+      "normalized_key": "beer|light beer",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 58,
+          "visual_locator": "bottom band, column 1 from left, row 9 from top",
+          "words": [
+            "beer",
+            "light beer"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "wine",
+        "beer"
+      ],
+      "normalized_key": "beer|wine",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 30,
+          "visual_locator": "top band, column 4 from left, row 1 from top",
+          "words": [
+            "wine",
+            "beer"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bee",
+        "butterfly"
+      ],
+      "normalized_key": "bee|butterfly",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 6,
+          "visual_locator": "top band, column 1 from left, row 7 from top",
+          "words": [
+            "bee",
+            "butterfly"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bee",
+        "wasp"
+      ],
+      "normalized_key": "bee|wasp",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 66,
+          "visual_locator": "bottom band, column 1 from left, row 7 from top",
+          "words": [
+            "bee",
+            "wasp"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "silver carp",
+        "bighead carp"
+      ],
+      "normalized_key": "bighead carp|silver carp",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 81,
+          "visual_locator": "bottom band, column 3 from left, row 2 from top",
+          "words": [
+            "silver carp",
+            "bighead carp"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bird",
+        "pigeon"
+      ],
+      "normalized_key": "bird|pigeon",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 22,
+          "visual_locator": "top band, column 3 from left, row 3 from top",
+          "words": [
+            "bird",
+            "pigeon"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cake",
+        "biscuit"
+      ],
+      "normalized_key": "biscuit|cake",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 11,
+          "visual_locator": "top band, column 2 from left, row 2 from top",
+          "words": [
+            "cake",
+            "biscuit"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "biscuit",
+        "cookie"
+      ],
+      "normalized_key": "biscuit|cookie",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 84,
+          "visual_locator": "bottom band, column 4 from left, row 5 from top",
+          "words": [
+            "biscuit",
+            "cookie"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "green tea",
+        "black tea"
+      ],
+      "normalized_key": "black tea|green tea",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 32,
+          "visual_locator": "top band, column 4 from left, row 3 from top",
+          "words": [
+            "green tea",
+            "black tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "black tea",
+        "pu-erh tea"
+      ],
+      "normalized_key": "black tea|pu-erh tea",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 55,
+          "visual_locator": "bottom band, column 1 from left, row 6 from top",
+          "words": [
+            "black tea",
+            "pu-erh tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cherry",
+        "blueberry"
+      ],
+      "normalized_key": "blueberry|cherry",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 2,
+          "visual_locator": "top band, column 1 from left, row 3 from top",
+          "words": [
+            "cherry",
+            "blueberry"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "strawberry",
+        "blueberry"
+      ],
+      "normalized_key": "blueberry|strawberry",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 87,
+          "visual_locator": "bottom band, column 4 from left, row 8 from top",
+          "words": [
+            "strawberry",
+            "blueberry"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pig",
+        "boar"
+      ],
+      "normalized_key": "boar|pig",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 20,
+          "visual_locator": "top band, column 3 from left, row 1 from top",
+          "words": [
+            "pig",
+            "boar"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "boiled water",
+        "mineral water"
+      ],
+      "normalized_key": "boiled water|mineral water",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 53,
+          "visual_locator": "bottom band, column 1 from left, row 4 from top",
+          "words": [
+            "boiled water",
+            "mineral water"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bread",
+        "cake"
+      ],
+      "normalized_key": "bread|cake",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 0,
+          "visual_locator": "top band, column 1 from left, row 1 from top",
+          "words": [
+            "bread",
+            "cake"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bread",
+        "toast"
+      ],
+      "normalized_key": "bread|toast",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 82,
+          "visual_locator": "bottom band, column 4 from left, row 3 from top",
+          "words": [
+            "bread",
+            "toast"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "bream",
+        "grass carp"
+      ],
+      "normalized_key": "bream|grass carp",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 80,
+          "visual_locator": "bottom band, column 3 from left, row 1 from top",
+          "words": [
+            "bream",
+            "grass carp"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "broccoli",
+        "cauliflower"
+      ],
+      "normalized_key": "broccoli|cauliflower",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 66,
+          "visual_locator": "bottom band, column 2 from left, row 7 from top",
+          "words": [
+            "broccoli",
+            "cauliflower"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cow",
+        "buffalo"
+      ],
+      "normalized_key": "buffalo|cow",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 18,
+          "visual_locator": "top band, column 2 from left, row 9 from top",
+          "words": [
+            "cow",
+            "buffalo"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "butterfly",
+        "moth"
+      ],
+      "normalized_key": "butterfly|moth",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 65,
+          "visual_locator": "bottom band, column 1 from left, row 6 from top",
+          "words": [
+            "butterfly",
+            "moth"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cake",
+        "mousse"
+      ],
+      "normalized_key": "cake|mousse",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 85,
+          "visual_locator": "bottom band, column 4 from left, row 6 from top",
+          "words": [
+            "cake",
+            "mousse"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "chocolate",
+        "candy"
+      ],
+      "normalized_key": "candy|chocolate",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 24,
+          "visual_locator": "top band, column 3 from left, row 5 from top",
+          "words": [
+            "chocolate",
+            "candy"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "canola oil",
+        "corn oil"
+      ],
+      "normalized_key": "canola oil|corn oil",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 77,
+          "visual_locator": "bottom band, column 3 from left, row 8 from top",
+          "words": [
+            "canola oil",
+            "corn oil"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "olive oil",
+        "canola oil"
+      ],
+      "normalized_key": "canola oil|olive oil",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 28,
+          "visual_locator": "top band, column 3 from left, row 9 from top",
+          "words": [
+            "olive oil",
+            "canola oil"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "watermelon",
+        "cantaloupe"
+      ],
+      "normalized_key": "cantaloupe|watermelon",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 89,
+          "visual_locator": "bottom band, column 4 from left, row 10 from top",
+          "words": [
+            "watermelon",
+            "cantaloupe"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Capybara",
+        "Guinea Pig"
+      ],
+      "normalized_key": "capybara|guinea pig",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 91,
+          "visual_locator": "bottom band, column 4 from left, row 2 from top",
+          "words": [
+            "Capybara",
+            "Guinea Pig"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Cardinal",
+        "Vermilion Flycatcher"
+      ],
+      "normalized_key": "cardinal|vermilion flycatcher",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 96,
+          "visual_locator": "bottom band, column 4 from left, row 7 from top",
+          "words": [
+            "Cardinal",
+            "Vermilion Flycatcher"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "goldfish",
+        "carp"
+      ],
+      "normalized_key": "carp|goldfish",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 79,
+          "visual_locator": "bottom band, column 2 from left, row 10 from top",
+          "words": [
+            "goldfish",
+            "carp"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "carrot",
+        "pumpkin"
+      ],
+      "normalized_key": "carrot|pumpkin",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 14,
+          "visual_locator": "top band, column 2 from left, row 5 from top",
+          "words": [
+            "carrot",
+            "pumpkin"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "walnut",
+        "cashew"
+      ],
+      "normalized_key": "cashew|walnut",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 96,
+          "visual_locator": "bottom band, column 5 from left, row 7 from top",
+          "words": [
+            "walnut",
+            "cashew"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "eel",
+        "catfish"
+      ],
+      "normalized_key": "catfish|eel",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 87,
+          "visual_locator": "bottom band, column 3 from left, row 8 from top",
+          "words": [
+            "eel",
+            "catfish"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cat",
+        "leopard"
+      ],
+      "normalized_key": "cat|leopard",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 15,
+          "visual_locator": "top band, column 2 from left, row 6 from top",
+          "words": [
+            "cat",
+            "leopard"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "celery",
+        "coriander"
+      ],
+      "normalized_key": "celery|coriander",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 68,
+          "visual_locator": "bottom band, column 2 from left, row 9 from top",
+          "words": [
+            "celery",
+            "coriander"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Centipede",
+        "Millipede"
+      ],
+      "normalized_key": "centipede|millipede",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 99,
+          "visual_locator": "bottom band, column 4 from left, row 10 from top",
+          "words": [
+            "Centipede",
+            "Millipede"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "lizard",
+        "chameleon"
+      ],
+      "normalized_key": "chameleon|lizard",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 64,
+          "visual_locator": "bottom band, column 1 from left, row 5 from top",
+          "words": [
+            "lizard",
+            "chameleon"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "yogurt",
+        "cheese"
+      ],
+      "normalized_key": "cheese|yogurt",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 29,
+          "visual_locator": "top band, column 3 from left, row 10 from top",
+          "words": [
+            "yogurt",
+            "cheese"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Cheetah",
+        "Jaguar"
+      ],
+      "normalized_key": "cheetah|jaguar",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 95,
+          "visual_locator": "bottom band, column 4 from left, row 6 from top",
+          "words": [
+            "Cheetah",
+            "Jaguar"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cheetah",
+        "snow leopard"
+      ],
+      "normalized_key": "cheetah|snow leopard",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 32,
+          "visual_locator": "top band, column 4 from left, row 3 from top",
+          "words": [
+            "cheetah",
+            "snow leopard"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "chicken egg",
+        "duck egg"
+      ],
+      "normalized_key": "chicken egg|duck egg",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 72,
+          "visual_locator": "bottom band, column 3 from left, row 3 from top",
+          "words": [
+            "chicken egg",
+            "duck egg"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "chicken",
+        "duck"
+      ],
+      "normalized_key": "chicken|duck",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 17,
+          "visual_locator": "top band, column 2 from left, row 8 from top",
+          "words": [
+            "chicken",
+            "duck"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        },
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 16,
+          "visual_locator": "top band, column 2 from left, row 7 from top",
+          "words": [
+            "chicken",
+            "duck"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ketchup",
+        "chili sauce"
+      ],
+      "normalized_key": "chili sauce|ketchup",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 25,
+          "visual_locator": "top band, column 3 from left, row 6 from top",
+          "words": [
+            "ketchup",
+            "chili sauce"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "hot chocolate",
+        "chocolate milk"
+      ],
+      "normalized_key": "chocolate milk|hot chocolate",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 52,
+          "visual_locator": "bottom band, column 1 from left, row 3 from top",
+          "words": [
+            "hot chocolate",
+            "chocolate milk"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "chocolate",
+        "cocoa"
+      ],
+      "normalized_key": "chocolate|cocoa",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 35,
+          "visual_locator": "top band, column 4 from left, row 6 from top",
+          "words": [
+            "chocolate",
+            "cocoa"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "silkworm",
+        "cicada"
+      ],
+      "normalized_key": "cicada|silkworm",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 40,
+          "visual_locator": "top band, column 5 from left, row 1 from top",
+          "words": [
+            "silkworm",
+            "cicada"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "clam",
+        "snail"
+      ],
+      "normalized_key": "clam|snail",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 89,
+          "visual_locator": "bottom band, column 3 from left, row 10 from top",
+          "words": [
+            "clam",
+            "snail"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "coffee",
+        "latte"
+      ],
+      "normalized_key": "coffee|latte",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 33,
+          "visual_locator": "top band, column 4 from left, row 4 from top",
+          "words": [
+            "coffee",
+            "latte"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "coffee",
+        "mocha"
+      ],
+      "normalized_key": "coffee|mocha",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 50,
+          "visual_locator": "bottom band, column 1 from left, row 1 from top",
+          "words": [
+            "coffee",
+            "mocha"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "coffee",
+        "tea"
+      ],
+      "normalized_key": "coffee|tea",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 22,
+          "visual_locator": "top band, column 3 from left, row 3 from top",
+          "words": [
+            "coffee",
+            "tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Macaron",
+        "cookie"
+      ],
+      "normalized_key": "cookie|macaron",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 5,
+          "visual_locator": "top band, column 1 from left, row 6 from top",
+          "words": [
+            "Macaron",
+            "cookie"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "coral",
+        "sponge"
+      ],
+      "normalized_key": "coral|sponge",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 71,
+          "visual_locator": "bottom band, column 2 from left, row 2 from top",
+          "words": [
+            "coral",
+            "sponge"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "oats",
+        "cornflakes"
+      ],
+      "normalized_key": "cornflakes|oats",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 43,
+          "visual_locator": "top band, column 5 from left, row 4 from top",
+          "words": [
+            "oats",
+            "cornflakes"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "corn",
+        "popcorn"
+      ],
+      "normalized_key": "corn|popcorn",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 63,
+          "visual_locator": "bottom band, column 2 from left, row 4 from top",
+          "words": [
+            "corn",
+            "popcorn"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "cow's milk",
+        "goat's milk"
+      ],
+      "normalized_key": "cow's milk|goat's milk",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 74,
+          "visual_locator": "bottom band, column 3 from left, row 5 from top",
+          "words": [
+            "cow's milk",
+            "goat's milk"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "fox",
+        "coyote"
+      ],
+      "normalized_key": "coyote|fox",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 5,
+          "visual_locator": "top band, column 1 from left, row 6 from top",
+          "words": [
+            "fox",
+            "coyote"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "crab",
+        "shellfish"
+      ],
+      "normalized_key": "crab|shellfish",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 20,
+          "visual_locator": "top band, column 3 from left, row 1 from top",
+          "words": [
+            "crab",
+            "shellfish"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "shrimp",
+        "crab"
+      ],
+      "normalized_key": "crab|shrimp",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 76,
+          "visual_locator": "bottom band, column 2 from left, row 7 from top",
+          "words": [
+            "shrimp",
+            "crab"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "flamingo",
+        "crane"
+      ],
+      "normalized_key": "crane|flamingo",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 34,
+          "visual_locator": "top band, column 4 from left, row 5 from top",
+          "words": [
+            "flamingo",
+            "crane"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "crane",
+        "heron"
+      ],
+      "normalized_key": "crane|heron",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 39,
+          "visual_locator": "top band, column 4 from left, row 10 from top",
+          "words": [
+            "crane",
+            "heron"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Cricket",
+        "Grasshopper"
+      ],
+      "normalized_key": "cricket|grasshopper",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 55,
+          "visual_locator": "bottom band, column 5 from left, row 6 from top",
+          "words": [
+            "Cricket",
+            "Grasshopper"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "crocodile",
+        "lizard"
+      ],
+      "normalized_key": "crocodile|lizard",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 11,
+          "visual_locator": "top band, column 2 from left, row 2 from top",
+          "words": [
+            "crocodile",
+            "lizard"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "parrot",
+        "crow"
+      ],
+      "normalized_key": "crow|parrot",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 0,
+          "visual_locator": "top band, column 1 from left, row 1 from top",
+          "words": [
+            "parrot",
+            "crow"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Octopus",
+        "Cuttlefish"
+      ],
+      "normalized_key": "cuttlefish|octopus",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 53,
+          "visual_locator": "bottom band, column 5 from left, row 4 from top",
+          "words": [
+            "Octopus",
+            "Cuttlefish"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        },
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 72,
+          "visual_locator": "bottom band, column 2 from left, row 3 from top",
+          "words": [
+            "octopus",
+            "cuttlefish"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "deer",
+        "elk"
+      ],
+      "normalized_key": "deer|elk",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 14,
+          "visual_locator": "top band, column 2 from left, row 5 from top",
+          "words": [
+            "deer",
+            "elk"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "dog",
+        "wolf"
+      ],
+      "normalized_key": "dog|wolf",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 21,
+          "visual_locator": "top band, column 3 from left, row 2 from top",
+          "words": [
+            "dog",
+            "wolf"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "dolphin",
+        "sea lion"
+      ],
+      "normalized_key": "dolphin|sea lion",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 49,
+          "visual_locator": "top band, column 5 from left, row 10 from top",
+          "words": [
+            "dolphin",
+            "sea lion"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "dolphin",
+        "whale"
+      ],
+      "normalized_key": "dolphin|whale",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 74,
+          "visual_locator": "bottom band, column 2 from left, row 5 from top",
+          "words": [
+            "dolphin",
+            "whale"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "horse",
+        "donkey"
+      ],
+      "normalized_key": "donkey|horse",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 9,
+          "visual_locator": "top band, column 1 from left, row 10 from top",
+          "words": [
+            "horse",
+            "donkey"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "doubanjiang",
+        "yellow bean paste"
+      ],
+      "normalized_key": "doubanjiang|yellow bean paste",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 80,
+          "visual_locator": "bottom band, column 4 from left, row 1 from top",
+          "words": [
+            "doubanjiang",
+            "yellow bean paste"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "goose",
+        "duck"
+      ],
+      "normalized_key": "duck|goose",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 7,
+          "visual_locator": "top band, column 1 from left, row 8 from top",
+          "words": [
+            "goose",
+            "duck"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Manatee",
+        "Dugong"
+      ],
+      "normalized_key": "dugong|manatee",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 98,
+          "visual_locator": "bottom band, column 4 from left, row 9 from top",
+          "words": [
+            "Manatee",
+            "Dugong"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "steamed bun",
+        "dumpling"
+      ],
+      "normalized_key": "dumpling|steamed bun",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 9,
+          "visual_locator": "top band, column 1 from left, row 10 from top",
+          "words": [
+            "steamed bun",
+            "dumpling"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "dumpling",
+        "wonton"
+      ],
+      "normalized_key": "dumpling|wonton",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 10,
+          "visual_locator": "top band, column 2 from left, row 1 from top",
+          "words": [
+            "dumpling",
+            "wonton"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Platypus",
+        "Echidna"
+      ],
+      "normalized_key": "echidna|platypus",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 57,
+          "visual_locator": "bottom band, column 5 from left, row 8 from top",
+          "words": [
+            "Platypus",
+            "Echidna"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "egret",
+        "heron"
+      ],
+      "normalized_key": "egret|heron",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 42,
+          "visual_locator": "top band, column 5 from left, row 3 from top",
+          "words": [
+            "egret",
+            "heron"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "elephant",
+        "giraffe"
+      ],
+      "normalized_key": "elephant|giraffe",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 2,
+          "visual_locator": "top band, column 1 from left, row 3 from top",
+          "words": [
+            "elephant",
+            "giraffe"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "kangaroo",
+        "emu"
+      ],
+      "normalized_key": "emu|kangaroo",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 46,
+          "visual_locator": "top band, column 5 from left, row 7 from top",
+          "words": [
+            "kangaroo",
+            "emu"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Salamander",
+        "Fire Salamander"
+      ],
+      "normalized_key": "fire salamander|salamander",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 59,
+          "visual_locator": "bottom band, column 5 from left, row 10 from top",
+          "words": [
+            "Salamander",
+            "Fire Salamander"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "firefly",
+        "moth"
+      ],
+      "normalized_key": "firefly|moth",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 67,
+          "visual_locator": "bottom band, column 1 from left, row 8 from top",
+          "words": [
+            "firefly",
+            "moth"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "fish",
+        "shark"
+      ],
+      "normalized_key": "fish|shark",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 23,
+          "visual_locator": "top band, column 3 from left, row 4 from top",
+          "words": [
+            "fish",
+            "shark"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "fish",
+        "shrimp"
+      ],
+      "normalized_key": "fish|shrimp",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 19,
+          "visual_locator": "top band, column 2 from left, row 10 from top",
+          "words": [
+            "fish",
+            "shrimp"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "flounder",
+        "halibut"
+      ],
+      "normalized_key": "flounder|halibut",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 83,
+          "visual_locator": "bottom band, column 3 from left, row 4 from top",
+          "words": [
+            "flounder",
+            "halibut"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "flower tea",
+        "fruit tea"
+      ],
+      "normalized_key": "flower tea|fruit tea",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 56,
+          "visual_locator": "bottom band, column 1 from left, row 7 from top",
+          "words": [
+            "flower tea",
+            "fruit tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "frog",
+        "toad"
+      ],
+      "normalized_key": "frog|toad",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 25,
+          "visual_locator": "top band, column 3 from left, row 6 from top",
+          "words": [
+            "frog",
+            "toad"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "juice",
+        "fruit tea"
+      ],
+      "normalized_key": "fruit tea|juice",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 47,
+          "visual_locator": "top band, column 5 from left, row 8 from top",
+          "words": [
+            "juice",
+            "fruit tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "fruit",
+        "vegetable"
+      ],
+      "normalized_key": "fruit|vegetable",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 86,
+          "visual_locator": "bottom band, column 4 from left, row 7 from top",
+          "words": [
+            "fruit",
+            "vegetable"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "onion",
+        "garlic"
+      ],
+      "normalized_key": "garlic|onion",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 15,
+          "visual_locator": "top band, column 2 from left, row 6 from top",
+          "words": [
+            "onion",
+            "garlic"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Gecko",
+        "Tokay Gecko"
+      ],
+      "normalized_key": "gecko|tokay gecko",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 52,
+          "visual_locator": "bottom band, column 5 from left, row 3 from top",
+          "words": [
+            "Gecko",
+            "Tokay Gecko"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "giraffe",
+        "zebra"
+      ],
+      "normalized_key": "giraffe|zebra",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 48,
+          "visual_locator": "top band, column 5 from left, row 9 from top",
+          "words": [
+            "giraffe",
+            "zebra"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "sheep",
+        "goat"
+      ],
+      "normalized_key": "goat|sheep",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 19,
+          "visual_locator": "top band, column 2 from left, row 10 from top",
+          "words": [
+            "sheep",
+            "goat"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "golden snub-nosed monkey",
+        "macaque"
+      ],
+      "normalized_key": "golden snub-nosed monkey|macaque",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 62,
+          "visual_locator": "bottom band, column 1 from left, row 3 from top",
+          "words": [
+            "golden snub-nosed monkey",
+            "macaque"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "goldfish",
+        "koi"
+      ],
+      "normalized_key": "goldfish|koi",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 30,
+          "visual_locator": "top band, column 4 from left, row 1 from top",
+          "words": [
+            "goldfish",
+            "koi"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "orange",
+        "grapefruit"
+      ],
+      "normalized_key": "grapefruit|orange",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 92,
+          "visual_locator": "bottom band, column 5 from left, row 3 from top",
+          "words": [
+            "orange",
+            "grapefruit"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "grape",
+        "raisin"
+      ],
+      "normalized_key": "grape|raisin",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 90,
+          "visual_locator": "bottom band, column 5 from left, row 1 from top",
+          "words": [
+            "grape",
+            "raisin"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "milk tea",
+        "green milk tea"
+      ],
+      "normalized_key": "green milk tea|milk tea",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 51,
+          "visual_locator": "bottom band, column 1 from left, row 2 from top",
+          "words": [
+            "milk tea",
+            "green milk tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "green tea",
+        "oolong tea"
+      ],
+      "normalized_key": "green tea|oolong tea",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 54,
+          "visual_locator": "bottom band, column 1 from left, row 5 from top",
+          "words": [
+            "green tea",
+            "oolong tea"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "grouper",
+        "perch"
+      ],
+      "normalized_key": "grouper|perch",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 84,
+          "visual_locator": "bottom band, column 3 from left, row 5 from top",
+          "words": [
+            "grouper",
+            "perch"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "hamburger",
+        "hot dog"
+      ],
+      "normalized_key": "hamburger|hot dog",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 41,
+          "visual_locator": "top band, column 5 from left, row 2 from top",
+          "words": [
+            "hamburger",
+            "hot dog"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pork",
+        "ham"
+      ],
+      "normalized_key": "ham|pork",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 18,
+          "visual_locator": "top band, column 2 from left, row 9 from top",
+          "words": [
+            "pork",
+            "ham"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "rabbit",
+        "hare"
+      ],
+      "normalized_key": "hare|rabbit",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 12,
+          "visual_locator": "top band, column 2 from left, row 3 from top",
+          "words": [
+            "rabbit",
+            "hare"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "hedgehog",
+        "porcupine"
+      ],
+      "normalized_key": "hedgehog|porcupine",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 37,
+          "visual_locator": "top band, column 4 from left, row 8 from top",
+          "words": [
+            "hedgehog",
+            "porcupine"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "hippopotamus",
+        "rhinoceros"
+      ],
+      "normalized_key": "hippopotamus|rhinoceros",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 47,
+          "visual_locator": "top band, column 5 from left, row 8 from top",
+          "words": [
+            "hippopotamus",
+            "rhinoceros"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "honey water",
+        "sugar water"
+      ],
+      "normalized_key": "honey water|sugar water",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 48,
+          "visual_locator": "top band, column 5 from left, row 9 from top",
+          "words": [
+            "honey water",
+            "sugar water"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "honey",
+        "maple syrup"
+      ],
+      "normalized_key": "honey|maple syrup",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 75,
+          "visual_locator": "bottom band, column 3 from left, row 6 from top",
+          "words": [
+            "honey",
+            "maple syrup"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "honey",
+        "syrup"
+      ],
+      "normalized_key": "honey|syrup",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 27,
+          "visual_locator": "top band, column 3 from left, row 8 from top",
+          "words": [
+            "honey",
+            "syrup"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ice cream",
+        "sherbet"
+      ],
+      "normalized_key": "ice cream|sherbet",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 36,
+          "visual_locator": "top band, column 4 from left, row 7 from top",
+          "words": [
+            "ice cream",
+            "sherbet"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "juice",
+        "jam"
+      ],
+      "normalized_key": "jam|juice",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 34,
+          "visual_locator": "top band, column 4 from left, row 5 from top",
+          "words": [
+            "juice",
+            "jam"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "jellyfish",
+        "sea anemone"
+      ],
+      "normalized_key": "jellyfish|sea anemone",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 75,
+          "visual_locator": "bottom band, column 2 from left, row 6 from top",
+          "words": [
+            "jellyfish",
+            "sea anemone"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pudding",
+        "jelly"
+      ],
+      "normalized_key": "jelly|pudding",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 37,
+          "visual_locator": "top band, column 4 from left, row 8 from top",
+          "words": [
+            "pudding",
+            "jelly"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "juice",
+        "soda"
+      ],
+      "normalized_key": "juice|soda",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 23,
+          "visual_locator": "top band, column 3 from left, row 4 from top",
+          "words": [
+            "juice",
+            "soda"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "juice",
+        "vegetable juice"
+      ],
+      "normalized_key": "juice|vegetable juice",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 60,
+          "visual_locator": "bottom band, column 2 from left, row 1 from top",
+          "words": [
+            "juice",
+            "vegetable juice"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Kestrel",
+        "Peregrine Falcon"
+      ],
+      "normalized_key": "kestrel|peregrine falcon",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 51,
+          "visual_locator": "bottom band, column 5 from left, row 2 from top",
+          "words": [
+            "Kestrel",
+            "Peregrine Falcon"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ketchup",
+        "mustard"
+      ],
+      "normalized_key": "ketchup|mustard",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 62,
+          "visual_locator": "bottom band, column 2 from left, row 3 from top",
+          "words": [
+            "ketchup",
+            "mustard"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ketchup",
+        "sauce"
+      ],
+      "normalized_key": "ketchup|sauce",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 81,
+          "visual_locator": "bottom band, column 4 from left, row 2 from top",
+          "words": [
+            "ketchup",
+            "sauce"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "panda",
+        "koala"
+      ],
+      "normalized_key": "koala|panda",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 45,
+          "visual_locator": "top band, column 5 from left, row 6 from top",
+          "words": [
+            "panda",
+            "koala"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "sloth",
+        "koala"
+      ],
+      "normalized_key": "koala|sloth",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 60,
+          "visual_locator": "bottom band, column 1 from left, row 1 from top",
+          "words": [
+            "sloth",
+            "koala"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "lemon water",
+        "orange juice"
+      ],
+      "normalized_key": "lemon water|orange juice",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 49,
+          "visual_locator": "top band, column 5 from left, row 10 from top",
+          "words": [
+            "lemon water",
+            "orange juice"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "lemon",
+        "lime"
+      ],
+      "normalized_key": "lemon|lime",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 93,
+          "visual_locator": "bottom band, column 5 from left, row 4 from top",
+          "words": [
+            "lemon",
+            "lime"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "spinach",
+        "lettuce"
+      ],
+      "normalized_key": "lettuce|spinach",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 67,
+          "visual_locator": "bottom band, column 2 from left, row 8 from top",
+          "words": [
+            "spinach",
+            "lettuce"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "soy sauce",
+        "light soy sauce"
+      ],
+      "normalized_key": "light soy sauce|soy sauce",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 78,
+          "visual_locator": "bottom band, column 3 from left, row 9 from top",
+          "words": [
+            "soy sauce",
+            "light soy sauce"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "tiger",
+        "lion"
+      ],
+      "normalized_key": "lion|tiger",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 3,
+          "visual_locator": "top band, column 1 from left, row 4 from top",
+          "words": [
+            "tiger",
+            "lion"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "snake",
+        "lizard"
+      ],
+      "normalized_key": "lizard|snake",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 4,
+          "visual_locator": "top band, column 1 from left, row 5 from top",
+          "words": [
+            "snake",
+            "lizard"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "loach",
+        "yellow eel"
+      ],
+      "normalized_key": "loach|yellow eel",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 88,
+          "visual_locator": "bottom band, column 3 from left, row 9 from top",
+          "words": [
+            "loach",
+            "yellow eel"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pineapple",
+        "mango"
+      ],
+      "normalized_key": "mango|pineapple",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 1,
+          "visual_locator": "top band, column 1 from left, row 2 from top",
+          "words": [
+            "pineapple",
+            "mango"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        },
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 94,
+          "visual_locator": "bottom band, column 5 from left, row 5 from top",
+          "words": [
+            "pineapple",
+            "mango"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Mantis",
+        "Stick Insect"
+      ],
+      "normalized_key": "mantis|stick insect",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 93,
+          "visual_locator": "bottom band, column 4 from left, row 4 from top",
+          "words": [
+            "Mantis",
+            "Stick Insect"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "salad dressing",
+        "mayonnaise"
+      ],
+      "normalized_key": "mayonnaise|salad dressing",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 61,
+          "visual_locator": "bottom band, column 2 from left, row 2 from top",
+          "words": [
+            "salad dressing",
+            "mayonnaise"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Meerkat",
+        "Mongoose"
+      ],
+      "normalized_key": "meerkat|mongoose",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 90,
+          "visual_locator": "bottom band, column 4 from left, row 1 from top",
+          "words": [
+            "Meerkat",
+            "Mongoose"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "milk",
+        "yogurt"
+      ],
+      "normalized_key": "milk|yogurt",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 21,
+          "visual_locator": "top band, column 3 from left, row 2 from top",
+          "words": [
+            "milk",
+            "yogurt"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "spider",
+        "mite"
+      ],
+      "normalized_key": "mite|spider",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 69,
+          "visual_locator": "bottom band, column 1 from left, row 10 from top",
+          "words": [
+            "spider",
+            "mite"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Mole",
+        "Wombat"
+      ],
+      "normalized_key": "mole|wombat",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 94,
+          "visual_locator": "bottom band, column 4 from left, row 5 from top",
+          "words": [
+            "Mole",
+            "Wombat"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Zongzi",
+        "mooncake"
+      ],
+      "normalized_key": "mooncake|zongzi",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 4,
+          "visual_locator": "top band, column 1 from left, row 5 from top",
+          "words": [
+            "Zongzi",
+            "mooncake"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "squirrel",
+        "mouse"
+      ],
+      "normalized_key": "mouse|squirrel",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 26,
+          "visual_locator": "top band, column 3 from left, row 7 from top",
+          "words": [
+            "squirrel",
+            "mouse"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "mushroom",
+        "shiitake mushroom"
+      ],
+      "normalized_key": "mushroom|shiitake mushroom",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 69,
+          "visual_locator": "bottom band, column 2 from left, row 10 from top",
+          "words": [
+            "mushroom",
+            "shiitake mushroom"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "shellfish",
+        "mussel"
+      ],
+      "normalized_key": "mussel|shellfish",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 77,
+          "visual_locator": "bottom band, column 2 from left, row 8 from top",
+          "words": [
+            "shellfish",
+            "mussel"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Pepper Powder",
+        "Mustard"
+      ],
+      "normalized_key": "mustard|pepper powder",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 6,
+          "visual_locator": "top band, column 1 from left, row 7 from top",
+          "words": [
+            "Pepper Powder",
+            "Mustard"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "parrot",
+        "mynah"
+      ],
+      "normalized_key": "mynah|parrot",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 31,
+          "visual_locator": "top band, column 4 from left, row 2 from top",
+          "words": [
+            "parrot",
+            "mynah"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "owl",
+        "nightjar"
+      ],
+      "normalized_key": "nightjar|owl",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 61,
+          "visual_locator": "bottom band, column 1 from left, row 2 from top",
+          "words": [
+            "owl",
+            "nightjar"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "rice",
+        "noodles"
+      ],
+      "normalized_key": "noodles|rice",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 8,
+          "visual_locator": "top band, column 1 from left, row 9 from top",
+          "words": [
+            "rice",
+            "noodles"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "noodle",
+        "pasta"
+      ],
+      "normalized_key": "noodle|pasta",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 3,
+          "visual_locator": "top band, column 1 from left, row 4 from top",
+          "words": [
+            "noodle",
+            "pasta"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "nuts",
+        "sunflower seeds"
+      ],
+      "normalized_key": "nuts|sunflower seeds",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 44,
+          "visual_locator": "top band, column 5 from left, row 5 from top",
+          "words": [
+            "nuts",
+            "sunflower seeds"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "olive oil",
+        "peanut oil"
+      ],
+      "normalized_key": "olive oil|peanut oil",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 76,
+          "visual_locator": "bottom band, column 3 from left, row 7 from top",
+          "words": [
+            "olive oil",
+            "peanut oil"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "otter",
+        "sea otter"
+      ],
+      "normalized_key": "otter|sea otter",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 43,
+          "visual_locator": "top band, column 5 from left, row 4 from top",
+          "words": [
+            "otter",
+            "sea otter"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "otter",
+        "seal"
+      ],
+      "normalized_key": "otter|seal",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 33,
+          "visual_locator": "top band, column 4 from left, row 4 from top",
+          "words": [
+            "otter",
+            "seal"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ox",
+        "yak"
+      ],
+      "normalized_key": "ox|yak",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 36,
+          "visual_locator": "top band, column 4 from left, row 7 from top",
+          "words": [
+            "ox",
+            "yak"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pizza",
+        "pasta"
+      ],
+      "normalized_key": "pasta|pizza",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 42,
+          "visual_locator": "top band, column 5 from left, row 3 from top",
+          "words": [
+            "pizza",
+            "pasta"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pear",
+        "peach"
+      ],
+      "normalized_key": "peach|pear",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 7,
+          "visual_locator": "top band, column 1 from left, row 8 from top",
+          "words": [
+            "pear",
+            "peach"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "peach",
+        "plum"
+      ],
+      "normalized_key": "peach|plum",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 88,
+          "visual_locator": "bottom band, column 4 from left, row 9 from top",
+          "words": [
+            "peach",
+            "plum"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "peacock",
+        "pheasant"
+      ],
+      "normalized_key": "peacock|pheasant",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 27,
+          "visual_locator": "top band, column 3 from left, row 8 from top",
+          "words": [
+            "peacock",
+            "pheasant"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "peanut",
+        "sunflower seed"
+      ],
+      "normalized_key": "peanut|sunflower seed",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 97,
+          "visual_locator": "bottom band, column 5 from left, row 8 from top",
+          "words": [
+            "peanut",
+            "sunflower seed"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Peking duck",
+        "roast goose"
+      ],
+      "normalized_key": "peking duck|roast goose",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 39,
+          "visual_locator": "top band, column 4 from left, row 10 from top",
+          "words": [
+            "Peking duck",
+            "roast goose"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "quail egg",
+        "pigeon egg"
+      ],
+      "normalized_key": "pigeon egg|quail egg",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 73,
+          "visual_locator": "bottom band, column 3 from left, row 4 from top",
+          "words": [
+            "quail egg",
+            "pigeon egg"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pigeon",
+        "sparrow"
+      ],
+      "normalized_key": "pigeon|sparrow",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 10,
+          "visual_locator": "top band, column 2 from left, row 1 from top",
+          "words": [
+            "pigeon",
+            "sparrow"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pistachio",
+        "pine nut"
+      ],
+      "normalized_key": "pine nut|pistachio",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 99,
+          "visual_locator": "bottom band, column 5 from left, row 10 from top",
+          "words": [
+            "pistachio",
+            "pine nut"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "tomato",
+        "potato"
+      ],
+      "normalized_key": "potato|tomato",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 13,
+          "visual_locator": "top band, column 2 from left, row 4 from top",
+          "words": [
+            "tomato",
+            "potato"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "pumpkin",
+        "wax gourd"
+      ],
+      "normalized_key": "pumpkin|wax gourd",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 65,
+          "visual_locator": "bottom band, column 2 from left, row 6 from top",
+          "words": [
+            "pumpkin",
+            "wax gourd"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "sweet potato",
+        "purple sweet potato"
+      ],
+      "normalized_key": "purple sweet potato|sweet potato",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 64,
+          "visual_locator": "bottom band, column 2 from left, row 5 from top",
+          "words": [
+            "sweet potato",
+            "purple sweet potato"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "snake",
+        "python"
+      ],
+      "normalized_key": "python|snake",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 16,
+          "visual_locator": "top band, column 2 from left, row 7 from top",
+          "words": [
+            "snake",
+            "python"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Tree Frog",
+        "Rain Frog"
+      ],
+      "normalized_key": "rain frog|tree frog",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 54,
+          "visual_locator": "bottom band, column 5 from left, row 5 from top",
+          "words": [
+            "Tree Frog",
+            "Rain Frog"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "shark",
+        "ray"
+      ],
+      "normalized_key": "ray|shark",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 73,
+          "visual_locator": "bottom band, column 2 from left, row 4 from top",
+          "words": [
+            "shark",
+            "ray"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "water buffalo",
+        "rhinoceros"
+      ],
+      "normalized_key": "rhinoceros|water buffalo",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 41,
+          "visual_locator": "top band, column 5 from left, row 2 from top",
+          "words": [
+            "water buffalo",
+            "rhinoceros"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "ribbonfish",
+        "yellow croaker"
+      ],
+      "normalized_key": "ribbonfish|yellow croaker",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 82,
+          "visual_locator": "bottom band, column 3 from left, row 3 from top",
+          "words": [
+            "ribbonfish",
+            "yellow croaker"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "rice wine",
+        "yellow wine"
+      ],
+      "normalized_key": "rice wine|yellow wine",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 57,
+          "visual_locator": "bottom band, column 1 from left, row 8 from top",
+          "words": [
+            "rice wine",
+            "yellow wine"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "roast meat",
+        "roast chicken"
+      ],
+      "normalized_key": "roast chicken|roast meat",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 38,
+          "visual_locator": "top band, column 4 from left, row 9 from top",
+          "words": [
+            "roast meat",
+            "roast chicken"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "salmon",
+        "trout"
+      ],
+      "normalized_key": "salmon|trout",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 85,
+          "visual_locator": "bottom band, column 3 from left, row 6 from top",
+          "words": [
+            "salmon",
+            "trout"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "sushi",
+        "sashimi"
+      ],
+      "normalized_key": "sashimi|sushi",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 40,
+          "visual_locator": "top band, column 5 from left, row 1 from top",
+          "words": [
+            "sushi",
+            "sashimi"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "spider",
+        "scorpion"
+      ],
+      "normalized_key": "scorpion|spider",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 24,
+          "visual_locator": "top band, column 3 from left, row 5 from top",
+          "words": [
+            "spider",
+            "scorpion"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "seahorse",
+        "sea dragon"
+      ],
+      "normalized_key": "sea dragon|seahorse",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 78,
+          "visual_locator": "bottom band, column 2 from left, row 9 from top",
+          "words": [
+            "seahorse",
+            "sea dragon"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "starfish",
+        "sea urchin"
+      ],
+      "normalized_key": "sea urchin|starfish",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 70,
+          "visual_locator": "bottom band, column 2 from left, row 1 from top",
+          "words": [
+            "starfish",
+            "sea urchin"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "seagull",
+        "tern"
+      ],
+      "normalized_key": "seagull|tern",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 38,
+          "visual_locator": "top band, column 4 from left, row 9 from top",
+          "words": [
+            "seagull",
+            "tern"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Walrus",
+        "Seal"
+      ],
+      "normalized_key": "seal|walrus",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 56,
+          "visual_locator": "bottom band, column 5 from left, row 7 from top",
+          "words": [
+            "Walrus",
+            "Seal"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "shark",
+        "whale"
+      ],
+      "normalized_key": "shark|whale",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 8,
+          "visual_locator": "top band, column 1 from left, row 9 from top",
+          "words": [
+            "shark",
+            "whale"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "tuna",
+        "skipjack"
+      ],
+      "normalized_key": "skipjack|tuna",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 86,
+          "visual_locator": "bottom band, column 3 from left, row 7 from top",
+          "words": [
+            "tuna",
+            "skipjack"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "snail",
+        "slug"
+      ],
+      "normalized_key": "slug|snail",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 68,
+          "visual_locator": "bottom band, column 1 from left, row 9 from top",
+          "words": [
+            "snail",
+            "slug"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "yogurt",
+        "sour milk"
+      ],
+      "normalized_key": "sour milk|yogurt",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 46,
+          "visual_locator": "top band, column 5 from left, row 7 from top",
+          "words": [
+            "yogurt",
+            "sour milk"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "tofu",
+        "soy milk"
+      ],
+      "normalized_key": "soy milk|tofu",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 71,
+          "visual_locator": "bottom band, column 3 from left, row 2 from top",
+          "words": [
+            "tofu",
+            "soy milk"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "soy sauce",
+        "vinegar"
+      ],
+      "normalized_key": "soy sauce|vinegar",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 26,
+          "visual_locator": "top band, column 3 from left, row 7 from top",
+          "words": [
+            "soy sauce",
+            "vinegar"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "steamed bun",
+        "twisted roll"
+      ],
+      "normalized_key": "steamed bun|twisted roll",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 83,
+          "visual_locator": "bottom band, column 4 from left, row 4 from top",
+          "words": [
+            "steamed bun",
+            "twisted roll"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    },
+    {
+      "words": [
+        "Wombat",
+        "Tasmanian Devil"
+      ],
+      "normalized_key": "tasmanian devil|wombat",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 58,
+          "visual_locator": "bottom band, column 5 from left, row 9 from top",
+          "words": [
+            "Wombat",
+            "Tasmanian Devil"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "wolf",
+        "tiger"
+      ],
+      "normalized_key": "tiger|wolf",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 1,
+          "visual_locator": "top band, column 1 from left, row 2 from top",
+          "words": [
+            "wolf",
+            "tiger"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "turtle",
+        "tortoise"
+      ],
+      "normalized_key": "tortoise|turtle",
+      "occurrences": [
+        {
+          "figure": 20,
+          "path": "latex/words1.pdf",
+          "row_index": 63,
+          "visual_locator": "bottom band, column 1 from left, row 4 from top",
+          "words": [
+            "turtle",
+            "tortoise"
+          ],
+          "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+        }
+      ]
+    },
+    {
+      "words": [
+        "wood ear fungus",
+        "tremella"
+      ],
+      "normalized_key": "tremella|wood ear fungus",
+      "occurrences": [
+        {
+          "figure": 21,
+          "path": "latex/words2.pdf",
+          "row_index": 70,
+          "visual_locator": "bottom band, column 3 from left, row 1 from top",
+          "words": [
+            "wood ear fungus",
+            "tremella"
+          ],
+          "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+          "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+        }
+      ]
+    }
+  ]
+}

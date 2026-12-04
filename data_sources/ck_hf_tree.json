@@ -1,0 +1,524 @@
+[
+  {
+    "type": "directory",
+    "oid": "90f20826a61594383508626895f52b810ed5da94",
+    "size": 0,
+    "path": "llm_evaluation_datasets"
+  },
+  {
+    "type": "directory",
+    "oid": "55da9986b498f676e55dc138a8ee7538bfb30c87",
+    "size": 0,
+    "path": "word_list_1"
+  },
+  {
+    "type": "directory",
+    "oid": "4a05b6fa202c9d426f2be11f6d7f39b8767719c7",
+    "size": 0,
+    "path": "word_list_1/cn_755"
+  },
+  {
+    "type": "directory",
+    "oid": "ec362f36b4513e89d2ee1ece3c9fe62035e3f9f1",
+    "size": 0,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247"
+  },
+  {
+    "type": "directory",
+    "oid": "92692a532ddb216da52d628200e1c41b275b111d",
+    "size": 0,
+    "path": "word_list_1/en_529"
+  },
+  {
+    "type": "directory",
+    "oid": "03b4e5cd2540382e95857c65de670c3e41bd6296",
+    "size": 0,
+    "path": "word_list_1/en_529/en_substaintive_noun_220"
+  },
+  {
+    "type": "directory",
+    "oid": "4f6194bb9280e2db91ab639d0a729b17af3197cc",
+    "size": 0,
+    "path": "word_list_1/en_529/tested"
+  },
+  {
+    "type": "file",
+    "oid": "1ef325f1b111266a6b26e0196871bd78baa8c2f3",
+    "size": 2461,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "6a415fef2b0367d66a0142a1843601d06209f465",
+    "size": 371,
+    "path": "Animals_16.json"
+  },
+  {
+    "type": "file",
+    "oid": "3167014140912abe829158e78c2585a2108d5c03",
+    "size": 664,
+    "path": "Artifacts_22.json"
+  },
+  {
+    "type": "file",
+    "oid": "63ac0bec7aa70ac6d85da3ec74ca15b23bc74847",
+    "size": 360,
+    "path": "Celestial_Objects_11.json"
+  },
+  {
+    "type": "file",
+    "oid": "723e7ff6efcb0e5829c8e11621ba259fb67130bc",
+    "size": 184,
+    "path": "Clothing_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "a25c6970679e595ab96a345e81e901b3306b6f4c",
+    "size": 356,
+    "path": "Electronic Components_10.json"
+  },
+  {
+    "type": "file",
+    "oid": "7c572596365c02478de7b5dc24c0042315d810ec",
+    "size": 216,
+    "path": "Family_Relations_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "a70d28ca3f27efb7f0a72ac5f0ce82928abc23a7",
+    "size": 852,
+    "path": "Food_33_.json"
+  },
+  {
+    "type": "file",
+    "oid": "7e256bc0c12f2eb21132604818e192ef4d462fe7",
+    "size": 409,
+    "path": "Landforms_15_.json"
+  },
+  {
+    "type": "file",
+    "oid": "e467dfac1dba788e351332a8cd9e4fe2dff21de9",
+    "size": 287,
+    "path": "Materials_11.json"
+  },
+  {
+    "type": "file",
+    "oid": "9ca4a618e1dc81409f968f6d27bc19506e4939bf",
+    "size": 377,
+    "path": "Miscellaneous_12.json"
+  },
+  {
+    "type": "file",
+    "oid": "f045ba6c23d1d7c10decde6be4f40328358fd20d",
+    "size": 200,
+    "path": "Natural_Disasters_5.json"
+  },
+  {
+    "type": "file",
+    "oid": "6d47f98c579bfd6acac3cd7ec7977498802cd23f",
+    "size": 567,
+    "path": "People Social_18.json"
+  },
+  {
+    "type": "file",
+    "oid": "80b54c2b94d2f596ee1b9feee715363915fd1f59",
+    "size": 200,
+    "path": "Plants_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "0db0915276760310057f85bf545d08b90c0acb26",
+    "size": 3589,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "a8fae01ff3931f41d95f9ad1e79c1dd64f39d9b3",
+    "size": 252,
+    "path": "Sports_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "e6638b857fe945ccff9a5ed9c3c5ca5ffe67265b",
+    "size": 177,
+    "path": "Stationery_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "0c404797cb354fa69765d1da80a755b90cac2572",
+    "size": 227,
+    "path": "Textiles_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "28f822ab566df580394f29472c3f8e9c6db90b5f",
+    "size": 600,
+    "path": "Tools_19.json"
+  },
+  {
+    "type": "file",
+    "oid": "cffd417310fcbdd9372e45ecac212489cbf30904",
+    "size": 86,
+    "path": "Toys_3.json"
+  },
+  {
+    "type": "file",
+    "oid": "bfc0fa9f9dc7077a788fb506ea66da45398337d0",
+    "size": 6263063,
+    "path": "llm_evaluation_datasets/task_a_identify_opponent.jsonl"
+  },
+  {
+    "type": "file",
+    "oid": "4e45c4c6b706e8a08a0a3477f59ecb53c3861b33",
+    "size": 1537845,
+    "path": "llm_evaluation_datasets/task_b_guess_concept.jsonl"
+  },
+  {
+    "type": "file",
+    "oid": "cc2ad1a23b3e43bad3b19e938fb2c3486cc0758c",
+    "size": 5052434,
+    "path": "llm_evaluation_datasets/task_c_concept_attribution.jsonl"
+  },
+  {
+    "type": "file",
+    "oid": "591110ec372e1a6aed60a2c523e7f7d02f1a680a",
+    "size": 253,
+    "path": "word_list_1/cn_755/Tang_poem_300.json"
+  },
+  {
+    "type": "file",
+    "oid": "1321c9f15da0ad1aa0361a86c194f1e9723e385f",
+    "size": 7020,
+    "path": "word_list_1/cn_755/Tang_poem_300_100_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "a3e468b6e1918d9ba3949fd5e5b21b316da4f32e",
+    "size": 3093,
+    "path": "word_list_1/cn_755/abstract_noun_102.json"
+  },
+  {
+    "type": "file",
+    "oid": "f183ad69135074199cb33611d48601697ef500ca",
+    "size": 3333,
+    "path": "word_list_1/cn_755/adjective_100_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "a970df7527284c09235f0b391f50e6d4b7dbaaa5",
+    "size": 3499,
+    "path": "word_list_1/cn_755/adverb_109_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "2d7d7ae7e0b43f85a85ff27df161fdae42986024",
+    "size": 427,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Animals_16_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "f5d6cbc15ca76ea6dd10d87175dcf5b5a7191ef6",
+    "size": 950,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Artifacts_22_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "4a3e99fc39d9fcec52bdff37320dc4fc2072e4bd",
+    "size": 558,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Celestial_Objects_11_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "79418616128befa84c763ab7ea53f56c1170bee0",
+    "size": 178,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Clothing_4_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "cc5d1d53a49be81304bb39923c58e07cff67720d",
+    "size": 350,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Electronic_Components_10_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "2b1773b800d7d73200323cf3149398b56280c29a",
+    "size": 922,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Family_Relations_24_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "cd8d53543a8aa3cc3efe8626d72dbe4f10d28a8b",
+    "size": 1653,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Food_51_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "8043eaa38b6eefb450cffe06cd7b44b583e2941c",
+    "size": 450,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Landforms_16_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "5a1dcd9bbe0b42dac62031e2afea6b1955d3f81c",
+    "size": 282,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Materials_11_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "3e2aad065f78ea31e745f78f64c4c1bdf5d69611",
+    "size": 429,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Miscellaneous_12_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "761e4a77f3a414b0cc26d61c3463cde69ae5326a",
+    "size": 200,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Natural_Disasters_5_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "ecc263fe8b7e5b43437905a6d9ac154993bda074",
+    "size": 695,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/People_Social_15_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "826c97f1a2563e09510aeac8e58466dae92a03ab",
+    "size": 286,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Plants_9_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "28c318e988c2d54d7dfa424419805e18a26409c9",
+    "size": 318,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Sports_11_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "9756875bb65a3e5df9b121c195cff04d71fc4056",
+    "size": 239,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Stationery_8_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "f1bef75f0110ff9bff33041ea022084bcb8098f8",
+    "size": 257,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Textiles_8_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "dfe93dd0ce1ca0962673ffdfa5b7d17de03d3360",
+    "size": 571,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Tools_19_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "0a81972ce7eda602ec98772a2dc931b85f7d3d83",
+    "size": 90,
+    "path": "word_list_1/cn_755/cn_substaintive_noun_247/Toys_3_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "c5ffc57742918a9131418e9aa911142fbebc27b5",
+    "size": 2568,
+    "path": "word_list_1/cn_755/verb_97_cn.json"
+  },
+  {
+    "type": "file",
+    "oid": "a9ded4d5985f604b0703dcbf7f99faa27d97ee2a",
+    "size": 2818,
+    "path": "word_list_1/en_529/adjective_100.json"
+  },
+  {
+    "type": "file",
+    "oid": "9ede687b4d9e5e0f056161eba254777299d27a17",
+    "size": 3652,
+    "path": "word_list_1/en_529/adverb_109.json"
+  },
+  {
+    "type": "file",
+    "oid": "6a415fef2b0367d66a0142a1843601d06209f465",
+    "size": 371,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json"
+  },
+  {
+    "type": "file",
+    "oid": "1c1003653714d2247f663a6b47bd8698d4d2c09c",
+    "size": 658,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json"
+  },
+  {
+    "type": "file",
+    "oid": "e5b34282114c25ff184a7cd4d79b7299218a71b6",
+    "size": 246,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json"
+  },
+  {
+    "type": "file",
+    "oid": "5f145163851abce93c3a6c5cf9443b5eb2bb709b",
+    "size": 293,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json"
+  },
+  {
+    "type": "file",
+    "oid": "617c01bb1b8e00aebb2f190c28819908a0eb4266",
+    "size": 321,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json"
+  },
+  {
+    "type": "file",
+    "oid": "7c572596365c02478de7b5dc24c0042315d810ec",
+    "size": 216,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "75160dd5dde533582ca083f500fb0b4fd13cffaf",
+    "size": 839,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json"
+  },
+  {
+    "type": "file",
+    "oid": "7e256bc0c12f2eb21132604818e192ef4d462fe7",
+    "size": 409,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json"
+  },
+  {
+    "type": "file",
+    "oid": "c8b86764f77c26216b6c5138db3fbe4a7f9ca1c1",
+    "size": 286,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json"
+  },
+  {
+    "type": "file",
+    "oid": "9ca4a618e1dc81409f968f6d27bc19506e4939bf",
+    "size": 377,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json"
+  },
+  {
+    "type": "file",
+    "oid": "f045ba6c23d1d7c10decde6be4f40328358fd20d",
+    "size": 200,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json"
+  },
+  {
+    "type": "file",
+    "oid": "6d47f98c579bfd6acac3cd7ec7977498802cd23f",
+    "size": 567,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json"
+  },
+  {
+    "type": "file",
+    "oid": "80b54c2b94d2f596ee1b9feee715363915fd1f59",
+    "size": 200,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "a8fae01ff3931f41d95f9ad1e79c1dd64f39d9b3",
+    "size": 252,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "e6638b857fe945ccff9a5ed9c3c5ca5ffe67265b",
+    "size": 177,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "0c404797cb354fa69765d1da80a755b90cac2572",
+    "size": 227,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "6cee384597e775ab332be66ba55f2fd57eab391e",
+    "size": 498,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json"
+  },
+  {
+    "type": "file",
+    "oid": "cffd417310fcbdd9372e45ecac212489cbf30904",
+    "size": 86,
+    "path": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json"
+  },
+  {
+    "type": "file",
+    "oid": "aa33c9c621713691c0aadddb4ffdcaca7caccdc1",
+    "size": 6717,
+    "path": "word_list_1/en_529/tested/0merged.json"
+  },
+  {
+    "type": "file",
+    "oid": "6a415fef2b0367d66a0142a1843601d06209f465",
+    "size": 371,
+    "path": "word_list_1/en_529/tested/Animals_16.json"
+  },
+  {
+    "type": "file",
+    "oid": "1c1003653714d2247f663a6b47bd8698d4d2c09c",
+    "size": 658,
+    "path": "word_list_1/en_529/tested/Artifacts_22.json"
+  },
+  {
+    "type": "file",
+    "oid": "4059546fb98a5e12bae17f962403e106811bf3aa",
+    "size": 183,
+    "path": "word_list_1/en_529/tested/Clothing_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "75160dd5dde533582ca083f500fb0b4fd13cffaf",
+    "size": 839,
+    "path": "word_list_1/en_529/tested/Food_33_.json"
+  },
+  {
+    "type": "file",
+    "oid": "7e256bc0c12f2eb21132604818e192ef4d462fe7",
+    "size": 409,
+    "path": "word_list_1/en_529/tested/Landforms_15_.json"
+  },
+  {
+    "type": "file",
+    "oid": "9ca4a618e1dc81409f968f6d27bc19506e4939bf",
+    "size": 377,
+    "path": "word_list_1/en_529/tested/Miscellaneous_12.json"
+  },
+  {
+    "type": "file",
+    "oid": "6d47f98c579bfd6acac3cd7ec7977498802cd23f",
+    "size": 567,
+    "path": "word_list_1/en_529/tested/People_Social_18.json"
+  },
+  {
+    "type": "file",
+    "oid": "80b54c2b94d2f596ee1b9feee715363915fd1f59",
+    "size": 200,
+    "path": "word_list_1/en_529/tested/Plants_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "a8fae01ff3931f41d95f9ad1e79c1dd64f39d9b3",
+    "size": 252,
+    "path": "word_list_1/en_529/tested/Sports_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "e6638b857fe945ccff9a5ed9c3c5ca5ffe67265b",
+    "size": 177,
+    "path": "word_list_1/en_529/tested/Stationery_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "6cee384597e775ab332be66ba55f2fd57eab391e",
+    "size": 498,
+    "path": "word_list_1/en_529/tested/Tools_19.json"
+  },
+  {
+    "type": "file",
+    "oid": "fce1c461b8fc4eea53f81ccd0196c7ac57d08da3",
+    "size": 2603,
+    "path": "word_list_1/en_529/verb_100.json"
+  }
+]

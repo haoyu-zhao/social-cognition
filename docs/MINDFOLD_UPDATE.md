@@ -1,3 +1,5 @@
+> Historical version 1 release notes. For the current Phase II protocol, dataset and verification, see [README](../README.md), [PROTOCOL](PROTOCOL.md) and [TEST_REPORT](TEST_REPORT.md).
+
 # MINDFOLD interface update
 
 Verified on 4 December 2026 using the Huawei development server. The public project URL remains https://haoyu-zhao.github.io/undercover-arena/.

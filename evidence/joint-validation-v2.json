@@ -1,0 +1,107 @@
+{
+  "executed_at": "2026-12-04T01:21:54.665Z",
+  "final_regression_tests": {"started_at":"2026-12-04T01:29:16Z","joint_tests":27,"static_tests":18,"passed":45,"failed":0,"duration_seconds":6.49},
+  "comparison": [
+    {
+      "id": "shared_positive",
+      "meta_error": 2.5491586330694815e-7,
+      "ll_error": 0.00001577410330355633
+    },
+    {
+      "id": "shared_negative",
+      "meta_error": 1.1429896917825033e-8,
+      "ll_error": 0.0000073043447628151625
+    },
+    {
+      "id": "biased",
+      "meta_error": 5.087254972835353e-8,
+      "ll_error": 0.0000016433295968454331
+    },
+    {
+      "id": "heterogeneous",
+      "meta_error": 2.0137285838828234e-7,
+      "ll_error": 0.00021755642592324875
+    }
+  ],
+  "full199_ms": 5934.162689,
+  "full_status": "ok",
+  "comparison_diagnostics": {
+    "method": "conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit",
+    "status": "not_rejected",
+    "statistic": 3.663459541059183,
+    "p_value": 0.47,
+    "free_log_likelihood": -327.0777182680338,
+    "free_meta": {
+      "P1": 1.6763767380215708,
+      "P2": 0.7794956868088669,
+      "P3": 0.4724937776384255,
+      "P4": 1.0062979012158144,
+      "P5": 1.6314885031622643
+    },
+    "shared_deviance": 7.565376544144556,
+    "goodness_of_fit_p_value": 0.54,
+    "alpha": 0.05,
+    "per_test_alpha": 0.025,
+    "replicates": 199,
+    "successful_replicates": 199,
+    "fitting_coverage": 1,
+    "monte_carlo_se": 0.03529164207004259,
+    "reason": "Neither conditional bootstrap test rejected at alpha/2 (Bonferroni). This is absence of detected misfit, not proof that sensitivities are identical or that the construct is valid."
+  },
+  "repeat100_none_ms": 4428.43727,
+  "recovery_executed_at": "2026-12-04T01:25:43.350Z",
+  "simulator_recovery": [
+    {
+      "generating_meta_d": 1.2,
+      "total_trials": 600,
+      "replicates": 20,
+      "seed_template": "recovery-grid-1.2-600-[0..19]",
+      "fitted": 20,
+      "statuses": {
+        "ok": 20
+      },
+      "bias": -0.03885213435569755,
+      "rmse": 0.2096785543568051,
+      "local_profile_interval_coverage": 0.95
+    },
+    {
+      "generating_meta_d": 1.2,
+      "total_trials": 3000,
+      "replicates": 20,
+      "seed_template": "recovery-grid-1.2-3000-[0..19]",
+      "fitted": 20,
+      "statuses": {
+        "ok": 20
+      },
+      "bias": -0.017841691461871367,
+      "rmse": 0.10550062489727478,
+      "local_profile_interval_coverage": 0.95
+    },
+    {
+      "generating_meta_d": -1,
+      "total_trials": 600,
+      "replicates": 20,
+      "seed_template": "recovery-grid--1-600-[0..19]",
+      "fitted": 20,
+      "statuses": {
+        "ok": 20
+      },
+      "bias": 0.00013974074408344418,
+      "rmse": 0.1288167766131827,
+      "local_profile_interval_coverage": 1
+    },
+    {
+      "generating_meta_d": -1,
+      "total_trials": 3000,
+      "replicates": 20,
+      "seed_template": "recovery-grid--1-3000-[0..19]",
+      "fitted": 20,
+      "statuses": {
+        "ok": 20
+      },
+      "bias": 0.04013726474439332,
+      "rmse": 0.1184774780745231,
+      "local_profile_interval_coverage": 0.9
+    }
+  ]
+}

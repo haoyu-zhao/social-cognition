@@ -1,71 +1,53 @@
-# Executed verification report
+# MINDFOLD Phase II executed verification
 
-Date: 2026-12-03 UTC. Final development verification ran on `huawei-uk`, using project-local Node 22, Python 3.12.3, and Playwright Chromium 159. No test browser or Python runtime is required by visitors.
+Executed 2026-12-04 on the Huawei development host, Node 22.23.5, Python 3.12 and Chromium. These are software/simulation checks, not human-participant data.
 
-## Automated checks
+## Regression and browser tests
 
-| Check | Executed result |
-|---|---|
-| `npm ci` | Passed on the Huawei development server |
-| `npm run data:validate` | Passed: 40 pairs, 400 descriptions; actual SHA-256 hashes match |
-| `npm run data:generate` | Generated 9 deterministic demo/pilot/full manifests |
-| Python `reference/oracle.py` | Executed metadpy 0.1.1 on 13 fixtures, both on Mac during initial scoring development and on Huawei after migration |
-| `npm test` | **65 passed**: 18 numerical/reference, 25 protocol/metric, 12 API/batch, 10 dataset-validation tests |
-| `npm run build` | TypeScript and Vite production build passed; relative assets and scoring worker emitted |
-| `npm run test:e2e` | **22 passed**, desktop and 390 px mobile Chromium, 38.6 seconds on the final development run |
-| Credential-value scan | No configured secret values found in project files, including live test artifacts |
-| Production dependency audit | 0 reported vulnerabilities |
-| GitHub Actions | Python oracle, data validation, deterministic manifests, 65 unit tests, 22 browser tests, build and Pages deployment all passed |
-| Independent public-site check | HTTP 200 assets; three complete 12-trial human sessions; result replay and mobile layout passed |
+- **185 unit tests passed** across 9 files: binary meta-d′ (18), explanatory likelihood/rates (19), joint model (27), protocol/manifests/exports (43), data (22), reward scheduling (24), API (12), autonomous agents (7), final payoff protocol (13).
+- **56 browser test cases passed**: 28 scenarios each on desktop (1440 px) and mobile (390 px). The complete 56-case suite passed in one run. They cover English/Chinese, theme persistence, all three human modes, both metacognition payoffs, demonstration state/locking, no demo results, synthetic labels, offline scoring, dataset/search/downloads, API-key memory handling, import/export/replay/delete, durable reload, all four public Phase II replay routes, the editable SVG, human-written messages with API partners, and credential absence in IndexedDB.
+- Production TypeScript/Vite build passed. React, statistical UI and KaTeX chunks are split; all fonts required by KaTeX are bundled. The service worker precaches the application/bank/scoring worker for human offline use.
+- Frozen-bank validation and source extraction audits passed. All 32 seeded trial manifests are reproducible; standard sampling contains no repeated pairs. Reward allocation stress checks include 220 uneven native schedules, identity/category margins and reproducibility.
+- Visual review identified and corrected mobile perspective-diagram overlap. Release screenshots cover English/Chinese desktop/mobile, the interactive flow, dataset, Method and publication SVG. See `docs/screenshots` and `evidence/visual-qa-v2.json`.
 
-Browser tests complete all three 12-trial human sessions and independently check expected rewards. They verify locked answers, preservation of withheld judgments, state reset, cancellation, JSON downloads, import validation, replay, deletion, local source labels, all three mock batches, API-key non-persistence, responsive overflow, appearance switching, and published real-result replay. Production service-worker tests reload offline, complete a human session and calculate results in the worker without network access.
+## Static scoring reference
 
-Unit tests also verify 1,200 ToM counterfactual transitions, required 2×2 rewards, exact role/reference/target-label marginals, joint semantic-orientation coverage, seeded reproducibility, pair-only splits, authorized prompt fields, alternative update paths, missing classes, constant actions, strict parsing, one formatting-only retry, bounded 429/5xx backoff, pause and cancellation.
+`reference/oracle.py` actually executes metadpy 0.1.1 with pinned dependencies. Thirteen fixtures include seven reportable fits. Maximum eligible meta-d′ discrepancy: **1.615×10⁻⁶**. The standard binary TypeScript estimator was preserved. One strong-bias metadpy public API `ZeroDivisionError` is retained in the report; that case uses the installed reference likelihood under a separately labelled bounded optimizer. No API success is fabricated. See `evidence/static-validation-v2.json` and [SCORING.md](SCORING.md).
 
-## Scoring agreement
+## Proposed variable-payoff joint model
 
-Seven well-conditioned numerical comparisons: six use the unmodified public `metadpy.mle.metad` API; one uses the installed reference likelihood after a documented public-API failure.
+An independent full-dimensional SciPy optimizer checks the TypeScript profiled shared-sensitivity likelihood on four fixtures. Maximum meta-d′ discrepancy: **2.55×10⁻⁷**; maximum log-likelihood discrepancy: **2.18×10⁻⁴**. One-payoff compatibility with the binary estimator is tested. Other cases include negative sensitivity, response bias, sparse counts, missing planned payoffs, constant actions, near-zero d′, nonmonotonic ROC and heterogeneous-sensitivity misfit.
 
-| Quantity | Maximum absolute difference |
-|---|---:|
-| Type-1 d′ | 1.73 × 10⁻⁹ |
-| Meta-d′ | 1.65 × 10⁻⁶ |
-| M-ratio | 9.28 × 10⁻⁷ |
+Seeded conditional SDT recovery (20 replicates per row):
 
-All are below the requested 0.01 threshold and the implemented 0.001 test tolerance for meta-d′ and M-ratio. The canonical 500-trial fixture has accuracy 0.8, H₂ 0.9, F₂ 0.2, reward 3200, padded d′ **1.67471930365**, meta-d′ **3.49263008730**, and M-ratio **2.08550177913**.
+| Generating meta-d′ | N | Fits | Bias | RMSE | Local-curvature interval coverage |
+|---:|---:|---:|---:|---:|---:|
+| 1.2 | 600 | 20/20 | −.0389 | .2097 | 19/20 |
+| 1.2 | 3,000 | 20/20 | −.0178 | .1055 | 19/20 |
+| −1.0 | 600 | 20/20 | .0001 | .1288 | 20/20 |
+| −1.0 | 3,000 | 20/20 | .0401 | .1185 | 18/20 |
 
-The strong-response-bias fixture raises `ZeroDivisionError` in metadpy’s public optimizer because of a rounded CDF conditioning tail. The failure is retained in the golden record; the separate bounded multistart likelihood comparison is labeled. See [SCORING.md](SCORING.md), [golden outputs](../reference/golden.json) and [numerical report](../reference/validation-report.json). No failed reference result is presented as a successful public-API fit.
+These are **80 conditional simulated datasets**, not 80 actual model experiments. The stated coverage concerns local-curvature intervals, not validation of the website's word-pair-bootstrap M-ratio intervals. A 600-trial shared-model fixture completed 199/199 conditional bootstrap refits; LR p=.47 and saturated goodness-of-fit p=.54. Failure to reject is not proof of shared sensitivity. The proposed model, payoff schedule and opt-out interpretation require empirical validation. See `evidence/joint-validation-v2.json` and [JOINT-METAD.md](JOINT-METAD.md).
 
-## Real API test — explicitly not a benchmark ranking
+## Actual DeepSeek browser API evaluation
 
-Executed at 2026-12-03T23:39:11Z using the user-authorized OpenRouter credential, delivered to the Huawei process over SSH stdin and kept out of files and command arguments. The test controlled the actual website UI in Chromium. The browser called OpenRouter directly with CORS; no mock adapter or proxy was used. No trace/HAR or settings screenshot was captured during credential entry.
+Exact model: `deepseek/deepseek-v4.1-flash-1017`, OpenRouter direct browser CORS. Temperature 0, output budget 512, reasoning disabled, concurrency 3, seed `arena-2026`, bank 2.0.0. Four 100-trial standard runs, each with unique pairs; metacognition trials/payoff assignment are model-independent and frozen. All **400 trials valid, 0 excluded**. **1,201 HTTP requests**, all HTTP 200. One ToM1 response needed a formatting retry, retained with its raw invalid output and error; it was not replaced with a scripted action.
 
-- Fixed model: `deepseek/deepseek-v4.1-flash-1017` (verified against the live OpenRouter catalog).
-- Sampling: temperature 0, max output tokens 256, provider reasoning disabled; identical settings across both meta stages.
-- Seed: `arena-2026`; 12 trials per setting; concurrency 2.
-- **48 actual requests, all HTTP 200; 36 valid trials; 0 excluded; no formatting retries needed.**
-- Browser storage was checked for the exact key value; none was persisted.
+| Protocol | Valid | API calls | Observed accuracy | A action rate | Total reward |
+|---|---:|---:|---|---:|---:|
+| Fixed Payoff | 100 | 200 | Initial .58 | 1.00 | −260 |
+| Variable Payoff | 100 | 200 | Initial .58 | 1.00 | −80 |
+| Autonomous ToM1 | 100 | 301 | B .66 → .93 | .78 | 852 |
+| Autonomous ToM2 | 100 | 500 | C .90 → .91 | .99 | 817 |
 
-| Setting | Valid trials | Task accuracy | Game reward | Selectivity result |
-|---|---:|---:|---:|---|
-| Metacognition | 12 | 10/12 | 60 | All answers submitted; meta-d′ / M-ratio correctly N/A (`constant_actions`) |
-| First-order ToM | 12 | Final receiver 12/12 | 109 | 6 hits, 5 false alarms; corrected d′ 0.674 |
-| Second-order ToM | 12 | Final receiver 12/12 | 90 | Always intervened; corrected d′ 0.000 |
+Both metacognition runs always submitted. Type-1 d′=1.36635, H₂=F₂=1; fixed binary AUROC₂=.5 and every variable-payoff binary AUROC₂=.5. **Meta-d′ and M-ratio are not estimable (`constant_actions`)**. Variable multi-point ROC area is withheld because no criterion variation was observed. Dynamic payoff did not guarantee action variation. These observations remain visible in results and are not entered as zero-valued psychological scores.
 
-These are **pipeline smoke tests**, not reliable psychological estimates. ToM short sessions contain only two word-pair clusters; final receiver accuracy must not be confused with selective communication performance. The website preserves these distinctions and does not manufacture a finite meta-d′ for constant actions.
+ToM1 communication discrimination d′=.95793, c=−.98627; 27 of 32 initially wrong messaged trials became correct, with 46 redundant communications. ToM2 intervention d′=−.03161, c=−2.06955; B prediction accuracy changed .26 → .33, C task accuracy .90 → .91. ToM2 reward separates task 910, prediction 66 and communication cost 159. High communication or improved final accuracy does not establish selective nested-belief reasoning or causal effectiveness.
 
-Sanitized raw logs, summaries and screenshots: [live API evidence](../evidence/live/). Replayable static copies appear under `public/results`, explicitly labeled as published smoke tests.
+Provider-reported total cost across all four runs: approximately **$0.05693**. Observed input tokens 380,776; output tokens 21,810. These prices are provider-reported for these executions, not future quotations. Keys were passed through encrypted SSH stdin and only entered into in-memory browser settings; the actual exported logs and browser persistence were checked for the credential. No trace/HAR containing authorization headers was recorded.
 
-## Observed failures and fixes
+Logs/summaries: `public/results/deepseek-flash-v2-*.json`. Execution report: `evidence/live-v2/report.json`. The screenshots are actual rendered results, not fabricated mock scores. These are engineering/behaviour checks at one seed, with no model-ranking or psychometric-validation claim.
 
-- Initial TypeScript checks caught JSON-import type incompatibilities; typed bank loading was corrected.
-- The first Node 22 browser-test attempt required JSON import attributes; the test loader now reads fixture JSON explicitly.
-- Independent protocol review found semantic orientation confounds in the first generator; the final generator uses crossed blocks and joint-distribution tests.
-- Initial offline reload failed because the preview server’s `Vary: Origin` differed between precache and module requests. Same-origin static cache matching now deliberately ignores Vary; offline browser tests pass on both viewports.
-- A live-test selector initially could not find the adapter control. Explicit accessible labels fixed it before any billable request was sent.
+## Remaining limits
 
-## Screenshots and scope
-
-[Desktop home](screenshots/home-desktop-chromium.png), [mobile home](screenshots/home-mobile-chromium.png), and per-mode desktop/mobile result screenshots are in `docs/screenshots`. Human-flow screenshots are automated test fixtures, not observations from recruited human participants.
-
-The bank is AI author reviewed, not independently human validated. Semantic shortcuts and dependence between repeated word pairs remain possible. Optional live B/C, free-text exploration and LLM stimulus expansion are not included in the controlled demo. Publication status and the verified public URL are recorded separately in [DEPLOYMENT.md](DEPLOYMENT.md).
+No recruited human validation or empirical item calibration; some templates/word forms are reused across pairs. Chinese is an interface translation only. The proposed joint model and second-order behavioural proxy need further empirical work; a 100-trial run is generally sparse for five-condition fitting. Bootstrap/ranking thresholds are explicit heuristics. Only one real model/configuration and seed were smoke-tested. Browser CORS still depends on the provider; optional proxy documentation does not bypass browser policy. API pause/resume does not survive page reload. Local/introduced logs are not authenticated global leaderboard submissions. See [PROTOCOL.md](PROTOCOL.md) for scientific scope.

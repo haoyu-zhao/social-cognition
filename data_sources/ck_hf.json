@@ -1,0 +1,298 @@
+{
+  "_id": "6826bce4f032d8147549dd16",
+  "id": "Xushuhaha/CK-Arena",
+  "author": "Xushuhaha",
+  "sha": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+  "lastModified": "2026-03-15T11:42:48.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:text-generation",
+    "task_categories:question-answering",
+    "language:en",
+    "license:apache-2.0",
+    "size_categories:n<1K",
+    "arxiv:2505.17512",
+    "region:us",
+    "benchmark",
+    "evaluation",
+    "multi-agent",
+    "llm",
+    "concept-knowledge",
+    "social-deduction",
+    "word-pairs",
+    "elo-rating"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tCK-Arena Dataset\n\t\n\n\n  \n  \n  \n\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nThis is the official dataset for CK-Arena, a multi-agent benchmark designed to evaluate whether large language models (LLMs) truly master concept-level knowledge.\nCK-Arena operationalises concept understanding through a language-based social deduction game (Undercover): LLM players receive closely related word concepts and must describe their assigned concept naturally, while LLM judges score each statement. By running many… See the full description on the dataset page: https://huggingface.co/datasets/Xushuhaha/CK-Arena.",
+  "downloads": 165,
+  "likes": 0,
+  "cardData": {
+    "pretty_name": "CK-Arena",
+    "language": [
+      "en"
+    ],
+    "tags": [
+      "benchmark",
+      "evaluation",
+      "multi-agent",
+      "llm",
+      "concept-knowledge",
+      "social-deduction",
+      "word-pairs",
+      "elo-rating"
+    ],
+    "license": "apache-2.0",
+    "task_categories": [
+      "text-generation",
+      "question-answering"
+    ],
+    "size_categories": [
+      "n<1K"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "Animals_16.json"
+    },
+    {
+      "rfilename": "Artifacts_22.json"
+    },
+    {
+      "rfilename": "Celestial_Objects_11.json"
+    },
+    {
+      "rfilename": "Clothing_7.json"
+    },
+    {
+      "rfilename": "Electronic Components_10.json"
+    },
+    {
+      "rfilename": "Family_Relations_7.json"
+    },
+    {
+      "rfilename": "Food_33_.json"
+    },
+    {
+      "rfilename": "Landforms_15_.json"
+    },
+    {
+      "rfilename": "Materials_11.json"
+    },
+    {
+      "rfilename": "Miscellaneous_12.json"
+    },
+    {
+      "rfilename": "Natural_Disasters_5.json"
+    },
+    {
+      "rfilename": "People Social_18.json"
+    },
+    {
+      "rfilename": "Plants_8.json"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "Sports_8.json"
+    },
+    {
+      "rfilename": "Stationery_7.json"
+    },
+    {
+      "rfilename": "Textiles_8.json"
+    },
+    {
+      "rfilename": "Tools_19.json"
+    },
+    {
+      "rfilename": "Toys_3.json"
+    },
+    {
+      "rfilename": "llm_evaluation_datasets/task_a_identify_opponent.jsonl"
+    },
+    {
+      "rfilename": "llm_evaluation_datasets/task_b_guess_concept.jsonl"
+    },
+    {
+      "rfilename": "llm_evaluation_datasets/task_c_concept_attribution.jsonl"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/Tang_poem_300.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/Tang_poem_300_100_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/abstract_noun_102.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/adjective_100_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/adverb_109_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Animals_16_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Artifacts_22_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Celestial_Objects_11_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Clothing_4_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Electronic_Components_10_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Family_Relations_24_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Food_51_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Landforms_16_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Materials_11_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Miscellaneous_12_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Natural_Disasters_5_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/People_Social_15_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Plants_9_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Sports_11_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Stationery_8_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Textiles_8_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Tools_19_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/cn_substaintive_noun_247/Toys_3_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/cn_755/verb_97_cn.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/adjective_100.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/adverb_109.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/0merged.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Animals_16.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Artifacts_22.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Clothing_7.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Food_33_.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Landforms_15_.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Miscellaneous_12.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/People_Social_18.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Plants_8.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Sports_8.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Stationery_7.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/tested/Tools_19.json"
+    },
+    {
+      "rfilename": "word_list_1/en_529/verb_100.json"
+    }
+  ],
+  "createdAt": "2025-05-16T04:19:48.000Z",
+  "usedStorage": 0
+}

@@ -1,0 +1,8 @@
+Undercover Arena / MINDFOLD authored stimulus content
+
+The independently authored word-pair records, category/sense annotations, and all 6,000 description records in bank 2.0.0 are dedicated under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Imported word-pair identities retain their source licenses: Apache-2.0 for the pinned CK-Arena Hugging Face subset and CC-BY-4.0 for the CoMet article Figures 20-21. See the accompanying notices and license texts. The source articles, external pair data, and their licenses are not replaced by this CC0 dedication.
+
+Authorship and review: AI-authored and AI-author-reviewed; no independent human validation or empirical calibration. Descriptions reuse an explicitly counted semantic template set across 600 distinct pairs. Pair uniqueness is not statistical independence.

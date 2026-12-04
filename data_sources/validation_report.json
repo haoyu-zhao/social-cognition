@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checks": [
+    "All 19 CK-Arena pinned source-file SHA256 hashes match.",
+    "CK source 223 rows normalized to210 unique pairs; every source occurrence retained.",
+    "Both CoMet original PDF/text hashes match; fresh Poppler text extraction matches frozen pair order.",
+    "CoMet source 200 rows normalized to197 unique pairs; every figure/grid occurrence retained.",
+    "Both generated JSON outputs are byte-identical across consecutive extractor runs.",
+    "Attribution/license/revision present in both source envelopes."
+  ],
+  "sha256": {
+    "ck-arena/external_pairs.json": "26b11d68587a1cc9fc5674604309577af07ada984d1fa7993e6854b39a6a1056",
+    "comet-paper/external_pairs.json": "60a744b93889258b30171e8a90899ecd021911b967aba9e275bccdec7c0aae67"
+  },
+  "scope": "Licensing/provenance/extraction and deterministic reconstruction only; no claim of participant or empirical semantic validation."
+}

@@ -27,6 +27,8 @@ jobs:
       - run: pip install -r reference/requirements.txt
       - name: Execute metadpy oracle
         run: python reference/oracle.py --output reference/golden.json
+      - name: Execute independent joint likelihood oracle
+        run: python reference/joint_oracle.py
       - run: npm run data:validate
       - name: Verify deterministic manifests
         run: |
@@ -46,6 +48,7 @@ jobs:
             playwright-report
             docs/screenshots
             reference/golden.json
+            reference/joint-golden.json
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request'
         with:

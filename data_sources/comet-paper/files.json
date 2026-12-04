@@ -1,0 +1,26 @@
+[
+  {
+    "path": "article.html",
+    "url": "https://arxiv.org/html/2505.18218v1",
+    "sha256": "a832ea0a3ab5d905d731f791315374ba34b6fc88f5ed073539677f9e540d7503",
+    "bytes": 220057
+  },
+  {
+    "path": "abstract.html",
+    "url": "https://arxiv.org/abs/2505.18218v1",
+    "sha256": "8004af9232158efacb18bf5d7efa24d2b8c705dec1df3e1e3bb250045e874f55",
+    "bytes": 40291
+  },
+  {
+    "path": "tex_source.tar.gz",
+    "url": "https://arxiv.org/src/2505.18218v1",
+    "sha256": "bb5fc5ecc440f720d2243b96233188f39b5be33cdef90101050f8ca98b30171f",
+    "bytes": 1589230
+  },
+  {
+    "path": "license.txt",
+    "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+    "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "bytes": 18657
+  }
+]

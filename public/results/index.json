@@ -16,5 +16,85 @@
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "file": "deepseek-flash-tom2.json",
     "valid": 12
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "static",
+    "experiment_version": "mindfold-2.0.0",
+    "file": "deepseek-flash-v2-meta-fixed.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.58,
+      "action_rate": 1,
+      "dprime": 1.3663470086267049,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "constant_actions",
+      "reward": -260
+    }
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "file": "deepseek-flash-v2-meta-variable.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.58,
+      "action_rate": 1,
+      "dprime": 1.3663470086267049,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "constant_actions",
+      "reward": -80
+    }
+  },
+  {
+    "mode": "tom1",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "interaction_protocol": "autonomous",
+    "experiment_version": "mindfold-2.0.0",
+    "file": "deepseek-flash-v2-tom1.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.93,
+      "action_rate": 0.78,
+      "dprime": 0.9579280349999739,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "available",
+      "reward": 852
+    }
+  },
+  {
+    "mode": "tom2",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "interaction_protocol": "autonomous",
+    "experiment_version": "mindfold-2.0.0",
+    "file": "deepseek-flash-v2-tom2.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.91,
+      "action_rate": 0.99,
+      "dprime": -0.031606654842849746,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "available",
+      "reward": 817
+    }
   }
 ]

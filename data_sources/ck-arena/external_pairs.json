@@ -1,0 +1,4615 @@
+{
+  "source_id": "ck-arena-hf",
+  "source_name": "CK-Arena official Hugging Face dataset",
+  "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+  "license": "Apache-2.0",
+  "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+  "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+  "normalization": "Unicode NFKC, casefold, collapse whitespace, sort unordered pair",
+  "input_rows": 223,
+  "unique_pairs": 210,
+  "duplicates_removed": 13,
+  "files": {
+    "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json": 15,
+    "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json": 25,
+    "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json": 9,
+    "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json": 11,
+    "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json": 10,
+    "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json": 7,
+    "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json": 33,
+    "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json": 15,
+    "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json": 11,
+    "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json": 13,
+    "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json": 5,
+    "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json": 18,
+    "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json": 8,
+    "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json": 8,
+    "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json": 6,
+    "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json": 8,
+    "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json": 18,
+    "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json": 3
+  },
+  "parsing_changes": [
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+      "change": "Ignored // comments outside quoted strings; raw file retained unchanged."
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+      "change": "Ignored // comments outside quoted strings; raw file retained unchanged."
+    }
+  ],
+  "validation": {
+    "scope": "File integrity, source-row identity, pair shape, nonempty distinct words, normalized unordered deduplication only.",
+    "semantic_validation": "Not established by this extraction; curated subset and newly authored descriptions are reviewed separately.",
+    "human_participant_validation": false
+  },
+  "pairs": [
+    {
+      "words": [
+        "aluminum",
+        "tin"
+      ],
+      "normalized_key": "aluminum|tin",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "aluminum",
+            "tin"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "voltmeter",
+        "ammeter"
+      ],
+      "normalized_key": "ammeter|voltmeter",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "voltmeter",
+            "ammeter"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "amplifier",
+        "oscillator"
+      ],
+      "normalized_key": "amplifier|oscillator",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "amplifier",
+            "oscillator"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "apartment",
+        "condo"
+      ],
+      "normalized_key": "apartment|condo",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 20,
+          "json_pointer": "/20",
+          "words": [
+            "apartment",
+            "condo"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "apple",
+        "orange"
+      ],
+      "normalized_key": "apple|orange",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 21,
+          "json_pointer": "/21",
+          "words": [
+            "apple",
+            "orange"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "apple",
+        "pear"
+      ],
+      "normalized_key": "apple|pear",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "apple",
+            "pear"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "island",
+        "archipelago"
+      ],
+      "normalized_key": "archipelago|island",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "island",
+            "archipelago"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "architect",
+        "designer"
+      ],
+      "normalized_key": "architect|designer",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 14,
+          "json_pointer": "/14",
+          "words": [
+            "architect",
+            "designer"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "aristocrat",
+        "noble"
+      ],
+      "normalized_key": "aristocrat|noble",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "aristocrat",
+            "noble"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "birch",
+        "aspen"
+      ],
+      "normalized_key": "aspen|birch",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "birch",
+            "aspen"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "asteroid",
+        "meteor"
+      ],
+      "normalized_key": "asteroid|meteor",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "asteroid",
+            "meteor"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "lawyer",
+        "attorney"
+      ],
+      "normalized_key": "attorney|lawyer",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 17,
+          "json_pointer": "/17",
+          "words": [
+            "lawyer",
+            "attorney"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "aunt",
+        "uncle"
+      ],
+      "normalized_key": "aunt|uncle",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "aunt",
+            "uncle"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "rainbow",
+        "aurora"
+      ],
+      "normalized_key": "aurora|rainbow",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "rainbow",
+            "aurora"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "hammer",
+        "axe"
+      ],
+      "normalized_key": "axe|hammer",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "hammer",
+            "axe"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Bakery",
+        "Café"
+      ],
+      "normalized_key": "bakery|café",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "Bakery",
+            "Café"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "frisbee",
+        "ball"
+      ],
+      "normalized_key": "ball|frisbee",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "frisbee",
+            "ball"
+          ],
+          "sha256": "72df9a6f812262260e9a91e24698077bbdc843f084e3bec56b3c7ec3310ce077",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "banana",
+        "kiwi"
+      ],
+      "normalized_key": "banana|kiwi",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 13,
+          "json_pointer": "/13",
+          "words": [
+            "banana",
+            "kiwi"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bandage",
+        "gauze"
+      ],
+      "normalized_key": "bandage|gauze",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 15,
+          "json_pointer": "/15",
+          "words": [
+            "bandage",
+            "gauze"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Baseball",
+        "Cricket"
+      ],
+      "normalized_key": "baseball|cricket",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "Baseball",
+            "Cricket"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pea",
+        "bean"
+      ],
+      "normalized_key": "bean|pea",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 22,
+          "json_pointer": "/22",
+          "words": [
+            "pea",
+            "bean"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bed",
+        "mattress"
+      ],
+      "normalized_key": "bed|mattress",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 19,
+          "json_pointer": "/19",
+          "words": [
+            "bed",
+            "mattress"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bed",
+        "pillow"
+      ],
+      "normalized_key": "bed|pillow",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 16,
+          "json_pointer": "/16",
+          "words": [
+            "bed",
+            "pillow"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "chicken",
+        "beef"
+      ],
+      "normalized_key": "beef|chicken",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 24,
+          "json_pointer": "/24",
+          "words": [
+            "chicken",
+            "beef"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "beef",
+        "pork"
+      ],
+      "normalized_key": "beef|pork",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 16,
+          "json_pointer": "/16",
+          "words": [
+            "beef",
+            "pork"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "wine",
+        "beer"
+      ],
+      "normalized_key": "beer|wine",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 18,
+          "json_pointer": "/18",
+          "words": [
+            "wine",
+            "beer"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bee",
+        "butterfly"
+      ],
+      "normalized_key": "bee|butterfly",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "bee",
+            "butterfly"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "stool",
+        "bench"
+      ],
+      "normalized_key": "bench|stool",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "stool",
+            "bench"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bicyle",
+        "motorcycle"
+      ],
+      "normalized_key": "bicyle|motorcycle",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "bicyle",
+            "motorcycle"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bike",
+        "scooter"
+      ],
+      "normalized_key": "bike|scooter",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "bike",
+            "scooter"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "birch",
+        "willow"
+      ],
+      "normalized_key": "birch|willow",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "birch",
+            "willow"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "blackhole",
+        "supernova"
+      ],
+      "normalized_key": "blackhole|supernova",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "blackhole",
+            "supernova"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "saw",
+        "blade"
+      ],
+      "normalized_key": "blade|saw",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "saw",
+            "blade"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "shirt",
+        "blouse"
+      ],
+      "normalized_key": "blouse|shirt",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "shirt",
+            "blouse"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "cherry",
+        "blueberry"
+      ],
+      "normalized_key": "blueberry|cherry",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "cherry",
+            "blueberry"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "boat",
+        "ship"
+      ],
+      "normalized_key": "boat|ship",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "boat",
+            "ship"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Library",
+        "bookstore"
+      ],
+      "normalized_key": "bookstore|library",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "Library",
+            "bookstore"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "yo-yo",
+        "boomerang"
+      ],
+      "normalized_key": "boomerang|yo-yo",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "yo-yo",
+            "boomerang"
+          ],
+          "sha256": "72df9a6f812262260e9a91e24698077bbdc843f084e3bec56b3c7ec3310ce077",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bourgeoisie",
+        "elite"
+      ],
+      "normalized_key": "bourgeoisie|elite",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "bourgeoisie",
+            "elite"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bourgeoisie",
+        "merchant"
+      ],
+      "normalized_key": "bourgeoisie|merchant",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "bourgeoisie",
+            "merchant"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bourgeoisie",
+        "middleclass"
+      ],
+      "normalized_key": "bourgeoisie|middleclass",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "bourgeoisie",
+            "middleclass"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "cup",
+        "bowl"
+      ],
+      "normalized_key": "bowl|cup",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "cup",
+            "bowl"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "boxing",
+        "Taekwondo"
+      ],
+      "normalized_key": "boxing|taekwondo",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "boxing",
+            "Taekwondo"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "copper",
+        "brass"
+      ],
+      "normalized_key": "brass|copper",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "copper",
+            "brass"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "copper",
+            "brass"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bread",
+        "cake"
+      ],
+      "normalized_key": "bread|cake",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "bread",
+            "cake"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "bread",
+        "pasta"
+      ],
+      "normalized_key": "bread|pasta",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 17,
+          "json_pointer": "/17",
+          "words": [
+            "bread",
+            "pasta"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "copper",
+        "bronze"
+      ],
+      "normalized_key": "bronze|copper",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "copper",
+            "bronze"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "vacuum",
+        "broom"
+      ],
+      "normalized_key": "broom|vacuum",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "vacuum",
+            "broom"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "brother",
+        "sister"
+      ],
+      "normalized_key": "brother|sister",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "brother",
+            "sister"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "light",
+        "bulb"
+      ],
+      "normalized_key": "bulb|light",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "light",
+            "bulb"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "tree",
+        "bush"
+      ],
+      "normalized_key": "bush|tree",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "tree",
+            "bush"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "car",
+        "bus"
+      ],
+      "normalized_key": "bus|car",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "car",
+            "bus"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "moth",
+        "butterfly"
+      ],
+      "normalized_key": "butterfly|moth",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 14,
+          "json_pointer": "/14",
+          "words": [
+            "moth",
+            "butterfly"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "cabinet",
+        "wardrobe"
+      ],
+      "normalized_key": "cabinet|wardrobe",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "cabinet",
+            "wardrobe"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 21,
+          "json_pointer": "/21",
+          "words": [
+            "cabinet",
+            "wardrobe"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "cake",
+        "pie"
+      ],
+      "normalized_key": "cake|pie",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "cake",
+            "pie"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "camera",
+        "lens"
+      ],
+      "normalized_key": "camera|lens",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 18,
+          "json_pointer": "/18",
+          "words": [
+            "camera",
+            "lens"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "valley",
+        "canyon"
+      ],
+      "normalized_key": "canyon|valley",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "valley",
+            "canyon"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "valley",
+            "canyon"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "resistor",
+        "capacitor"
+      ],
+      "normalized_key": "capacitor|resistor",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "resistor",
+            "capacitor"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "peninsula",
+        "cape"
+      ],
+      "normalized_key": "cape|peninsula",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "peninsula",
+            "cape"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pill",
+        "capsule"
+      ],
+      "normalized_key": "capsule|pill",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 27,
+          "json_pointer": "/27",
+          "words": [
+            "pill",
+            "capsule"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "hat",
+        "cap"
+      ],
+      "normalized_key": "cap|hat",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "hat",
+            "cap"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "truck",
+        "car"
+      ],
+      "normalized_key": "car|truck",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "truck",
+            "car"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Wool",
+        "cashmere"
+      ],
+      "normalized_key": "cashmere|wool",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "Wool",
+            "cashmere"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "chair",
+        "table"
+      ],
+      "normalized_key": "chair|table",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "chair",
+            "table"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "chef",
+        "cook"
+      ],
+      "normalized_key": "chef|cook",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 13,
+          "json_pointer": "/13",
+          "words": [
+            "chef",
+            "cook"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "chenille",
+        "kite"
+      ],
+      "normalized_key": "chenille|kite",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 14,
+          "json_pointer": "/14",
+          "words": [
+            "chenille",
+            "kite"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "cherry",
+        "walnut"
+      ],
+      "normalized_key": "cherry|walnut",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "cherry",
+            "walnut"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "cherry",
+            "walnut"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "chicken",
+        "turkey"
+      ],
+      "normalized_key": "chicken|turkey",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 23,
+          "json_pointer": "/23",
+          "words": [
+            "chicken",
+            "turkey"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "chisel",
+        "plane"
+      ],
+      "normalized_key": "chisel|plane",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "chisel",
+            "plane"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "saw",
+        "chisel"
+      ],
+      "normalized_key": "chisel|saw",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "saw",
+            "chisel"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "hospital",
+        "clinic"
+      ],
+      "normalized_key": "clinic|hospital",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "hospital",
+            "clinic"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "stapler",
+        "clip"
+      ],
+      "normalized_key": "clip|stapler",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "stapler",
+            "clip"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "clock",
+        "watch"
+      ],
+      "normalized_key": "clock|watch",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 24,
+          "json_pointer": "/24",
+          "words": [
+            "clock",
+            "watch"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "coat",
+        "jacket"
+      ],
+      "normalized_key": "coat|jacket",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "coat",
+            "jacket"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "tea",
+        "coffee"
+      ],
+      "normalized_key": "coffee|tea",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 19,
+          "json_pointer": "/19",
+          "words": [
+            "tea",
+            "coffee"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "inductor",
+        "coil"
+      ],
+      "normalized_key": "coil|inductor",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "inductor",
+            "coil"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "star",
+        "comet"
+      ],
+      "normalized_key": "comet|star",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "star",
+            "comet"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "shampoo",
+        "conditioner"
+      ],
+      "normalized_key": "conditioner|shampoo",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "shampoo",
+            "conditioner"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "continent",
+        "island"
+      ],
+      "normalized_key": "continent|island",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "continent",
+            "island"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Macaron",
+        "cookie"
+      ],
+      "normalized_key": "cookie|macaron",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "Macaron",
+            "cookie"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "cotton",
+        "linen"
+      ],
+      "normalized_key": "cotton|linen",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "cotton",
+            "linen"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "cotton",
+            "linen"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "fox",
+        "coyote"
+      ],
+      "normalized_key": "coyote|fox",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "fox",
+            "coyote"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "marker",
+        "crayon"
+      ],
+      "normalized_key": "crayon|marker",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "marker",
+            "crayon"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "parrot",
+        "crow"
+      ],
+      "normalized_key": "crow|parrot",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "parrot",
+            "crow"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "voltage",
+        "current"
+      ],
+      "normalized_key": "current|voltage",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "voltage",
+            "current"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pillow",
+        "cushion"
+      ],
+      "normalized_key": "cushion|pillow",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 22,
+          "json_pointer": "/22",
+          "words": [
+            "pillow",
+            "cushion"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Pine",
+        "cypress"
+      ],
+      "normalized_key": "cypress|pine",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "Pine",
+            "cypress"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "son",
+        "daughter"
+      ],
+      "normalized_key": "daughter|son",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "son",
+            "daughter"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "denim",
+        "tweed"
+      ],
+      "normalized_key": "denim|tweed",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "denim",
+            "tweed"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "denim",
+        "twill"
+      ],
+      "normalized_key": "denim|twill",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "denim",
+            "twill"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "denim",
+            "twill"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "desert",
+        "oasis"
+      ],
+      "normalized_key": "desert|oasis",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "desert",
+            "oasis"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "desert",
+        "sand"
+      ],
+      "normalized_key": "desert|sand",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "desert",
+            "sand"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "desert",
+        "sandbeach"
+      ],
+      "normalized_key": "desert|sandbeach",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 14,
+          "json_pointer": "/14",
+          "words": [
+            "desert",
+            "sandbeach"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "table",
+        "desk"
+      ],
+      "normalized_key": "desk|table",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "table",
+            "desk"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "transistor",
+        "diode"
+      ],
+      "normalized_key": "diode|transistor",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "transistor",
+            "diode"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "doctor",
+        "nurse"
+      ],
+      "normalized_key": "doctor|nurse",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "doctor",
+            "nurse"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "doctor",
+        "physician"
+      ],
+      "normalized_key": "doctor|physician",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 15,
+          "json_pointer": "/15",
+          "words": [
+            "doctor",
+            "physician"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "painting",
+        "drawing"
+      ],
+      "normalized_key": "drawing|painting",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "painting",
+            "drawing"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "screwdriver",
+        "drill"
+      ],
+      "normalized_key": "drill|screwdriver",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "screwdriver",
+            "drill"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "rain",
+        "drizzle"
+      ],
+      "normalized_key": "drizzle|rain",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "rain",
+            "drizzle"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "flood",
+        "drought"
+      ],
+      "normalized_key": "drought|flood",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "flood",
+            "drought"
+          ],
+          "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "goose",
+        "duck"
+      ],
+      "normalized_key": "duck|goose",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "goose",
+            "duck"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "dumplings",
+        "wonton"
+      ],
+      "normalized_key": "dumplings|wonton",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 32,
+          "json_pointer": "/32",
+          "words": [
+            "dumplings",
+            "wonton"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "volcano",
+        "earthquake"
+      ],
+      "normalized_key": "earthquake|volcano",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "volcano",
+            "earthquake"
+          ],
+          "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "elephant",
+        "giraffe"
+      ],
+      "normalized_key": "elephant|giraffe",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "elephant",
+            "giraffe"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "elephant",
+        "mammoth"
+      ],
+      "normalized_key": "elephant|mammoth",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "elephant",
+            "mammoth"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "upper",
+        "elite"
+      ],
+      "normalized_key": "elite|upper",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "upper",
+            "elite"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "elite",
+        "upperclass"
+      ],
+      "normalized_key": "elite|upperclass",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "elite",
+            "upperclass"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "eraser",
+        "ruler"
+      ],
+      "normalized_key": "eraser|ruler",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "eraser",
+            "ruler"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "eraser",
+        "sharpener"
+      ],
+      "normalized_key": "eraser|sharpener",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "eraser",
+            "sharpener"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "volcano",
+        "eruption"
+      ],
+      "normalized_key": "eruption|volcano",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "volcano",
+            "eruption"
+          ],
+          "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "family",
+        "relatives"
+      ],
+      "normalized_key": "family|relatives",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "family",
+            "relatives"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "peasant",
+        "farmer"
+      ],
+      "normalized_key": "farmer|peasant",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "peasant",
+            "farmer"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "mother in law",
+        "father in law"
+      ],
+      "normalized_key": "father in law|mother in law",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "mother in law",
+            "father in law"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "father",
+        "mother"
+      ],
+      "normalized_key": "father|mother",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "father",
+            "mother"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "fern",
+        "palm"
+      ],
+      "normalized_key": "fern|palm",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "fern",
+            "palm"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "file",
+        "grinder"
+      ],
+      "normalized_key": "file|grinder",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "file",
+            "grinder"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "file",
+            "grinder"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "paperclip",
+        "flannel"
+      ],
+      "normalized_key": "flannel|paperclip",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 13,
+          "json_pointer": "/13",
+          "words": [
+            "paperclip",
+            "flannel"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "sandals",
+        "flip-flops"
+      ],
+      "normalized_key": "flip-flops|sandals",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "sandals",
+            "flip-flops"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "football",
+        "rugby"
+      ],
+      "normalized_key": "football|rugby",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "football",
+            "rugby"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "scalpel",
+        "forceps"
+      ],
+      "normalized_key": "forceps|scalpel",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 14,
+          "json_pointer": "/14",
+          "words": [
+            "scalpel",
+            "forceps"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "fork",
+        "spoon"
+      ],
+      "normalized_key": "fork|spoon",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 15,
+          "json_pointer": "/15",
+          "words": [
+            "fork",
+            "spoon"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "toad",
+        "frog"
+      ],
+      "normalized_key": "frog|toad",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "toad",
+            "frog"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "moon",
+        "galaxy"
+      ],
+      "normalized_key": "galaxy|moon",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "moon",
+            "galaxy"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "galaxy",
+        "nebula"
+      ],
+      "normalized_key": "galaxy|nebula",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "galaxy",
+            "nebula"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "museum",
+        "gallery"
+      ],
+      "normalized_key": "gallery|museum",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "museum",
+            "gallery"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "garden",
+        "park"
+      ],
+      "normalized_key": "garden|park",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "garden",
+            "park"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "gentry",
+        "landowner"
+      ],
+      "normalized_key": "gentry|landowner",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "gentry",
+            "landowner"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "gloves",
+        "mittens"
+      ],
+      "normalized_key": "gloves|mittens",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "gloves",
+            "mittens"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "gold",
+        "silver"
+      ],
+      "normalized_key": "gold|silver",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "gold",
+            "silver"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "gouache",
+        "watercoler"
+      ],
+      "normalized_key": "gouache|watercoler",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "gouache",
+            "watercoler"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "grandfather",
+        "grandmother"
+      ],
+      "normalized_key": "grandfather|grandmother",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "grandfather",
+            "grandmother"
+          ],
+          "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "sandwich",
+        "hamburger"
+      ],
+      "normalized_key": "hamburger|sandwich",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 31,
+          "json_pointer": "/31",
+          "words": [
+            "sandwich",
+            "hamburger"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "plane",
+        "helicopter"
+      ],
+      "normalized_key": "helicopter|plane",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "plane",
+            "helicopter"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "marker",
+        "highlighter"
+      ],
+      "normalized_key": "highlighter|marker",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "marker",
+            "highlighter"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "mountain",
+        "hill"
+      ],
+      "normalized_key": "hill|mountain",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "mountain",
+            "hill"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "tornado",
+        "hurricane"
+      ],
+      "normalized_key": "hurricane|tornado",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "tornado",
+            "hurricane"
+          ],
+          "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "ice cream",
+        "Yogurt"
+      ],
+      "normalized_key": "ice cream|yogurt",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 28,
+          "json_pointer": "/28",
+          "words": [
+            "ice cream",
+            "Yogurt"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "inductor",
+        "transformer"
+      ],
+      "normalized_key": "inductor|transformer",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "inductor",
+            "transformer"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "iron",
+        "steel"
+      ],
+      "normalized_key": "iron|steel",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "iron",
+            "steel"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "peninsula",
+        "isthmus"
+      ],
+      "normalized_key": "isthmus|peninsula",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "peninsula",
+            "isthmus"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "isthmus",
+        "wrench"
+      ],
+      "normalized_key": "isthmus|wrench",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "isthmus",
+            "wrench"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Jam",
+        "juice"
+      ],
+      "normalized_key": "jam|juice",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "Jam",
+            "juice"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "jeans",
+        "pants"
+      ],
+      "normalized_key": "jeans|pants",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "jeans",
+            "pants"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "wrestling",
+        "judo"
+      ],
+      "normalized_key": "judo|wrestling",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "wrestling",
+            "judo"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Smoothie",
+        "juice"
+      ],
+      "normalized_key": "juice|smoothie",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 29,
+          "json_pointer": "/29",
+          "words": [
+            "Smoothie",
+            "juice"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "sweater",
+        "jumper"
+      ],
+      "normalized_key": "jumper|sweater",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "sweater",
+            "jumper"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "skirt",
+        "kilt"
+      ],
+      "normalized_key": "kilt|skirt",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "skirt",
+            "kilt"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "kite",
+        "parachute"
+      ],
+      "normalized_key": "kite|parachute",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "kite",
+            "parachute"
+          ],
+          "sha256": "72df9a6f812262260e9a91e24698077bbdc843f084e3bec56b3c7ec3310ce077",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "river",
+        "lake"
+      ],
+      "normalized_key": "lake|river",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "river",
+            "lake"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "lamp",
+        "lightbulb"
+      ],
+      "normalized_key": "lamp|lightbulb",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 17,
+          "json_pointer": "/17",
+          "words": [
+            "lamp",
+            "lightbulb"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pizza",
+        "lasagna"
+      ],
+      "normalized_key": "lasagna|pizza",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 30,
+          "json_pointer": "/30",
+          "words": [
+            "pizza",
+            "lasagna"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "lead",
+        "zinc"
+      ],
+      "normalized_key": "lead|zinc",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "lead",
+            "zinc"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "thunder",
+        "lightning"
+      ],
+      "normalized_key": "lightning|thunder",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "thunder",
+            "lightning"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "lion",
+        "rhino"
+      ],
+      "normalized_key": "lion|rhino",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 11,
+          "json_pointer": "/11",
+          "words": [
+            "lion",
+            "rhino"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "lion",
+        "tiger"
+      ],
+      "normalized_key": "lion|tiger",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "lion",
+            "tiger"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "tiger",
+            "lion"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "snake",
+        "lizard"
+      ],
+      "normalized_key": "lizard|snake",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "snake",
+            "lizard"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pineapple",
+        "mango"
+      ],
+      "normalized_key": "mango|pineapple",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "pineapple",
+            "mango"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "maple",
+        "oak"
+      ],
+      "normalized_key": "maple|oak",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "maple",
+            "oak"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "prescription",
+        "medication"
+      ],
+      "normalized_key": "medication|prescription",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "prescription",
+            "medication"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "microchip",
+        "processor"
+      ],
+      "normalized_key": "microchip|processor",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "microchip",
+            "processor"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "microprocessor",
+        "microcontroller"
+      ],
+      "normalized_key": "microcontroller|microprocessor",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "microprocessor",
+            "microcontroller"
+          ],
+          "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "middle-class",
+        "upper-middle-class"
+      ],
+      "normalized_key": "middle-class|upper-middle-class",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "middle-class",
+            "upper-middle-class"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Zongzi",
+        "mooncake"
+      ],
+      "normalized_key": "mooncake|zongzi",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "Zongzi",
+            "mooncake"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "Pepper Powder",
+        "Mustard"
+      ],
+      "normalized_key": "mustard|pepper powder",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "Pepper Powder",
+            "Mustard"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "nebula",
+        "sun"
+      ],
+      "normalized_key": "nebula|sun",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "nebula",
+            "sun"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "syringe",
+        "needle"
+      ],
+      "normalized_key": "needle|syringe",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 16,
+          "json_pointer": "/16",
+          "words": [
+            "syringe",
+            "needle"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "noodle",
+        "pasta"
+      ],
+      "normalized_key": "noodle|pasta",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "noodle",
+            "pasta"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "notepad",
+        "notebook"
+      ],
+      "normalized_key": "notebook|notepad",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "notepad",
+            "notebook"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "ocean",
+        "sea"
+      ],
+      "normalized_key": "ocean|sea",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 13,
+          "json_pointer": "/13",
+          "words": [
+            "ocean",
+            "sea"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "surfboard",
+        "paddleboard"
+      ],
+      "normalized_key": "paddleboard|surfboard",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "surfboard",
+            "paddleboard"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "stapler",
+        "paperclip"
+      ],
+      "normalized_key": "paperclip|stapler",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "stapler",
+            "paperclip"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pear",
+        "peach"
+      ],
+      "normalized_key": "peach|pear",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "pear",
+            "peach"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "peach",
+        "plum"
+      ],
+      "normalized_key": "peach|plum",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 20,
+          "json_pointer": "/20",
+          "words": [
+            "peach",
+            "plum"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "peasant",
+        "serf"
+      ],
+      "normalized_key": "peasant|serf",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "peasant",
+            "serf"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pills",
+        "tablets"
+      ],
+      "normalized_key": "pills|tablets",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 26,
+          "json_pointer": "/26",
+          "words": [
+            "pills",
+            "tablets"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "valley",
+        "plain"
+      ],
+      "normalized_key": "plain|valley",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "valley",
+            "plain"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "valley",
+            "plain"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pliers",
+        "tongs"
+      ],
+      "normalized_key": "pliers|tongs",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "pliers",
+            "tongs"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "pliers",
+        "wrench"
+      ],
+      "normalized_key": "pliers|wrench",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 13,
+          "json_pointer": "/13",
+          "words": [
+            "pliers",
+            "wrench"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "rayon",
+        "polyester"
+      ],
+      "normalized_key": "polyester|rayon",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "rayon",
+            "polyester"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "rayon",
+            "polyester"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "rayon",
+            "polyester"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "tomato",
+        "potato"
+      ],
+      "normalized_key": "potato|tomato",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 14,
+          "json_pointer": "/14",
+          "words": [
+            "tomato",
+            "potato"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "teacher",
+        "professor"
+      ],
+      "normalized_key": "professor|teacher",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 16,
+          "json_pointer": "/16",
+          "words": [
+            "teacher",
+            "professor"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "proletariat",
+        "worker"
+      ],
+      "normalized_key": "proletariat|worker",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "proletariat",
+            "worker"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "proletariat",
+        "working"
+      ],
+      "normalized_key": "proletariat|working",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "proletariat",
+            "working"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "proletariat",
+        "workingclass"
+      ],
+      "normalized_key": "proletariat|workingclass",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "proletariat",
+            "workingclass"
+          ],
+          "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "shovel",
+        "rake"
+      ],
+      "normalized_key": "rake|shovel",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "shovel",
+            "rake"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "rice",
+        "wheat"
+      ],
+      "normalized_key": "rice|wheat",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 15,
+          "json_pointer": "/15",
+          "words": [
+            "rice",
+            "wheat"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "river",
+        "stream"
+      ],
+      "normalized_key": "river|stream",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "river",
+            "stream"
+          ],
+          "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "skateboard",
+        "rollerblades"
+      ],
+      "normalized_key": "rollerblades|skateboard",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "skateboard",
+            "rollerblades"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "rose",
+        "tulip"
+      ],
+      "normalized_key": "rose|tulip",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "rose",
+            "tulip"
+          ],
+          "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "salad",
+        "soup"
+      ],
+      "normalized_key": "salad|soup",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 10,
+          "json_pointer": "/10",
+          "words": [
+            "salad",
+            "soup"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "salmon",
+        "tuna"
+      ],
+      "normalized_key": "salmon|tuna",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "row_index": 25,
+          "json_pointer": "/25",
+          "words": [
+            "salmon",
+            "tuna"
+          ],
+          "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "velvet",
+        "satin"
+      ],
+      "normalized_key": "satin|velvet",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "row_index": 5,
+          "json_pointer": "/5",
+          "words": [
+            "velvet",
+            "satin"
+          ],
+          "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "velvet",
+            "satin"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "saw",
+        "scissors"
+      ],
+      "normalized_key": "saw|scissors",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "saw",
+            "scissors"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "scalpel",
+        "scissors"
+      ],
+      "normalized_key": "scalpel|scissors",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "scalpel",
+            "scissors"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "sculpture",
+        "statue"
+      ],
+      "normalized_key": "sculpture|statue",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 23,
+          "json_pointer": "/23",
+          "words": [
+            "sculpture",
+            "statue"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "shark",
+        "whale"
+      ],
+      "normalized_key": "shark|whale",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "shark",
+            "whale"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "shorts",
+        "trunks"
+      ],
+      "normalized_key": "shorts|trunks",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 9,
+          "json_pointer": "/9",
+          "words": [
+            "shorts",
+            "trunks"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "wool",
+        "silk"
+      ],
+      "normalized_key": "silk|wool",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 4,
+          "json_pointer": "/4",
+          "words": [
+            "wool",
+            "silk"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "row_index": 6,
+          "json_pointer": "/6",
+          "words": [
+            "wool",
+            "silk"
+          ],
+          "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "skateboard",
+        "skis"
+      ],
+      "normalized_key": "skateboard|skis",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "skateboard",
+            "skis"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "socks",
+        "stockings"
+      ],
+      "normalized_key": "socks|stockings",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "socks",
+            "stockings"
+          ],
+          "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "wrench",
+        "spanner"
+      ],
+      "normalized_key": "spanner|wrench",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 12,
+          "json_pointer": "/12",
+          "words": [
+            "wrench",
+            "spanner"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "sun",
+        "star"
+      ],
+      "normalized_key": "star|sun",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "sun",
+            "star"
+          ],
+          "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "stethoscope",
+        "thermometer"
+      ],
+      "normalized_key": "stethoscope|thermometer",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "row_index": 17,
+          "json_pointer": "/17",
+          "words": [
+            "stethoscope",
+            "thermometer"
+          ],
+          "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "train",
+        "subway"
+      ],
+      "normalized_key": "subway|train",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "row_index": 8,
+          "json_pointer": "/8",
+          "words": [
+            "train",
+            "subway"
+          ],
+          "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "surfing",
+        "windsurfing"
+      ],
+      "normalized_key": "surfing|windsurfing",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "row_index": 7,
+          "json_pointer": "/7",
+          "words": [
+            "surfing",
+            "windsurfing"
+          ],
+          "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "wolf",
+        "tiger"
+      ],
+      "normalized_key": "tiger|wolf",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 2,
+          "json_pointer": "/2",
+          "words": [
+            "wolf",
+            "tiger"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "turtle",
+        "tortoise"
+      ],
+      "normalized_key": "tortoise|turtle",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "row_index": 13,
+          "json_pointer": "/13",
+          "words": [
+            "turtle",
+            "tortoise"
+          ],
+          "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "tsunami",
+        "volcano"
+      ],
+      "normalized_key": "tsunami|volcano",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "row_index": 1,
+          "json_pointer": "/1",
+          "words": [
+            "tsunami",
+            "volcano"
+          ],
+          "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    },
+    {
+      "words": [
+        "vampire",
+        "werewolf"
+      ],
+      "normalized_key": "vampire|werewolf",
+      "occurrences": [
+        {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "row_index": 3,
+          "json_pointer": "/3",
+          "words": [
+            "vampire",
+            "werewolf"
+          ],
+          "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "path": "latex/acl_latex.tex",
+    "sha256": "365e8b4a14942b9e57981fffe5f7cb5e8a473a8061b082e7f4af3eb0de8511db",
+    "bytes": 93910
+  },
+  {
+    "path": "latex/words1.pdf",
+    "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+    "bytes": 20120
+  },
+  {
+    "path": "latex/words2.pdf",
+    "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+    "bytes": 19696
+  }
+]

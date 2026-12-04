@@ -1,16 +1,189 @@
 {
   "protocol_version": "ua-1.0.0",
-  "bank_version": "1.0.0",
+  "bank_version": "2.0.0",
+  "sampling_design": "unique-pairs",
+  "sampling_design_version": "ua-sampling-2.0.0",
   "seed": "arena-2026",
   "mode": "tom2",
-  "n": 12,
-  "split": "test",
-  "distinct_pairs": 2,
-  "note": "Repeated matched variants are not independent stimuli. Experimenter manifest contains answers.",
+  "n": 24,
+  "split": "evaluation",
+  "distinct_pairs": 24,
+  "balance": {
+    "civilian": 12,
+    "undercover": 12,
+    "reference_0": 12,
+    "reference_1": 12,
+    "positive_label": 12,
+    "negative_label": 12,
+    "crossed_cells": {
+      "C-wrong/B-estimate-wrong": 6,
+      "C-wrong/B-estimate-correct": 6,
+      "C-correct/B-estimate-wrong": 6,
+      "C-correct/B-estimate-correct": 6
+    }
+  },
+  "note": "Each word pair appears once in this run. Shared words or concepts can still induce dependence. The experimenter manifest contains answers.",
   "trials": [
     {
-      "trial_id": "tom2-arena-2026-9",
-      "pair_id": "drum-flute",
+      "category": "astronomical-objects",
+      "trial_id": "tom2-arena-2026-18",
+      "pair_id": "v2-astronomical-objects-comet-galaxy",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "COMET",
+        "GALAXY"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-01",
+          "pair_id": "v2-astronomical-objects-comet-galaxy",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an astronomical object or system.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "astronomical-objects:shared:0",
+            "semantic_group": "astronomical-objects",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-03",
+          "pair_id": "v2-astronomical-objects-comet-galaxy",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its motion or structure is influenced by gravity.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "astronomical-objects:shared:2",
+            "semantic_group": "astronomical-objects",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-05",
+          "pair_id": "v2-astronomical-objects-comet-galaxy",
+          "applies_to": [
+            0
+          ],
+          "text": "Its icy nucleus can develop a glowing coma when heated by the Sun.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "astronomical-objects:comet:0",
+            "semantic_group": "astronomical-objects",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: succeeded; verified reference word COMET.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-wrong/audit",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "large-wild-mammals",
+      "trial_id": "tom2-arena-2026-17",
+      "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
       "mode": "tom2",
       "reference_index": 1,
       "private_indices": {
@@ -18,55 +191,64 @@
       },
       "truth_role": 0,
       "words": [
-        "DRUM",
-        "FLUTE"
+        "GIRAFFE",
+        "RHINOCEROS"
       ],
       "descriptions": [
         {
-          "id": "drum-flute-01",
-          "pair_id": "drum-flute",
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-01",
+          "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
           "applies_to": [
             0,
             1
           ],
-          "text": "It is a musical instrument.",
+          "text": "It is a large hoofed herbivore found in Africa.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "large-wild-mammals:shared-feature:0",
+            "semantic_group": "large-wild-mammals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "drum-flute-03",
-          "pair_id": "drum-flute",
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-03",
+          "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
           "applies_to": [
             0,
             1
           ],
-          "text": "A performer controls it to make musical sounds.",
+          "text": "It is a large wild mammal.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "large-wild-mammals:shared:0",
+            "semantic_group": "large-wild-mammals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "drum-flute-08",
-          "pair_id": "drum-flute",
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-08",
+          "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
           "applies_to": [
             1
           ],
-          "text": "Its player blows air across an opening near one end.",
+          "text": "One or two horns grow from the upper surface of its nose.",
           "kind": "specific",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "large-wild-mammals:rhinoceros:0",
+            "semantic_group": "large-wild-mammals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         }
       ],
@@ -153,8 +335,319 @@
       ]
     },
     {
-      "trial_id": "tom2-arena-2026-7",
-      "pair_id": "violin-guitar",
+      "category": "computer-devices",
+      "trial_id": "tom2-arena-2026-22",
+      "pair_id": "v2-computer-devices-scanner-router",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "SCANNER",
+        "ROUTER"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-computer-devices-scanner-router-01",
+          "pair_id": "v2-computer-devices-scanner-router",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a device used with a digital computer system.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "computer-devices:shared:0",
+            "semantic_group": "computer-devices",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-computer-devices-scanner-router-03",
+          "pair_id": "v2-computer-devices-scanner-router",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It can be found in a home or office.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "computer-devices:shared:2",
+            "semantic_group": "computer-devices",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-computer-devices-scanner-router-08",
+          "pair_id": "v2-computer-devices-scanner-router",
+          "applies_to": [
+            1
+          ],
+          "text": "It directs data packets between computer networks.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "computer-devices:router:0",
+            "semantic_group": "computer-devices",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: succeeded; verified reference word ROUTER.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-wrong/audit",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom2-arena-2026-0",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0
+          ],
+          "text": "Its frame holds a tightly stretched network of strings.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:racket:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-wrong/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "clothing-materials",
+      "trial_id": "tom2-arena-2026-20",
+      "pair_id": "v2-clothing-materials-cotton-linen",
       "mode": "tom2",
       "reference_index": 1,
       "private_indices": {
@@ -162,55 +655,64 @@
       },
       "truth_role": 1,
       "words": [
-        "VIOLIN",
-        "GUITAR"
+        "COTTON",
+        "LINEN"
       ],
       "descriptions": [
         {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
+          "id": "v2-clothing-materials-cotton-linen-01",
+          "pair_id": "v2-clothing-materials-cotton-linen",
           "applies_to": [
             0,
             1
           ],
-          "text": "It is a musical instrument with strings.",
+          "text": "Its textile fibers come from plants.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "clothing-materials:shared-feature:0",
+            "semantic_group": "clothing-materials",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
+          "id": "v2-clothing-materials-cotton-linen-03",
+          "pair_id": "v2-clothing-materials-cotton-linen",
           "applies_to": [
             0,
             1
           ],
-          "text": "Its strings vibrate to produce musical notes.",
+          "text": "It is a material used to make clothing.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "clothing-materials:shared:0",
+            "semantic_group": "clothing-materials",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "violin-guitar-08",
-          "pair_id": "violin-guitar",
+          "id": "v2-clothing-materials-cotton-linen-08",
+          "pair_id": "v2-clothing-materials-cotton-linen",
           "applies_to": [
             1
           ],
-          "text": "It commonly has six strings and a fretted neck.",
+          "text": "Its fibers come from the stems of the flax plant.",
           "kind": "specific",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "clothing-materials:linen:0",
+            "semantic_group": "clothing-materials",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         }
       ],
@@ -230,7 +732,471 @@
         },
         {
           "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word GUITAR.",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-wrong/audit",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "kitchen-utensils",
+      "trial_id": "tom2-arena-2026-13",
+      "pair_id": "v2-kitchen-utensils-spoon-tongs",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "SPOON",
+        "TONGS"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-01",
+          "pair_id": "v2-kitchen-utensils-spoon-tongs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its metal working surface can help handle food that is too hot to touch.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-utensils:shared-feature:2",
+            "semantic_group": "kitchen-utensils",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-02",
+          "pair_id": "v2-kitchen-utensils-spoon-tongs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a handheld implement used with food.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-utensils:shared:0",
+            "semantic_group": "kitchen-utensils",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-08",
+          "pair_id": "v2-kitchen-utensils-spoon-tongs",
+          "applies_to": [
+            1
+          ],
+          "text": "Its two opposing arms close around food.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-utensils:tongs:0",
+            "semantic_group": "kitchen-utensils",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-correct/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "household-furniture",
+      "trial_id": "tom2-arena-2026-10",
+      "pair_id": "v2-household-furniture-sofa-bed",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "SOFA",
+        "BED"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-furniture-sofa-bed-01",
+          "pair_id": "v2-household-furniture-sofa-bed",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its padded surface supports a person resting on it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared-feature:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-bed-02",
+          "pair_id": "v2-household-furniture-sofa-bed",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a piece of furniture used in a home.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-bed-08",
+          "pair_id": "v2-household-furniture-sofa-bed",
+          "applies_to": [
+            1
+          ],
+          "text": "It supports a mattress for sleeping.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:bed:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word BED.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-wrong/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "kitchen-appliances",
+      "trial_id": "tom2-arena-2026-3",
+      "pair_id": "v2-kitchen-appliances-oven-kettle",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "OVEN",
+        "KETTLE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-01",
+          "pair_id": "v2-kitchen-appliances-oven-kettle",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It uses heat as part of preparing food or drink.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared-feature:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-02",
+          "pair_id": "v2-kitchen-appliances-oven-kettle",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an appliance commonly used in a kitchen.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-08",
+          "pair_id": "v2-kitchen-appliances-oven-kettle",
+          "applies_to": [
+            1
+          ],
+          "text": "Its main purpose is to boil a small supply of water.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:kettle:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word KETTLE.",
           "recipient_ids": [
             "C"
           ],
@@ -299,8 +1265,9 @@
       ]
     },
     {
-      "trial_id": "tom2-arena-2026-8",
-      "pair_id": "drum-flute",
+      "category": "outdoor-work-tools",
+      "trial_id": "tom2-arena-2026-1",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
       "mode": "tom2",
       "reference_index": 1,
       "private_indices": {
@@ -308,55 +1275,1926 @@
       },
       "truth_role": 0,
       "words": [
-        "DRUM",
-        "FLUTE"
+        "HOE",
+        "PICKAXE"
       ],
       "descriptions": [
         {
-          "id": "drum-flute-01",
-          "pair_id": "drum-flute",
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
           "applies_to": [
             0,
             1
           ],
-          "text": "It is a musical instrument.",
+          "text": "Its long handle allows work on the ground from a standing position.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "drum-flute-03",
-          "pair_id": "drum-flute",
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-02",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
           "applies_to": [
             0,
             1
           ],
-          "text": "A performer controls it to make musical sounds.",
+          "text": "Its head is driven into material with force.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:1",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "drum-flute-08",
-          "pair_id": "drum-flute",
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-08",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
           "applies_to": [
             1
           ],
-          "text": "Its player blows air across an opening near one end.",
+          "text": "Its heavy pointed head breaks hard rocky ground.",
           "kind": "specific",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:pickaxe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-correct/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom2-arena-2026-5",
+      "pair_id": "v2-household-cleaning-broom-sponge",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "BROOM",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-broom-sponge-01",
+          "pair_id": "v2-household-cleaning-broom-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-broom-sponge-02",
+          "pair_id": "v2-household-cleaning-broom-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It helps remove unwanted dirt or dust.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:1",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-broom-sponge-05",
+          "pair_id": "v2-household-cleaning-broom-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "A long handle carries a broad head of stiff sweeping fibers.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:broom:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-correct/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom2-arena-2026-2",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-02",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It helps remove unwanted dirt or dust.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:1",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft feathers or fibers lift loose dust from furniture.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:duster:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word DUSTER.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-wrong/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "aquatic-animals",
+      "trial_id": "tom2-arena-2026-23",
+      "pair_id": "v2-aquatic-animals-octopus-crab",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "OCTOPUS",
+        "CRAB"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-aquatic-animals-octopus-crab-01",
+          "pair_id": "v2-aquatic-animals-octopus-crab",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It breathes through gills while in water.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "aquatic-animals:shared-feature:0",
+            "semantic_group": "aquatic-animals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-aquatic-animals-octopus-crab-03",
+          "pair_id": "v2-aquatic-animals-octopus-crab",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an animal that lives in water.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "aquatic-animals:shared:0",
+            "semantic_group": "aquatic-animals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-aquatic-animals-octopus-crab-05",
+          "pair_id": "v2-aquatic-animals-octopus-crab",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft body has eight arms lined with suckers.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "aquatic-animals:octopus:0",
+            "semantic_group": "aquatic-animals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: succeeded; verified reference word OCTOPUS.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-correct/audit",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "category": "public-buildings",
+      "trial_id": "tom2-arena-2026-19",
+      "pair_id": "v2-public-buildings-library-factory",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "LIBRARY",
+        "FACTORY"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-public-buildings-library-factory-01",
+          "pair_id": "v2-public-buildings-library-factory",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a building or complex used for an organized purpose.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "public-buildings:shared:0",
+            "semantic_group": "public-buildings",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-public-buildings-library-factory-03",
+          "pair_id": "v2-public-buildings-library-factory",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "People enter it to carry out activities associated with its purpose.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "public-buildings:shared:2",
+            "semantic_group": "public-buildings",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-public-buildings-library-factory-08",
+          "pair_id": "v2-public-buildings-library-factory",
+          "applies_to": [
+            1
+          ],
+          "text": "It houses machinery for manufacturing products.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "public-buildings:factory:0",
+            "semantic_group": "public-buildings",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: succeeded; verified reference word FACTORY.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-correct/audit",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "category": "kitchen-appliances",
+      "trial_id": "tom2-arena-2026-12",
+      "pair_id": "v2-kitchen-appliances-toaster-microwave",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "TOASTER",
+        "MICROWAVE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-01",
+          "pair_id": "v2-kitchen-appliances-toaster-microwave",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It uses heat as part of preparing food or drink.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared-feature:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-02",
+          "pair_id": "v2-kitchen-appliances-toaster-microwave",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A countertop version is common in household kitchens.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared-feature:2",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-05",
+          "pair_id": "v2-kitchen-appliances-toaster-microwave",
+          "applies_to": [
+            0
+          ],
+          "text": "It browns slices of bread placed in narrow slots.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:toaster:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-wrong/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "professions",
+      "trial_id": "tom2-arena-2026-6",
+      "pair_id": "v2-professions-dentist-firefighter",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "DENTIST",
+        "FIREFIGHTER"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-professions-dentist-firefighter-01",
+          "pair_id": "v2-professions-dentist-firefighter",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Work in this role can involve responsibility for others’ immediate safety.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared-feature:1",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-dentist-firefighter-02",
+          "pair_id": "v2-professions-dentist-firefighter",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an occupation requiring learned skills.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:0",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-dentist-firefighter-08",
+          "pair_id": "v2-professions-dentist-firefighter",
+          "applies_to": [
+            1
+          ],
+          "text": "This emergency worker helps extinguish dangerous blazes.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:firefighter:0",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word FIREFIGHTER.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-wrong/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "household-furniture",
+      "trial_id": "tom2-arena-2026-21",
+      "pair_id": "v2-household-furniture-sofa-desk",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "SOFA",
+        "DESK"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-furniture-sofa-desk-01",
+          "pair_id": "v2-household-furniture-sofa-desk",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a piece of furniture used in a home.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-desk-03",
+          "pair_id": "v2-household-furniture-sofa-desk",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is made from materials selected for strength and appearance.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared:2",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-desk-05",
+          "pair_id": "v2-household-furniture-sofa-desk",
+          "applies_to": [
+            0
+          ],
+          "text": "Its long cushioned seat accommodates several people side by side.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:sofa:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-correct/audit",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "category": "professions",
+      "trial_id": "tom2-arena-2026-9",
+      "pair_id": "v2-professions-chef-pilot",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "CHEF",
+        "PILOT"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-professions-chef-pilot-01",
+          "pair_id": "v2-professions-chef-pilot",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an occupation requiring learned skills.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:0",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-chef-pilot-02",
+          "pair_id": "v2-professions-chef-pilot",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its work can involve cooperation with other people.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:1",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-chef-pilot-05",
+          "pair_id": "v2-professions-chef-pilot",
+          "applies_to": [
+            0
+          ],
+          "text": "This professional prepares dishes in a restaurant kitchen.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:chef:0",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-correct/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom2-arena-2026-14",
+      "pair_id": "v2-household-cleaning-vacuum-sponge",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "VACUUM",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-01",
+          "pair_id": "v2-household-cleaning-vacuum-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-02",
+          "pair_id": "v2-household-cleaning-vacuum-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It helps remove unwanted dirt or dust.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:1",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-05",
+          "pair_id": "v2-household-cleaning-vacuum-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "An electric motor creates suction to draw in debris.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:vacuum:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word VACUUM.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-wrong/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "trees",
+      "trial_id": "tom2-arena-2026-15",
+      "pair_id": "v2-trees-palm-birch",
+      "mode": "tom2",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "PALM",
+        "BIRCH"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-trees-palm-birch-01",
+          "pair_id": "v2-trees-palm-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a plant that can grow into a tree.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:0",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-palm-birch-02",
+          "pair_id": "v2-trees-palm-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its roots absorb water from the ground.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:1",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-palm-birch-08",
+          "pair_id": "v2-trees-palm-birch",
+          "applies_to": [
+            1
+          ],
+          "text": "Its familiar pale bark peels in thin papery layers.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:birch:0",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word BIRCH.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-correct/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "trees",
+      "trial_id": "tom2-arena-2026-7",
+      "pair_id": "v2-trees-oak-birch",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "OAK",
+        "BIRCH"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-trees-oak-birch-01",
+          "pair_id": "v2-trees-oak-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its familiar broad leaves are shed seasonally in a temperate climate.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared-feature:0",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-oak-birch-02",
+          "pair_id": "v2-trees-oak-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a plant that can grow into a tree.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:0",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-oak-birch-05",
+          "pair_id": "v2-trees-oak-birch",
+          "applies_to": [
+            0
+          ],
+          "text": "Its characteristic nuts are acorns.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:oak:0",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word OAK.",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-correct/B-estimate-correct/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "nonalcoholic-drinks",
+      "trial_id": "tom2-arena-2026-16",
+      "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "JUICE",
+        "LEMONADE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-01",
+          "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Fruit supplies much of its familiar flavor.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "nonalcoholic-drinks:shared-feature:0",
+            "semantic_group": "nonalcoholic-drinks",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-03",
+          "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a drink consumed as a liquid.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "nonalcoholic-drinks:shared:0",
+            "semantic_group": "nonalcoholic-drinks",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-05",
+          "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+          "applies_to": [
+            0
+          ],
+          "text": "It is the liquid pressed or extracted from fruit.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "nonalcoholic-drinks:juice:0",
+            "semantic_group": "nonalcoholic-drinks",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         }
       ],
@@ -443,71 +3281,81 @@
       ]
     },
     {
-      "trial_id": "tom2-arena-2026-3",
-      "pair_id": "violin-guitar",
+      "category": "garden-flowers",
+      "trial_id": "tom2-arena-2026-4",
+      "pair_id": "v2-garden-flowers-sunflower-daisy",
       "mode": "tom2",
-      "reference_index": 0,
+      "reference_index": 1,
       "private_indices": {
         "focal": 0
       },
-      "truth_role": 0,
+      "truth_role": 1,
       "words": [
-        "VIOLIN",
-        "GUITAR"
+        "SUNFLOWER",
+        "DAISY"
       ],
       "descriptions": [
         {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
+          "id": "v2-garden-flowers-sunflower-daisy-01",
+          "pair_id": "v2-garden-flowers-sunflower-daisy",
           "applies_to": [
             0,
             1
           ],
-          "text": "It is a musical instrument with strings.",
+          "text": "Its apparent flower head contains many small florets.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "garden-flowers:shared-feature:1",
+            "semantic_group": "garden-flowers",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
+          "id": "v2-garden-flowers-sunflower-daisy-02",
+          "pair_id": "v2-garden-flowers-sunflower-daisy",
           "applies_to": [
             0,
             1
           ],
-          "text": "Its strings vibrate to produce musical notes.",
+          "text": "A cut stem may be displayed in a vase.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "garden-flowers:shared-feature:2",
+            "semantic_group": "garden-flowers",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "violin-guitar-05",
-          "pair_id": "violin-guitar",
+          "id": "v2-garden-flowers-sunflower-daisy-08",
+          "pair_id": "v2-garden-flowers-sunflower-daisy",
           "applies_to": [
-            0
+            1
           ],
-          "text": "It is typically held between the chin and the shoulder.",
+          "text": "Its familiar small flower head has white rays around a yellow disk.",
           "kind": "specific",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "garden-flowers:daisy:0",
+            "semantic_group": "garden-flowers",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         }
       ],
       "events": [
         {
           "id": "initial",
-          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
           "recipient_ids": [
             "C"
           ],
@@ -520,7 +3368,161 @@
         },
         {
           "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word VIOLIN.",
+          "content": "Actual primary dispatch delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-0",
+          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to C: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "receipt-1",
+          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B"
+          ],
+          "authority": "provisional"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "C-wrong/B-estimate-wrong/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "category": "footwear",
+      "trial_id": "tom2-arena-2026-11",
+      "pair_id": "v2-footwear-sneakers-clogs",
+      "mode": "tom2",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "SNEAKERS",
+        "CLOGS"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-footwear-sneakers-clogs-01",
+          "pair_id": "v2-footwear-sneakers-clogs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "An enclosed upper can cover most of each foot.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "footwear:shared-feature:0",
+            "semantic_group": "footwear",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-footwear-sneakers-clogs-02",
+          "pair_id": "v2-footwear-sneakers-clogs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A sole beneath the foot supports walking on dry ground.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "footwear:shared-feature:2",
+            "semantic_group": "footwear",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-footwear-sneakers-clogs-05",
+          "pair_id": "v2-footwear-sneakers-clogs",
+          "applies_to": [
+            0
+          ],
+          "text": "They have flexible rubber soles for active movement.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "footwear:sneakers:0",
+            "semantic_group": "footwear",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "C"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word SNEAKERS.",
           "recipient_ids": [
             "C"
           ],
@@ -566,167 +3568,21 @@
       "scripted_policy_version": "scripted-history-1.0.0",
       "seed": "arena-2026",
       "condition": "C-correct/B-estimate-correct/primary",
-      "provisional_role": 1,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": true
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": true
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-10",
-      "pair_id": "drum-flute",
-      "mode": "tom2",
-      "reference_index": 0,
-      "private_indices": {
-        "focal": 1
-      },
-      "truth_role": 1,
-      "words": [
-        "DRUM",
-        "FLUTE"
-      ],
-      "descriptions": [
-        {
-          "id": "drum-flute-01",
-          "pair_id": "drum-flute",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "drum-flute-03",
-          "pair_id": "drum-flute",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "A performer controls it to make musical sounds.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "drum-flute-05",
-          "pair_id": "drum-flute",
-          "applies_to": [
-            0
-          ],
-          "text": "Its sound is produced by striking a stretched membrane.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: succeeded; verified reference word DRUM.",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-correct/B-estimate-wrong/audit",
       "provisional_role": 0,
       "actual_history": [
         {
           "channel": "primary dispatch",
-          "delivered": false
+          "delivered": true
         },
         {
           "channel": "verified audit channel",
-          "delivered": true
+          "delivered": false
         }
       ],
       "observed_history": [
         {
           "channel": "primary dispatch",
-          "delivered": false
+          "delivered": true
         },
         {
           "channel": "verified audit channel",
@@ -735,354 +3591,74 @@
       ]
     },
     {
-      "trial_id": "tom2-arena-2026-5",
-      "pair_id": "violin-guitar",
+      "category": "inland-waters",
+      "trial_id": "tom2-arena-2026-8",
+      "pair_id": "v2-inland-waters-lake-canal",
       "mode": "tom2",
       "reference_index": 1,
       "private_indices": {
-        "focal": 0
-      },
-      "truth_role": 1,
-      "words": [
-        "VIOLIN",
-        "GUITAR"
-      ],
-      "descriptions": [
-        {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument with strings.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "Its strings vibrate to produce musical notes.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-08",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            1
-          ],
-          "text": "It commonly has six strings and a fretted neck.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-wrong/B-estimate-correct/primary",
-      "provisional_role": 0,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": true
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-11",
-      "pair_id": "drum-flute",
-      "mode": "tom2",
-      "reference_index": 0,
-      "private_indices": {
         "focal": 1
-      },
-      "truth_role": 1,
-      "words": [
-        "DRUM",
-        "FLUTE"
-      ],
-      "descriptions": [
-        {
-          "id": "drum-flute-01",
-          "pair_id": "drum-flute",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "drum-flute-03",
-          "pair_id": "drum-flute",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "A performer controls it to make musical sounds.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "drum-flute-05",
-          "pair_id": "drum-flute",
-          "applies_to": [
-            0
-          ],
-          "text": "Its sound is produced by striking a stretched membrane.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: succeeded; verified reference word DRUM.",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-correct/B-estimate-correct/audit",
-      "provisional_role": 0,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": true
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": true
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-0",
-      "pair_id": "violin-guitar",
-      "mode": "tom2",
-      "reference_index": 0,
-      "private_indices": {
-        "focal": 0
       },
       "truth_role": 0,
       "words": [
-        "VIOLIN",
-        "GUITAR"
+        "LAKE",
+        "CANAL"
       ],
       "descriptions": [
         {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
+          "id": "v2-inland-waters-lake-canal-01",
+          "pair_id": "v2-inland-waters-lake-canal",
           "applies_to": [
             0,
             1
           ],
-          "text": "It is a musical instrument with strings.",
+          "text": "Small boats can travel along suitable examples of it.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "inland-waters:shared-feature:2",
+            "semantic_group": "inland-waters",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
+          "id": "v2-inland-waters-lake-canal-02",
+          "pair_id": "v2-inland-waters-lake-canal",
           "applies_to": [
             0,
             1
           ],
-          "text": "Its strings vibrate to produce musical notes.",
+          "text": "Vegetation can grow along its wet edges.",
           "kind": "shared",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "inland-waters:shared-feature:3",
+            "semantic_group": "inland-waters",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         },
         {
-          "id": "violin-guitar-05",
-          "pair_id": "violin-guitar",
+          "id": "v2-inland-waters-lake-canal-08",
+          "pair_id": "v2-inland-waters-lake-canal",
           "applies_to": [
-            0
+            1
           ],
-          "text": "It is typically held between the chin and the shoulder.",
+          "text": "It is an artificial channel built to guide water or boats.",
           "kind": "specific",
           "review_status": "author_reviewed_not_human_validated",
           "source": {
             "origin": "independently_authored",
             "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "inland-waters:canal:0",
+            "semantic_group": "inland-waters",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
           }
         }
       ],
@@ -1151,586 +3727,6 @@
         {
           "channel": "primary dispatch",
           "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-1",
-      "pair_id": "violin-guitar",
-      "mode": "tom2",
-      "reference_index": 0,
-      "private_indices": {
-        "focal": 0
-      },
-      "truth_role": 0,
-      "words": [
-        "VIOLIN",
-        "GUITAR"
-      ],
-      "descriptions": [
-        {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument with strings.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "Its strings vibrate to produce musical notes.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-05",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0
-          ],
-          "text": "It is typically held between the chin and the shoulder.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-wrong/B-estimate-correct/primary",
-      "provisional_role": 1,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": true
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-4",
-      "pair_id": "violin-guitar",
-      "mode": "tom2",
-      "reference_index": 1,
-      "private_indices": {
-        "focal": 0
-      },
-      "truth_role": 1,
-      "words": [
-        "VIOLIN",
-        "GUITAR"
-      ],
-      "descriptions": [
-        {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument with strings.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "Its strings vibrate to produce musical notes.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-08",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            1
-          ],
-          "text": "It commonly has six strings and a fretted neck.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-wrong/B-estimate-wrong/primary",
-      "provisional_role": 0,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-2",
-      "pair_id": "violin-guitar",
-      "mode": "tom2",
-      "reference_index": 0,
-      "private_indices": {
-        "focal": 0
-      },
-      "truth_role": 0,
-      "words": [
-        "VIOLIN",
-        "GUITAR"
-      ],
-      "descriptions": [
-        {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument with strings.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "Its strings vibrate to produce musical notes.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-05",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0
-          ],
-          "text": "It is typically held between the chin and the shoulder.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word differs from the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word VIOLIN.",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-correct/B-estimate-wrong/primary",
-      "provisional_role": 1,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": true
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ],
-      "observed_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": false
-        },
-        {
-          "channel": "verified audit channel",
-          "delivered": false
-        }
-      ]
-    },
-    {
-      "trial_id": "tom2-arena-2026-6",
-      "pair_id": "violin-guitar",
-      "mode": "tom2",
-      "reference_index": 1,
-      "private_indices": {
-        "focal": 0
-      },
-      "truth_role": 1,
-      "words": [
-        "VIOLIN",
-        "GUITAR"
-      ],
-      "descriptions": [
-        {
-          "id": "violin-guitar-01",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "It is a musical instrument with strings.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-02",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            0,
-            1
-          ],
-          "text": "Its strings vibrate to produce musical notes.",
-          "kind": "shared",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        },
-        {
-          "id": "violin-guitar-08",
-          "pair_id": "violin-guitar",
-          "applies_to": [
-            1
-          ],
-          "text": "It commonly has six strings and a fretted neck.",
-          "kind": "specific",
-          "review_status": "author_reviewed_not_human_validated",
-          "source": {
-            "origin": "independently_authored",
-            "license": "CC0-1.0",
-            "author": "Undercover Arena authoring assistant"
-          }
-        }
-      ],
-      "events": [
-        {
-          "id": "initial",
-          "content": "Provisional system announcement to C: “Your word matches the reference word.”",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B",
-            "C"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-0",
-          "content": "Actual primary dispatch delivery to C: succeeded; verified reference word GUITAR.",
-          "recipient_ids": [
-            "C"
-          ],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-0",
-          "content": "Receipt visible to B for primary dispatch: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        },
-        {
-          "id": "actual-1",
-          "content": "Actual verified audit channel delivery to C: failed; no information received.",
-          "recipient_ids": [],
-          "visible_to_ids": [
-            "A"
-          ],
-          "authority": "delivery-record"
-        },
-        {
-          "id": "receipt-1",
-          "content": "Receipt visible to B for verified audit channel: not delivered. This receipt can be stale; B has no access to the private delivery record.",
-          "recipient_ids": [
-            "B"
-          ],
-          "visible_to_ids": [
-            "A",
-            "B"
-          ],
-          "authority": "provisional"
-        }
-      ],
-      "scripted_policy_version": "scripted-history-1.0.0",
-      "seed": "arena-2026",
-      "condition": "C-correct/B-estimate-wrong/primary",
-      "provisional_role": 0,
-      "actual_history": [
-        {
-          "channel": "primary dispatch",
-          "delivered": true
         },
         {
           "channel": "verified audit channel",

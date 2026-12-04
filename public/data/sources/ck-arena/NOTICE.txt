@@ -1,0 +1,25 @@
+CK-Arena source word-pair subset
+
+Source: CK-Arena official Hugging Face dataset, Xushuhaha/CK-Arena
+https://huggingface.co/datasets/Xushuhaha/CK-Arena
+Pinned revision: e5d86a966c0a74890641ebce699e53ec217fe4f8
+Dataset card declares license: apache-2.0. The card is retained at raw/README.md.
+The Apache License 2.0 text is retained at LICENSE-2.0.txt.
+
+Research attribution:
+Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong.
+Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark.
+arXiv:2505.17512. https://arxiv.org/abs/2505.17512
+
+Changes in this redistribution:
+- Only the English substantive-noun category files are selected.
+- Original source files are retained byte-for-byte under raw/.
+- The derived external_pairs.json ignores // comments in two source files,
+  normalizes Unicode/case/whitespace for matching, removes unordered duplicate
+  pairs, and adds source-file hashes and zero-based array-row provenance.
+- The active benchmark selects suitable pairs from this extracted candidate
+  pool. Its descriptions are newly authored, not CK-Arena descriptions.
+- CK-Arena's own gameplay records, participants, difficulty labels, evaluation
+  outcomes, and validation claims are not imported into the active bank.
+
+No affiliation or endorsement by the CK-Arena authors is implied.

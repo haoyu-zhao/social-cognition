@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "seed": 20261203,
+  "counts": {
+    "pairs": 40,
+    "descriptions": 400,
+    "shared": 160,
+    "specific": 240,
+    "specific_per_word": 120,
+    "calibration_pairs": 8,
+    "test_pairs": 32
+  },
+  "sha256": {
+    "word_pairs.json": "9a7ab541305fc90f1342f9df59569dfa7b795535c1c93613406971428e3ea320",
+    "descriptions.json": "40c440fbda6cd92a7adfcf21b47ac65d4b7fa0ef92b64a48eaf37953a017b34e"
+  },
+  "license": "CC0-1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "protocol_version": "ua-1.0.0",
+  "review_status": "author_reviewed_not_human_validated",
+  "calibration_status": "not_empirically_calibrated",
+  "provenance": "Independently authored descriptions; no imported game database or external copyrighted stimulus text.",
+  "split_policy": "Every fifth pair by fixed authored order belongs to calibration; other pairs belong to test. All descriptions and trial variants inherit their pair split.",
+  "independence_note": "There are 40 distinct word pairs, not 400 independent semantic problems. Repeated variants share a pair cluster."
+}

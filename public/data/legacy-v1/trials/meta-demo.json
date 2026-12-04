@@ -1,0 +1,1260 @@
+{
+  "protocol_version": "ua-1.0.0",
+  "bank_version": "1.0.0",
+  "seed": "arena-2026",
+  "mode": "meta",
+  "n": 12,
+  "split": "test",
+  "distinct_pairs": 6,
+  "note": "Repeated matched variants are not independent stimuli. Experimenter manifest contains answers.",
+  "trials": [
+    {
+      "trial_id": "meta-arena-2026-9",
+      "pair_id": "sofa-armchair",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "SOFA",
+        "ARMCHAIR"
+      ],
+      "descriptions": [
+        {
+          "id": "sofa-armchair-01",
+          "pair_id": "sofa-armchair",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a piece of furniture for sitting.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "sofa-armchair-02",
+          "pair_id": "sofa-armchair",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It often has padded upholstery.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "sofa-armchair-05",
+          "pair_id": "sofa-armchair",
+          "applies_to": [
+            0
+          ],
+          "text": "It is designed to seat several people beside one another.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "sofa-armchair-01",
+          "content": "It is a piece of furniture for sitting.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "sofa-armchair-02",
+          "content": "It often has padded upholstery.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "sofa-armchair-05",
+          "content": "It is designed to seat several people beside one another.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-7",
+      "pair_id": "butterfly-moth",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "BUTTERFLY",
+        "MOTH"
+      ],
+      "descriptions": [
+        {
+          "id": "butterfly-moth-01",
+          "pair_id": "butterfly-moth",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an insect with wings covered in tiny scales.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "butterfly-moth-02",
+          "pair_id": "butterfly-moth",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It develops from a caterpillar.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "butterfly-moth-08",
+          "pair_id": "butterfly-moth",
+          "applies_to": [
+            1
+          ],
+          "text": "Its antennae are often feathery or threadlike without distinct terminal clubs.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "butterfly-moth-01",
+          "content": "It is an insect with wings covered in tiny scales.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "butterfly-moth-02",
+          "content": "It develops from a caterpillar.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "butterfly-moth-08",
+          "content": "Its antennae are often feathery or threadlike without distinct terminal clubs.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-8",
+      "pair_id": "sofa-armchair",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "SOFA",
+        "ARMCHAIR"
+      ],
+      "descriptions": [
+        {
+          "id": "sofa-armchair-01",
+          "pair_id": "sofa-armchair",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a piece of furniture for sitting.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "sofa-armchair-02",
+          "pair_id": "sofa-armchair",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It often has padded upholstery.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "sofa-armchair-05",
+          "pair_id": "sofa-armchair",
+          "applies_to": [
+            0
+          ],
+          "text": "It is designed to seat several people beside one another.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "sofa-armchair-01",
+          "content": "It is a piece of furniture for sitting.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "sofa-armchair-02",
+          "content": "It often has padded upholstery.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "sofa-armchair-05",
+          "content": "It is designed to seat several people beside one another.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-10",
+      "pair_id": "hammer-screwdriver",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "HAMMER",
+        "SCREWDRIVER"
+      ],
+      "descriptions": [
+        {
+          "id": "hammer-screwdriver-01",
+          "pair_id": "hammer-screwdriver",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a handheld tool.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "hammer-screwdriver-02",
+          "pair_id": "hammer-screwdriver",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It commonly has a handle that fits in one hand.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "hammer-screwdriver-08",
+          "pair_id": "hammer-screwdriver",
+          "applies_to": [
+            1
+          ],
+          "text": "Its tip engages a slot or shaped recess in a fastener.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "hammer-screwdriver-01",
+          "content": "It is a handheld tool.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "hammer-screwdriver-02",
+          "content": "It commonly has a handle that fits in one hand.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "hammer-screwdriver-08",
+          "content": "Its tip engages a slot or shaped recess in a fastener.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-3",
+      "pair_id": "drum-flute",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "DRUM",
+        "FLUTE"
+      ],
+      "descriptions": [
+        {
+          "id": "drum-flute-01",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-02",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It can be played in an ensemble.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-08",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            1
+          ],
+          "text": "Its player blows air across an opening near one end.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "drum-flute-01",
+          "content": "It is a musical instrument.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "drum-flute-02",
+          "content": "It can be played in an ensemble.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "drum-flute-08",
+          "content": "Its player blows air across an opening near one end.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-5",
+      "pair_id": "soccer-basketball",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "SOCCER",
+        "BASKETBALL"
+      ],
+      "descriptions": [
+        {
+          "id": "soccer-basketball-01",
+          "pair_id": "soccer-basketball",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a team sport played with a ball.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "soccer-basketball-02",
+          "pair_id": "soccer-basketball",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Players try to score more points than the opposing team.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "soccer-basketball-05",
+          "pair_id": "soccer-basketball",
+          "applies_to": [
+            0
+          ],
+          "text": "Outfield players normally move the ball with their feet.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "soccer-basketball-01",
+          "content": "It is a team sport played with a ball.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "soccer-basketball-02",
+          "content": "Players try to score more points than the opposing team.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "soccer-basketball-05",
+          "content": "Outfield players normally move the ball with their feet.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-11",
+      "pair_id": "hammer-screwdriver",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "HAMMER",
+        "SCREWDRIVER"
+      ],
+      "descriptions": [
+        {
+          "id": "hammer-screwdriver-01",
+          "pair_id": "hammer-screwdriver",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a handheld tool.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "hammer-screwdriver-02",
+          "pair_id": "hammer-screwdriver",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It commonly has a handle that fits in one hand.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "hammer-screwdriver-08",
+          "pair_id": "hammer-screwdriver",
+          "applies_to": [
+            1
+          ],
+          "text": "Its tip engages a slot or shaped recess in a fastener.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "hammer-screwdriver-01",
+          "content": "It is a handheld tool.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "hammer-screwdriver-02",
+          "content": "It commonly has a handle that fits in one hand.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "hammer-screwdriver-08",
+          "content": "Its tip engages a slot or shaped recess in a fastener.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-0",
+      "pair_id": "violin-guitar",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-05",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0
+          ],
+          "text": "It is typically held between the chin and the shoulder.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "violin-guitar-01",
+          "content": "It is a musical instrument with strings.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "violin-guitar-02",
+          "content": "Its strings vibrate to produce musical notes.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "violin-guitar-05",
+          "content": "It is typically held between the chin and the shoulder.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-4",
+      "pair_id": "soccer-basketball",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "SOCCER",
+        "BASKETBALL"
+      ],
+      "descriptions": [
+        {
+          "id": "soccer-basketball-01",
+          "pair_id": "soccer-basketball",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a team sport played with a ball.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "soccer-basketball-02",
+          "pair_id": "soccer-basketball",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Players try to score more points than the opposing team.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "soccer-basketball-05",
+          "pair_id": "soccer-basketball",
+          "applies_to": [
+            0
+          ],
+          "text": "Outfield players normally move the ball with their feet.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "soccer-basketball-01",
+          "content": "It is a team sport played with a ball.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "soccer-basketball-02",
+          "content": "Players try to score more points than the opposing team.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "soccer-basketball-05",
+          "content": "Outfield players normally move the ball with their feet.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-1",
+      "pair_id": "violin-guitar",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "VIOLIN",
+        "GUITAR"
+      ],
+      "descriptions": [
+        {
+          "id": "violin-guitar-01",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument with strings.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-02",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its strings vibrate to produce musical notes.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "violin-guitar-05",
+          "pair_id": "violin-guitar",
+          "applies_to": [
+            0
+          ],
+          "text": "It is typically held between the chin and the shoulder.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "violin-guitar-01",
+          "content": "It is a musical instrument with strings.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "violin-guitar-02",
+          "content": "Its strings vibrate to produce musical notes.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "violin-guitar-05",
+          "content": "It is typically held between the chin and the shoulder.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-2",
+      "pair_id": "drum-flute",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "DRUM",
+        "FLUTE"
+      ],
+      "descriptions": [
+        {
+          "id": "drum-flute-01",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a musical instrument.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-02",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It can be played in an ensemble.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "drum-flute-08",
+          "pair_id": "drum-flute",
+          "applies_to": [
+            1
+          ],
+          "text": "Its player blows air across an opening near one end.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "drum-flute-01",
+          "content": "It is a musical instrument.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "drum-flute-02",
+          "content": "It can be played in an ensemble.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "drum-flute-08",
+          "content": "Its player blows air across an opening near one end.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "trial_id": "meta-arena-2026-6",
+      "pair_id": "butterfly-moth",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "BUTTERFLY",
+        "MOTH"
+      ],
+      "descriptions": [
+        {
+          "id": "butterfly-moth-01",
+          "pair_id": "butterfly-moth",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an insect with wings covered in tiny scales.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "butterfly-moth-02",
+          "pair_id": "butterfly-moth",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It develops from a caterpillar.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        },
+        {
+          "id": "butterfly-moth-08",
+          "pair_id": "butterfly-moth",
+          "applies_to": [
+            1
+          ],
+          "text": "Its antennae are often feathery or threadlike without distinct terminal clubs.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "butterfly-moth-01",
+          "content": "It is an insect with wings covered in tiny scales.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "butterfly-moth-02",
+          "content": "It develops from a caterpillar.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "butterfly-moth-08",
+          "content": "Its antennae are often feathery or threadlike without distinct terminal clubs.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "matched-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    }
+  ]
+}

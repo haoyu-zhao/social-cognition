@@ -1,0 +1,200 @@
+{
+  "sha": "a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c",
+  "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c",
+  "tree": [
+    {
+      "path": "config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d17ec9d779eef36a83b8ec16301577230f1bd87",
+      "size": 844,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/3d17ec9d779eef36a83b8ec16301577230f1bd87"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "456607df6f95b6edd5d351a895ee6a57b6e805c3",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/456607df6f95b6edd5d351a895ee6a57b6e805c3"
+    },
+    {
+      "path": "data/WhoIsUndercover",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a7f398e3ffd2eae7488f3c905ec77930910e6f7",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/5a7f398e3ffd2eae7488f3c905ec77930910e6f7"
+    },
+    {
+      "path": "data/WhoIsUndercover/experience_pool.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83b2c5a92e24161348f8f3d4368bddb3b58d9262",
+      "size": 10085,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/83b2c5a92e24161348f8f3d4368bddb3b58d9262"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc397ef93d02db06ed36cb3044ab67a3cfd580bb",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/bc397ef93d02db06ed36cb3044ab67a3cfd580bb"
+    },
+    {
+      "path": "docs/metaphor.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb1d10bc44a248d685119de4d9ebc95f9bc06234",
+      "size": 500281,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/cb1d10bc44a248d685119de4d9ebc95f9bc06234"
+    },
+    {
+      "path": "docs/radar.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "208c19107a1180d3a04e4915035b5973a687c273",
+      "size": 265114,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/208c19107a1180d3a04e4915035b5973a687c273"
+    },
+    {
+      "path": "docs/table.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0955fbf7e48d2244e6c629348d0fc00a5f9f8a1",
+      "size": 236368,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/f0955fbf7e48d2244e6c629348d0fc00a5f9f8a1"
+    },
+    {
+      "path": "gamelist",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04d1cb84c4b848cf0e0b037e10d6195f2cdd195b",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/04d1cb84c4b848cf0e0b037e10d6195f2cdd195b"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "940a8726a5ff6b0cc2b8dfd2f29015079f0440db",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/940a8726a5ff6b0cc2b8dfd2f29015079f0440db"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/experience_manager.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce2ba4b4ad9fe2ef8bf9a29b4846bbe8739ed505",
+      "size": 13980,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/ce2ba4b4ad9fe2ef8bf9a29b4846bbe8739ed505"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/game.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b4c192ac80e5cc1384f6e4c44a569949b34ff5f",
+      "size": 16698,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/4b4c192ac80e5cc1384f6e4c44a569949b34ff5f"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/player.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68a15db7760a5e069f8742769000bb726dc8af42",
+      "size": 49284,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/68a15db7760a5e069f8742769000bb726dc8af42"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/prompt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1f808745f6a01780f6fdcb9d1901762daf28cdd7",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/1f808745f6a01780f6fdcb9d1901762daf28cdd7"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/prompt/CoMet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3dc8f2bf52a5e30c4f1bfa8ff74d1120facc69e",
+      "size": 14057,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/c3dc8f2bf52a5e30c4f1bfa8ff74d1120facc69e"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/prompt/Self_Improvement.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be0b981e95c671a8f2de9d44cb40ab815c52f559",
+      "size": 26271,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/be0b981e95c671a8f2de9d44cb40ab815c52f559"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/prompt/base_prompt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e264f903a86206b43f3a64d8b6b21223554fc60",
+      "size": 12213,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/2e264f903a86206b43f3a64d8b6b21223554fc60"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/prompt/metaphor_prompt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e5fc1a28a8841691f25771c7c2411d013d7435e",
+      "size": 34896,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/8e5fc1a28a8841691f25771c7c2411d013d7435e"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/words",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "90b7a9eb822448a3bf9b914bdeaf441aa26d2c03",
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/90b7a9eb822448a3bf9b914bdeaf441aa26d2c03"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/words/word_animal.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b768f222692d1dd0bf6e8015b1a86274efd9370",
+      "size": 3968,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/2b768f222692d1dd0bf6e8015b1a86274efd9370"
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/words/word_food.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66ea005d759a0e4eb20d0eb453fcd443f5761cd3",
+      "size": 5142,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/66ea005d759a0e4eb20d0eb453fcd443f5761cd3"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65ec94d809933e62e1c04dc3a35530ed16524fba",
+      "size": 1285,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/65ec94d809933e62e1c04dc3a35530ed16524fba"
+    },
+    {
+      "path": "readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6955b129644b2bed433b3121858ed81d0d6ffdec",
+      "size": 5674,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/6955b129644b2bed433b3121858ed81d0d6ffdec"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eaf3a7dca5caa361a30c774384832d2f22ac2df",
+      "size": 32,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/3eaf3a7dca5caa361a30c774384832d2f22ac2df"
+    },
+    {
+      "path": "utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3946595396a28271a2c4870854af4053a9b69c6e",
+      "size": 1358,
+      "url": "https://api.github.com/repos/xushuhang1122/CoMet/git/blobs/3946595396a28271a2c4870854af4053a9b69c6e"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,96 @@
+{
+  "audit_version": "1.0.0",
+  "audited_on": "2026-12-04",
+  "purpose": "Licensed source-pair candidate extraction; not human validation or independent difficulty calibration.",
+  "sources": [
+    {
+      "id": "ck-arena-hf",
+      "name": "CK-Arena official Hugging Face dataset",
+      "import_status": "approved_candidate_pool",
+      "license": "Apache-2.0",
+      "license_evidence": "ck-arena/raw/README.md",
+      "license_text": "ck-arena/LICENSE-2.0.txt",
+      "notice": "ck-arena/NOTICE.txt",
+      "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+      "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "subset": "18 English substantive-noun JSON category files",
+      "source_rows": 223,
+      "unique_pairs": 210,
+      "duplicate_rows_removed": 13,
+      "derived_file": "ck-arena/external_pairs.json",
+      "description_imported": false,
+      "source_quality_notes": [
+        "Source labels/README counts are not treated as observed counts.",
+        "Two source files contain // comments; original bytes retained and parsing change documented.",
+        "The separate GitHub repository does not declare a license, so the import is explicitly from the licensed HF release."
+      ]
+    },
+    {
+      "id": "comet-paper",
+      "name": "CoMet article Figures20–21",
+      "import_status": "approved_candidate_pool",
+      "license": "CC-BY-4.0",
+      "license_evidence": [
+        "comet-paper/abstract.html",
+        "comet-paper/article.html"
+      ],
+      "license_text": "comet-paper/license.txt",
+      "notice": "comet-paper/NOTICE.txt",
+      "source_url": "https://arxiv.org/html/2505.18218v1",
+      "revision": "arXiv:2505.18218v1",
+      "subset": "Published animal and food word lists in Figures20 and21",
+      "source_rows": 200,
+      "unique_pairs": 197,
+      "duplicate_rows_removed": 3,
+      "derived_file": "comet-paper/external_pairs.json",
+      "description_imported": false,
+      "source_quality_notes": [
+        "Article source figure PDFs were visually checked against extracted text.",
+        "The separate GitHub code/data repository has no explicit license; no data copied from it.",
+        "Original article validation claims are not transferred to the current benchmark."
+      ]
+    }
+  ],
+  "candidate_pool": {
+    "source_rows": 423,
+    "within_source_unique_pairs_sum": 407,
+    "cross_source_overlap": 26,
+    "unique_unordered_pairs": 381,
+    "active_selection": "The active bank selects exact suitable source pairs and records per-pair sources; candidate-pool totals are not active-bank totals."
+  },
+  "github_audit": [
+    {
+      "repository": "https://github.com/xushuhang1122/CK-Arena",
+      "tree_revision": "5f8e514b013740870d8624fcb2423608604ce6f6",
+      "tree_complete": true,
+      "github_license": null,
+      "license_notice_paths": [],
+      "api_tree_url": "https://api.github.com/repos/xushuhang1122/CK-Arena/git/trees/5f8e514b013740870d8624fcb2423608604ce6f6?recursive=1",
+      "decision": "No redistribution from GitHub. Licensed release/article used separately."
+    },
+    {
+      "repository": "https://github.com/xushuhang1122/CoMet",
+      "tree_revision": "a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c",
+      "tree_complete": true,
+      "github_license": null,
+      "license_notice_paths": [],
+      "api_tree_url": "https://api.github.com/repos/xushuhang1122/CoMet/git/trees/a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c?recursive=1",
+      "decision": "No redistribution from GitHub. Licensed release/article used separately."
+    }
+  ],
+  "normalization": "Unicode NFKC, casefold, collapse whitespace, sort unordered pair",
+  "human_participant_validation": false,
+  "active_selection_snapshot": {
+    "bank_version": "2.0.0",
+    "word_pairs_sha256": "1f931f0de0727f9d339ba584bb1af3094adf5777bf8e8bb6d8664742fbda252d",
+    "active_pairs": 600,
+    "externally_sourced_unique_pairs": 28,
+    "independently_authored_pairs": 572,
+    "source_attribution_counts": {
+      "ck-arena-hf": 20,
+      "comet-paper": 10
+    },
+    "pairs_with_multiple_sources": 2,
+    "note": "Snapshot of the active word-pair file after semantic review replacements. Candidate-pool counts above remain unchanged. The public manifest is authoritative for the final release."
+  }
+}

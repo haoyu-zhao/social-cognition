@@ -1,0 +1,120 @@
+{
+  "repository": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+  "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/README.md",
+      "sha256": "b30268895dc8ec541ac74fbd26995b24f321327ef636f66e93eea140b3328049",
+      "bytes": 3589
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+      "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+      "bytes": 371
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+      "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a",
+      "bytes": 658
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+      "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9",
+      "bytes": 246
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+      "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43",
+      "bytes": 293
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Electronic%20Components_10.json",
+      "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531",
+      "bytes": 321
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+      "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf",
+      "bytes": 216
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+      "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0",
+      "bytes": 839
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+      "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c",
+      "bytes": 409
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+      "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e",
+      "bytes": 286
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+      "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161",
+      "bytes": 377
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+      "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322",
+      "bytes": 200
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+      "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22",
+      "bytes": 567
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+      "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da",
+      "bytes": 200
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+      "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+      "bytes": 252
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+      "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+      "bytes": 177
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+      "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46",
+      "bytes": 227
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+      "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+      "bytes": 498
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+      "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+      "sha256": "72df9a6f812262260e9a91e24698077bbdc843f084e3bec56b3c7ec3310ce077",
+      "bytes": 86
+    }
+  ]
+}

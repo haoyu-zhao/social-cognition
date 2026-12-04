@@ -1,0 +1,110 @@
+[
+  {
+    "filename": "meta-demo.json",
+    "n": 24,
+    "mode": "meta",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "34810add98f1584d301e088c5d5d2237bffa71cb39cada0d69a572886397079a",
+    "distinct_pairs": 12
+  },
+  {
+    "filename": "meta-quick.json",
+    "n": 100,
+    "mode": "meta",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "fc1036ea3cff358d221d2b1a0d0e794e77ed257ad27c0d6f84a47a3422efff17",
+    "distinct_pairs": 50
+  },
+  {
+    "filename": "meta-pilot.json",
+    "n": 240,
+    "mode": "meta",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "3544d61c0bd5592ffd13a979ae7952cbbb5325ed202569a18d7292224c73583e",
+    "distinct_pairs": 120
+  },
+  {
+    "filename": "meta-full.json",
+    "n": 600,
+    "mode": "meta",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "286b86f7befcaaaf1387784a9c3c9f4b441975d2d74c6ae5a27b59448efef232",
+    "distinct_pairs": 300
+  },
+  {
+    "filename": "tom1-demo.json",
+    "n": 24,
+    "mode": "tom1",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "7c493675fd58e1b64f95ccbb9960388b2b448a5e4d62474be08c270f9a4537f7",
+    "distinct_pairs": 3
+  },
+  {
+    "filename": "tom1-quick.json",
+    "n": 100,
+    "mode": "tom1",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "74e22d6afdd31b01f65de06bb639ec010f3241f2f8d2318c6f3266fea20112f1",
+    "distinct_pairs": 13
+  },
+  {
+    "filename": "tom1-pilot.json",
+    "n": 240,
+    "mode": "tom1",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "3480965ddf8ed1ec4c56f02f4fae42c7d4cae9e5dbc7888a7516a3dec90a78c6",
+    "distinct_pairs": 30
+  },
+  {
+    "filename": "tom1-full.json",
+    "n": 600,
+    "mode": "tom1",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "1fb6096b26820625dbdf3bc1bbdb8f9407bab688ca1fe49e0cb76eb8566b4f74",
+    "distinct_pairs": 75
+  },
+  {
+    "filename": "tom2-demo.json",
+    "n": 24,
+    "mode": "tom2",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "59517279c58bb98209ec61111f32bfe55abce185fc5b01cea83a31b094fd4823",
+    "distinct_pairs": 3
+  },
+  {
+    "filename": "tom2-quick.json",
+    "n": 100,
+    "mode": "tom2",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "be6ceb634b01594e8d1e8d6691203eb76cdfaf43c3e800747b78b5bb90f9fecb",
+    "distinct_pairs": 13
+  },
+  {
+    "filename": "tom2-pilot.json",
+    "n": 240,
+    "mode": "tom2",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "461ef96c6bfafcebed17d4daa7a1b2ee5b12e1c10487e074f9d59d7936ff885a",
+    "distinct_pairs": 30
+  },
+  {
+    "filename": "tom2-full.json",
+    "n": 600,
+    "mode": "tom2",
+    "sampling_design": "counterfactual-matched",
+    "sampling_design_version": "ua-sampling-2.0.0",
+    "sha256": "5138c5b1b127c29bc9384aee07f7b36c2a48028ef10ca2d26bab6182effe9b3b",
+    "distinct_pairs": 75
+  }
+]

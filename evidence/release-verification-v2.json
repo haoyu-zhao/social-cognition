@@ -1,0 +1,41 @@
+{
+  "verified_at": "2026-12-04T02:05:59.819447+00:00",
+  "host": "Huawei development server",
+  "unit_tests": {
+    "files": 9,
+    "passed": 185,
+    "failed": 0
+  },
+  "browser_tests": {
+    "passed": 56,
+    "failed": 0,
+    "desktop_cases": 28,
+    "mobile_cases": 28,
+    "duration_seconds_rounded": 108
+  },
+  "production_build": "passed",
+  "bank_rebuild": "byte-identical",
+  "frozen_trial_manifests": 32,
+  "visual_review": {
+    "desktop": 1440,
+    "mobile": 390,
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "screenshots": 21,
+    "horizontal_overflow": false,
+    "perspective_overlap": false
+  },
+  "real_api": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "protocols": 4,
+    "valid_trials": 400,
+    "excluded_trials": 0,
+    "requests": 1201,
+    "format_retries": 1
+  },
+  "static_meta_max_error": 1.615e-06,
+  "joint_meta_max_error": 2.55e-07,
+  "notes": "No human-participant or empirical psychometric validation is claimed. CI/public deployment are recorded separately."
+}

@@ -1,0 +1,8 @@
+{
+  "status": "byte-identical",
+  "files": {
+    "public/data/word_pairs.json": "1f931f0de0727f9d339ba584bb1af3094adf5777bf8e8bb6d8664742fbda252d",
+    "public/data/descriptions.json": "83c58a53d47905b70af7797bc57ee20ff1ddbdb3fc56e6a9113591f81950c0f4",
+    "public/data/manifest.json": "3b267a7412f0da192dd242d1f800826225d5bad08f2b03b8b166432b58106cc6"
+  }
+}

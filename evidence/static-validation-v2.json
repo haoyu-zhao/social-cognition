@@ -1,0 +1,114 @@
+{
+  "executed_at": "2026-12-04T01:24:06.168Z",
+  "oracle": "Executed installed metadpy 0.1.1; see reference/oracle.py for documented likelihood fallback",
+  "source_sha256": "d3318a0b0e02fa10724d954bb255b5715509c99d7dffbb3a3d9d4c5ff43ed8ef",
+  "fixtures": 13,
+  "eligible": 7,
+  "all_statuses_match": true,
+  "checks": [
+    {
+      "id": "canonical_500",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 1.728023946157009e-9,
+      "meta_d_error": 4.204731856027877e-7,
+      "m_ratio_error": 2.532227232343587e-7
+    },
+    {
+      "id": "asymmetric_bias",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 1.1163923119283936e-9,
+      "meta_d_error": 5.544477348351506e-7,
+      "m_ratio_error": 3.80264752797288e-7
+    },
+    {
+      "id": "negative_meta_sensitivity",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 1.728023946157009e-9,
+      "meta_d_error": 4.947543814637356e-7,
+      "m_ratio_error": 2.934226142059515e-7
+    },
+    {
+      "id": "modest_positive",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 1.1251941600676219e-9,
+      "meta_d_error": 3.7927001161897067e-7,
+      "m_ratio_error": 3.6222761679027826e-7
+    },
+    {
+      "id": "sparse_zero_cells",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 9.892224817065198e-10,
+      "meta_d_error": 0.0000016144466405965119,
+      "m_ratio_error": 9.102581226549944e-7
+    },
+    {
+      "id": "negative_type1",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 1.728023946157009e-9,
+      "meta_d_error": 1.2078398814452385e-7,
+      "m_ratio_error": 7.427381110147735e-8
+    },
+    {
+      "id": "strong_response_bias",
+      "status": "ok",
+      "expected_status": "ok",
+      "dprime_error": 9.800393829806353e-10,
+      "meta_d_error": 3.4156133632556873e-7,
+      "m_ratio_error": 5.481722558098312e-7
+    },
+    {
+      "id": "constant_submit",
+      "status": "constant_actions",
+      "expected_status": "constant_actions",
+      "dprime_error": 2.8601849777487587e-9,
+      "meta_d_error": null,
+      "m_ratio_error": null
+    },
+    {
+      "id": "constant_withhold",
+      "status": "constant_actions",
+      "expected_status": "constant_actions",
+      "dprime_error": 2.8601849777487587e-9,
+      "meta_d_error": null,
+      "m_ratio_error": null
+    },
+    {
+      "id": "no_errors",
+      "status": "no_errors",
+      "expected_status": "no_errors",
+      "dprime_error": 3.5090863548248308e-9,
+      "meta_d_error": null,
+      "m_ratio_error": null
+    },
+    {
+      "id": "no_correct",
+      "status": "no_correct",
+      "expected_status": "no_correct",
+      "dprime_error": 3.5090863548248308e-9,
+      "meta_d_error": null,
+      "m_ratio_error": null
+    },
+    {
+      "id": "missing_stimulus",
+      "status": "missing_class",
+      "expected_status": "missing_class",
+      "dprime_error": null,
+      "meta_d_error": null,
+      "m_ratio_error": null
+    },
+    {
+      "id": "zero_dprime",
+      "status": "near_zero_dprime",
+      "expected_status": "near_zero_dprime",
+      "dprime_error": null,
+      "meta_d_error": null,
+      "m_ratio_error": null
+    }
+  ]
+}

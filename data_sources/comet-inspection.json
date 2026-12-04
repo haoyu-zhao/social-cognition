@@ -1,0 +1,32 @@
+{
+  "revision": "a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c",
+  "assets_inspected_not_redistributed": [
+    {
+      "path": "readme.md",
+      "url": "https://raw.githubusercontent.com/xushuhang1122/CoMet/a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c/readme.md",
+      "sha256": "655f2e2610836478ebbcc65578f8ce6127af7e11ebe479c85b0e87dcf259eac7",
+      "bytes": 5674,
+      "license_mentions": []
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/words/word_animal.json",
+      "url": "https://raw.githubusercontent.com/xushuhang1122/CoMet/a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c/gamelist/WhoIsUndercover/words/word_animal.json",
+      "sha256": "a4a06973ba69dd5fb7d37c51832fe7adec480fdbbbc40e9517dfdcfb73d75da4",
+      "bytes": 3968,
+      "strict_json_valid": false,
+      "parse_error": "Expecting value: line 331 column 1 (char 3967)",
+      "inspection_only_repair": "Removed trailing comma(s) before closing brackets.",
+      "top_level_type": "list",
+      "top_level_count": 82
+    },
+    {
+      "path": "gamelist/WhoIsUndercover/words/word_food.json",
+      "url": "https://raw.githubusercontent.com/xushuhang1122/CoMet/a36ecc351f0140c1c99fa5ffcbfc87fd1b136d4c/gamelist/WhoIsUndercover/words/word_food.json",
+      "sha256": "561e0486fe321a6814b9b4f63b380364b56ec61bd4fe6a4a66a12f91f9f01ac6",
+      "bytes": 5142,
+      "strict_json_valid": true,
+      "top_level_type": "list",
+      "top_level_count": 100
+    }
+  ]
+}

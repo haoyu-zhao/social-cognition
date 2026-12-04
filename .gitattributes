@@ -1,0 +1,3 @@
+# Preserve audited source snapshots and license bytes, including upstream CRLF.
+data_sources/** -text -whitespace
+public/data/sources/** -text -whitespace
