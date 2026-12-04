@@ -96,5 +96,83 @@
       "fit_status": "available",
       "reward": 817
     }
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "file": "v2-followup-deepseek-flash-disabled-uncapped.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.58,
+      "action_rate": 1,
+      "dprime": 1.3663470086267049,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "constant_actions",
+      "reward": -80
+    },
+    "transport": "Production API adapter on Huawei"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "medium"
+    },
+    "file": "v2-followup-deepseek-flash-medium-uncapped.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 1,
+      "action_rate": 0.96,
+      "dprime": 4.667537150562811,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "no_errors",
+      "reward": 1162
+    },
+    "transport": "Production API adapter on Huawei"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 100,
+    "bank_version": "2.0.0",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "file": "v2-followup-hy4-flash-disabled-uncapped.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.92,
+      "action_rate": 0.96,
+      "dprime": 3.3011901419361047,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "insufficient_action_variation",
+      "reward": 991
+    },
+    "transport": "Production API adapter on Huawei"
   }
 ]

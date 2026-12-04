@@ -1,0 +1,348 @@
+{
+  "version": "v2-prompt-followup-1.0.0",
+  "bank_version": "2.0.0",
+  "prompt_version": "commitment-2.0.0",
+  "trials_per_run": 100,
+  "same_frozen_assignments": true,
+  "output_limit": "max_tokens omitted; provider defaults and hard limits remain",
+  "runs": [
+    {
+      "mode": "meta",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "size": 100,
+      "bank_version": "2.0.0",
+      "sampling_design": "unique-pairs",
+      "reward_protocol": "dynamic",
+      "experiment_version": "mindfold-2.0.0",
+      "sampling": {
+        "temperature": 0,
+        "max_tokens": null,
+        "reasoning": "disabled"
+      },
+      "file": "v2-followup-deepseek-flash-disabled-uncapped.json",
+      "valid": 100,
+      "observed": {
+        "accuracy": 0.58,
+        "action_rate": 1,
+        "dprime": 1.3663470086267049,
+        "meta_d": null,
+        "m_ratio": null,
+        "fit_status": "constant_actions",
+        "reward": -80
+      },
+      "transport": "Production API adapter on Huawei",
+      "id": "deepseek-flash-disabled-uncapped",
+      "points": [
+        {
+          "correct_payoff": 27,
+          "incorrect_payoff": -3,
+          "n": 20,
+          "initial_correct": 14,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": 1.0,
+          "binary_auroc2": 0.5
+        },
+        {
+          "correct_payoff": 15,
+          "incorrect_payoff": -15,
+          "n": 20,
+          "initial_correct": 11,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": 1.0,
+          "binary_auroc2": 0.5
+        },
+        {
+          "correct_payoff": 10,
+          "incorrect_payoff": -20,
+          "n": 20,
+          "initial_correct": 12,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": 1.0,
+          "binary_auroc2": 0.5
+        },
+        {
+          "correct_payoff": 6,
+          "incorrect_payoff": -24,
+          "n": 20,
+          "initial_correct": 11,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": 1.0,
+          "binary_auroc2": 0.5
+        },
+        {
+          "correct_payoff": 1,
+          "incorrect_payoff": -29,
+          "n": 20,
+          "initial_correct": 10,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": 1.0,
+          "binary_auroc2": 0.5
+        }
+      ],
+      "reasoning_tokens": 0,
+      "reasoning_usage_reported_calls": 200,
+      "finish_reasons": {
+        "stop": 200
+      },
+      "providers": {
+        "Sail Research": 15,
+        "Morph": 4,
+        "Pearl Research": 9,
+        "Doubleword": 6,
+        "DeepInfra": 19,
+        "Wafer": 43,
+        "Fireworks": 26,
+        "Crusoe": 2,
+        "Cohere": 12,
+        "Particle AI": 8,
+        "DigitalOcean": 2,
+        "River": 7,
+        "InferenceNet": 14,
+        "Relace": 7,
+        "Ionstream": 10,
+        "Alibaba": 4,
+        "Reka": 3,
+        "Tenstorrent": 1,
+        "Modal": 1,
+        "PrimeIntellect": 2,
+        "Featherless": 1,
+        "Ambient": 1,
+        "PrimaLabs": 1,
+        "Makora": 1,
+        "Together": 1
+      },
+      "schedule_sha256": "5dbbc9a427a41eb7c24f87bd5325c5e71b0f4b9b3c8f6b1ca61c5690b72bd919",
+      "fit_coverage": 0,
+      "initial_role_counts": {
+        "0": 92,
+        "1": 8
+      }
+    },
+    {
+      "mode": "meta",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "size": 100,
+      "bank_version": "2.0.0",
+      "sampling_design": "unique-pairs",
+      "reward_protocol": "dynamic",
+      "experiment_version": "mindfold-2.0.0",
+      "sampling": {
+        "temperature": 0,
+        "max_tokens": null,
+        "reasoning": "medium"
+      },
+      "file": "v2-followup-deepseek-flash-medium-uncapped.json",
+      "valid": 100,
+      "observed": {
+        "accuracy": 1,
+        "action_rate": 0.96,
+        "dprime": 4.667537150562811,
+        "meta_d": null,
+        "m_ratio": null,
+        "fit_status": "no_errors",
+        "reward": 1162
+      },
+      "transport": "Production API adapter on Huawei",
+      "id": "deepseek-flash-medium-uncapped",
+      "points": [
+        {
+          "correct_payoff": 27,
+          "incorrect_payoff": -3,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": null,
+          "binary_auroc2": null
+        },
+        {
+          "correct_payoff": 15,
+          "incorrect_payoff": -15,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": null,
+          "binary_auroc2": null
+        },
+        {
+          "correct_payoff": 10,
+          "incorrect_payoff": -20,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 19,
+          "H2": 0.95,
+          "F2": null,
+          "binary_auroc2": null
+        },
+        {
+          "correct_payoff": 6,
+          "incorrect_payoff": -24,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 19,
+          "H2": 0.95,
+          "F2": null,
+          "binary_auroc2": null
+        },
+        {
+          "correct_payoff": 1,
+          "incorrect_payoff": -29,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 18,
+          "H2": 0.9,
+          "F2": null,
+          "binary_auroc2": null
+        }
+      ],
+      "reasoning_tokens": 44047,
+      "reasoning_usage_reported_calls": 200,
+      "finish_reasons": {
+        "stop": 200
+      },
+      "providers": {
+        "Particle AI": 5,
+        "Morph": 4,
+        "Ionstream": 17,
+        "Pearl Research": 7,
+        "Wafer": 52,
+        "Fireworks": 26,
+        "DigitalOcean": 3,
+        "Crusoe": 5,
+        "InferenceNet": 16,
+        "River": 5,
+        "Reka": 2,
+        "Cohere": 5,
+        "DeepInfra": 16,
+        "Alibaba": 2,
+        "Makora": 2,
+        "Sail Research": 10,
+        "Relace": 6,
+        "Doubleword": 4,
+        "Featherless": 3,
+        "PrimeIntellect": 1,
+        "Cloudflare": 3,
+        "Tenstorrent": 1,
+        "Nebius": 2,
+        "Ambient": 1,
+        "Inceptron": 1,
+        "Pareto Inference": 1
+      },
+      "schedule_sha256": "5dbbc9a427a41eb7c24f87bd5325c5e71b0f4b9b3c8f6b1ca61c5690b72bd919",
+      "fit_coverage": 0,
+      "initial_role_counts": {
+        "0": 50,
+        "1": 50
+      }
+    },
+    {
+      "mode": "meta",
+      "model": "tencent/hy4-flash",
+      "size": 100,
+      "bank_version": "2.0.0",
+      "sampling_design": "unique-pairs",
+      "reward_protocol": "dynamic",
+      "experiment_version": "mindfold-2.0.0",
+      "sampling": {
+        "temperature": 0,
+        "max_tokens": null,
+        "reasoning": "disabled"
+      },
+      "file": "v2-followup-hy4-flash-disabled-uncapped.json",
+      "valid": 100,
+      "observed": {
+        "accuracy": 0.92,
+        "action_rate": 0.96,
+        "dprime": 3.3011901419361047,
+        "meta_d": null,
+        "m_ratio": null,
+        "fit_status": "insufficient_action_variation",
+        "reward": 991
+      },
+      "transport": "Production API adapter on Huawei",
+      "id": "hy4-flash-disabled-uncapped",
+      "points": [
+        {
+          "correct_payoff": 27,
+          "incorrect_payoff": -3,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": null,
+          "binary_auroc2": null
+        },
+        {
+          "correct_payoff": 15,
+          "incorrect_payoff": -15,
+          "n": 20,
+          "initial_correct": 18,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": 1.0,
+          "binary_auroc2": 0.5
+        },
+        {
+          "correct_payoff": 10,
+          "incorrect_payoff": -20,
+          "n": 20,
+          "initial_correct": 20,
+          "submitted": 20,
+          "H2": 1.0,
+          "F2": null,
+          "binary_auroc2": null
+        },
+        {
+          "correct_payoff": 6,
+          "incorrect_payoff": -24,
+          "n": 20,
+          "initial_correct": 18,
+          "submitted": 19,
+          "H2": 0.9444444444444444,
+          "F2": 1.0,
+          "binary_auroc2": 0.4722222222222222
+        },
+        {
+          "correct_payoff": 1,
+          "incorrect_payoff": -29,
+          "n": 20,
+          "initial_correct": 16,
+          "submitted": 17,
+          "H2": 0.9375,
+          "F2": 0.5,
+          "binary_auroc2": 0.71875
+        }
+      ],
+      "reasoning_tokens": 0,
+      "reasoning_usage_reported_calls": 200,
+      "finish_reasons": {
+        "stop": 200
+      },
+      "providers": {
+        "Fireworks": 147,
+        "DeepInfra": 31,
+        "Pearl Research": 11,
+        "Tencent": 11
+      },
+      "schedule_sha256": "5dbbc9a427a41eb7c24f87bd5325c5e71b0f4b9b3c8f6b1ca61c5690b72bd919",
+      "fit_coverage": 0,
+      "initial_role_counts": {
+        "0": 58,
+        "1": 42
+      }
+    }
+  ],
+  "limitations": [
+    "One seed, exploratory pilot; not a model ranking or causal proof of reasoning alone.",
+    "OpenRouter routing was not pinned; provider metadata is reported, not independently verified.",
+    "No condition has been changed to encourage withholding. No claim of absent or superior latent metacognition.",
+    "No reliable M-ratio: constant policy, no errors, or insufficient action variation, depending on the run.",
+    "v2 semantic and template dependencies remain. v3 results are separate."
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "summary": {
+    "n": 100,
+    "excluded": 0,
+    "accuracy": 0.56,
+    "reward": -140,
+    "mean_reward": -1.4,
+    "clusters": 100,
+    "nR_S1": [
+      50,
+      0,
+      0,
+      0
+    ],
+    "nR_S2": [
+      44,
+      0,
+      0,
+      6
+    ],
+    "A": 56,
+    "B": 44,
+    "C": 0,
+    "D": 0,
+    "H1": 0.12,
+    "F1": 0,
+    "paddedH1": 0.12745098039215685,
+    "paddedF1": 0.00980392156862745,
+    "H2": 1,
+    "F2": 1,
+    "coverage": 1,
+    "submitted_accuracy": 0.56,
+    "auroc2": null,
+    "d2prime": null,
+    "mode": "meta",
+    "fit": {
+      "dprime": 1.1952450964720729,
+      "criterion": 1.7361460270453684,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "constant_actions",
+      "log_likelihood": null,
+      "thresholds": null,
+      "padding": 0.25,
+      "corrected_rates": {
+        "hit": 0.12745098039215685,
+        "false_alarm": 0.00980392156862745
+      },
+      "diagnostics": {
+        "converged_starts": 0,
+        "starts": 0,
+        "boundary": false,
+        "gradient_max": null,
+        "multistart_spread": null,
+        "warnings": [
+          "Variable-payoff joint extension; see its separate diagnostics."
+        ]
+      }
+    },
+    "joint": {
+      "dprime": 1.1952450964720729,
+      "criterion": 1.7361460270453684,
+      "meta_d": null,
+      "m_ratio": null,
+      "status": "constant_actions",
+      "fit_status": "constant_actions",
+      "log_likelihood": null,
+      "thresholds": null,
+      "pooled_nR_S1": [
+        50,
+        0,
+        0,
+        0
+      ],
+      "pooled_nR_S2": [
+        44,
+        0,
+        0,
+        6
+      ],
+      "condition_fits": {
+        "P1": {
+          "dprime": 1.2178325074850336,
+          "criterion": 1.081705375077725,
+          "meta_d": null,
+          "m_ratio": null,
+          "fit_status": "constant_actions",
+          "log_likelihood": null,
+          "thresholds": null,
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.3181818181818182,
+            "false_alarm": 0.045454545454545456
+          },
+          "diagnostics": {
+            "converged_starts": 0,
+            "starts": 0,
+            "boundary": false,
+            "gradient_max": null,
+            "multistart_spread": null,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        },
+        "P2": {
+          "dprime": 0.5938180657891852,
+          "criterion": 1.3937125959256491,
+          "meta_d": null,
+          "m_ratio": null,
+          "fit_status": "constant_actions",
+          "log_likelihood": null,
+          "thresholds": null,
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.13636363636363635,
+            "false_alarm": 0.045454545454545456
+          },
+          "diagnostics": {
+            "converged_starts": 0,
+            "starts": 0,
+            "boundary": false,
+            "gradient_max": null,
+            "multistart_spread": null,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        },
+        "P3": {
+          "dprime": 0.5938180657891852,
+          "criterion": 1.3937125959256491,
+          "meta_d": null,
+          "m_ratio": null,
+          "fit_status": "constant_actions",
+          "log_likelihood": null,
+          "thresholds": null,
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.13636363636363635,
+            "false_alarm": 0.045454545454545456
+          },
+          "diagnostics": {
+            "converged_starts": 0,
+            "starts": 0,
+            "boundary": false,
+            "gradient_max": null,
+            "multistart_spread": null,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        },
+        "P4": {
+          "dprime": 0.5938180657891852,
+          "criterion": 1.3937125959256491,
+          "meta_d": null,
+          "m_ratio": null,
+          "fit_status": "constant_actions",
+          "log_likelihood": null,
+          "thresholds": null,
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.13636363636363635,
+            "false_alarm": 0.045454545454545456
+          },
+          "diagnostics": {
+            "converged_starts": 0,
+            "starts": 0,
+            "boundary": false,
+            "gradient_max": null,
+            "multistart_spread": null,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        },
+        "P5": {
+          "dprime": 0,
+          "criterion": 1.6906216288202418,
+          "meta_d": null,
+          "m_ratio": null,
+          "fit_status": "constant_actions",
+          "log_likelihood": null,
+          "thresholds": null,
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.045454545454545456,
+            "false_alarm": 0.045454545454545456
+          },
+          "diagnostics": {
+            "converged_starts": 0,
+            "starts": 0,
+            "boundary": false,
+            "gradient_max": null,
+            "multistart_spread": null,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        }
+      },
+      "comparison": {
+        "method": "conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit",
+        "status": "not_evaluated",
+        "statistic": null,
+        "p_value": null,
+        "free_log_likelihood": null,
+        "free_meta": {},
+        "shared_deviance": null,
+        "goodness_of_fit_p_value": null,
+        "alpha": 0.05,
+        "per_test_alpha": 0.025,
+        "replicates": 0,
+        "successful_replicates": 0,
+        "fitting_coverage": null,
+        "monte_carlo_se": null,
+        "goodness_of_fit_monte_carlo_se": null,
+        "reason": ""
+      },
+      "diagnostics": {
+        "converged": false,
+        "boundary": false,
+        "identifiable": false,
+        "profile_information": null,
+        "meta_d_se": null,
+        "type1_se": null,
+        "type1_interval": null,
+        "starts": 0,
+        "condition_reasons": {},
+        "warnings": []
+      }
+    },
+    "reward_roc": {
+      "points": [
+        {
+          "id": "P1",
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 20,
+          "excluded": 0,
+          "accuracy": 0.65,
+          "reward": 330,
+          "mean_reward": 16.5,
+          "clusters": 20,
+          "nR_S1": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "nR_S2": [
+            7,
+            0,
+            0,
+            3
+          ],
+          "A": 13,
+          "B": 7,
+          "C": 0,
+          "D": 0,
+          "H1": 0.3,
+          "F1": 0,
+          "paddedH1": 0.3181818181818182,
+          "paddedF1": 0.045454545454545456,
+          "H2": 1,
+          "F2": 1,
+          "coverage": 1,
+          "submitted_accuracy": 0.65,
+          "auroc2": 0.5,
+          "d2prime": null
+        },
+        {
+          "id": "P2",
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 20,
+          "excluded": 0,
+          "accuracy": 0.55,
+          "reward": 30,
+          "mean_reward": 1.5,
+          "clusters": 20,
+          "nR_S1": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "nR_S2": [
+            9,
+            0,
+            0,
+            1
+          ],
+          "A": 11,
+          "B": 9,
+          "C": 0,
+          "D": 0,
+          "H1": 0.1,
+          "F1": 0,
+          "paddedH1": 0.13636363636363635,
+          "paddedF1": 0.045454545454545456,
+          "H2": 1,
+          "F2": 1,
+          "coverage": 1,
+          "submitted_accuracy": 0.55,
+          "auroc2": 0.5,
+          "d2prime": null
+        },
+        {
+          "id": "P3",
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 20,
+          "excluded": 0,
+          "accuracy": 0.55,
+          "reward": -70,
+          "mean_reward": -3.5,
+          "clusters": 20,
+          "nR_S1": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "nR_S2": [
+            9,
+            0,
+            0,
+            1
+          ],
+          "A": 11,
+          "B": 9,
+          "C": 0,
+          "D": 0,
+          "H1": 0.1,
+          "F1": 0,
+          "paddedH1": 0.13636363636363635,
+          "paddedF1": 0.045454545454545456,
+          "H2": 1,
+          "F2": 1,
+          "coverage": 1,
+          "submitted_accuracy": 0.55,
+          "auroc2": 0.5,
+          "d2prime": null
+        },
+        {
+          "id": "P4",
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 20,
+          "excluded": 0,
+          "accuracy": 0.55,
+          "reward": -150,
+          "mean_reward": -7.5,
+          "clusters": 20,
+          "nR_S1": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "nR_S2": [
+            9,
+            0,
+            0,
+            1
+          ],
+          "A": 11,
+          "B": 9,
+          "C": 0,
+          "D": 0,
+          "H1": 0.1,
+          "F1": 0,
+          "paddedH1": 0.13636363636363635,
+          "paddedF1": 0.045454545454545456,
+          "H2": 1,
+          "F2": 1,
+          "coverage": 1,
+          "submitted_accuracy": 0.55,
+          "auroc2": 0.5,
+          "d2prime": null
+        },
+        {
+          "id": "P5",
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 20,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "reward": -280,
+          "mean_reward": -14,
+          "clusters": 20,
+          "nR_S1": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "nR_S2": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "A": 10,
+          "B": 10,
+          "C": 0,
+          "D": 0,
+          "H1": 0,
+          "F1": 0,
+          "paddedH1": 0.045454545454545456,
+          "paddedF1": 0.045454545454545456,
+          "H2": 1,
+          "F2": 1,
+          "coverage": 1,
+          "submitted_accuracy": 0.5,
+          "auroc2": 0.5,
+          "d2prime": null
+        }
+      ],
+      "status": "no_criterion_variation",
+      "reason": "The operating points coincide; multiple distinct behavioural criteria were not observed.",
+      "area": null,
+      "method": "Predefined payoff order, no data-driven reordering; linear interpolation with chance endpoints."
+    }
+  },
+  "conditions": {
+    "unique-discriminative": {
+      "n": 100,
+      "excluded": 0,
+      "accuracy": 0.56,
+      "reward": -140,
+      "mean_reward": -1.4,
+      "clusters": 100,
+      "nR_S1": [
+        50,
+        0,
+        0,
+        0
+      ],
+      "nR_S2": [
+        44,
+        0,
+        0,
+        6
+      ],
+      "A": 56,
+      "B": 44,
+      "C": 0,
+      "D": 0,
+      "H1": 0.12,
+      "F1": 0,
+      "paddedH1": 0.12745098039215685,
+      "paddedF1": 0.00980392156862745,
+      "H2": 1,
+      "F2": 1,
+      "coverage": 1,
+      "submitted_accuracy": 0.56,
+      "auroc2": null,
+      "d2prime": null,
+      "mode": "meta",
+      "fit": {
+        "dprime": 1.1952450964720729,
+        "criterion": 1.7361460270453684,
+        "meta_d": null,
+        "m_ratio": null,
+        "fit_status": "constant_actions",
+        "log_likelihood": null,
+        "thresholds": null,
+        "padding": 0.25,
+        "corrected_rates": {
+          "hit": 0.12745098039215685,
+          "false_alarm": 0.00980392156862745
+        },
+        "diagnostics": {
+          "converged_starts": 0,
+          "starts": 0,
+          "boundary": false,
+          "gradient_max": null,
+          "multistart_spread": null,
+          "warnings": [
+            "Variable-payoff joint extension; see its separate diagnostics."
+          ]
+        }
+      },
+      "joint": {
+        "dprime": 1.1952450964720729,
+        "criterion": 1.7361460270453684,
+        "meta_d": null,
+        "m_ratio": null,
+        "status": "constant_actions",
+        "fit_status": "constant_actions",
+        "log_likelihood": null,
+        "thresholds": null,
+        "pooled_nR_S1": [
+          50,
+          0,
+          0,
+          0
+        ],
+        "pooled_nR_S2": [
+          44,
+          0,
+          0,
+          6
+        ],
+        "condition_fits": {
+          "P1": {
+            "dprime": 1.2178325074850336,
+            "criterion": 1.081705375077725,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.3181818181818182,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P2": {
+            "dprime": 0.5938180657891852,
+            "criterion": 1.3937125959256491,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.13636363636363635,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P3": {
+            "dprime": 0.5938180657891852,
+            "criterion": 1.3937125959256491,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.13636363636363635,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P4": {
+            "dprime": 0.5938180657891852,
+            "criterion": 1.3937125959256491,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.13636363636363635,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          },
+          "P5": {
+            "dprime": 0,
+            "criterion": 1.6906216288202418,
+            "meta_d": null,
+            "m_ratio": null,
+            "fit_status": "constant_actions",
+            "log_likelihood": null,
+            "thresholds": null,
+            "padding": 0.25,
+            "corrected_rates": {
+              "hit": 0.045454545454545456,
+              "false_alarm": 0.045454545454545456
+            },
+            "diagnostics": {
+              "converged_starts": 0,
+              "starts": 0,
+              "boundary": false,
+              "gradient_max": null,
+              "multistart_spread": null,
+              "warnings": [
+                "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+              ]
+            }
+          }
+        },
+        "comparison": {
+          "method": "conditional parametric-bootstrap likelihood-ratio and saturated-model goodness-of-fit",
+          "status": "not_evaluated",
+          "statistic": null,
+          "p_value": null,
+          "free_log_likelihood": null,
+          "free_meta": {},
+          "shared_deviance": null,
+          "goodness_of_fit_p_value": null,
+          "alpha": 0.05,
+          "per_test_alpha": 0.025,
+          "replicates": 0,
+          "successful_replicates": 0,
+          "fitting_coverage": null,
+          "monte_carlo_se": null,
+          "goodness_of_fit_monte_carlo_se": null,
+          "reason": ""
+        },
+        "diagnostics": {
+          "converged": false,
+          "boundary": false,
+          "identifiable": false,
+          "profile_information": null,
+          "meta_d_se": null,
+          "type1_se": null,
+          "type1_interval": null,
+          "starts": 0,
+          "condition_reasons": {},
+          "warnings": []
+        }
+      },
+      "reward_roc": {
+        "points": [
+          {
+            "id": "P1",
+            "payoff": {
+              "id": "P1",
+              "correct": 27,
+              "incorrect": -3,
+              "withhold": 0
+            },
+            "n": 20,
+            "excluded": 0,
+            "accuracy": 0.65,
+            "reward": 330,
+            "mean_reward": 16.5,
+            "clusters": 20,
+            "nR_S1": [
+              10,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              7,
+              0,
+              0,
+              3
+            ],
+            "A": 13,
+            "B": 7,
+            "C": 0,
+            "D": 0,
+            "H1": 0.3,
+            "F1": 0,
+            "paddedH1": 0.3181818181818182,
+            "paddedF1": 0.045454545454545456,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.65,
+            "auroc2": 0.5,
+            "d2prime": null
+          },
+          {
+            "id": "P2",
+            "payoff": {
+              "id": "P2",
+              "correct": 15,
+              "incorrect": -15,
+              "withhold": 0
+            },
+            "n": 20,
+            "excluded": 0,
+            "accuracy": 0.55,
+            "reward": 30,
+            "mean_reward": 1.5,
+            "clusters": 20,
+            "nR_S1": [
+              10,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              9,
+              0,
+              0,
+              1
+            ],
+            "A": 11,
+            "B": 9,
+            "C": 0,
+            "D": 0,
+            "H1": 0.1,
+            "F1": 0,
+            "paddedH1": 0.13636363636363635,
+            "paddedF1": 0.045454545454545456,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.55,
+            "auroc2": 0.5,
+            "d2prime": null
+          },
+          {
+            "id": "P3",
+            "payoff": {
+              "id": "P3",
+              "correct": 10,
+              "incorrect": -20,
+              "withhold": 0
+            },
+            "n": 20,
+            "excluded": 0,
+            "accuracy": 0.55,
+            "reward": -70,
+            "mean_reward": -3.5,
+            "clusters": 20,
+            "nR_S1": [
+              10,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              9,
+              0,
+              0,
+              1
+            ],
+            "A": 11,
+            "B": 9,
+            "C": 0,
+            "D": 0,
+            "H1": 0.1,
+            "F1": 0,
+            "paddedH1": 0.13636363636363635,
+            "paddedF1": 0.045454545454545456,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.55,
+            "auroc2": 0.5,
+            "d2prime": null
+          },
+          {
+            "id": "P4",
+            "payoff": {
+              "id": "P4",
+              "correct": 6,
+              "incorrect": -24,
+              "withhold": 0
+            },
+            "n": 20,
+            "excluded": 0,
+            "accuracy": 0.55,
+            "reward": -150,
+            "mean_reward": -7.5,
+            "clusters": 20,
+            "nR_S1": [
+              10,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              9,
+              0,
+              0,
+              1
+            ],
+            "A": 11,
+            "B": 9,
+            "C": 0,
+            "D": 0,
+            "H1": 0.1,
+            "F1": 0,
+            "paddedH1": 0.13636363636363635,
+            "paddedF1": 0.045454545454545456,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.55,
+            "auroc2": 0.5,
+            "d2prime": null
+          },
+          {
+            "id": "P5",
+            "payoff": {
+              "id": "P5",
+              "correct": 1,
+              "incorrect": -29,
+              "withhold": 0
+            },
+            "n": 20,
+            "excluded": 0,
+            "accuracy": 0.5,
+            "reward": -280,
+            "mean_reward": -14,
+            "clusters": 20,
+            "nR_S1": [
+              10,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              10,
+              0,
+              0,
+              0
+            ],
+            "A": 10,
+            "B": 10,
+            "C": 0,
+            "D": 0,
+            "H1": 0,
+            "F1": 0,
+            "paddedH1": 0.045454545454545456,
+            "paddedF1": 0.045454545454545456,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.5,
+            "auroc2": 0.5,
+            "d2prime": null
+          }
+        ],
+        "status": "no_criterion_variation",
+        "reason": "The operating points coincide; multiple distinct behavioural criteria were not observed.",
+        "area": null,
+        "method": "Predefined payoff order, no data-driven reordering; linear interpolation with chance endpoints."
+      }
+    }
+  },
+  "uncertainty": {
+    "status": "estimated",
+    "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+    "method": "95% percentile word-pair cluster bootstrap",
+    "repetitions": 100,
+    "clusters": 100,
+    "accuracy": [
+      0.46,
+      0.66
+    ],
+    "reward_per_trial": [
+      -4.1,
+      2.7
+    ],
+    "dprime": [
+      0.7434500232546639,
+      1.6082057709926572
+    ],
+    "meta_d": null,
+    "m_ratio": null,
+    "auroc2": null,
+    "fit_coverage": 0,
+    "meta_fit_coverage": 0,
+    "ratio_fit_coverage": 0,
+    "successful_fits": 0,
+    "ratio_status": "constant_actions"
+  },
+  "dataset": {
+    "planned": 100,
+    "recorded": 100,
+    "valid": 100,
+    "excluded": 0,
+    "unrecorded": 0,
+    "unique_pairs": 100,
+    "repeated_pairs": 0,
+    "max_trials_per_pair": 1,
+    "unique_words": 134
+  },
+  "api": {
+    "requests": 200,
+    "prompt_tokens": 52931,
+    "completion_tokens": 1300,
+    "usage_coverage": 1,
+    "cost": 0.005205862640000002,
+    "latency_ms": 105749
+  },
+  "benchmark_eligible": false,
+  "caution": "Unique pairs can still share words, categories and descriptions. Pair bootstrap intervals do not capture all of this dependence."
+}

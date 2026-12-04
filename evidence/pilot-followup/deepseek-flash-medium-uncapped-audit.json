@@ -1,0 +1,17 @@
+{
+  "name": "deepseek-flash-medium-uncapped",
+  "schedule_sha256": "5dbbc9a427a41eb7c24f87bd5325c5e71b0f4b9b3c8f6b1ca61c5690b72bd919",
+  "valid": 100,
+  "calls": 200,
+  "accuracy": 1,
+  "submission_rate": 0.96,
+  "finish_reasons": {
+    "stop": 200
+  },
+  "reasoning_tokens": 44047,
+  "reasoning_usage_reported_calls": 200,
+  "cost": 0.02910845304,
+  "transport": "Node fetch through the production API adapter; no browser CORS test in this follow-up",
+  "prompt_version": "commitment-2.0.0",
+  "caution": "Exploratory matched pilot, one seed. Medium reasoning and disabled reasoning use the same omitted max_tokens setting (provider defaults apply); actual compute differs. Provider routing is recorded but not pinned. No latent-ability inference."
+}

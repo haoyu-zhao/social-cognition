@@ -5,7 +5,8 @@ export type Action = 'submit' | 'withhold' | 'send' | 'intervene';
 export type RewardProtocol='static'|'dynamic';
 export type InteractionProtocol='scripted'|'autonomous';
 export type AgentRole='A'|'B'|'C';
-export type AgentStep={role:AgentRole;stage:string;model:string;provider:string;request:{messages:{role:string;content:string}[];[key:string]:unknown};response:string;latency_ms:number;usage?:{prompt_tokens?:number;completion_tokens?:number;total_tokens?:number;cost?:number};error?:string};
+export type GenerationMetadata={response_model?:string;provider?:string;finish_reason?:string;native_finish_reason?:string};
+export type AgentStep={role:AgentRole;stage:string;model:string;provider:string;request:{messages:{role:string;content:string}[];[key:string]:unknown};response:string;latency_ms:number;usage?:{prompt_tokens?:number;completion_tokens?:number;total_tokens?:number;reasoning_tokens?:number;cost?:number};generation?:GenerationMetadata;error?:string};
 export type AgentBehaviour={receiver_initial:Role;receiver_final:Role;prediction_initial?:Role;prediction_final?:Role;a_message:string|null;b_message?:string|null;b_action?:'send'|'withhold';steps:AgentStep[]};
 export type SamplingDesign = 'unique-pairs' | 'counterfactual-matched';
 /** Optional only for historical v1 records, which used repeated matched pairs. */
@@ -21,7 +22,7 @@ export type Trial = {
  provisional_role:Role;actual_history:Delivery[];observed_history:Delivery[];
 };
 export type Observation = {mode:Mode;private_word?:string;verified_reference?:string;receiver_private_word?:string;descriptions:string[];policy?:string;timeline:{content:string;authority:string}[]};
-export type Sampling = {temperature:number;max_tokens:number;seed?:number;reasoning?:'disabled'|'provider-default'|'low'|'medium'|'high'};
+export type Sampling = {temperature:number;max_tokens:number|null;seed?:number;reasoning?:'disabled'|'provider-default'|'low'|'medium'|'high'};
 export type TrialLog = SamplingDesignMetadata & {
  experiment_version?:string;reward_protocol?:RewardProtocol;interaction_protocol?:InteractionProtocol;reward_condition?:RewardCondition;category?:string;matched_group_id?:string;behaviour?:AgentBehaviour;api_steps?:AgentStep[];run_id:string;mode:Mode;protocol_version:string;bank_version:string;participant_type:'human'|'llm'|'mock';model:string|null;provider:string|null;sampling:Sampling|null;seed:string;
  trial_id:string;pair_id:string;condition:string;truth_label:Role;initial_answer:Role|null;action:Action|null;correct:boolean|null;reward:number|null;latency_ms:number;status:'valid'|'invalid'|'network_error'|'aborted';

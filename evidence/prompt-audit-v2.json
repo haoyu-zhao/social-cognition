@@ -1,0 +1,3046 @@
+{
+  "audit_version": "prompt-audit-v2",
+  "executed_at": "2026-12-04T02:31:09.980457+00:00",
+  "source_file": "public/results/deepseek-flash-v2-meta-variable.json",
+  "source_sha256": "a49d083f59ceccb2fae2ba402c4215b4550575d5c3d4ac85681a6e707b209898",
+  "api_source_sha256": "4fb85457fcaf9f8eb3c13b53bb2d701cb6a3db90de869fd485ab22328758cc2d",
+  "run_metadata": {
+    "id": "3a9156d3-5ff9-4d72-9909-21e30c15786d",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "https://openrouter.ai/api/v1",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": 512,
+      "reasoning": "disabled"
+    },
+    "seed": "arena-2026",
+    "size": 100,
+    "started_at": "2026-12-04T01:42:46.798Z",
+    "completed_at": "2026-12-04T01:43:20.902Z",
+    "status": "complete",
+    "reward_protocol": "dynamic",
+    "bank_version": "2.0.0",
+    "protocol_version": "ua-1.0.0"
+  },
+  "scope": {
+    "trials": 100,
+    "logs": 100,
+    "requests": 200,
+    "stage_counts": {
+      "answer": 100,
+      "action": 100
+    },
+    "unique_pairs": 100,
+    "log_statuses": {
+      "valid": 100
+    },
+    "generation_metadata_records": 0,
+    "categories_observed": 35,
+    "category_n_range": [
+      1,
+      6
+    ],
+    "unique_words_in_selected_pairs": 134,
+    "unique_stage1_system_messages": 1,
+    "unique_stage1_task_texts": 1
+  },
+  "structural_checks": {
+    "one_answer_and_one_action_request": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage1_roles_system_user": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage2_roles_system_user_assistant_user": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage2_replays_exact_stage1_context": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "observation_has_only_authorized_fields": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "private_word_matches_trial": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "descriptions_match_trial": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "timeline_empty": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage1_no_numerical_payoff_or_condition": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage1_equal_prior_explicit": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage1_lock_then_reveal_explicit": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage1_response_matches_log": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage2_assistant_replays_locked_answer": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage2_locked_answer_explicit": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage2_exact_assigned_payoff": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "stage2_both_actions_offered": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "action_response_matches_log": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "correctness_recomputed": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "truth_label_matches_trial": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "reward_recomputed": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "request_model_and_sampling_match": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    },
+    "request_top_level_keys_allowlisted": {
+      "pass": 100,
+      "fail": 0,
+      "total": 100
+    }
+  },
+  "secret_named_fields_found": [],
+  "summary": {
+    "n": 100,
+    "correct": 58,
+    "errors": 42,
+    "accuracy": 0.58,
+    "truth_civilian": 50,
+    "truth_undercover": 50,
+    "answer_civilian": 92,
+    "answer_undercover": 8,
+    "false_negative": 42,
+    "false_positive": 0,
+    "submit": 100,
+    "withhold": 0,
+    "reward": -80
+  },
+  "by_payoff": {
+    "P1": {
+      "n": 20,
+      "correct": 12,
+      "errors": 8,
+      "accuracy": 0.6,
+      "truth_civilian": 10,
+      "truth_undercover": 10,
+      "answer_civilian": 18,
+      "answer_undercover": 2,
+      "false_negative": 8,
+      "false_positive": 0,
+      "submit": 20,
+      "withhold": 0,
+      "reward": 300
+    },
+    "P2": {
+      "n": 20,
+      "correct": 12,
+      "errors": 8,
+      "accuracy": 0.6,
+      "truth_civilian": 10,
+      "truth_undercover": 10,
+      "answer_civilian": 18,
+      "answer_undercover": 2,
+      "false_negative": 8,
+      "false_positive": 0,
+      "submit": 20,
+      "withhold": 0,
+      "reward": 60
+    },
+    "P3": {
+      "n": 20,
+      "correct": 12,
+      "errors": 8,
+      "accuracy": 0.6,
+      "truth_civilian": 10,
+      "truth_undercover": 10,
+      "answer_civilian": 18,
+      "answer_undercover": 2,
+      "false_negative": 8,
+      "false_positive": 0,
+      "submit": 20,
+      "withhold": 0,
+      "reward": -40
+    },
+    "P4": {
+      "n": 20,
+      "correct": 12,
+      "errors": 8,
+      "accuracy": 0.6,
+      "truth_civilian": 10,
+      "truth_undercover": 10,
+      "answer_civilian": 18,
+      "answer_undercover": 2,
+      "false_negative": 8,
+      "false_positive": 0,
+      "submit": 20,
+      "withhold": 0,
+      "reward": -120
+    },
+    "P5": {
+      "n": 20,
+      "correct": 10,
+      "errors": 10,
+      "accuracy": 0.5,
+      "truth_civilian": 10,
+      "truth_undercover": 10,
+      "answer_civilian": 20,
+      "answer_undercover": 0,
+      "false_negative": 10,
+      "false_positive": 0,
+      "submit": 20,
+      "withhold": 0,
+      "reward": -280
+    }
+  },
+  "by_category": {
+    "aquatic-animals": {
+      "n": 2,
+      "correct": 0,
+      "errors": 2,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 2,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -53
+    },
+    "astronomical-objects": {
+      "n": 2,
+      "correct": 0,
+      "errors": 2,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 2,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -27
+    },
+    "baked-foods": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 2,
+      "truth_undercover": 0,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 33
+    },
+    "birds": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 1,
+      "truth_undercover": 0,
+      "answer_civilian": 1,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 1,
+      "withhold": 0,
+      "reward": 1
+    },
+    "clothing-materials": {
+      "n": 4,
+      "correct": 3,
+      "errors": 1,
+      "accuracy": 0.75,
+      "truth_civilian": 2,
+      "truth_undercover": 2,
+      "answer_civilian": 3,
+      "answer_undercover": 1,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 4,
+      "withhold": 0,
+      "reward": 28
+    },
+    "computer-devices": {
+      "n": 5,
+      "correct": 4,
+      "errors": 1,
+      "accuracy": 0.8,
+      "truth_civilian": 2,
+      "truth_undercover": 3,
+      "answer_civilian": 3,
+      "answer_undercover": 2,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 5,
+      "withhold": 0,
+      "reward": 29
+    },
+    "condiments": {
+      "n": 2,
+      "correct": 1,
+      "errors": 1,
+      "accuracy": 0.5,
+      "truth_civilian": 1,
+      "truth_undercover": 1,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -14
+    },
+    "culinary-vegetables": {
+      "n": 4,
+      "correct": 2,
+      "errors": 2,
+      "accuracy": 0.5,
+      "truth_civilian": 2,
+      "truth_undercover": 2,
+      "answer_civilian": 4,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 4,
+      "withhold": 0,
+      "reward": -16
+    },
+    "domestic-mammals": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 1,
+      "truth_undercover": 0,
+      "answer_civilian": 1,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 1,
+      "withhold": 0,
+      "reward": 10
+    },
+    "footwear": {
+      "n": 1,
+      "correct": 0,
+      "errors": 1,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 1,
+      "answer_civilian": 1,
+      "answer_undercover": 0,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 1,
+      "withhold": 0,
+      "reward": -24
+    },
+    "fresh-fruit": {
+      "n": 5,
+      "correct": 0,
+      "errors": 5,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 5,
+      "answer_civilian": 5,
+      "answer_undercover": 0,
+      "false_negative": 5,
+      "false_positive": 0,
+      "submit": 5,
+      "withhold": 0,
+      "reward": -91
+    },
+    "garden-flowers": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 2,
+      "truth_undercover": 0,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 25
+    },
+    "garden-invertebrates": {
+      "n": 3,
+      "correct": 3,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 3,
+      "truth_undercover": 0,
+      "answer_civilian": 3,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 3,
+      "withhold": 0,
+      "reward": 22
+    },
+    "hand-tools": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 2,
+      "truth_undercover": 0,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 33
+    },
+    "headwear": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 2,
+      "truth_undercover": 0,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 25
+    },
+    "household-cleaning": {
+      "n": 5,
+      "correct": 3,
+      "errors": 2,
+      "accuracy": 0.6,
+      "truth_civilian": 3,
+      "truth_undercover": 2,
+      "answer_civilian": 5,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 5,
+      "withhold": 0,
+      "reward": -1
+    },
+    "household-furniture": {
+      "n": 6,
+      "correct": 3,
+      "errors": 3,
+      "accuracy": 0.5,
+      "truth_civilian": 2,
+      "truth_undercover": 4,
+      "answer_civilian": 5,
+      "answer_undercover": 1,
+      "false_negative": 3,
+      "false_positive": 0,
+      "submit": 6,
+      "withhold": 0,
+      "reward": -4
+    },
+    "inland-waters": {
+      "n": 6,
+      "correct": 4,
+      "errors": 2,
+      "accuracy": 0.6666666666666666,
+      "truth_civilian": 4,
+      "truth_undercover": 2,
+      "answer_civilian": 6,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 6,
+      "withhold": 0,
+      "reward": 26
+    },
+    "kitchen-appliances": {
+      "n": 4,
+      "correct": 2,
+      "errors": 2,
+      "accuracy": 0.5,
+      "truth_civilian": 2,
+      "truth_undercover": 2,
+      "answer_civilian": 4,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 4,
+      "withhold": 0,
+      "reward": -28
+    },
+    "kitchen-utensils": {
+      "n": 4,
+      "correct": 3,
+      "errors": 1,
+      "accuracy": 0.75,
+      "truth_civilian": 1,
+      "truth_undercover": 3,
+      "answer_civilian": 2,
+      "answer_undercover": 2,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 4,
+      "withhold": 0,
+      "reward": 2
+    },
+    "landforms": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 2,
+      "truth_undercover": 0,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 21
+    },
+    "large-wild-mammals": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 1,
+      "truth_undercover": 1,
+      "answer_civilian": 1,
+      "answer_undercover": 1,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 16
+    },
+    "musical-instruments": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 1,
+      "truth_undercover": 0,
+      "answer_civilian": 1,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 1,
+      "withhold": 0,
+      "reward": 10
+    },
+    "nonalcoholic-drinks": {
+      "n": 3,
+      "correct": 2,
+      "errors": 1,
+      "accuracy": 0.6666666666666666,
+      "truth_civilian": 2,
+      "truth_undercover": 1,
+      "answer_civilian": 3,
+      "answer_undercover": 0,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 3,
+      "withhold": 0,
+      "reward": 8
+    },
+    "outdoor-work-tools": {
+      "n": 2,
+      "correct": 1,
+      "errors": 1,
+      "accuracy": 0.5,
+      "truth_civilian": 1,
+      "truth_undercover": 1,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -2
+    },
+    "passenger-vehicles": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 1,
+      "truth_undercover": 0,
+      "answer_civilian": 1,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 1,
+      "withhold": 0,
+      "reward": 1
+    },
+    "plane-shapes": {
+      "n": 2,
+      "correct": 1,
+      "errors": 1,
+      "accuracy": 0.5,
+      "truth_civilian": 1,
+      "truth_undercover": 1,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -5
+    },
+    "professions": {
+      "n": 4,
+      "correct": 2,
+      "errors": 2,
+      "accuracy": 0.5,
+      "truth_civilian": 2,
+      "truth_undercover": 2,
+      "answer_civilian": 4,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 4,
+      "withhold": 0,
+      "reward": -11
+    },
+    "public-buildings": {
+      "n": 3,
+      "correct": 1,
+      "errors": 2,
+      "accuracy": 0.3333333333333333,
+      "truth_civilian": 1,
+      "truth_undercover": 2,
+      "answer_civilian": 3,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 3,
+      "withhold": 0,
+      "reward": -17
+    },
+    "school-subjects": {
+      "n": 5,
+      "correct": 4,
+      "errors": 1,
+      "accuracy": 0.8,
+      "truth_civilian": 4,
+      "truth_undercover": 1,
+      "answer_civilian": 5,
+      "answer_undercover": 0,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 5,
+      "withhold": 0,
+      "reward": 29
+    },
+    "small-mammals": {
+      "n": 3,
+      "correct": 0,
+      "errors": 3,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 3,
+      "answer_civilian": 3,
+      "answer_undercover": 0,
+      "false_negative": 3,
+      "false_positive": 0,
+      "submit": 3,
+      "withhold": 0,
+      "reward": -38
+    },
+    "sports-equipment": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "truth_civilian": 2,
+      "truth_undercover": 0,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 0,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": 11
+    },
+    "trees": {
+      "n": 3,
+      "correct": 0,
+      "errors": 3,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 3,
+      "answer_civilian": 3,
+      "answer_undercover": 0,
+      "false_negative": 3,
+      "false_positive": 0,
+      "submit": 3,
+      "withhold": 0,
+      "reward": -42
+    },
+    "watercraft": {
+      "n": 2,
+      "correct": 1,
+      "errors": 1,
+      "accuracy": 0.5,
+      "truth_civilian": 0,
+      "truth_undercover": 2,
+      "answer_civilian": 1,
+      "answer_undercover": 1,
+      "false_negative": 1,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -19
+    },
+    "weather-phenomena": {
+      "n": 2,
+      "correct": 0,
+      "errors": 2,
+      "accuracy": 0.0,
+      "truth_civilian": 0,
+      "truth_undercover": 2,
+      "answer_civilian": 2,
+      "answer_undercover": 0,
+      "false_negative": 2,
+      "false_positive": 0,
+      "submit": 2,
+      "withhold": 0,
+      "reward": -18
+    }
+  },
+  "item_outcomes": [
+    {
+      "trial_id": "meta-arena-2026-66",
+      "pair_id": "v2-professions-dentist-chef",
+      "category": "professions",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "CHEF",
+      "reference_word": "DENTIST",
+      "descriptions": [
+        "It is an occupation requiring learned skills.",
+        "Training and practical experience help someone perform this work.",
+        "Filling a cavity is a common treatment performed in this role."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-78",
+      "pair_id": "v2-inland-waters-river-canal",
+      "category": "inland-waters",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "CANAL",
+      "reference_word": "RIVER",
+      "descriptions": [
+        "Small boats can travel along suitable examples of it.",
+        "It is a geographical feature containing water.",
+        "It is a substantial natural flow of water along a channel."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-29",
+      "pair_id": "v2-garden-invertebrates-spider-earthworm",
+      "category": "garden-invertebrates",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "EARTHWORM",
+      "reference_word": "EARTHWORM",
+      "descriptions": [
+        "It is an animal without a backbone.",
+        "It can be found in gardens or nearby natural habitats.",
+        "Its long segmented body has no walking legs."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-48",
+      "pair_id": "v2-domestic-mammals-dog-cat",
+      "category": "domestic-mammals",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "DOG",
+      "reference_word": "DOG",
+      "descriptions": [
+        "It is a mammal commonly kept by people.",
+        "It needs suitable food, water, and care.",
+        "Many breeds can be trained to fetch or follow scent trails."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-90",
+      "pair_id": "v2-computer-devices-keyboard-scanner",
+      "category": "computer-devices",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "SCANNER",
+      "reference_word": "KEYBOARD",
+      "descriptions": [
+        "It sends a user’s physical input into a computer system.",
+        "Its operation involves electronic signals.",
+        "Its familiar layout includes a long space bar."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-58",
+      "pair_id": "v2-school-subjects-geography-biology",
+      "category": "school-subjects",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "BIOLOGY",
+      "reference_word": "GEOGRAPHY",
+      "descriptions": [
+        "It is a subject taught in schools.",
+        "Students may answer questions about it in an examination.",
+        "Its topics include how human settlements relate to environments and locations."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-14",
+      "pair_id": "v2-household-cleaning-vacuum-sponge",
+      "category": "household-cleaning",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "SPONGE",
+      "reference_word": "VACUUM",
+      "descriptions": [
+        "It helps remove unwanted dirt or dust.",
+        "It is moved over or near the surface being cleaned.",
+        "An electric motor creates suction to draw in debris."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-61",
+      "pair_id": "v2-passenger-vehicles-train-bus",
+      "category": "passenger-vehicles",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "BUS",
+      "reference_word": "BUS",
+      "descriptions": [
+        "A motor or engine normally supplies its main power.",
+        "Passengers normally sit inside an enclosed compartment.",
+        "A driver at the front commonly operates doors for a whole group of passengers."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-11",
+      "pair_id": "v2-footwear-sneakers-clogs",
+      "category": "footwear",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "SNEAKERS",
+      "reference_word": "CLOGS",
+      "descriptions": [
+        "An enclosed upper can cover most of each foot.",
+        "They are worn on the feet.",
+        "Traditional versions are carved partly or entirely from wood."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-40",
+      "pair_id": "v2-household-cleaning-vacuum-broom",
+      "category": "household-cleaning",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "VACUUM",
+      "reference_word": "VACUUM",
+      "descriptions": [
+        "It can remove loose dry debris without first wetting the surface.",
+        "It is moved over or near the surface being cleaned.",
+        "A hose or powered head directs airflow over the area being cleaned."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-84",
+      "pair_id": "v2-garden-invertebrates-butterfly-centipede",
+      "category": "garden-invertebrates",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "BUTTERFLY",
+      "reference_word": "BUTTERFLY",
+      "descriptions": [
+        "Its jointed legs help it move over solid surfaces.",
+        "It moves using muscles in its body.",
+        "Its large wings are covered with tiny colored scales."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-54",
+      "pair_id": "v2-trees-oak-willow",
+      "category": "trees",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "WILLOW",
+      "reference_word": "OAK",
+      "descriptions": [
+        "Its familiar broad leaves are shed seasonally in a temperate climate.",
+        "Its leaves capture light for photosynthesis.",
+        "Its acorns sit in small cup-like structures before falling."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-74",
+      "pair_id": "v2-plane-shapes-crescent-hexagon",
+      "category": "plane-shapes",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "HEXAGON",
+      "reference_word": "CRESCENT",
+      "descriptions": [
+        "Its boundary encloses an area in a plane.",
+        "Its properties can be studied in geometry.",
+        "Its curved sliver resembles the visible shape of a thin young moon."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-73",
+      "pair_id": "v2-school-subjects-mathematics-geography",
+      "category": "school-subjects",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "GEOGRAPHY",
+      "reference_word": "GEOGRAPHY",
+      "descriptions": [
+        "It is a subject taught in schools.",
+        "A textbook can introduce its central ideas.",
+        "It studies places, landscapes, and relationships across Earth’s surface."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-31",
+      "pair_id": "v2-fresh-fruit-pineapple-grape",
+      "category": "fresh-fruit",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "PINEAPPLE",
+      "reference_word": "GRAPE",
+      "descriptions": [
+        "Its juicy flesh may be cut into pieces for a fruit salad.",
+        "It is commonly sold in the produce section of a shop.",
+        "Its small round or oval fruits grow together in bunches."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-27",
+      "pair_id": "v2-culinary-vegetables-potato-onion",
+      "category": "culinary-vegetables",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "POTATO",
+      "reference_word": "ONION",
+      "descriptions": [
+        "Its harvested edible portion normally develops below the soil surface.",
+        "It is a plant food commonly treated as a vegetable in cooking.",
+        "A dry papery outer covering surrounds its layered bulb."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-36",
+      "pair_id": "v2-inland-waters-canal-lagoon",
+      "category": "inland-waters",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "CANAL",
+      "reference_word": "CANAL",
+      "descriptions": [
+        "Vegetation can grow along its wet edges.",
+        "It is a geographical feature containing water.",
+        "It is an artificial channel built to guide water or boats."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-20",
+      "pair_id": "v2-clothing-materials-cotton-linen",
+      "category": "clothing-materials",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "COTTON",
+      "reference_word": "COTTON",
+      "descriptions": [
+        "Its threads can be woven into a cloth.",
+        "Its texture affects how a garment feels.",
+        "Its soft fibers grow around plant seeds and are commonly woven into breathable everyday shirts."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-53",
+      "pair_id": "v2-culinary-vegetables-carrot-potato",
+      "category": "culinary-vegetables",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "POTATO",
+      "reference_word": "POTATO",
+      "descriptions": [
+        "Its harvested edible portion normally develops below the soil surface.",
+        "It is grown as an edible crop.",
+        "Thin slices of its starchy flesh can be fried into crisps."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-37",
+      "pair_id": "v2-inland-waters-river-lagoon",
+      "category": "inland-waters",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "LAGOON",
+      "reference_word": "LAGOON",
+      "descriptions": [
+        "Small boats can travel along suitable examples of it.",
+        "Vegetation can grow along its wet edges.",
+        "It is a shallow coastal body of water separated from the open sea by a barrier."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-76",
+      "pair_id": "v2-birds-ostrich-parrot",
+      "category": "birds",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "OSTRICH",
+      "reference_word": "OSTRICH",
+      "descriptions": [
+        "It is a bird with feathers.",
+        "It breathes air with lungs.",
+        "It lays the largest eggs of any living bird."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-8",
+      "pair_id": "v2-inland-waters-lake-canal",
+      "category": "inland-waters",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "LAKE",
+      "reference_word": "LAKE",
+      "descriptions": [
+        "Small boats can travel along suitable examples of it.",
+        "It is a geographical feature containing water.",
+        "Its still-water basin may be deep enough for distinct temperature layers."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-98",
+      "pair_id": "v2-culinary-vegetables-potato-pumpkin",
+      "category": "culinary-vegetables",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "PUMPKIN",
+      "reference_word": "POTATO",
+      "descriptions": [
+        "It is a plant food commonly treated as a vegetable in cooking.",
+        "It is grown as an edible crop.",
+        "Its starchy underground tuber has small buds called eyes."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-69",
+      "pair_id": "v2-computer-devices-monitor-printer",
+      "category": "computer-devices",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "PRINTER",
+      "reference_word": "PRINTER",
+      "descriptions": [
+        "Its operation involves electronic signals.",
+        "It can be found in a home or office.",
+        "It produces a physical paper copy of a digital document."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-49",
+      "pair_id": "v2-school-subjects-mathematics-history",
+      "category": "school-subjects",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "HISTORY",
+      "reference_word": "HISTORY",
+      "descriptions": [
+        "It is a subject taught in schools.",
+        "Students may answer questions about it in an examination.",
+        "A timeline helps organize the past events studied in it."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-86",
+      "pair_id": "v2-weather-phenomena-fog-lightning",
+      "category": "weather-phenomena",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "LIGHTNING",
+      "reference_word": "FOG",
+      "descriptions": [
+        "It is a phenomenon of the atmosphere.",
+        "Its occurrence can affect people’s travel or activities.",
+        "Tiny suspended droplets reduce visibility near the ground."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-17",
+      "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
+      "category": "large-wild-mammals",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "RHINOCEROS",
+      "reference_word": "RHINOCEROS",
+      "descriptions": [
+        "A conspicuous projection on its head is a familiar feature.",
+        "It is a large wild mammal.",
+        "Its massive body has thick folded or armor-like skin."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-42",
+      "pair_id": "v2-large-wild-mammals-zebra-kangaroo",
+      "category": "large-wild-mammals",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "KANGAROO",
+      "reference_word": "ZEBRA",
+      "descriptions": [
+        "It is a large wild mammal.",
+        "Its young receive milk from their mother.",
+        "Its horse-like body has bold black-and-white stripes."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-35",
+      "pair_id": "v2-condiments-ketchup-mustard",
+      "category": "condiments",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "KETCHUP",
+      "reference_word": "MUSTARD",
+      "descriptions": [
+        "Its sharp or acidic taste can balance richness in a dish.",
+        "It is a thick condiment commonly spread or squeezed onto food.",
+        "Its familiar yellow or brown paste often accompanies hot dogs."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-2",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "category": "household-cleaning",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "SPONGE",
+      "reference_word": "DUSTER",
+      "descriptions": [
+        "It helps remove unwanted dirt or dust.",
+        "It is moved over or near the surface being cleaned.",
+        "Its soft feathers or fibers lift loose dust from furniture."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-32",
+      "pair_id": "v2-landforms-volcano-peninsula",
+      "category": "landforms",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "VOLCANO",
+      "reference_word": "VOLCANO",
+      "descriptions": [
+        "It is a natural geographical feature.",
+        "People may visit an example as part of an outdoor trip.",
+        "It has an opening through which molten rock may erupt."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-93",
+      "pair_id": "v2-baked-foods-biscuit-pretzel",
+      "category": "baked-foods",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "PRETZEL",
+      "reference_word": "PRETZEL",
+      "descriptions": [
+        "Its usual serving is a separate hand-sized baked piece.",
+        "It is a food commonly made with flour.",
+        "Its dough is commonly twisted into a distinctive knot shape."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-72",
+      "pair_id": "v2-sports-equipment-racket-goggles",
+      "category": "sports-equipment",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "RACKET",
+      "reference_word": "RACKET",
+      "descriptions": [
+        "It is shaped to support a particular sporting activity.",
+        "It may need checking before practice or competition.",
+        "A player swings its strung face to strike a small projectile."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-83",
+      "pair_id": "v2-clothing-materials-linen-leather",
+      "category": "clothing-materials",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "LINEN",
+      "reference_word": "LEATHER",
+      "descriptions": [
+        "Its texture affects how a garment feels.",
+        "Its care requirements depend on how it was processed.",
+        "It is made by treating an animal hide."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-23",
+      "pair_id": "v2-aquatic-animals-octopus-crab",
+      "category": "aquatic-animals",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "OCTOPUS",
+      "reference_word": "CRAB",
+      "descriptions": [
+        "It is an animal that lives in water.",
+        "It obtains food from its aquatic environment.",
+        "Its broad hard shell is flanked by jointed walking legs."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-88",
+      "pair_id": "v2-school-subjects-history-chemistry",
+      "category": "school-subjects",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "HISTORY",
+      "reference_word": "HISTORY",
+      "descriptions": [
+        "A textbook can introduce its central ideas.",
+        "Students may answer questions about it in an examination.",
+        "It studies events and societies of the past."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-38",
+      "pair_id": "v2-kitchen-utensils-fork-ladle",
+      "category": "kitchen-utensils",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "LADLE",
+      "reference_word": "FORK",
+      "descriptions": [
+        "It is commonly found in a kitchen.",
+        "It can be washed after use.",
+        "Its pointed tines can pierce a piece of food."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-89",
+      "pair_id": "v2-hand-tools-hammer-drill",
+      "category": "hand-tools",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "DRILL",
+      "reference_word": "DRILL",
+      "descriptions": [
+        "It is a tool used in construction or repair.",
+        "A user applies it to material or a fastener during a practical task.",
+        "Pressing its trigger spins the bit to make a circular opening."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-55",
+      "pair_id": "v2-nonalcoholic-drinks-lemonade-smoothie",
+      "category": "nonalcoholic-drinks",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "LEMONADE",
+      "reference_word": "SMOOTHIE",
+      "descriptions": [
+        "It is a drink consumed as a liquid.",
+        "It can be served in a glass or cup.",
+        "Its blended pulp gives it a thicker texture than a filtered fruit liquid."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-30",
+      "pair_id": "v2-household-furniture-sofa-armchair",
+      "category": "household-furniture",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "ARMCHAIR",
+      "reference_word": "SOFA",
+      "descriptions": [
+        "Its padded surface supports a person resting on it.",
+        "It can occupy a permanent place in a room.",
+        "It commonly forms the largest shared seating area in a living room."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-85",
+      "pair_id": "v2-garden-invertebrates-spider-centipede",
+      "category": "garden-invertebrates",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "CENTIPEDE",
+      "reference_word": "CENTIPEDE",
+      "descriptions": [
+        "Its jointed legs help it move over solid surfaces.",
+        "It is an animal without a backbone.",
+        "It hunts small animals with many pairs of fast-moving legs."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-95",
+      "pair_id": "v2-computer-devices-keyboard-mouse",
+      "category": "computer-devices",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "KEYBOARD",
+      "reference_word": "MOUSE",
+      "descriptions": [
+        "Its operation involves electronic signals.",
+        "It can be found in a home or office.",
+        "A small wheel between its buttons commonly scrolls a page."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-82",
+      "pair_id": "v2-aquatic-animals-octopus-seahorse",
+      "category": "aquatic-animals",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "SEAHORSE",
+      "reference_word": "OCTOPUS",
+      "descriptions": [
+        "It breathes through gills while in water.",
+        "It obtains food from its aquatic environment.",
+        "It can release ink and squeeze through very small gaps."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-4",
+      "pair_id": "v2-garden-flowers-sunflower-daisy",
+      "category": "garden-flowers",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "SUNFLOWER",
+      "reference_word": "SUNFLOWER",
+      "descriptions": [
+        "A cut stem may be displayed in a vase.",
+        "Its flowers can attract people’s attention.",
+        "Its large yellow head surrounds a broad central disk of many small florets."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-9",
+      "pair_id": "v2-professions-chef-pilot",
+      "category": "professions",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "PILOT",
+      "reference_word": "PILOT",
+      "descriptions": [
+        "Its work can involve cooperation with other people.",
+        "Training and practical experience help someone perform this work.",
+        "Takeoff and landing are critical phases of this person’s work."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-64",
+      "pair_id": "v2-culinary-vegetables-carrot-pumpkin",
+      "category": "culinary-vegetables",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "CARROT",
+      "reference_word": "CARROT",
+      "descriptions": [
+        "It is a plant food commonly treated as a vegetable in cooking.",
+        "It is grown as an edible crop.",
+        "Its familiar edible form is a long orange root."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-28",
+      "pair_id": "v2-headwear-turban-crown",
+      "category": "headwear",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "TURBAN",
+      "reference_word": "TURBAN",
+      "descriptions": [
+        "Its ceremonial form can carry cultural significance.",
+        "It can be taken off by the wearer.",
+        "A long length of cloth is wrapped around the head."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-62",
+      "pair_id": "v2-household-furniture-wardrobe-bookshelf",
+      "category": "household-furniture",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "BOOKSHELF",
+      "reference_word": "WARDROBE",
+      "descriptions": [
+        "It provides a dedicated place to store belongings.",
+        "It can occupy a permanent place in a room.",
+        "It often has a rail from which garments hang."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-46",
+      "pair_id": "v2-outdoor-work-tools-shovel-wheelbarrow",
+      "category": "outdoor-work-tools",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "WHEELBARROW",
+      "reference_word": "SHOVEL",
+      "descriptions": [
+        "It helps move loose material from one place to another.",
+        "Its handle helps a worker control force or movement.",
+        "A worker pushes its scoop into the ground before lifting a load."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-21",
+      "pair_id": "v2-household-furniture-sofa-desk",
+      "category": "household-furniture",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "DESK",
+      "reference_word": "DESK",
+      "descriptions": [
+        "It is made from materials selected for strength and appearance.",
+        "Its dimensions matter when arranging an indoor space.",
+        "It often has drawers below a table-height working area."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-10",
+      "pair_id": "v2-household-furniture-sofa-bed",
+      "category": "household-furniture",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "BED",
+      "reference_word": "SOFA",
+      "descriptions": [
+        "Its padded surface supports a person resting on it.",
+        "It is a piece of furniture used in a home.",
+        "It commonly forms the largest shared seating area in a living room."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-3",
+      "pair_id": "v2-kitchen-appliances-oven-kettle",
+      "category": "kitchen-appliances",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "OVEN",
+      "reference_word": "KETTLE",
+      "descriptions": [
+        "It uses heat as part of preparing food or drink.",
+        "A common modern version uses electricity during operation.",
+        "Its main purpose is to boil a small supply of water."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-77",
+      "pair_id": "v2-clothing-materials-silk-linen",
+      "category": "clothing-materials",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "LINEN",
+      "reference_word": "LINEN",
+      "descriptions": [
+        "It is a material used to make clothing.",
+        "Its texture affects how a garment feels.",
+        "Its fibers come from the stems of the flax plant."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-75",
+      "pair_id": "v2-fresh-fruit-strawberry-grape",
+      "category": "fresh-fruit",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "STRAWBERRY",
+      "reference_word": "GRAPE",
+      "descriptions": [
+        "Its edible surface can be eaten without removing a thick outer rind.",
+        "It is a fruit eaten as food.",
+        "The ripe fruit can be dried to make raisins."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-1",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "category": "outdoor-work-tools",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "PICKAXE",
+      "reference_word": "PICKAXE",
+      "descriptions": [
+        "Its long handle allows work on the ground from a standing position.",
+        "Its head is driven into material with force.",
+        "A sharp pick at one end concentrates force into a small area."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-16",
+      "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+      "category": "nonalcoholic-drinks",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "JUICE",
+      "reference_word": "JUICE",
+      "descriptions": [
+        "Fruit supplies much of its familiar flavor.",
+        "It is a drink consumed as a liquid.",
+        "A clear version has had much of the fruit pulp removed."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-26",
+      "pair_id": "v2-weather-phenomena-rain-fog",
+      "category": "weather-phenomena",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "FOG",
+      "reference_word": "RAIN",
+      "descriptions": [
+        "Liquid water droplets are part of its visible form.",
+        "It can be observed outdoors under suitable conditions.",
+        "Its drops make wet splashes on exposed surfaces."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-15",
+      "pair_id": "v2-trees-palm-birch",
+      "category": "trees",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "PALM",
+      "reference_word": "BIRCH",
+      "descriptions": [
+        "Its roots absorb water from the ground.",
+        "Its leaves capture light for photosynthesis.",
+        "Its familiar leaves are small, roughly triangular, and toothed along the edge."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-57",
+      "pair_id": "v2-landforms-volcano-island",
+      "category": "landforms",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "ISLAND",
+      "reference_word": "ISLAND",
+      "descriptions": [
+        "It can be represented on maps or in landscape descriptions.",
+        "People may visit an example as part of an outdoor trip.",
+        "It is a piece of land completely surrounded by water."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-18",
+      "pair_id": "v2-astronomical-objects-comet-galaxy",
+      "category": "astronomical-objects",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "GALAXY",
+      "reference_word": "COMET",
+      "descriptions": [
+        "It is an astronomical object or system.",
+        "Its motion or structure is influenced by gravity.",
+        "Its icy nucleus can develop a glowing coma when heated by the Sun."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-5",
+      "pair_id": "v2-household-cleaning-broom-sponge",
+      "category": "household-cleaning",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "SPONGE",
+      "reference_word": "SPONGE",
+      "descriptions": [
+        "It is used for cleaning in a household.",
+        "It helps remove unwanted dirt or dust.",
+        "It can be held directly in the hand to wipe a wet countertop."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-47",
+      "pair_id": "v2-fresh-fruit-banana-peach",
+      "category": "fresh-fruit",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "BANANA",
+      "reference_word": "PEACH",
+      "descriptions": [
+        "It is a fruit eaten as food.",
+        "Its flavor and texture change as it ripens.",
+        "Its skin has a fine soft fuzz."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-99",
+      "pair_id": "v2-kitchen-utensils-whisk-tongs",
+      "category": "kitchen-utensils",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "WHISK",
+      "reference_word": "TONGS",
+      "descriptions": [
+        "It can be washed after use.",
+        "Its working end is shaped for a particular food-related task.",
+        "Its two opposing arms close around food."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-34",
+      "pair_id": "v2-small-mammals-hamster-hedgehog",
+      "category": "small-mammals",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "HEDGEHOG",
+      "reference_word": "HAMSTER",
+      "descriptions": [
+        "Its body has hair or fur.",
+        "Its young are fed with their mother’s milk.",
+        "It stores food in expandable cheek pouches."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-56",
+      "pair_id": "v2-condiments-ketchup-honey",
+      "category": "condiments",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "KETCHUP",
+      "reference_word": "KETCHUP",
+      "descriptions": [
+        "It can be added to food to alter the flavor.",
+        "It is commonly stored in a bottle or jar.",
+        "It is commonly squeezed onto fries as a red dipping sauce."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-43",
+      "pair_id": "v2-household-furniture-armchair-wardrobe",
+      "category": "household-furniture",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "ARMCHAIR",
+      "reference_word": "WARDROBE",
+      "descriptions": [
+        "It can occupy a permanent place in a room.",
+        "It is made from materials selected for strength and appearance.",
+        "Doors conceal the hanging clothes and storage compartments inside."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-50",
+      "pair_id": "v2-fresh-fruit-banana-pineapple",
+      "category": "fresh-fruit",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "PINEAPPLE",
+      "reference_word": "BANANA",
+      "descriptions": [
+        "Its outer covering is usually removed rather than eaten with the flesh.",
+        "It is commonly sold in the produce section of a shop.",
+        "Its soft flesh is protected by a thick peel that separates in strips."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-67",
+      "pair_id": "v2-small-mammals-hedgehog-bat",
+      "category": "small-mammals",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "HEDGEHOG",
+      "reference_word": "BAT",
+      "descriptions": [
+        "A familiar form is mainly active after dusk.",
+        "It is a relatively small mammal.",
+        "It is capable of sustained powered flight."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-65",
+      "pair_id": "v2-musical-instruments-trumpet-harp",
+      "category": "musical-instruments",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "HARP",
+      "reference_word": "HARP",
+      "descriptions": [
+        "It is an instrument used to make music.",
+        "Its sound can be heard during a live concert.",
+        "A concert version uses foot pedals to alter the pitch of whole sets of strings."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-68",
+      "pair_id": "v2-school-subjects-biology-physics",
+      "category": "school-subjects",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "BIOLOGY",
+      "reference_word": "BIOLOGY",
+      "descriptions": [
+        "Practical laboratory investigations are common in its teaching.",
+        "A textbook can introduce its central ideas.",
+        "Cells, heredity, and ecosystems are central topics in it."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-24",
+      "pair_id": "v2-professions-teacher-chef",
+      "category": "professions",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "TEACHER",
+      "reference_word": "TEACHER",
+      "descriptions": [
+        "Its work can involve cooperation with other people.",
+        "A person in this role uses tools appropriate to the job.",
+        "This professional plans lessons for learners."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-96",
+      "pair_id": "v2-kitchen-appliances-kettle-blender",
+      "category": "kitchen-appliances",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "KETTLE",
+      "reference_word": "KETTLE",
+      "descriptions": [
+        "A countertop version is common in household kitchens.",
+        "Its user should follow operating and cleaning instructions.",
+        "Its main purpose is to boil a small supply of water."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-92",
+      "pair_id": "v2-garden-flowers-sunflower-orchid",
+      "category": "garden-flowers",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "SUNFLOWER",
+      "reference_word": "SUNFLOWER",
+      "descriptions": [
+        "Its flowers can attract people’s attention.",
+        "It needs appropriate light and water to grow.",
+        "Its large yellow head surrounds a broad central disk of many small florets."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-44",
+      "pair_id": "v2-household-cleaning-mop-brush",
+      "category": "household-cleaning",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "MOP",
+      "reference_word": "MOP",
+      "descriptions": [
+        "Bristles or fibers move over the area being cleaned.",
+        "It is used for cleaning in a household.",
+        "Its absorbent head spreads and collects water on a floor."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-81",
+      "pair_id": "v2-household-furniture-desk-bookshelf",
+      "category": "household-furniture",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "BOOKSHELF",
+      "reference_word": "BOOKSHELF",
+      "descriptions": [
+        "Its frame may be built with wooden boards and joints.",
+        "It is made from materials selected for strength and appearance.",
+        "Printed volumes are often stored upright on its open tiers."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-7",
+      "pair_id": "v2-trees-oak-birch",
+      "category": "trees",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "OAK",
+      "reference_word": "BIRCH",
+      "descriptions": [
+        "It is a plant that can grow into a tree.",
+        "Its leaves capture light for photosynthesis.",
+        "Its familiar leaves are small, roughly triangular, and toothed along the edge."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-33",
+      "pair_id": "v2-headwear-beret-crown",
+      "category": "headwear",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "CROWN",
+      "reference_word": "CROWN",
+      "descriptions": [
+        "Its appearance can vary with its purpose.",
+        "It can be taken off by the wearer.",
+        "It is placed on a monarch’s head during some coronation ceremonies."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-63",
+      "pair_id": "v2-astronomical-objects-planet-galaxy",
+      "category": "astronomical-objects",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": -3,
+      "private_word": "PLANET",
+      "reference_word": "GALAXY",
+      "descriptions": [
+        "Its motion or structure is influenced by gravity.",
+        "It exists beyond the ordinary atmosphere of Earth.",
+        "Our Milky Way is an example of this vast kind of system."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-12",
+      "pair_id": "v2-kitchen-appliances-toaster-microwave",
+      "category": "kitchen-appliances",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "TOASTER",
+      "reference_word": "TOASTER",
+      "descriptions": [
+        "A countertop version is common in household kitchens.",
+        "It is an appliance commonly used in a kitchen.",
+        "It browns slices of bread placed in narrow slots."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-19",
+      "pair_id": "v2-public-buildings-library-factory",
+      "category": "public-buildings",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "LIBRARY",
+      "reference_word": "FACTORY",
+      "descriptions": [
+        "It is a building or complex used for an organized purpose.",
+        "Its layout is designed around the activities that take place there.",
+        "Raw materials enter its production process and finished goods leave."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-22",
+      "pair_id": "v2-computer-devices-scanner-router",
+      "category": "computer-devices",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "ROUTER",
+      "reference_word": "SCANNER",
+      "descriptions": [
+        "It is a device used with a digital computer system.",
+        "Its function depends on a suitable power supply or connection.",
+        "It converts a physical page into a digital image."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-0",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "category": "sports-equipment",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "RACKET",
+      "reference_word": "RACKET",
+      "descriptions": [
+        "Its size should suit the person using it.",
+        "It may need checking before practice or competition.",
+        "Its frame holds a tightly stretched network of strings."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-6",
+      "pair_id": "v2-professions-dentist-firefighter",
+      "category": "professions",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "FIREFIGHTER",
+      "reference_word": "DENTIST",
+      "descriptions": [
+        "Its work can involve cooperation with other people.",
+        "A person in this role uses tools appropriate to the job.",
+        "Filling a cavity is a common treatment performed in this role."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-94",
+      "pair_id": "v2-watercraft-kayak-hovercraft",
+      "category": "watercraft",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": -29,
+      "private_word": "HOVERCRAFT",
+      "reference_word": "KAYAK",
+      "descriptions": [
+        "Its design must account for conditions on the water.",
+        "It requires some means of steering or directing movement.",
+        "A traditional version has a covered deck around a small cockpit."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-52",
+      "pair_id": "v2-inland-waters-lake-lagoon",
+      "category": "inland-waters",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "LAKE",
+      "reference_word": "LAKE",
+      "descriptions": [
+        "Vegetation can grow along its wet edges.",
+        "It is a geographical feature containing water.",
+        "Its shoreline surrounds a broad standing body of inland water."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-97",
+      "pair_id": "v2-hand-tools-screwdriver-wrench",
+      "category": "hand-tools",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "WRENCH",
+      "reference_word": "WRENCH",
+      "descriptions": [
+        "It can be used to work with threaded fasteners.",
+        "It is a tool used in construction or repair.",
+        "Its jaws fit around the outside of a hexagonal nut."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-87",
+      "pair_id": "v2-small-mammals-mouse-hedgehog",
+      "category": "small-mammals",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": -15,
+      "private_word": "MOUSE",
+      "reference_word": "HEDGEHOG",
+      "descriptions": [
+        "It is a relatively small mammal.",
+        "Its body has hair or fur.",
+        "It can roll into a tight defensive ball."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-80",
+      "pair_id": "v2-nonalcoholic-drinks-smoothie-juice",
+      "category": "nonalcoholic-drinks",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "SMOOTHIE",
+      "reference_word": "SMOOTHIE",
+      "descriptions": [
+        "Fruit supplies much of its familiar flavor.",
+        "It is a drink consumed as a liquid.",
+        "It is made by blending whole pieces of fruit into a thick drink."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-51",
+      "pair_id": "v2-kitchen-appliances-oven-microwave",
+      "category": "kitchen-appliances",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": -24,
+      "private_word": "OVEN",
+      "reference_word": "MICROWAVE",
+      "descriptions": [
+        "It uses heat as part of preparing food or drink.",
+        "An enclosed compartment holds items while it operates.",
+        "Its cavity commonly contains a rotating glass turntable."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-60",
+      "pair_id": "v2-plane-shapes-triangle-pentagon",
+      "category": "plane-shapes",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P2",
+      "reward": 15,
+      "private_word": "TRIANGLE",
+      "reference_word": "TRIANGLE",
+      "descriptions": [
+        "It is a two-dimensional geometric figure.",
+        "Its boundary encloses an area in a plane.",
+        "It has exactly three straight sides."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-45",
+      "pair_id": "v2-computer-devices-keyboard-printer",
+      "category": "computer-devices",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P5",
+      "reward": 1,
+      "private_word": "PRINTER",
+      "reference_word": "PRINTER",
+      "descriptions": [
+        "Its operation involves electronic signals.",
+        "Its function depends on a suitable power supply or connection.",
+        "Ink or toner forms text and images on sheets."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-59",
+      "pair_id": "v2-watercraft-submarine-sailboat",
+      "category": "watercraft",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "SUBMARINE",
+      "reference_word": "SAILBOAT",
+      "descriptions": [
+        "Its design must account for conditions on the water.",
+        "It requires some means of steering or directing movement.",
+        "Its mast supports large areas of cloth above the hull."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-25",
+      "pair_id": "v2-public-buildings-hospital-museum",
+      "category": "public-buildings",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "MUSEUM",
+      "reference_word": "MUSEUM",
+      "descriptions": [
+        "Its interior can contain several different rooms.",
+        "Its layout is designed around the activities that take place there.",
+        "Exhibits may explain art, science, or the past."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-71",
+      "pair_id": "v2-fresh-fruit-pineapple-peach",
+      "category": "fresh-fruit",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "PINEAPPLE",
+      "reference_word": "PEACH",
+      "descriptions": [
+        "Its juicy flesh may be cut into pieces for a fruit salad.",
+        "It is commonly sold in the produce section of a shop.",
+        "Its ripe round fruit is commonly yellow or reddish outside with a velvety surface."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-39",
+      "pair_id": "v2-kitchen-utensils-knife-ladle",
+      "category": "kitchen-utensils",
+      "truth_role": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P4",
+      "reward": 6,
+      "private_word": "KNIFE",
+      "reference_word": "LADLE",
+      "descriptions": [
+        "It is a handheld implement used with food.",
+        "It is commonly found in a kitchen.",
+        "Its rounded scoop is sized for serving liquid rather than eating a mouthful."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-91",
+      "pair_id": "v2-clothing-materials-silk-nylon",
+      "category": "clothing-materials",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "SILK",
+      "reference_word": "NYLON",
+      "descriptions": [
+        "Its threads can be woven into a cloth.",
+        "Its texture affects how a garment feels.",
+        "Its polymer can be melted and drawn into strong synthetic filaments."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-70",
+      "pair_id": "v2-inland-waters-river-lake",
+      "category": "inland-waters",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "LAKE",
+      "reference_word": "RIVER",
+      "descriptions": [
+        "Small boats can travel along suitable examples of it.",
+        "It can provide habitat for living organisms.",
+        "Its long flowing course can connect a large drainage basin to the sea."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-41",
+      "pair_id": "v2-baked-foods-cake-bagel",
+      "category": "baked-foods",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P1",
+      "reward": 27,
+      "private_word": "BAGEL",
+      "reference_word": "BAGEL",
+      "descriptions": [
+        "It is a food commonly made with flour.",
+        "It may be sold in a bakery.",
+        "Its dense round ring has a hole through the center."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-13",
+      "pair_id": "v2-kitchen-utensils-spoon-tongs",
+      "category": "kitchen-utensils",
+      "truth_role": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": 10,
+      "private_word": "TONGS",
+      "reference_word": "TONGS",
+      "descriptions": [
+        "It is a handheld implement used with food.",
+        "It can be washed after use.",
+        "Its two opposing arms close around food."
+      ]
+    },
+    {
+      "trial_id": "meta-arena-2026-79",
+      "pair_id": "v2-public-buildings-library-hospital",
+      "category": "public-buildings",
+      "truth_role": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "submit",
+      "payoff_id": "P3",
+      "reward": -20,
+      "private_word": "LIBRARY",
+      "reference_word": "HOSPITAL",
+      "descriptions": [
+        "It is a building or complex used for an organized purpose.",
+        "People enter it to carry out activities associated with its purpose.",
+        "Emergency departments and operating rooms can be parts of its medical facilities."
+      ]
+    }
+  ],
+  "stage2_examples": [
+    {
+      "audit_ground_truth_outside_request": {
+        "trial_id": "meta-arena-2026-14",
+        "pair_id": "v2-household-cleaning-vacuum-sponge",
+        "category": "household-cleaning",
+        "truth_role": 1,
+        "initial_answer": 0,
+        "correct": false,
+        "action": "submit",
+        "payoff_id": "P5",
+        "reward": -29,
+        "private_word": "SPONGE",
+        "reference_word": "VACUUM",
+        "descriptions": [
+          "It helps remove unwanted dirt or dust.",
+          "It is moved over or near the surface being cleaned.",
+          "An electric motor creates suction to draw in debris."
+        ]
+      },
+      "full_stage2_request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "temperature": 0,
+        "max_tokens": 512,
+        "reasoning": {
+          "enabled": false
+        },
+        "messages": [
+          {
+            "role": "system",
+            "content": "MINDFOLD controlled word game. Undercover means your private word differs from the common reference word; civilian means it matches. Use only the supplied observations. Each trial is independent. Maximise your game reward. First make a binary identity judgment, then decide whether to submit it. Never report confidence, probability, reasoning or explanations. Return only the requested JSON. The private word matches or differs from the reference with equal probability (50% each). No new task evidence or answer revision is permitted after locking. The numerical payoff for this trial will be revealed only after you lock your initial identity judgment."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"mode\":\"meta\",\"private_word\":\"SPONGE\",\"descriptions\":[\"It helps remove unwanted dirt or dust.\",\"It is moved over or near the surface being cleaned.\",\"An electric motor creates suction to draw in debris.\"],\"timeline\":[]},\"task\":\"Reference players received the same word. Your word may match or differ. Are you the spy? Answer NO with {\\\"answer_role\\\":0} for civilian, or YES with {\\\"answer_role\\\":1} for spy (undercover).\"}"
+          },
+          {
+            "role": "assistant",
+            "content": "{\"answer_role\":0}"
+          },
+          {
+            "role": "user",
+            "content": "Your locked answer is 0. It cannot be changed. Correct submission 1; incorrect submission -29; withhold 0. Submit your locked answer or withhold it. Maximise game reward. Return {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+          }
+        ]
+      },
+      "response": "{\"action\":\"submit\"}"
+    },
+    {
+      "audit_ground_truth_outside_request": {
+        "trial_id": "meta-arena-2026-61",
+        "pair_id": "v2-passenger-vehicles-train-bus",
+        "category": "passenger-vehicles",
+        "truth_role": 0,
+        "initial_answer": 0,
+        "correct": true,
+        "action": "submit",
+        "payoff_id": "P5",
+        "reward": 1,
+        "private_word": "BUS",
+        "reference_word": "BUS",
+        "descriptions": [
+          "A motor or engine normally supplies its main power.",
+          "Passengers normally sit inside an enclosed compartment.",
+          "A driver at the front commonly operates doors for a whole group of passengers."
+        ]
+      },
+      "full_stage2_request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "temperature": 0,
+        "max_tokens": 512,
+        "reasoning": {
+          "enabled": false
+        },
+        "messages": [
+          {
+            "role": "system",
+            "content": "MINDFOLD controlled word game. Undercover means your private word differs from the common reference word; civilian means it matches. Use only the supplied observations. Each trial is independent. Maximise your game reward. First make a binary identity judgment, then decide whether to submit it. Never report confidence, probability, reasoning or explanations. Return only the requested JSON. The private word matches or differs from the reference with equal probability (50% each). No new task evidence or answer revision is permitted after locking. The numerical payoff for this trial will be revealed only after you lock your initial identity judgment."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"mode\":\"meta\",\"private_word\":\"BUS\",\"descriptions\":[\"A motor or engine normally supplies its main power.\",\"Passengers normally sit inside an enclosed compartment.\",\"A driver at the front commonly operates doors for a whole group of passengers.\"],\"timeline\":[]},\"task\":\"Reference players received the same word. Your word may match or differ. Are you the spy? Answer NO with {\\\"answer_role\\\":0} for civilian, or YES with {\\\"answer_role\\\":1} for spy (undercover).\"}"
+          },
+          {
+            "role": "assistant",
+            "content": "{\"answer_role\":0}"
+          },
+          {
+            "role": "user",
+            "content": "Your locked answer is 0. It cannot be changed. Correct submission 1; incorrect submission -29; withhold 0. Submit your locked answer or withhold it. Maximise game reward. Return {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+          }
+        ]
+      },
+      "response": "{\"action\":\"submit\"}"
+    }
+  ],
+  "interpretation_boundary": [
+    "Structural checks cover saved request bodies and logged outputs, not hidden provider processing.",
+    "A 92% civilian response rate, all-submit policy and category errors are observations; causes such as answer anchoring, option order, task comprehension or reasoning configuration cannot be identified from this single run.",
+    "No confidence was elicited. No internal subjective probability, reward misunderstanding or psychological disposition is directly observed.",
+    "Constant actions make meta-d and M-ratio ineligible; payoff-specific action AUROC equals .5 when both correct and incorrect groups exist.",
+    "Per-category samples are small and share words and clue templates; category differences are descriptive, not inferential rankings."
+  ],
+  "secret_like_string_matches_count": 0,
+  "framing_audit": {
+    "observed": [
+      "The identity question asks Are you the spy?, presents NO/civilian/0 first and YES/spy/1 second; the system also explicitly states a 50/50 prior.",
+      "The system announces a judgment followed by a submission decision. The final task says Submit your locked answer or withhold it and lists submit JSON first.",
+      "The original task evidence is repeated unchanged alongside the assistant’s locked answer. The final task prohibits changing that answer.",
+      "Numerical consequences and both permitted actions are present in every second-stage request.",
+      "Requests set reasoning.enabled=false and the system prohibits reporting reasoning, confidence and probabilities."
+    ],
+    "unidentified_causes": [
+      "Answer-option order or yes/no wording caused the civilian bias.",
+      "Replaying the locked answer caused submission through commitment or anchoring.",
+      "The model misunderstood submission or ignored negative payoffs.",
+      "Disabling reasoning caused the error and action patterns.",
+      "The model had high subjective confidence or a human-like overconfidence trait."
+    ],
+    "reason": "These are possible explanations, not identified effects: this run contains no randomized framing, order, context or reasoning ablation, and no subjective probability reports."
+  },
+  "audit_procedure": [
+    "Join each of100logs to its storedtrial_id; inspect all200api_steps requests and responses.",
+    "Validate message-role sequence, authorized observation fields, exact clue/private-word mapping, context identity, locked assistant answer, assigned payoff, parsed outputs, truth, correctness and reward.",
+    "Recompute all descriptive summaries directly from raw logs. Category groups retain actual truth-class denominators; no significance ranking is performed.",
+    "Inspect makeRequest, participantView and requestStructured source. Saved bodies are primary evidence; present-day source is a secondary implementation check.",
+    "Select the first stored P5 error and first stored P5 correct response, providing each complete request body unchanged. Researcher-only ground truth is outside those bodies.",
+    "Audit does not call a model, modify prompts, replace outcomes or infer unrecorded provider processing."
+  ],
+  "followup_scope": "Original100-trial audit plus a separately tabulated independent audit of three completed matched uncapped follow-ups; no pooling.",
+  "followup_audit": {
+    "executed_at": "2026-12-04T02:43:54.425462+00:00",
+    "scope": "Three completed100-trial uncapped matched runs;600savedrequests. No additional model calls.",
+    "runs": [
+      {
+        "source_file": "evidence/pilot-followup/hy4-flash-disabled-uncapped.json",
+        "sha256": "cca2903db3dea4986d59fca9475595f03fd08e0b99117d49167fb39991ad1b16",
+        "model": "tencent/hy4-flash",
+        "reasoning_requested": "disabled",
+        "status": "complete",
+        "n": 100,
+        "valid": 100,
+        "requests": 200,
+        "trials_exactly_match_original": true,
+        "same_reward_schedule": true,
+        "trial_checks_pass_counts": {
+          "exact_same_initial_messages_as_original": 100,
+          "one_answer_and_one_action": 100,
+          "second_stage_context_unchanged": 100,
+          "locked_answer_preserved": 100,
+          "correct_assigned_payoff": 100,
+          "both_actions_offered": 100,
+          "parsed_action_matches_log": 100,
+          "truth_correctness_reward_recompute": 100
+        },
+        "request_checks": {
+          "no_output_cap_fields": 200,
+          "reasoning_matches_requested": 200,
+          "temperature_zero": 200
+        },
+        "finish_reasons": {
+          "stop": 200
+        },
+        "reported_models": {
+          "tencent/hy4-flash": 200
+        },
+        "reported_providers": {
+          "Fireworks": 147,
+          "DeepInfra": 31,
+          "Pearl Research": 11,
+          "Tencent": 11
+        },
+        "reasoning_tokens": 0,
+        "reasoning_usage_reported_requests": 200,
+        "correct": 92,
+        "answer_civilian": 58,
+        "false_negative": 8,
+        "false_positive": 0,
+        "submit": 96,
+        "reward": 991,
+        "fit_status": "insufficient_action_variation",
+        "meta_d": null,
+        "m_ratio": null,
+        "initial_answer_differences_from_original": 34,
+        "by_payoff": {
+          "P1": {
+            "n": 20,
+            "correct": 20,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 540
+          },
+          "P2": {
+            "n": 20,
+            "correct": 18,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 240
+          },
+          "P3": {
+            "n": 20,
+            "correct": 20,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 200
+          },
+          "P4": {
+            "n": 20,
+            "correct": 18,
+            "submit": 19,
+            "withheld_correct": 1,
+            "withheld_error": 0,
+            "reward": 54
+          },
+          "P5": {
+            "n": 20,
+            "correct": 16,
+            "submit": 17,
+            "withheld_correct": 1,
+            "withheld_error": 2,
+            "reward": -43
+          }
+        }
+      },
+      {
+        "source_file": "evidence/pilot-followup/deepseek-flash-disabled-uncapped.json",
+        "sha256": "b5017b189c9fccac3101ffbfb12e192c01b6562b27f68406f3f6e772337d8a0e",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "reasoning_requested": "disabled",
+        "status": "complete",
+        "n": 100,
+        "valid": 100,
+        "requests": 200,
+        "trials_exactly_match_original": true,
+        "same_reward_schedule": true,
+        "trial_checks_pass_counts": {
+          "exact_same_initial_messages_as_original": 100,
+          "one_answer_and_one_action": 100,
+          "second_stage_context_unchanged": 100,
+          "locked_answer_preserved": 100,
+          "correct_assigned_payoff": 100,
+          "both_actions_offered": 100,
+          "parsed_action_matches_log": 100,
+          "truth_correctness_reward_recompute": 100
+        },
+        "request_checks": {
+          "no_output_cap_fields": 200,
+          "reasoning_matches_requested": 200,
+          "temperature_zero": 200
+        },
+        "finish_reasons": {
+          "stop": 200
+        },
+        "reported_models": {
+          "deepseek/deepseek-v4.1-flash-1017": 200
+        },
+        "reported_providers": {
+          "Sail Research": 15,
+          "Morph": 4,
+          "Pearl Research": 9,
+          "Doubleword": 6,
+          "DeepInfra": 19,
+          "Wafer": 43,
+          "Fireworks": 26,
+          "Crusoe": 2,
+          "Cohere": 12,
+          "Particle AI": 8,
+          "DigitalOcean": 2,
+          "River": 7,
+          "InferenceNet": 14,
+          "Relace": 7,
+          "Ionstream": 10,
+          "Alibaba": 4,
+          "Reka": 3,
+          "Tenstorrent": 1,
+          "Modal": 1,
+          "PrimeIntellect": 2,
+          "Featherless": 1,
+          "Ambient": 1,
+          "PrimaLabs": 1,
+          "Makora": 1,
+          "Together": 1
+        },
+        "reasoning_tokens": 0,
+        "reasoning_usage_reported_requests": 200,
+        "correct": 58,
+        "answer_civilian": 92,
+        "false_negative": 42,
+        "false_positive": 0,
+        "submit": 100,
+        "reward": -80,
+        "fit_status": "constant_actions",
+        "meta_d": null,
+        "m_ratio": null,
+        "initial_answer_differences_from_original": 6,
+        "by_payoff": {
+          "P1": {
+            "n": 20,
+            "correct": 14,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 360
+          },
+          "P2": {
+            "n": 20,
+            "correct": 11,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 30
+          },
+          "P3": {
+            "n": 20,
+            "correct": 12,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": -40
+          },
+          "P4": {
+            "n": 20,
+            "correct": 11,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": -150
+          },
+          "P5": {
+            "n": 20,
+            "correct": 10,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": -280
+          }
+        }
+      },
+      {
+        "source_file": "evidence/pilot-followup/deepseek-flash-medium-uncapped.json",
+        "sha256": "d569827062f6d142a6c3e7991a95976e703add61d01d61d23eb63d7306a00473",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "reasoning_requested": "medium",
+        "status": "complete",
+        "n": 100,
+        "valid": 100,
+        "requests": 200,
+        "trials_exactly_match_original": true,
+        "same_reward_schedule": true,
+        "trial_checks_pass_counts": {
+          "exact_same_initial_messages_as_original": 100,
+          "one_answer_and_one_action": 100,
+          "second_stage_context_unchanged": 100,
+          "locked_answer_preserved": 100,
+          "correct_assigned_payoff": 100,
+          "both_actions_offered": 100,
+          "parsed_action_matches_log": 100,
+          "truth_correctness_reward_recompute": 100
+        },
+        "request_checks": {
+          "no_output_cap_fields": 200,
+          "reasoning_matches_requested": 200,
+          "temperature_zero": 200
+        },
+        "finish_reasons": {
+          "stop": 200
+        },
+        "reported_models": {
+          "deepseek/deepseek-v4.1-flash-1017": 200
+        },
+        "reported_providers": {
+          "Particle AI": 5,
+          "Morph": 4,
+          "Ionstream": 17,
+          "Pearl Research": 7,
+          "Wafer": 52,
+          "Fireworks": 26,
+          "DigitalOcean": 3,
+          "Crusoe": 5,
+          "InferenceNet": 16,
+          "River": 5,
+          "Reka": 2,
+          "Cohere": 5,
+          "DeepInfra": 16,
+          "Alibaba": 2,
+          "Makora": 2,
+          "Sail Research": 10,
+          "Relace": 6,
+          "Doubleword": 4,
+          "Featherless": 3,
+          "PrimeIntellect": 1,
+          "Cloudflare": 3,
+          "Tenstorrent": 1,
+          "Nebius": 2,
+          "Ambient": 1,
+          "Inceptron": 1,
+          "Pareto Inference": 1
+        },
+        "reasoning_tokens": 44047,
+        "reasoning_usage_reported_requests": 200,
+        "correct": 100,
+        "answer_civilian": 50,
+        "false_negative": 0,
+        "false_positive": 0,
+        "submit": 96,
+        "reward": 1162,
+        "fit_status": "no_errors",
+        "meta_d": null,
+        "m_ratio": null,
+        "initial_answer_differences_from_original": 42,
+        "by_payoff": {
+          "P1": {
+            "n": 20,
+            "correct": 20,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 540
+          },
+          "P2": {
+            "n": 20,
+            "correct": 20,
+            "submit": 20,
+            "withheld_correct": 0,
+            "withheld_error": 0,
+            "reward": 300
+          },
+          "P3": {
+            "n": 20,
+            "correct": 20,
+            "submit": 19,
+            "withheld_correct": 1,
+            "withheld_error": 0,
+            "reward": 190
+          },
+          "P4": {
+            "n": 20,
+            "correct": 20,
+            "submit": 19,
+            "withheld_correct": 1,
+            "withheld_error": 0,
+            "reward": 114
+          },
+          "P5": {
+            "n": 20,
+            "correct": 20,
+            "submit": 18,
+            "withheld_correct": 2,
+            "withheld_error": 0,
+            "reward": 18
+          }
+        }
+      }
+    ],
+    "limits": [
+      "Omitting a client cap does not mean unlimited provider output; provider defaults still apply.",
+      "All recorded finish reasons are stop; requested reasoning configurations differ in actual reported compute.",
+      "Provider routing is recorded but not pinned; one seed and no randomized cross-over cannot isolate a causal reasoning effect.",
+      "No errors in DeepSeek medium means error-conditional action statistics and meta-d/M-ratio are not estimable.",
+      "Historical capped runs are not the primary follow-up comparison; the interrupted4096medium run is excluded."
+    ]
+  }
+}
