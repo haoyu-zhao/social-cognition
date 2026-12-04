@@ -1,5 +1,7 @@
 # Source audit and reproducible imports
 
+The reconstructed v3 bank adds pair-specific authoring, independent model-family review and a frozen [resource licensing audit](../evidence/v3-resource-audit.json). Its [construction report](../docs/DATASET_V3.md), [review archive](v3/review-report.json), and [diagnostics](../public/data/diagnostics.json) distinguish model-authored material, licensed pair imports and reference-only semantic resources. The original extracts below remain unchanged.
+
 Audited 2026-12-04. These are **source-pair candidate pools**, not the complete
 active stimulus bank and not participant-validated materials. The active bank
 selects suitable exact matches, credits their sources individually, and uses

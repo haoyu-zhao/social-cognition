@@ -5,6 +5,9 @@ import type { Bank, Trial } from '../src/core/types';
 import pairs from '../public/data/word_pairs.json';
 import descriptions from '../public/data/descriptions.json';
 import manifest from '../public/data/manifest.json';
+import v2Pairs from '../public/data/legacy-v2/word_pairs.json';
+import v2Descriptions from '../public/data/legacy-v2/descriptions.json';
+import v2Manifest from '../public/data/legacy-v2/manifest.json';
 const bank = { pairs, descriptions, manifest } as unknown as Bank;
 const pairMap = new Map(bank.pairs.map(pair => [pair.id, pair]));
 const spread = (values: number[]) => Math.max(...values) - Math.min(...values);
@@ -24,6 +27,11 @@ function countsFor(trials: Trial[], seed: string, risks: RewardCondition[] = DEF
 }
 
 describe('preassigned reward schedule', () => {
+  it('retains the original v2 full-bank category allocations',()=>{
+    const archived={pairs:v2Pairs,descriptions:v2Descriptions,manifest:v2Manifest} as unknown as Bank;
+    const trials=generateTrials(archived,'meta',600,'rewards-trials-600'),schedule=assignRewardSchedule(trials,archived,'allocation-A');
+    for(const category of new Set(archived.pairs.map(p=>p.category))){const ids=new Set(archived.pairs.filter(p=>p.category===category).map(p=>p.id));expect(DEFAULT_RISKS.map(r=>schedule.filter((a,i)=>ids.has(trials[i].pair_id)&&a.condition.id===r.id).length)).toEqual([3,3,3,3,3]);}
+  });
   it('has the five agreed correct, incorrect and opt-out rewards', () => {
     expect(DEFAULT_RISKS).toEqual([[27, -3], [15, -15], [10, -20], [6, -24], [1, -29]].map(([correct, incorrect], i) => ({ id: `P${i + 1}`, correct, incorrect, withhold: 0 })));
     expect(DEFAULT_RISKS.every(r => r.correct - r.incorrect === 30 && r.withhold === 0)).toBe(true);
@@ -40,7 +48,11 @@ describe('preassigned reward schedule', () => {
         expect(counts.get('all')).toEqual([120, 120, 120, 120, 120]);
         expect(counts.get('role:0')).toEqual([60, 60, 60, 60, 60]);
         expect(counts.get('role:1')).toEqual([60, 60, 60, 60, 60]);
-        for (const [key, row] of counts) if (key.startsWith('category:')) expect(row).toEqual([3, 3, 3, 3, 3]);
+        for (const [key, row] of counts) if (key.startsWith('category:')) {
+          const categorySize=trials.filter(t=>bank.pairs.find(p=>p.id===t.pair_id)?.category===key.slice('category:'.length)).length;
+          expect(row.reduce((sum,n)=>sum+n,0)).toBe(categorySize);
+          expect(row.every(n=>n===Math.floor(categorySize/5)||n===Math.ceil(categorySize/5))).toBe(true);
+        }
       }
     }
   });

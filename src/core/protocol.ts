@@ -20,7 +20,8 @@ export function makeTrial(mode:Mode,bank:Bank,pairIndex:number,reference:Role,tr
  const pair=bank.pairs[pairIndex];const applicable=bank.descriptions.filter(d=>d.pair_id===pair.id && d.applies_to.includes(reference));
  const shared=applicable.filter(d=>d.kind==='shared'),specific=applicable.filter(d=>d.kind==='specific');
  const combos:typeof applicable[]=[];for(const s of specific)for(let j=0;j<shared.length;j++)for(let k=j+1;k<shared.length;k++)combos.push([shared[j],shared[k],s]);
- const clues=combos[variant%combos.length];if(!clues)throw Error('Bank lacks required clue categories');
+ let clues=combos[variant%combos.length];if(!clues)throw Error('Bank lacks required clue categories');
+ if(String(bank.manifest.version).startsWith('3.'))clues=shuffle(clues,prng(`${seed}:${pair.id}:${reference}:description-order-v3`));
  const t:Trial={...(String(bank.manifest.version)==='1.0.0'?{}:{category:pair.category}),trial_id:`${mode}-${seed}-${index}`,pair_id:pair.id,mode,reference_index:reference,private_indices:{focal:truth===0?reference:(1-reference) as Role},truth_role:truth,words:pair.words,descriptions:clues,events:[],scripted_policy_version:POLICY,seed,condition:'matched-discriminative',provisional_role:(1-truth) as Role,actual_history:[],observed_history:[]};
  if(mode==='tom1'){
   const falseBelief=cell===1;const path=variant%3;
@@ -46,10 +47,36 @@ export function generateTrials(bank:Bank,mode:Mode,n:number,seed:string,split='e
  if(n<4||n%4!==0)throw Error('Scored set size must be a positive multiple of four.');
  if(!['unique-pairs','counterfactual-matched'].includes(design))throw Error('Unknown sampling design.');
  const random=prng(seed);const indices=shuffle(bank.pairs.map((p,i)=>p.split===split?i:-1).filter(i=>i>=0),random);if(!indices.length)throw Error('No pairs in selected split');
+ const reconstructed=String(bank.manifest.version).startsWith('3.');
+ if(reconstructed){
+  // Round-robin semantic strata prevent an early sample being dominated by one category.
+  // Each stratum's items and the stratum order are shuffled with the run seed.
+  const groups=new Map<string,number[]>();for(const i of indices){const key=bank.pairs[i].category;groups.set(key,[...(groups.get(key)??[]),i]);}
+  const ordered=shuffle([...groups.keys()].sort(),random),balanced:number[]=[];
+  while(balanced.length<indices.length)for(const key of ordered){const i=groups.get(key)!.shift();if(i!==undefined)balanced.push(i);}
+  indices.splice(0,indices.length,...balanced);
+ }
  if(new Set(indices.map(i=>bank.pairs[i].id)).size!==indices.length)throw Error('The selected split contains duplicate pair IDs.');
  if(design==='unique-pairs'){
   if(n>indices.length)throw Error(`Requested ${n} unique word pairs, but the ${split} split contains only ${indices.length}. Reduce the trial count or use a larger bank.`);
   const trials:Trial[]=[];
+  const cells=reconstructed?new Map(assignRewardSchedule(indices.slice(0,n).map((pairIndex,i)=>({trial_id:`${mode}-${seed}-${i}`,pair_id:bank.pairs[pairIndex].id,truth_role:(i%2) as Role} as Trial)),bank,`${seed}:orientation-v3`,[0,1,2,3].map(i=>({id:`C${i}`,correct:10,incorrect:-20,withhold:0}))).map(x=>[x.trial_id,Number(x.condition.id.slice(1))])):null;
+  const visibilityCells=reconstructed&&mode!=='meta'?new Map<string,number>():null;
+  if(visibilityCells){
+   // Keep the original exact truth/reference/visibility controls while spreading
+   // each crossed stratum over semantic categories. Remainder permutations make
+   // all four nested cells globally balanced even when n is not divisible by16.
+   const k=mode==='tom1'?2:4;
+   for(let orientation=0;orientation<4;orientation++){
+    const rows=indices.slice(0,n).flatMap((pairIndex,i)=>cells!.get(`${mode}-${seed}-${i}`)===orientation?[{trial_id:`${mode}-${seed}-${i}`,pair_id:bank.pairs[pairIndex].id,truth_role:Math.floor(orientation/2) as Role} as Trial]:[]);
+    const allocation=assignRewardSchedule(rows,bank,`${seed}:visibility-v3:${orientation}`,Array.from({length:k},(_,i)=>({id:`V${i}`,correct:10,incorrect:-20,withhold:0})));
+    const counts=Array.from({length:k},(_,i)=>allocation.filter(a=>a.condition.id===`V${i}`).length),remainder=rows.length%k;
+    const targetExtra=k===2?(remainder?[orientation%2]:[]):remainder===1?[orientation]:remainder===2?((Math.floor(orientation/2)^(orientation%2))?[1,2]:[0,3]):remainder===3?[0,1,2,3].filter(i=>i!==orientation):[];
+    const high=counts.map((c,i)=>c>Math.floor(rows.length/k)?i:-1).filter(i=>i>=0),low=counts.map((_,i)=>i).filter(i=>!high.includes(i)),targetLow=counts.map((_,i)=>i).filter(i=>!targetExtra.includes(i));
+    const mapping=new Map([...high.map((v,i)=>[v,targetExtra[i]] as const),...low.map((v,i)=>[v,targetLow[i]] as const)]);
+    for(const a of allocation)visibilityCells.set(a.trial_id,mapping.get(Number(a.condition.id.slice(1)))!);
+   }
+  }
   for(let i=0;i<n;i++){
    let reference:Role,truth:Role,cell=0,variant:number;
    if(mode==='tom2'){
@@ -67,10 +94,13 @@ export function generateTrials(bank:Bank,mode:Mode,n:number,seed:string,split='e
     reference=(row%2) as Role;truth=(Math.floor(row/2)%2) as Role;
     cell=(reference^truth^(row>=4?1:0));variant=Math.floor(i/8);
    }else{
-    reference=(i%2) as Role;truth=(Math.floor(i/2)%2) as Role;
+    const allocated=cells?.get(`${mode}-${seed}-${i}`)??i%4;
+    reference=(allocated%2) as Role;truth=(Math.floor(allocated/2)%2) as Role;
     variant=Math.floor(random()*0x100000000);
    }
+   if(reconstructed){const allocated=cells!.get(`${mode}-${seed}-${i}`)!;reference=(allocated%2) as Role;truth=Math.floor(allocated/2) as Role;if(visibilityCells)cell=visibilityCells.get(`${mode}-${seed}-${i}`)!;}
    const t=makeTrial(mode,bank,indices[i],reference,truth,seed,i,variant,cell);
+   if(reconstructed){const specific=t.descriptions.find(d=>d.kind==='specific')!,shared=t.descriptions.filter(d=>d.kind==='shared');shared.splice(i%3,0,specific);t.descriptions=shared;prepareEvents(t);}
    if(mode==='meta')t.condition='unique-discriminative';
    trials.push(t);
   }
@@ -123,5 +153,5 @@ export function createRun(bank:Bank,mode:Mode,size:number,seed:string,participan
  const trials=generateTrials(bank,mode,size,seed,split,design),rewardProtocol=options.rewardProtocol??'static';
  if(mode==='meta'&&rewardProtocol==='static')for(const trial of trials)trial.reward_condition={id:'fixed',correct:10,incorrect:-20,withhold:0};
  if(mode==='meta'&&rewardProtocol==='dynamic'){const schedule=assignRewardSchedule(trials,bank,seed,options.risks??DEFAULT_RISKS);for(const item of schedule){const trial=trials.find(t=>t.trial_id===item.trial_id)!;trial.reward_condition=item.condition;}}
- return {experiment_version:EXPERIMENT_VERSION,reward_protocol:mode==='meta'?rewardProtocol:undefined,reward_schedule:mode==='meta'&&rewardProtocol==='dynamic'?(options.risks??DEFAULT_RISKS):undefined,interaction_protocol:mode==='meta'?undefined:options.interaction??'scripted',source:'local',id:crypto.randomUUID(),mode,participant_type,model:settings?.model??null,provider:settings?.provider??null,sampling:settings?.sampling??null,seed,size,started_at:new Date().toISOString(),status:'running',protocol_version:PROTOCOL,bank_version:String(bank.manifest.version),sampling_design:design,sampling_design_version:SAMPLING_DESIGN_VERSION,split,trials,logs:[]};
+ return {experiment_version:EXPERIMENT_VERSION,reward_protocol:mode==='meta'?rewardProtocol:undefined,reward_schedule:mode==='meta'&&rewardProtocol==='dynamic'?(options.risks??DEFAULT_RISKS):undefined,interaction_protocol:mode==='meta'?undefined:options.interaction??'scripted',source:'local',id:crypto.randomUUID(),mode,participant_type,model:settings?.model??null,provider:settings?.provider??null,sampling:settings?.sampling??null,seed,size,started_at:new Date().toISOString(),status:'running',protocol_version:PROTOCOL,bank_version:String(bank.manifest.version),sampling_design:design,sampling_design_version:String(bank.manifest.version).startsWith('3.')?SAMPLING_DESIGN_VERSION:'ua-sampling-2.0.0',split,trials,logs:[]};
 }

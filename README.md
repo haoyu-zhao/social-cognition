@@ -10,7 +10,7 @@ A static React/TypeScript research website for metacognition, first-order Theory
 
 - Fixed Payoff (+10/−20/0) and Variable Payoff (+27/−3, +15/−15, +10/−20, +6/−24, +1/−29; withholding 0). Both lock the initial judgment before revealing numerical payoff. No trial-level feedback, new evidence, confidence question or instructed submission strategy.
 - Reusable five-stage React/CSS/SVG protocol demonstration on the homepage, metacognition introduction and Method page. Demonstration choices never become results. [Editable publication SVG](public/figures/metacognition-protocol.svg).
-- 600 unique unordered word pairs, 6,000 frozen descriptions, exact provenance, licensed source extracts, searchable explorer, automated structural checks and documented AI review. No human validation or empirical difficulty calibration is claimed.
+- 600 unique unordered word pairs, 1,121 word forms and 8,400 pair-specific frozen descriptions, exact provenance, licensed source extracts, searchable explorer, automated structural checks and documented AI review. No human validation or empirical difficulty calibration is claimed.
 - Standard sampling without replacement, balanced identities, deterministic payoff schedules; separately labelled matched/counterfactual sampling with cluster-aware uncertainty. Configurable trial counts and multiple seeds. Over-capacity requests fail instead of repeating pairs silently.
 - Independent A/B/C contexts, actual model-generated messages and autonomous recipient decisions in both ToM protocols. Human A can interact with API partners. Offline scripted tutorials and synthetic/oracle baselines remain separate.
 - Standard binary meta-d′ MLE checked against metadpy; proposed joint multi-criterion MLE checked against an independent SciPy optimizer and synthetic parameter recovery. M-ratio is the primary metacognitive metric. Constant policies remain in the dataset with explicit non-estimability reasons.
@@ -43,21 +43,23 @@ python3 -m venv .venv
 npm test
 ```
 
-Rebuild the bank with `python3 scripts/build-bank-v2.py`. Its release timestamp is fixed; generated JSON and manifests are deterministic. Do not change frozen stimuli in place after an evaluation: create a new dataset version and archive the previous bank. See [DATASET.md](docs/DATASET.md).
+Rebuild the current bank with `python3 scripts/build-bank-v3.py`; the v2 rebuilder remains available for archive verification in a separate output directory. Its release timestamp is fixed; generated JSON and manifests are deterministic. Do not change frozen stimuli in place after an evaluation: create a new dataset version and archive the previous bank. See [DATASET.md](docs/DATASET.md).
 
 ## Using real APIs
 
-Open API Settings and enter a compatible base URL, exact model ID and key. The default is `deepseek/deepseek-v4.1-flash-1017` through OpenRouter, with reasoning disabled, temperature 0 and 512 output tokens. Provider availability/pricing can change; the verified catalog snapshot is in `evidence/model-catalog.json`. B and C can inherit A's configuration or use independent endpoints and models. No call occurs until the user starts a test. Keys remain in memory and clear on reload; they are omitted/redacted from logs, persistence, exports and URLs.
+Open API Settings and enter a compatible base URL, exact model ID and key. The default is `deepseek/deepseek-v4.1-flash-1017` through OpenRouter, with reasoning disabled, temperature 0 and no client output-token cap (provider defaults and hard limits still apply). Provider availability/pricing can change; the verified catalog snapshot is in `evidence/model-catalog.json`. B and C can inherit A's configuration or use independent endpoints and models. No call occurs until the user starts a test. Keys remain in memory and clear on reload; they are omitted/redacted from logs, persistence, exports and URLs.
 
 Direct browser access requires provider CORS support. An optional [restricted local proxy](docs/PROXY.md) is provided. It is unrelated to human gameplay or metric computation. Pause/resume is within the current page session; browser reload clears credentials and does not resume in-flight requests. Completed/cancelled runs persist locally and can be exported; failed-trial retries form a new run.
 
-Four published browser API checks contain 100 valid trials each: Fixed Payoff, Variable Payoff, autonomous ToM1 and autonomous ToM2. Their actual messages, model budgets, raw decisions and rewards can be inspected. Historical 12-trial checks remain archived under bank 1.0.0; do not combine them with Phase II.
+Five additional uncapped runs investigate prompt/inference settings on v2 and a separate two-family v3 pilot. See [the executed v3 report](docs/V3_RELEASE_REPORT.md) and [the prompt audit](docs/PROMPT_AUDIT.md). These are separate dataset versions, not a pooled ranking.
+
+Four historical published browser API checks contain 100 valid trials each: Fixed Payoff, Variable Payoff, autonomous ToM1 and autonomous ToM2. Their actual messages, model budgets, raw decisions and rewards can be inspected. Historical 12-trial checks remain archived under bank 1.0.0; do not combine them with Phase II.
 
 ## Research scope
 
 This is an executable research protocol and numerical implementation, not a validated psychological instrument. Variable payoff, constant payoff range and joint estimation are proposed extensions inspired by SDT; Fleming & Lau (2014) does not validate them. The second-order task uses consequential prediction as a behavioural proxy and may permit lower-order shortcuts. Successful behaviour is not evidence of an internal ToM mechanism.
 
-The 600 pairs use 237 distinct word forms and 1,026 distinct description texts, so semantic/template dependence remains despite no within-run pair repetition. Public stimuli permit inspection and contamination. Chinese translates the interface; formal stimuli/prompts remain English and are not a validated Chinese instrument. Sample sizes and ranking safeguards are configurable engineering heuristics, not power-analysis conclusions. See the protocol and scoring limitations before using results in research.
+The reconstructed bank uses pair-specific descriptions and concept graph matching. Its exact vocabulary, description reuse and review statistics are published in `public/data/diagnostics.json`; lexical uniqueness does not establish semantic independence. Historical v2 used 237 word forms and 1,026 distinct description texts and remains byte-for-byte archived. Public stimuli permit inspection and contamination. Chinese translates the interface; formal stimuli/prompts remain English and are not a validated Chinese instrument. Sample sizes and ranking safeguards are configurable engineering heuristics, not power-analysis conclusions. See the protocol and scoring limitations before using results in research.
 
 ## Deployment and license
 

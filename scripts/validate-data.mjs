@@ -1,3 +1,4 @@
+import {validateV3} from './validate-v3.mjs';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +20,7 @@ const licensedSources = new Map(['ck-arena', 'comet-paper'].map(folder => {
  * have the same template_id. Duplicate clues within a pair are always rejected.
  */
 export function validateData(pairs, descriptions, manifest, verifyHashes = true) {
+  if (manifest?.version === '3.0.0') return validateV3(pairs, descriptions, manifest, verifyHashes);
   const errors = [];
   const require = (condition, message) => { if (!condition) errors.push(message); };
   require(Array.isArray(pairs) && pairs.length >= 600, 'At least 600 distinct evaluation pairs are required.');
@@ -121,7 +123,7 @@ export function validateData(pairs, descriptions, manifest, verifyHashes = true)
   }
   require(manifest?.counts?.specific_per_word === descriptions.filter(d => d?.kind === 'specific' && d.applies_to?.[0] === 0).length && manifest?.counts?.specific_per_word === descriptions.filter(d => d?.kind === 'specific' && d.applies_to?.[0] === 1).length, 'Specific description orientation counts differ.');
   if (verifyHashes) {
-    for (const name of ['word_pairs.json', 'descriptions.json']) require(hashFile(resolve(dataDir, name)) === manifest?.sha256?.[name], `SHA-256 mismatch: ${name}`);
+    for (const name of ['word_pairs.json', 'descriptions.json']) require(hashFile(resolve(dataDir, 'legacy-v2', name)) === manifest?.sha256?.[name], `SHA-256 mismatch: ${name}`);
     require(hashFile(resolve(root, 'scripts/build-bank-v2.py')) === manifest?.reproduction?.authoring_source_sha256, 'Authoring source SHA-256 mismatch.');
     for (const artifact of manifest?.source_artifacts || []) require(hashFile(resolve(dataDir, artifact.path)) === artifact.sha256, `Source notice/license SHA-256 mismatch: ${artifact.path}`);
     for (const source of manifest?.source_audit?.sources || []) {

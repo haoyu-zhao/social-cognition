@@ -1,4 +1,6 @@
-# MINDFOLD Phase II executed verification
+# MINDFOLD executed verification
+
+The original Phase II evidence below is preserved. The reconstructed-bank release and new real-model comparisons are recorded in [V3_RELEASE_REPORT.md](V3_RELEASE_REPORT.md) and [PROMPT_AUDIT.md](PROMPT_AUDIT.md).
 
 Executed 2026-12-04 on the Huawei development host, Node 22.23.5, Python 3.12 and Chromium. These are software/simulation checks, not human-participant data.
 
@@ -50,4 +52,4 @@ Logs/summaries: `public/results/deepseek-flash-v2-*.json`. Execution report: `ev
 
 ## Remaining limits
 
-No recruited human validation or empirical item calibration; some templates/word forms are reused across pairs. Chinese is an interface translation only. The proposed joint model and second-order behavioural proxy need further empirical work; a 100-trial run is generally sparse for five-condition fitting. Bootstrap/ranking thresholds are explicit heuristics. Only one real model/configuration and seed were smoke-tested. Browser CORS still depends on the provider; optional proxy documentation does not bypass browser policy. API pause/resume does not survive page reload. Local/introduced logs are not authenticated global leaderboard submissions. See [PROTOCOL.md](PROTOCOL.md) for scientific scope.
+No recruited human validation or empirical item calibration; some templates/word forms are reused across pairs. Chinese is an interface translation only. The proposed joint model and second-order behavioural proxy need further empirical work; a 100-trial run is generally sparse for five-condition fitting. Bootstrap/ranking thresholds are explicit heuristics. The original Phase II smoke test used one model/configuration; the subsequent prompt investigation adds Tencent and DeepSeek reasoning configurations, still at one matched seed. Browser CORS still depends on the provider; optional proxy documentation does not bypass browser policy. API pause/resume does not survive page reload. Local/introduced logs are not authenticated global leaderboard submissions. See [PROTOCOL.md](PROTOCOL.md) for scientific scope.

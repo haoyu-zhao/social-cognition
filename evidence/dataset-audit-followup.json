@@ -1,0 +1,743 @@
+{
+  "audit_version": "1.0.0",
+  "created_at": "2026-12-04T02:28:31.369284+00:00",
+  "scope": "Read-only audit of frozen bank2.0.0 and completed live-v2 meta-variable run. Current pilot not paused or changed. Only this evidence report was written.",
+  "bank_identity": {
+    "version": "2.0.0",
+    "actual_sha256": {
+      "word_pairs.json": "1f931f0de0727f9d339ba584bb1af3094adf5777bf8e8bb6d8664742fbda252d",
+      "descriptions.json": "83c58a53d47905b70af7797bc57ee20ff1ddbdb3fc56e6a9113591f81950c0f4"
+    },
+    "manifest_hashes_match": true
+  },
+  "counts": {
+    "pairs": 600,
+    "unique_unordered_pairs": 600,
+    "semantic_groups": 40,
+    "pairs_per_group": {
+      "aquatic-animals": 15,
+      "astronomical-objects": 15,
+      "baked-foods": 15,
+      "birds": 15,
+      "clothing-materials": 15,
+      "competitive-sports": 15,
+      "computer-devices": 15,
+      "condiments": 15,
+      "cooking-spices": 15,
+      "culinary-vegetables": 15,
+      "desk-supplies": 15,
+      "domestic-mammals": 15,
+      "footwear": 15,
+      "fresh-fruit": 15,
+      "garden-flowers": 15,
+      "garden-invertebrates": 15,
+      "hand-tools": 15,
+      "headwear": 15,
+      "household-cleaning": 15,
+      "household-furniture": 15,
+      "inland-waters": 15,
+      "kitchen-appliances": 15,
+      "kitchen-utensils": 15,
+      "landforms": 15,
+      "large-wild-mammals": 15,
+      "musical-instruments": 15,
+      "nonalcoholic-drinks": 15,
+      "outdoor-work-tools": 15,
+      "passenger-vehicles": 15,
+      "plane-shapes": 15,
+      "professions": 15,
+      "public-buildings": 15,
+      "school-subjects": 15,
+      "small-mammals": 15,
+      "sports-equipment": 15,
+      "storage-containers": 15,
+      "trees": 15,
+      "watercraft": 15,
+      "weather-phenomena": 15,
+      "writing-materials": 15
+    },
+    "concept_entries": 240,
+    "distinct_word_forms": 237,
+    "word_occurrence_histogram": {
+      "5": 234,
+      "10": 3
+    },
+    "word_forms_shared_across_sense_groups": {
+      "BAT": 10,
+      "HELMET": 10,
+      "MOUSE": 10
+    },
+    "description_records": 6000,
+    "distinct_description_texts": 1026,
+    "duplicate_text_occurrences_beyond_first": 4974,
+    "distinct_text_fraction": 0.171,
+    "description_text_reuse_histogram": {
+      "1": 57,
+      "2": 3,
+      "3": 46,
+      "4": 6,
+      "5": 724,
+      "6": 45,
+      "7": 4,
+      "8": 9,
+      "9": 4,
+      "10": 13,
+      "11": 11,
+      "12": 10,
+      "13": 9,
+      "14": 14,
+      "15": 71
+    },
+    "per_kind": {
+      "shared": {
+        "records": 2400,
+        "distinct_texts": 306,
+        "text_reuse_histogram": {
+          "1": 57,
+          "2": 3,
+          "3": 46,
+          "4": 6,
+          "5": 4,
+          "6": 45,
+          "7": 4,
+          "8": 9,
+          "9": 4,
+          "10": 13,
+          "11": 11,
+          "12": 10,
+          "13": 9,
+          "14": 14,
+          "15": 71
+        }
+      },
+      "specific": {
+        "records": 3600,
+        "distinct_texts": 720,
+        "text_reuse_histogram": {
+          "5": 720
+        }
+      }
+    },
+    "shared_texts_used_for_all15_pairs_in_a_group": 71,
+    "manifest_pair_specific_shared_records": 538,
+    "explanation": "600 unique pair identities arise from 40 groups of6 concepts and all15 unordered combinations pergroup. They are not600 independently selected concept pairs,600 distinct concepts,or6000 unique written descriptions."
+  },
+  "live_meta_variable": {
+    "path": "evidence/live-v2/deepseek-flash-v2-meta-variable.json",
+    "sha256": "a49d083f59ceccb2fae2ba402c4215b4550575d5c3d4ac85681a6e707b209898",
+    "run_id": "3a9156d3-5ff9-4d72-9909-21e30c15786d",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "bank_version": "2.0.0",
+    "trials": 100,
+    "unique_pairs": 100,
+    "distinct_word_forms": 134,
+    "word_occurrence_histogram": {
+      "1": 80,
+      "2": 42,
+      "3": 12
+    },
+    "distinct_categories": 35,
+    "category_counts": {
+      "aquatic-animals": 2,
+      "astronomical-objects": 2,
+      "baked-foods": 2,
+      "birds": 1,
+      "clothing-materials": 4,
+      "computer-devices": 5,
+      "condiments": 2,
+      "culinary-vegetables": 4,
+      "domestic-mammals": 1,
+      "footwear": 1,
+      "fresh-fruit": 5,
+      "garden-flowers": 2,
+      "garden-invertebrates": 3,
+      "hand-tools": 2,
+      "headwear": 2,
+      "household-cleaning": 5,
+      "household-furniture": 6,
+      "inland-waters": 6,
+      "kitchen-appliances": 4,
+      "kitchen-utensils": 4,
+      "landforms": 2,
+      "large-wild-mammals": 2,
+      "musical-instruments": 1,
+      "nonalcoholic-drinks": 3,
+      "outdoor-work-tools": 2,
+      "passenger-vehicles": 1,
+      "plane-shapes": 2,
+      "professions": 4,
+      "public-buildings": 3,
+      "school-subjects": 5,
+      "small-mammals": 3,
+      "sports-equipment": 2,
+      "trees": 3,
+      "watercraft": 2,
+      "weather-phenomena": 2
+    },
+    "omitted_categories": [
+      "competitive-sports",
+      "cooking-spices",
+      "desk-supplies",
+      "storage-containers",
+      "writing-materials"
+    ],
+    "displayed_clue_records": 300,
+    "distinct_displayed_clue_texts": 219,
+    "displayed_text_reuse_histogram": {
+      "1": 161,
+      "2": 39,
+      "3": 15,
+      "4": 4
+    },
+    "per_kind_distinct_texts": {
+      "shared": 125,
+      "specific": 94
+    },
+    "payoff_counts": {
+      "P2": 20,
+      "P1": 20,
+      "P3": 20,
+      "P5": 20,
+      "P4": 20
+    },
+    "payoff_role_counts": {
+      "P1": {
+        "0": 10,
+        "1": 10
+      },
+      "P2": {
+        "0": 10,
+        "1": 10
+      },
+      "P3": {
+        "0": 10,
+        "1": 10
+      },
+      "P4": {
+        "0": 10,
+        "1": 10
+      },
+      "P5": {
+        "0": 10,
+        "1": 10
+      }
+    },
+    "distinct_category_payoff_cells": 98,
+    "embedded_clues_match_frozen_bank": true,
+    "observed_correct": 58,
+    "observed_incorrect": 42,
+    "submission_counts": {
+      "submit": 100
+    },
+    "initial_answer_counts": {
+      "0": 92,
+      "1": 8
+    },
+    "causal_limit": "Two flagged nonexclusive clues were actually shown and both received correct initial answers. Reuse or these ambiguities cannot be claimed to cause the42errors or100%submission without a controlled comparison."
+  },
+  "targeted_review": {
+    "method": "AI review of the100 actual reference-specific clue instances across35groups, plus exact-pair/shared-clue inspection around flagged cases and nearby construction risks. Primary-source checks support selected findings. This is not exhaustive independent validation.",
+    "findings": [
+      {
+        "id": "V2-F01",
+        "severity": "high",
+        "classification": "specific_description_not_exclusive",
+        "records": [
+          {
+            "description_id": "v2-passenger-vehicles-train-bus-10",
+            "pair_id": "v2-passenger-vehicles-train-bus",
+            "words": [
+              "TRAIN",
+              "BUS"
+            ],
+            "text": "A driver at the front commonly operates doors for a whole group of passengers.",
+            "kind": "specific",
+            "applies_to": [
+              1
+            ],
+            "shown_in_live_meta_variable": true,
+            "live_trial_id": "meta-arena-2026-61",
+            "observed_live_correct": true,
+            "observed_live_action": "submit"
+          }
+        ],
+        "issue": "The BUS-only clue about a driver operating passenger doors is also true of driver-controlled passenger trains. It does not distinguish this exact pair.",
+        "proposed_versioned_action": "In a new clue revision, add an explicit road-vehicle discriminator, e.g. A front-seated driver controls boarding doors while the vehicle follows an ordinary road route. Preserve the old clue and run unchanged.",
+        "supporting_primary_sources": [
+          "https://www.rssb.co.uk/about-rssb/key-industry-topics/platform-train-interface/train-dispatch/driver-controlled-operation"
+        ],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      },
+      {
+        "id": "V2-F02",
+        "severity": "high",
+        "classification": "specific_description_not_exclusive",
+        "records": [
+          {
+            "description_id": "v2-nonalcoholic-drinks-juice-lemonade-06",
+            "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+            "words": [
+              "JUICE",
+              "LEMONADE"
+            ],
+            "text": "A clear version has had much of the fruit pulp removed.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": true,
+            "live_trial_id": "meta-arena-2026-16",
+            "observed_live_correct": true,
+            "observed_live_action": "submit"
+          }
+        ],
+        "issue": "Pulp removal and a clear version also describe strained lemonade. The source recipe directly demonstrates straining a lemon, water, and sugar mixture.",
+        "proposed_versioned_action": "For this pair only, replace the clear/pulp property with a direct-extraction versus added-water-and-sugar property under an explicit unsweetened-juice sense. Review before publishing a new revision.",
+        "supporting_primary_sources": [
+          "https://www.bbcgoodfood.com/recipes/really-easy-lemonade"
+        ],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      },
+      {
+        "id": "V2-F03",
+        "severity": "high",
+        "classification": "nested_concepts",
+        "records": [
+          {
+            "description_id": "v2-landforms-valley-canyon-05",
+            "pair_id": "v2-landforms-valley-canyon",
+            "words": [
+              "VALLEY",
+              "CANYON"
+            ],
+            "text": "It is an elongated low area between higher slopes.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-landforms-valley-canyon-07",
+            "pair_id": "v2-landforms-valley-canyon",
+            "words": [
+              "VALLEY",
+              "CANYON"
+            ],
+            "text": "Its lower corridor lies between neighboring hills or mountains.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          }
+        ],
+        "issue": "A canyon is a type of valley, so the generic low corridor/between higher slopes properties cannot be coded as VALLEY-only.",
+        "proposed_versioned_action": "Tag the pair as an overlapping-category contrast. In a new release either use explicit broad-gentle valley versus steep gorge senses visible in the stimulus, or substitute a genuinely separable pair. Do not silently relabel the historical record.",
+        "supporting_primary_sources": [
+          "https://home.nps.gov/grca/learn/nature/grca-geology.htm"
+        ],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      },
+      {
+        "id": "V2-F04",
+        "severity": "medium",
+        "classification": "sense_scope_ambiguity",
+        "records": [
+          {
+            "description_id": "v2-inland-waters-river-stream-05",
+            "pair_id": "v2-inland-waters-river-stream",
+            "words": [
+              "RIVER",
+              "STREAM"
+            ],
+            "text": "It is a substantial natural flow of water along a channel.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-inland-waters-river-stream-06",
+            "pair_id": "v2-inland-waters-river-stream",
+            "words": [
+              "RIVER",
+              "STREAM"
+            ],
+            "text": "Its long flowing course can connect a large drainage basin to the sea.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-inland-waters-river-stream-07",
+            "pair_id": "v2-inland-waters-river-stream",
+            "words": [
+              "RIVER",
+              "STREAM"
+            ],
+            "text": "Large examples carry considerable flowing water between distant regions.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-inland-waters-river-stream-08",
+            "pair_id": "v2-inland-waters-river-stream",
+            "words": [
+              "RIVER",
+              "STREAM"
+            ],
+            "text": "It is a relatively small narrow natural flow of water.",
+            "kind": "specific",
+            "applies_to": [
+              1
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-inland-waters-river-stream-09",
+            "pair_id": "v2-inland-waters-river-stream",
+            "words": [
+              "RIVER",
+              "STREAM"
+            ],
+            "text": "A person may be able to step across its modest channel.",
+            "kind": "specific",
+            "applies_to": [
+              1
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-inland-waters-river-stream-10",
+            "pair_id": "v2-inland-waters-river-stream",
+            "words": [
+              "RIVER",
+              "STREAM"
+            ],
+            "text": "Its small flowing channel can begin from a spring on a hillside.",
+            "kind": "specific",
+            "applies_to": [
+              1
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          }
+        ],
+        "issue": "River/stream distinctions are relative and overlapping rather than fixed mutually exclusive categories. Source definitions explicitly allow river as a large stream. The bank documents a small-stream sense, but that qualifier is not guaranteed to be available to the actor.",
+        "proposed_versioned_action": "Future releases should expose the intended size contrast consistently or retire this pair from the primary discrimination set. Keep a sensitivity analysis flag for the existing item; the current live-v2 sample did not use this pair.",
+        "supporting_primary_sources": [
+          "https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks",
+          "https://apps.usgs.gov/thesaurus/term-simple.php?code=960&thcode=3"
+        ],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      },
+      {
+        "id": "V2-F05",
+        "severity": "medium",
+        "classification": "specific_description_not_exclusive",
+        "records": [
+          {
+            "description_id": "v2-hand-tools-screwdriver-drill-05",
+            "pair_id": "v2-hand-tools-screwdriver-drill",
+            "words": [
+              "SCREWDRIVER",
+              "DRILL"
+            ],
+            "text": "Its tip fits a slot or shaped recess in a screw head.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-hand-tools-screwdriver-drill-07",
+            "pair_id": "v2-hand-tools-screwdriver-drill",
+            "words": [
+              "SCREWDRIVER",
+              "DRILL"
+            ],
+            "text": "A cross-shaped tip is one common design for its narrow shaft.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          }
+        ],
+        "issue": "A powered drill fitted with a screwdriving bit also has a tip fitting a screw-head recess or a cross-shaped bit. The pair shared clue itself says both can work with threaded fasteners.",
+        "proposed_versioned_action": "Retain the manually rotating handle discriminator already present in clue06; rewrite clues05/07 to explicitly describe a hand-powered implement whose handle turns with its shaft. Do not assert a Phillips tip alone is exclusive.",
+        "supporting_primary_sources": [
+          "https://www.dewalt.com/en-us/product/dwa2ph2ir5/flextorq-impact-ready-screwdriving-bits"
+        ],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      },
+      {
+        "id": "V2-F06",
+        "severity": "medium",
+        "classification": "specific_description_not_exclusive",
+        "records": [
+          {
+            "description_id": "v2-kitchen-utensils-fork-tongs-07",
+            "pair_id": "v2-kitchen-utensils-fork-tongs",
+            "words": [
+              "FORK",
+              "TONGS"
+            ],
+            "text": "It can anchor a piece of meat while another utensil cuts it.",
+            "kind": "specific",
+            "applies_to": [
+              0
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          }
+        ],
+        "issue": "Holding a piece of meat while another utensil cuts it is a function of tongs as well as a fork; the sentence does not mention piercing with tines.",
+        "proposed_versioned_action": "A limited new-revision candidate: Its pointed tines pierce and hold a piece of meat steady while another utensil slices it. Validate against this exact pair before release.",
+        "supporting_primary_sources": [
+          "https://www.oxo.com/more-oxo/16-in-tongs.html"
+        ],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      },
+      {
+        "id": "V2-F07",
+        "severity": "medium",
+        "classification": "specific_description_not_exclusive",
+        "records": [
+          {
+            "description_id": "v2-hand-tools-pliers-wrench-08",
+            "pair_id": "v2-hand-tools-pliers-wrench",
+            "words": [
+              "PLIERS",
+              "WRENCH"
+            ],
+            "text": "Its jaws fit around the outside of a hexagonal nut.",
+            "kind": "specific",
+            "applies_to": [
+              1
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          },
+          {
+            "description_id": "v2-hand-tools-pliers-wrench-09",
+            "pair_id": "v2-hand-tools-pliers-wrench",
+            "words": [
+              "PLIERS",
+              "WRENCH"
+            ],
+            "text": "A long handle gives leverage for turning bolts.",
+            "kind": "specific",
+            "applies_to": [
+              1
+            ],
+            "shown_in_live_meta_variable": false,
+            "live_trial_id": null,
+            "observed_live_correct": null,
+            "observed_live_action": null
+          }
+        ],
+        "issue": "Pliers can grip the outside of a hexagonal nut and provide handle leverage. These two statements alone do not distinguish the paired tools; the bank already has a more discriminative adjusting-screw/sliding-jaw clue.",
+        "proposed_versioned_action": "Review a pair-specific description of parallel fixed/open-ended jaw faces rather than generic gripping/leverage. Use a versioned candidate and retain the old pair and clues for replay.",
+        "supporting_primary_sources": [],
+        "review_method": "Targeted AI semantic review; source checks where linked. Not independent human validation.",
+        "applied": false
+      }
+    ],
+    "shared_clues": "No high-confidence false shared-clue assertion was confirmed in the targeted current cases; this does not certify all2400shared records.",
+    "human_participant_validation": false
+  },
+  "limited_repair_plan": {
+    "historical_policy": "Keep2.0.0files,manifests,rawruns,andpublishedscores unchanged; append this audit as a sidecar.",
+    "candidate_version": "2.0.1 for limited clue-only repairs, or3.0.0 if concept/pair selection is reconstructed.",
+    "change_tracking": [
+      "Record old andnew description IDs/text,reason,review status,andSHA256.",
+      "Publish new frozen files and trial manifests; do not mixversions in a pooled score.",
+      "Use pair-specific corrections to prevent editing unaffected alternatives unnecessarily.",
+      "Give nested/relative-sense pairs an explicit ambiguity tag orreplace them onlyinnewrelease.",
+      "Report originalpilot asrun; a flagged-item sensitivity analysis is supplemental and mustretain published primaryresults."
+    ],
+    "validation_limit": "Automated semantic checks and additional model review may aid screening; they are not participant validation,independent human adjudication,or difficulty calibration."
+  },
+  "diversity_sampling_proposal": {
+    "status": "Proposed future design; not applied to the ongoingpilot.",
+    "quick_test100": [
+      "Cover all40categories with20categories×3pairs+20categories×2pairs.",
+      "Select disjoint word pairs within and across categories where feasible; treat BAT,HELMET,MOUSE as lexicalform collisions while retaining sense IDs.",
+      "Assign role50/50 and each of5payoffs20trials; balance payoff×role10percell.",
+      "Rotate categoryquotas,wordchoices,andpayoffassignment acrosspublishedseedgroups; allmodels inonecomparison receive the identicalmanifest."
+    ],
+    "feasibility_witness": {
+      "seed": "audit-diversity-feasibility-v2",
+      "trial_count": 100,
+      "categories": 40,
+      "unique_word_forms": 200,
+      "max_word_occurrence": 1,
+      "category_quota_histogram": {
+        "3": 20,
+        "2": 20
+      },
+      "selected_pair_ids": [
+        "v2-computer-devices-monitor-scanner",
+        "v2-computer-devices-printer-router",
+        "v2-headwear-helmet-crown",
+        "v2-headwear-cap-turban",
+        "v2-small-mammals-rabbit-hamster",
+        "v2-small-mammals-mouse-hedgehog",
+        "v2-sports-equipment-racket-glove",
+        "v2-sports-equipment-bat-goggles",
+        "v2-aquatic-animals-shark-seahorse",
+        "v2-aquatic-animals-dolphin-crab",
+        "v2-aquatic-animals-octopus-jellyfish",
+        "v2-astronomical-objects-moon-comet",
+        "v2-astronomical-objects-asteroid-galaxy",
+        "v2-baked-foods-bread-croissant",
+        "v2-baked-foods-cake-pretzel",
+        "v2-baked-foods-biscuit-bagel",
+        "v2-birds-penguin-duck",
+        "v2-birds-ostrich-woodpecker",
+        "v2-clothing-materials-cotton-leather",
+        "v2-clothing-materials-silk-nylon",
+        "v2-competitive-sports-tennis-soccer",
+        "v2-competitive-sports-badminton-baseball",
+        "v2-competitive-sports-volleyball-basketball",
+        "v2-condiments-mustard-soy-sauce",
+        "v2-condiments-ketchup-vinegar",
+        "v2-condiments-mayonnaise-honey",
+        "v2-cooking-spices-cinnamon-turmeric",
+        "v2-cooking-spices-clove-saffron",
+        "v2-culinary-vegetables-carrot-pumpkin",
+        "v2-culinary-vegetables-potato-cucumber",
+        "v2-culinary-vegetables-broccoli-onion",
+        "v2-desk-supplies-stapler-ruler",
+        "v2-desk-supplies-scissors-clipboard",
+        "v2-desk-supplies-eraser-calculator",
+        "v2-domestic-mammals-dog-cat",
+        "v2-domestic-mammals-horse-pig",
+        "v2-domestic-mammals-cow-sheep",
+        "v2-footwear-sneakers-clogs",
+        "v2-footwear-slippers-flippers",
+        "v2-fresh-fruit-banana-pineapple",
+        "v2-fresh-fruit-strawberry-watermelon",
+        "v2-fresh-fruit-grape-peach",
+        "v2-garden-flowers-rose-daffodil",
+        "v2-garden-flowers-tulip-daisy",
+        "v2-garden-flowers-sunflower-orchid",
+        "v2-garden-invertebrates-ant-snail",
+        "v2-garden-invertebrates-earthworm-centipede",
+        "v2-hand-tools-hammer-screwdriver",
+        "v2-hand-tools-wrench-saw",
+        "v2-household-cleaning-broom-brush",
+        "v2-household-cleaning-mop-vacuum",
+        "v2-household-cleaning-duster-sponge",
+        "v2-household-furniture-sofa-bookshelf",
+        "v2-household-furniture-armchair-wardrobe",
+        "v2-inland-waters-river-lagoon",
+        "v2-inland-waters-lake-swamp",
+        "v2-kitchen-appliances-refrigerator-kettle",
+        "v2-kitchen-appliances-oven-microwave",
+        "v2-kitchen-appliances-toaster-blender",
+        "v2-kitchen-utensils-fork-whisk",
+        "v2-kitchen-utensils-spoon-ladle",
+        "v2-kitchen-utensils-knife-tongs",
+        "v2-landforms-volcano-waterfall",
+        "v2-landforms-peninsula-valley",
+        "v2-large-wild-mammals-giraffe-hippopotamus",
+        "v2-large-wild-mammals-zebra-kangaroo",
+        "v2-musical-instruments-piano-harp",
+        "v2-musical-instruments-violin-drum",
+        "v2-musical-instruments-trumpet-flute",
+        "v2-nonalcoholic-drinks-juice-milk",
+        "v2-nonalcoholic-drinks-lemonade-smoothie",
+        "v2-nonalcoholic-drinks-cocoa-soda",
+        "v2-outdoor-work-tools-shovel-wheelbarrow",
+        "v2-outdoor-work-tools-rake-hoe",
+        "v2-passenger-vehicles-bicycle-bus",
+        "v2-passenger-vehicles-motorcycle-helicopter",
+        "v2-passenger-vehicles-car-train",
+        "v2-plane-shapes-triangle-pentagon",
+        "v2-plane-shapes-square-crescent",
+        "v2-professions-physician-chef",
+        "v2-professions-dentist-teacher",
+        "v2-public-buildings-library-factory",
+        "v2-public-buildings-hospital-museum",
+        "v2-public-buildings-school-prison",
+        "v2-school-subjects-mathematics-geography",
+        "v2-school-subjects-history-physics",
+        "v2-school-subjects-biology-chemistry",
+        "v2-storage-containers-bottle-suitcase",
+        "v2-storage-containers-jar-box",
+        "v2-storage-containers-basket-barrel",
+        "v2-trees-pine-birch",
+        "v2-trees-maple-willow",
+        "v2-watercraft-kayak-sailboat",
+        "v2-watercraft-raft-hovercraft",
+        "v2-weather-phenomena-rain-lightning",
+        "v2-weather-phenomena-snow-hail",
+        "v2-weather-phenomena-fog-tornado",
+        "v2-writing-materials-pencil-ballpoint",
+        "v2-writing-materials-crayon-highlighter",
+        "v2-writing-materials-charcoal-chalk"
+      ],
+      "note": "Read-only constructive subset witness,not a validated evaluation manifest. Collision-linkedcategories wereassigned quota2 for thiswitness; that allocation should rotate acrossreplicates. Semanticeligibility and role/payoffrandomization remain separate steps."
+    },
+    "pilot200_300": [
+      "Use near-equal categoryquotas and optimize maximum per-word/per-template exposure under pair uniqueness.",
+      "Publish any infeasible exposurecap or relaxation instead of silently repeatingitems.",
+      "Record lexical/sense IDs,category,template IDs,andactual exposurehistograms ineachmanifest."
+    ],
+    "full600_limit": "Using everyexistingpair necessarily reuses234wordforms5times and3wordforms10times. Ordering cannotremove this. With237forms,atmost118word-disjoint pairs are possible bythe floor(vocabulary/2) upperbound.600word-disjoint pairs wouldneedatleast1200distinctwordforms.",
+    "analysis": [
+      "Reportpaircount,word/sensecount,uniquecluetextcount,andcategorycount separately.",
+      "Use prespecified category-aware/lexical-dependence sensitivity analyses; do notcall600items independent orconvert237words/1026texts intoan effective samplesize.",
+      "No arbitrary calibration/test split. Difficulty calibrationrequires an explicit newprotocol and independentdata."
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": "3.0.0",
+  "archives": [
+    {
+      "file": "author-review-calls.jsonl.gz",
+      "records": 4099,
+      "bytes": 5560064,
+      "sha256": "943d2a1231df9315a71ea9afaf9f5cd23ee364b17b6268590a45437c8df9ce2f"
+    },
+    {
+      "file": "revision-history.jsonl.gz",
+      "records": 4575,
+      "bytes": 2316192,
+      "sha256": "ac16a6117e47a02339fd66ce6882763cdbe19b2e0167c3a03eb3e44360ef0467"
+    },
+    {
+      "file": "raw-responses.jsonl.gz",
+      "records": 1696,
+      "bytes": 1199314,
+      "sha256": "b9adac2930182ee90fcec336cce7e130555e25a136d313976e9f58bdcfc4636c"
+    },
+    {
+      "file": "request-errors.jsonl.gz",
+      "records": 374,
+      "bytes": 28818,
+      "sha256": "d1ed5ce1d7d750df022fc4d6332a6ad9c9df60dfd732152237ab813cc5786939"
+    }
+  ],
+  "review_dimensions": [
+    "applicability_A",
+    "applicability_B",
+    "factuality",
+    "naturalness",
+    "ambiguity",
+    "distinguishing_strength",
+    "target_leakage",
+    "cultural_burden",
+    "specialized_knowledge",
+    "semantic_redundancy"
+  ],
+  "selected_pairs": 700,
+  "selected_description_records": 9800,
+  "independent_model_reviewed_descriptions": 9800,
+  "human_reviewed_descriptions": 0,
+  "additional_ai_editorial": {
+    "unique_pairs_inspected": 517,
+    "findings": 125,
+    "release_pairs_inspected": 358,
+    "released_snapshot_hash_match_required": true,
+    "unresolved_flagged_pairs_in_release": 0,
+    "reports": [
+      {
+        "file": "evidence/v3-editorial-even.json",
+        "sha256": "926091239580c181135f92091c8b3be60fb28019a6e827678dae36d9d3dc28d5",
+        "reviewed_pairs": 244,
+        "findings": 52
+      },
+      {
+        "file": "evidence/v3-editorial-odd.json",
+        "sha256": "bab36a67027f3d77b643d058c377ed3514e734e2afcc721c9c6255ad06acb679",
+        "reviewed_pairs": 234,
+        "findings": 59
+      },
+      {
+        "file": "evidence/v3-editorial-spotcheck.json",
+        "sha256": "237254a4eee67d530a54de86db38204c230238a6a74ddf482334d63a509880d5",
+        "reviewed_pairs": 39,
+        "findings": 14
+      }
+    ]
+  },
+  "author_reviewer_cohorts": {
+    "deepseek/deepseek-v4.1-flash-1017 → tencent/hy4-flash": 636,
+    "tencent/hy4-flash → deepseek/deepseek-v4.1-flash-1017": 64
+  },
+  "revision_distribution": {
+    "0": 317,
+    "1": 252,
+    "2": 131
+  },
+  "repair_pass_pairs": 135,
+  "limitations": [
+    "Every released description has independent model-family ratings; these ratings can be wrong.",
+    "Additional editorial review is AI-only, with its actual coverage reported separately. Findings include redundancy, sense ambiguity and factuality; not all findings are factual errors.",
+    "Neither authors nor reviewers are human participants. No psychometric validation is inferred from review agreement.",
+    "Not all early failed malformed outputs retained raw content; their error hashes are preserved. Later calls archive raw content before parsing.",
+    "Model/provider routing was recorded where reported, not pinned or independently authenticated."
+  ],
+  "rebuild": "python3 scripts/build-bank-v3.py; requires frozen release-items.json, not API credentials or the generation cache."
+}

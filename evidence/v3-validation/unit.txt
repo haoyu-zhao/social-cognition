@@ -1,0 +1,5 @@
+
+> undercover-arena@1.0.0 test
+> vitest run --reporter=json --outputFile=evidence/v3-validation/unit.json
+
+JSON report written to /mnt/jfs-00/team-agent/home/h50057111/undercover-arena/evidence/v3-validation/unit.json

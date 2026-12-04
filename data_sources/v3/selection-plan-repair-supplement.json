@@ -1,0 +1,2006 @@
+{
+  "algorithm": "networkx maximum-cardinality weighted matching, then capped reuse≤2 candidate augmentation",
+  "candidate_count": 2069,
+  "excluded_already_planned": 274,
+  "initial_disjoint_matching_size": null,
+  "planned": 44,
+  "items": [
+    {
+      "words": [
+        "BOOT",
+        "SLIPPER"
+      ],
+      "category": "common-clothes-and-fasteners",
+      "sense_notes": "Intended senses: boot = sturdy footwear covering ankle/leg; slipper = soft indoor footwear. Shared: footwear; sole; upper; come in pairs; sized; worn on feet. Distinguish boot: covers ankle/leg; sturdy outdoor sole; closed; often laces. Distinguish slipper: indoor use; soft sole; slip-on; less durable.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are foot coverings, but contrast in coverage, sole sturdiness, and indoor/outdoor use.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-120ef63cbb43",
+      "feedback": {
+        "13": "Fleece or soft fabric lining is common in slippers but not universal; some slippers are unlined, and some boots are also fleece-lined, so the distinguishing strength is weaker than the other B-specific clues."
+      },
+      "previous_descriptions": {
+        "id": "v3-120ef63cbb43",
+        "accept": true,
+        "pair_comment": "Distinct footwear types with clear differences in coverage, sole sturdiness, and indoor versus outdoor use.",
+        "shared": [
+          "Footwear with a sole and an upper.",
+          "Comes in pairs sized to the wearer's foot.",
+          "Can be made from leather, cloth, or synthetic materials.",
+          "Has an opening for the foot.",
+          "Available in many colors and designs.",
+          "Cushions the foot with an insole."
+        ],
+        "a": [
+          "Covers the ankle and sometimes the lower leg.",
+          "Has a thick, treaded sole for rough or wet ground.",
+          "Often fastened with laces, buckles, or zippers.",
+          "Worn outdoors in rain, mud, or snow."
+        ],
+        "b": [
+          "Designed mainly for wearing around the house.",
+          "Has a soft, flexible sole with little tread.",
+          "Usually slips on without laces or buckles.",
+          "Often lined with fleece or soft fabric for warmth."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-120ef63cbb43-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "CLAY",
+        "SILT"
+      ],
+      "category": "rocks-minerals-and-everyday-natural-materials",
+      "sense_notes": "clay = fine natural earth that becomes plastic when wet and hard when fired; silt = fine sedimentary particles intermediate between sand and clay",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are fine-grained natural sediments, but clay is plastic and sticky when wet while silt is gritty-free but nonplastic and often deposited by water or wind.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-196ab3a9cfa4",
+      "feedback": {
+        "11": "'Powdery and slightly gritty' can also apply to fine dry clay or clayey silt; moderate ambiguity."
+      },
+      "previous_descriptions": {
+        "id": "v3-196ab3a9cfa4",
+        "accept": true,
+        "pair_comment": "Distinct fine-grained earth materials with clear behavioral differences; revised shared clues avoid qualified suspension and smoothness claims, and specific clues use strong material differences.",
+        "shared": [
+          "It is a natural earthy material made of tiny mineral particles.",
+          "It is commonly found in soils and layered sedimentary deposits.",
+          "It can be suspended in water and carried downstream.",
+          "It settles from calm water to form muddy layers.",
+          "It is a component of many muddy soils and sediments.",
+          "Its particles are smaller than grains of sand."
+        ],
+        "a": [
+          "It becomes plastic and sticky when mixed with a moderate amount of water.",
+          "It can be shaped and then hardened by heating to high temperature.",
+          "It is the main material used for making bricks and ceramic pots.",
+          "It holds together in a coherent mass when moistened and pressed."
+        ],
+        "b": [
+          "Its particles are coarser than the finest soil fraction but finer than sand.",
+          "It feels powdery and slightly gritty when rubbed between the fingers.",
+          "It is nonplastic and does not hold a molded shape when wet.",
+          "It settles from slow-moving water as loose, nonsticky sediment."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-196ab3a9cfa4-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "KITCHEN SHEARS",
+        "PARING KNIFE"
+      ],
+      "category": "kitchen-hand-tools",
+      "sense_notes": "kitchen shears = food scissors; paring knife = short fixed-blade knife",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: handheld cutting tools, common kitchen utensils, metal, manual, food-prep, and drawer-stored. Kitchen shears have paired pivoting blades, snip herbs, cut packaging, and grip food; paring knife has a short fixed blade, peels produce, trims small items, and makes controlled cuts.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-29160fb8b152",
+      "feedback": {
+        "9": "Some kitchen shears can be used to grip or lift food while cutting, so this is not a clean exclusive contrast; a paring knife can also hold food against a board in some uses."
+      },
+      "previous_descriptions": {
+        "id": "v3-29160fb8b152",
+        "accept": true,
+        "pair_comment": "Distinct kitchen cutting tools with reliable contrasts in blade action and use; accepted.",
+        "shared": [
+          "Handheld kitchen tools used for preparing food or opening packaging.",
+          "Commonly stored in a kitchen drawer or utensil holder.",
+          "They have handles and metal cutting parts that require cleaning after use.",
+          "They are designed to be used manually without electricity.",
+          "They can cut through soft foods, herbs, or packaging materials.",
+          "Their edges can become dull with repeated use and need sharpening or replacement."
+        ],
+        "a": [
+          "A pair of pivoting blades with two finger loops joined at a central screw.",
+          "It snips herbs or opens packaging with a squeezing motion of the hand.",
+          "Its two blades close against each other when the handles are pressed together.",
+          "It can grip and lift food with its blades while cutting it."
+        ],
+        "b": [
+          "A short fixed blade with a handle for peeling and trimming produce.",
+          "It makes controlled cuts while held in one hand over a cutting board.",
+          "Its cutting edge is a single straight piece rather than two moving parts.",
+          "It is commonly used to remove potato eyes or core an apple."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-29160fb8b152-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "HARD HAT",
+        "SAFETY GOGGLES"
+      ],
+      "category": "safety-rescue-and-warning-objects",
+      "sense_notes": "Shared: personal protective equipment; worn on the body; common on worksites; lightweight; protects against injury; removable. Hard hat: rigid shell; protects head; has brim/suspension; worn on top of head. Safety goggles: lenses/frame; protect eyes; sealed against debris; worn on face.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are worn PPE, but one shields the head while the other seals around the eyes.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-32b227623ecb",
+      "feedback": {
+        "9": "Stickers/logos can also be put on goggles or other PPE, so this is only weakly specific to a hard hat."
+      },
+      "previous_descriptions": {
+        "id": "v3-32b227623ecb",
+        "accept": true,
+        "pair_comment": "Clear co-hyponyms of worn personal protective equipment; revised clues emphasize head shell versus sealed eye covering without weak shared claims.",
+        "shared": [
+          "Protective gear worn on the body at many industrial and construction worksites.",
+          "Lightweight equipment that a worker puts on and removes around tasks.",
+          "Often required by workplace rules to reduce the risk of injury.",
+          "Designed to shield a sensitive area from impacts or flying debris.",
+          "Adjustable straps or fittings help hold it securely in place.",
+          "Commonly sold in hardware stores alongside other job-site protective items."
+        ],
+        "a": [
+          "A rigid outer shell with a brim sits above the wearer’s head.",
+          "An internal suspension system keeps the crown away from the skull.",
+          "Its main job is guarding the top and sides of the head from falling objects.",
+          "Workers sometimes add stickers or company logos to its smooth surface."
+        ],
+        "b": [
+          "A flexible seal around the lenses blocks dust and chips from the eyes.",
+          "An elastic strap holds the frame snugly against the face.",
+          "Transparent windows can fog up when the wearer sweats.",
+          "It is made to keep splashes and small particles out of the eyes."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-32b227623ecb-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "MATTRESS",
+        "PILLOW"
+      ],
+      "category": "home-furniture-and-furnishings",
+      "sense_notes": "mattress = a large padded support for sleeping on; pillow = a small stuffed cushion for the head",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are bedding; both are soft cushioning; both are used indoors in homes; both are used on a bed; both support the body; both are covered with fabric. Distinguish: mattress is large, supports the whole body, lies under sheets, and sits on a bed base; pillow is small, supports the head, is stuffed, and is movable with a pillowcase.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-373f4f12d8f5",
+      "feedback": {
+        "9": "'Too bulky to carry under one arm' is a qualified rather than absolute property for mattresses and some pillows can also be bulky; distinguishing strength is weaker."
+      },
+      "previous_descriptions": {
+        "id": "v3-373f4f12d8f5",
+        "accept": true,
+        "pair_comment": "Distinct bedding items with clear size, placement, and function differences; suitable.",
+        "shared": [
+          "A soft item used in a bedroom.",
+          "It is part of typical bedding.",
+          "It provides cushioning during sleep.",
+          "It is covered in fabric.",
+          "It is found on or around a bed.",
+          "It helps make sleeping more comfortable."
+        ],
+        "a": [
+          "It is large enough to support an adult's entire body while sleeping.",
+          "It usually rests on a frame or box spring.",
+          "It is typically covered by a fitted sheet.",
+          "It is too bulky to carry under one arm."
+        ],
+        "b": [
+          "It is small enough to carry easily from room to room.",
+          "It is placed under the head for sleeping comfort.",
+          "It often has a removable fabric cover that is washed regularly.",
+          "It can be fluffed or squeezed into shape before use."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-373f4f12d8f5-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "PENGUIN",
+        "SEA SNAKE"
+      ],
+      "category": "fish-and-sea-animals",
+      "sense_notes": "penguin: flightless marine bird; sea snake: venomous marine reptile",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: marine vertebrates, breathe air, swim, predators, coastal, wide distribution. Penguin differs: bird, feathers, flippers, upright. Sea snake differs: reptile, scales, venomous, elongated.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-3d81ae96f253",
+      "feedback": {
+        "4": "Penguins do see underwater, but 'eyes adapted for seeing underwater' is a qualified/specialized claim and not a strong everyday distinguishing clue; it also applies broadly to many aquatic animals."
+      },
+      "previous_descriptions": {
+        "id": "v3-3d81ae96f253",
+        "accept": true,
+        "pair_comment": "Distinct marine vertebrates; revised vague body-covering and ambiguous black-and-white clues into stronger shared and specific features.",
+        "shared": [
+          "It is a vertebrate that lives in saltwater.",
+          "It must surface to breathe air.",
+          "It swims by propelling itself through the water to catch small aquatic animals.",
+          "It has a streamlined body shape suited to moving through water.",
+          "It has eyes adapted for seeing underwater.",
+          "It is found in coastal waters or near islands in many regions."
+        ],
+        "a": [
+          "It is a flightless bird that uses its wings as flippers underwater.",
+          "It stands upright and walks with a waddling gait on land.",
+          "It breeds in large colonies on land or ice.",
+          "It has a thick layer of fat and dense feathers for insulation."
+        ],
+        "b": [
+          "It is a scaled reptile that lacks legs and arms.",
+          "Its long body swims with side-to-side undulations.",
+          "Many species deliver venom through fangs when they bite.",
+          "Many species give birth to live young at sea."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-3d81ae96f253-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "PINCUSHION",
+        "SEWING BASKET"
+      ],
+      "category": "sewing-knitting-and-textile-objects",
+      "sense_notes": "pincushion = padded holder for pins and needles; sewing basket = container for sewing supplies",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: sewing-room accessories; portable; keep notions organized; not worn; common; sit on a table. Pincushion-only: padded cushion; pins and needles inserted; small; keeps sharp points handy. Sewing basket-only: container; handle; holds many tools; larger.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-3fae870ebfee",
+      "feedback": {
+        "8": "A sewing basket can also sit on a table for quick access to needles, though not in the same padded-pin-cushion way."
+      },
+      "previous_descriptions": {
+        "id": "v3-3fae870ebfee",
+        "accept": true,
+        "pair_comment": "Related sewing accessories with a clear padded-holder versus container distinction; revised clues avoid weak material and tomato-shape claims.",
+        "shared": [
+          "A portable sewing-room accessory used to organize hand-sewing supplies.",
+          "Found in craft rooms and often used by tailors, quilters, and hobbyists.",
+          "Kept near a worktable so needed items stay within easy reach.",
+          "Helps keep sharp tools and small notions tidy during a project.",
+          "Often given as a gift to someone who enjoys sewing.",
+          "Stored with thread, needles, and other hand-sewing supplies between projects."
+        ],
+        "a": [
+          "Sharp pins and needles are pushed into its soft, padded body.",
+          "A rounded, fabric-covered top is meant to be pierced again and again.",
+          "It sits on a table so tips can be grabbed quickly while stitching.",
+          "It has no lid or compartments and holds only sharp sewing tools."
+        ],
+        "b": [
+          "A handle makes it easy to carry thread, scissors, and notions.",
+          "It has compartments or a lift-out tray to sort small supplies.",
+          "A lid closes over the contents for storage between projects.",
+          "It can hold several tools and materials at once."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-3fae870ebfee-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "OLIVE OIL",
+        "LEMON JUICE"
+      ],
+      "category": "drinks-and-table-condiments",
+      "sense_notes": "olive oil: oil pressed from olives; lemon juice: juice of lemons",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): liquid condiments; in bottles; used in salads and cooking; not sweet; common; everyday kitchen items. Distinguish olive oil (4): fatty; yellow-green; from olives; not acidic. Distinguish lemon juice (4): acidic; sour; from lemons; clear.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-44f22c1a8c17",
+      "feedback": {
+        "5": "A little lemon juice can also go a long way in flavor impact, so this shared clue is weak/qualified rather than clearly shared."
+      },
+      "previous_descriptions": {
+        "id": "v3-44f22c1a8c17",
+        "accept": true,
+        "pair_comment": "Distinct liquid condiments; shared traits apply naturally to each, and specific clues emphasize fatty versus tart acidic character.",
+        "shared": [
+          "A liquid food ingredient sold in bottles in grocery stores.",
+          "Poured in small amounts to add flavor to salads or cooked dishes.",
+          "Used in marinades, dressings, and simple homemade sauces.",
+          "Not sweet on its own and often paired with salt and herbs.",
+          "Common in Mediterranean-style kitchens and everyday cooking.",
+          "Its flavor is strong enough that a little goes a long way."
+        ],
+        "a": [
+          "A fatty, yellow-green liquid pressed from a fruit.",
+          "Used as a cooking fat for sautéing, roasting, or frying.",
+          "Its flavor is rich and mild, with peppery notes in some varieties.",
+          "A drizzle adds smooth richness to bread, pasta, or vegetables."
+        ],
+        "b": [
+          "A tart, acidic liquid squeezed from a citrus fruit.",
+          "A few drops can brighten fish or keep cut fruit from browning.",
+          "Its taste is sharply sour and can make the mouth pucker.",
+          "Added to water or tea for a bit of tart flavor."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-44f22c1a8c17-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "FIRE EXTINGUISHER",
+        "FIRE BLANKET"
+      ],
+      "category": "safety-rescue-and-warning-objects",
+      "sense_notes": "Shared: fire-suppression objects; portable; common in kitchens/buildings; stored for emergencies; human-operated; labeled for safety use. Fire extinguisher: cylinder; dispenses foam/powder/CO2; heavier; has nozzle/pin. Fire blanket: folded sheet; smothers by exclusion; lightweight; stored in pouch.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both suppress small fires, but one discharges an agent while the other smothers by covering.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-454bf2beaff9",
+      "feedback": {
+        "5": "Weak shared clue: fire extinguishers are commonly inspected regularly; fire blankets may be checked but are less often described this way in ordinary use."
+      },
+      "previous_descriptions": {
+        "id": "v3-454bf2beaff9",
+        "accept": true,
+        "pair_comment": "Clear functional contrast between two fire-suppression tools; features are reliable and easy to distinguish.",
+        "shared": [
+          "Stored in kitchens and public buildings for emergency use.",
+          "Designed to put out small flames before they spread.",
+          "Mounted on walls or kept in accessible cabinets.",
+          "Requires a person to act quickly during an emergency.",
+          "Has instructions printed on or near it for safe use.",
+          "Inspected regularly to ensure it is ready when needed."
+        ],
+        "a": [
+          "A pressurized cylinder that sprays foam, powder, or gas.",
+          "Has a pull pin, handle, and nozzle for aiming.",
+          "Heavier and requires strength to lift and operate.",
+          "Comes in different classes for grease, electrical, or paper blazes."
+        ],
+        "b": [
+          "A folded sheet of flame-resistant fabric.",
+          "Smothers a small pan blaze by blocking oxygen.",
+          "Pulled out and draped over the flames.",
+          "Lightweight and easy to unfold in a hurry."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-454bf2beaff9-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "TAMBOURINE",
+        "MARACAS"
+      ],
+      "category": "musical-instruments-and-sound-equipment",
+      "sense_notes": "tambourine = jingle-frame tambourine; maracas = paired seed rattles",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared six: hand percussion; shaken or struck; rhythmic use; no definite pitch; handheld; simple construction. A-only four: frame with jingles; struck or shaken; jingle sound; circular frame. B-only four: pair of rattles; seeds inside; handle; shaken sound.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-661c7f18276f",
+      "feedback": {
+        "7": "Maracas can be struck or shaken, so this is only weakly distinctive, though the hand/shaken phrasing still fits tambourine better."
+      },
+      "previous_descriptions": {
+        "id": "v3-661c7f18276f",
+        "accept": true,
+        "pair_comment": "Good percussion pair with clear shared use and strong construction and playing distinctions.",
+        "shared": [
+          "A handheld percussion instrument that is shaken.",
+          "Produces a rhythmic sound without a definite pitch.",
+          "Often used in folk, popular, or classroom music.",
+          "Simple construction from a frame or hollow shell.",
+          "Can accompany singing, dancing, or storytelling.",
+          "Played by moving the wrist or arm."
+        ],
+        "a": [
+          "A circular frame holds small metal jingles.",
+          "Can be struck with the hand or shaken.",
+          "The jingles produce a bright, metallic rattle.",
+          "Often held in one hand and tapped against the palm."
+        ],
+        "b": [
+          "A matched pair of hollow vessels is used.",
+          "Seeds or small beads inside create the sound.",
+          "Each vessel has a handle for gripping.",
+          "The player shakes one in each hand."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-661c7f18276f-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "BUCKET",
+        "SPADE"
+      ],
+      "category": "water-travel-and-shore-objects",
+      "sense_notes": "bucket = open container with a handle for carrying sand or water; spade = small hand shovel for digging",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are handheld beach play tools that are portable, common, inexpensive, used with sand, and brought to the shore. They contrast in scooping/carrying versus digging/lifting function, shape, material, and typical use.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-690509d2dc87",
+      "feedback": {
+        "8": "Weak/ambiguous: a spade can be used to scoop and lift loose material such as sand, so this is not a strong bucket-specific clue."
+      },
+      "previous_descriptions": {
+        "id": "v3-690509d2dc87",
+        "accept": true,
+        "pair_comment": "Distinct beach play items with clear container-versus-digging roles; shared and specific clues are natural and reliable.",
+        "shared": [
+          "It is a small item children often take to the beach.",
+          "It is used for playing in sand.",
+          "It is lightweight and easy to carry.",
+          "It is commonly sold as a beach toy.",
+          "It can be made of plastic.",
+          "It has a handle that a child can grip."
+        ],
+        "a": [
+          "It is an open container with a curved handle.",
+          "It can hold water or collected sand.",
+          "It is used to carry material from one place to another.",
+          "It has a wide rim and a hollow interior."
+        ],
+        "b": [
+          "It has a flat blade for digging into sand.",
+          "It is gripped by a handle and pushed into the ground.",
+          "It is used to scoop and lift loose material.",
+          "Its working end is a shaped metal or plastic blade."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-690509d2dc87-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "PIZZA",
+        "SANDWICH"
+      ],
+      "category": "prepared foods",
+      "sense_notes": "A baked topped dough base and fillings held between bread slices.",
+      "relationship": "Different assembled meal structures.",
+      "quality_concerns": [],
+      "authoring": "AI curated in Codex; not human validated",
+      "candidate_origin": "codex_curated",
+      "id": "v3-71c2fed7b5cc",
+      "feedback": {
+        "11": "A pizza can also be pressed or cooked in a hot grill/pan, so this is only weakly distinctive despite normally applying to sandwiches."
+      },
+      "previous_descriptions": {
+        "id": "v3-71c2fed7b5cc",
+        "accept": true,
+        "pair_comment": "Distinct assembled foods with clear structural and preparation differences; reliable shared and specific clues are available.",
+        "shared": [
+          "Often eaten by hand as a casual meal.",
+          "Can be topped or filled with cheese, vegetables, or cured meat.",
+          "Frequently cut into portions before being served to guests.",
+          "Commonly accompanied by fries, salad, or a cold drink.",
+          "Can be made in many regional styles with varied ingredients.",
+          "Often served at casual gatherings and eaten without utensils."
+        ],
+        "a": [
+          "Baked as a wide round base and sliced into triangular wedges.",
+          "A layer of tomato sauce is spread over the dough before cheese.",
+          "Its crust can be thin and crisp or thick and chewy.",
+          "Often delivered in a flat cardboard box to homes."
+        ],
+        "b": [
+          "Two slices of bread enclose a savory filling for a portable meal.",
+          "Can be pressed in a hot grill until the outside is toasted.",
+          "Often packed in a lunch bag for a midday meal.",
+          "Fillings may include sliced meat, lettuce, and tomato between layers."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-71c2fed7b5cc-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "CLAM",
+        "OYSTER"
+      ],
+      "category": "fish-and-sea-animals",
+      "sense_notes": "clam: burrowing bivalve mollusk; oyster: cemented bivalve mollusk",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: marine bivalve mollusks, two shells, filter feeders, no head, soft body, seafood. Clam differs: burrows in sand, rounded symmetrical shells, siphon, can move. Oyster differs: attaches to hard substrate, irregular shells, no siphon, reef-forming.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-83564c9621cd",
+      "feedback": {
+        "7": "Problem: many clams are rounded and roughly symmetrical, but factuality is only qualified because shell shape varies widely among clams."
+      },
+      "previous_descriptions": {
+        "id": "v3-83564c9621cd",
+        "accept": true,
+        "pair_comment": "Distinct edible bivalves with different shell, habitat, and feeding features; not synonymous.",
+        "shared": [
+          "Marine bivalve mollusk with two hinged shells.",
+          "Edible seafood often served at a restaurant.",
+          "Filter feeder that feeds by moving water.",
+          "Soft body with no head or limbs.",
+          "Lives in a shell made of calcium carbonate.",
+          "Can be cooked in a variety of dishes."
+        ],
+        "a": [
+          "Burrows into sand or mud using a muscular foot.",
+          "Shells are rounded and roughly symmetrical.",
+          "Has a siphon for drawing in water.",
+          "Can move slowly through the sediment."
+        ],
+        "b": [
+          "Cements itself to rocks or hard surfaces.",
+          "Shells are irregular and rough in shape.",
+          "Has no siphon and cannot move freely.",
+          "Forms dense reefs in coastal waters."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-83564c9621cd-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "MARSH",
+        "SWAMP"
+      ],
+      "category": "rivers-lakes-coasts-and-landforms",
+      "sense_notes": "marsh = wetland dominated by herbaceous plants; swamp = wetland dominated by woody plants",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: wetland; waterlogged soil; shallow water; supports specialized plants; natural; transition zone. Marsh distinguishes: grasses and reeds; open herbaceous cover; often seasonal water; soft soil. Swamp distinguishes: trees and shrubs; woody cover; standing water; forested wetland.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-87563b75565b",
+      "feedback": {
+        "8": "A swamp can have a relatively open appearance if sparsely vegetated or seasonally flooded, so this is only weakly distinctive; marshes may also contain scattered shrubs or trees in boundary areas."
+      },
+      "previous_descriptions": {
+        "id": "v3-87563b75565b",
+        "accept": true,
+        "pair_comment": "Clear technical distinction between herbaceous and woody wetlands; revised shared clues remove nondefining location and seasonal claims, and marsh clues avoid an absolute treeless assertion.",
+        "shared": [
+          "It is a wetland where the soil remains saturated for much of the year.",
+          "Shallow water often covers the ground or lies just below the surface.",
+          "Water-loving plants grow thickly in its saturated soil.",
+          "It provides habitat for fish, amphibians, and water birds.",
+          "Its soil is muddy and low in oxygen for much of the time.",
+          "It forms where water collects and drains away slowly."
+        ],
+        "a": [
+          "Grasses, reeds, and sedges make up most of its plant cover.",
+          "Soft-stemmed herbaceous plants dominate its vegetation.",
+          "It generally has an open appearance with few or no trees.",
+          "Cattails and shallow-water grasses commonly grow in its wet ground."
+        ],
+        "b": [
+          "Trees and shrubs grow rooted in its waterlogged soil.",
+          "Standing water often lies among tree trunks.",
+          "Its vegetation can form a closed woody canopy.",
+          "It is a wetland dominated by woody plants."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-87563b75565b-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "BUOY",
+        "LIGHTHOUSE"
+      ],
+      "category": "water-travel-and-shore-objects",
+      "sense_notes": "water navigation aids: buoy as a floating marker; lighthouse as a coastal tower with a powerful light guiding vessels",
+      "synonyms": [
+        [
+          "navigation buoy",
+          "marker buoy"
+        ],
+        []
+      ],
+      "relationship": "Both mark or guide water routes, but one floats on the water and may mark hazards or channels, while the other is a fixed coastal structure with a prominent light.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-8d927d41f1f9",
+      "feedback": {
+        "1": "Failed conservative semantic review gate: [2, 2, 2, 2, 0, 1, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-8d927d41f1f9",
+        "accept": true,
+        "pair_comment": "Clear contrast between a floating navigation aid and a fixed coastal structure; features are distinct and reliable, with the weak movable clue tightened by keeping the small-size emphasis.",
+        "shared": [
+          "Used to help vessels navigate safely near coasts or channels.",
+          "Often marked on nautical charts for mariners.",
+          "Can indicate hazards or safe routes on water.",
+          "Maintained by maritime authorities to aid shipping.",
+          "May carry distinctive colors, shapes, or lights for identification.",
+          "Located in or near navigable waters."
+        ],
+        "a": [
+          "Floats on the water and is anchored to the seabed.",
+          "Can be small and moved or replaced as channels change.",
+          "Often has a bell, whistle, or light powered by batteries or solar panels.",
+          "Marked by a simple shape such as a cone or can."
+        ],
+        "b": [
+          "A tall solid tower built on shore or a rocky outcrop.",
+          "Has a lantern room at the top with a powerful light.",
+          "Its light sweeps in a repeating flash sequence for identification.",
+          "Often painted in bold bands for daytime visibility."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-8d927d41f1f9-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "PAPERCLIP",
+        "RUBBER BAND"
+      ],
+      "category": "school-and-office-supplies",
+      "sense_notes": "paperclip = bent metal wire clip; rubber band = elastic rubber loop",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: small office fasteners, reusable, hold papers, common, handheld, lightweight. Paperclip: metal wire loop, clips sheets, no stretch, slides on. Rubber band: elastic loop, stretches around objects, rubber, no metal.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-9696bd10cf90",
+      "feedback": {
+        "4": "Failed conservative semantic review gate: [2, 2, 2, 2, 1, 0, 0, 0, 0, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-9696bd10cf90",
+        "accept": true,
+        "pair_comment": "Distinct office supplies with clear material, form, and function contrasts; shared clues revised to avoid weak wording.",
+        "shared": [
+          "Small reusable items commonly kept in desk drawers and supply cabinets.",
+          "Lightweight objects that help keep loose papers organized.",
+          "Often found in classrooms, offices, and household junk drawers.",
+          "Can be picked up and moved easily with one hand.",
+          "Usually sold in packs or boxes in standard sizes.",
+          "Inexpensive office supplies that are reused rather than discarded after one use."
+        ],
+        "a": [
+          "A small bent metal loop that slides over the edge of papers to hold them.",
+          "Its shape is a length of wire formed into two nested curves.",
+          "It holds sheets by spring tension in the bent wire.",
+          "Its two loops press against the front and back of a sheet."
+        ],
+        "b": [
+          "An elastic loop that stretches around a bundle of items.",
+          "It is made from a flexible material that snaps back after being pulled.",
+          "It can wrap repeatedly around objects of different widths.",
+          "It can degrade and become sticky or brittle after long storage."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-9696bd10cf90-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "PINE",
+        "MAPLE"
+      ],
+      "category": "flowers-and-other-familiar-plants",
+      "sense_notes": "pine = common evergreen conifer tree; maple = common deciduous broadleaf tree",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): common trees; woody trunks; roots and leaves; need sun and water; provide shade; grow in forests. Pine-only (4): evergreen needles; cones; resinous bark; softwood. Maple-only (4): broad lobed leaves; winged seeds; deciduous; sap used for syrup.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-9a8ebf0518e1",
+      "feedback": {
+        "9": "Questionable and weak: 'soft and light construction lumber' is broadly true of many pines but varies by species and use; some maples also have light wood, so this is not a clean contrast."
+      },
+      "previous_descriptions": {
+        "id": "v3-9a8ebf0518e1",
+        "accept": true,
+        "pair_comment": "Clear familiar tree pair; shared traits are reliable. Replaced the weak branch-tier and syrup clues with stronger, less specialized distinctions.",
+        "shared": [
+          "It is a long-lived woody plant with a single main trunk.",
+          "It draws water and minerals from the soil through its roots.",
+          "Its green foliage makes food using energy from sunlight.",
+          "It can be planted along streets or in gardens.",
+          "It provides shade and habitat for birds and insects.",
+          "It produces seeds that can grow into new plants."
+        ],
+        "a": [
+          "Its leaves are long, thin needles grouped in bundles.",
+          "It bears woody cones that open to release seeds.",
+          "It keeps its needle-like foliage through the winter.",
+          "Its wood is soft and light, often used for construction lumber."
+        ],
+        "b": [
+          "Its leaves are broad and have several pointed lobes.",
+          "Its seeds are paired wings that spin as they fall.",
+          "It loses all its leaves in autumn and stays bare through winter.",
+          "Its leaves often turn brilliant red or orange before falling."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-9a8ebf0518e1-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "BUCKLE",
+        "SNAP"
+      ],
+      "category": "common-clothes-and-fasteners",
+      "sense_notes": "Intended senses: buckle = frame-and-prong strap fastener; snap = pressure-closing interlocking disc fastener. Shared: fasteners; two parts; hard material; close by interlock/pressure; attached to fabric/strap; reusable. Distinguish buckle: frame with prong; adjustable strap; visible; requires threading. Distinguish snap: interlocking discs; hidden; pressure closure; no strap adjustment.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are reusable two-part fasteners, but one adjusts a strap visibly and the other closes by hidden pressure.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-ab940ea1bd2b",
+      "feedback": {
+        "8": "Buckles are often visible, but snaps can also be visible decorative fasteners, so this is only weakly distinguishing."
+      },
+      "previous_descriptions": {
+        "id": "v3-ab940ea1bd2b",
+        "accept": true,
+        "pair_comment": "Distinct fastener types with clear structural and use differences; accepted.",
+        "shared": [
+          "Reusable closures found on clothing, bags, and straps.",
+          "Made from hard materials such as metal or plastic.",
+          "Attached to fabric or leather by sewing or riveting.",
+          "Designed to keep an opening closed until deliberately released.",
+          "Operate without tools once installed on the item.",
+          "Available in many sizes for different garment and bag uses."
+        ],
+        "a": [
+          "A rigid frame holds a central pin that passes through a hole.",
+          "Often adjusts the fit of a belt or shoulder strap.",
+          "The closure remains visible on the outside of the garment.",
+          "One end of the strap is threaded through the frame."
+        ],
+        "b": [
+          "Two interlocking discs press together to close.",
+          "Often concealed between layers of fabric on children's clothing.",
+          "Opens when the two discs are pulled apart.",
+          "Does not adjust the length of a strap."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-ab940ea1bd2b-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "TRUNK",
+        "BRANCH"
+      ],
+      "category": "trees-shrubs-and-their-parts",
+      "sense_notes": "trunk = main woody stem of a tree; branch = secondary woody stem growing from a trunk or limb",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are woody support structures of a tree, but the trunk is the single main stem while a branch is a subordinate limb.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-abe85fc28e08",
+      "feedback": {
+        "9": "Large branches can also be harvested for lumber, though trunks are more typical, so this is only weakly distinguishing."
+      },
+      "previous_descriptions": {
+        "id": "v3-abe85fc28e08",
+        "accept": true,
+        "pair_comment": "Distinct tree parts with clear structural roles; shared properties and specific clues are reliable.",
+        "shared": [
+          "Woody structures that form the supporting framework of a tree.",
+          "Covered by a protective layer of bark.",
+          "Contain visible growth rings when cut across.",
+          "Grow thicker as the tree ages.",
+          "Can be cut and used as fuel or building material.",
+          "Transport water and dissolved nutrients through the tree."
+        ],
+        "a": [
+          "The thick central column rising from the ground.",
+          "Usually the thickest woody part of a tree.",
+          "Supports the entire canopy above it.",
+          "Often harvested for lumber and large wooden beams."
+        ],
+        "b": [
+          "Grows outward from a larger woody stem.",
+          "Often bears leaves, buds, or twigs.",
+          "Can be pruned without felling the tree.",
+          "Extends sideways from the tree's central structure."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-abe85fc28e08-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "BREAD",
+        "RICE"
+      ],
+      "category": "vegetables-and-cooking-ingredients",
+      "sense_notes": "bread = baked wheat loaf food; rice = boiled grains of the rice plant eaten as a staple",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): staple carbohydrate, served with meals, bland base for savory food, sold packaged, common everyday food, cooked before eating. Bread distinguishes (4): baked wheat loaf, contains gluten, crust and crumb, sliced. Rice distinguishes (4): boiled separate grains, gluten-free, fluffy texture, small grain form.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-b5fda00f703f",
+      "feedback": {
+        "9": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-b5fda00f703f",
+        "accept": true,
+        "pair_comment": "Acceptable; distinct staple foods with reliable shared properties and clear distinguishing features; weak flavor, retail, and serving clues replaced.",
+        "shared": [
+          "A staple food made from grain and eaten in many cuisines.",
+          "It is usually cooked or heated before being served.",
+          "It supplies a large share of dietary carbohydrates.",
+          "It can be eaten plain or with savory accompaniments.",
+          "It is available in many varieties and forms.",
+          "It is often served as a side or base for other foods."
+        ],
+        "a": [
+          "It is made by baking a dough of flour and water.",
+          "A loaf typically has a crust enclosing a softer crumb.",
+          "It is often sliced for sandwiches or toast.",
+          "Most wheat-based versions contain gluten."
+        ],
+        "b": [
+          "It consists of small grains boiled until tender.",
+          "It is naturally gluten-free and often served as a mound.",
+          "The grains absorb water and become fluffy when cooked.",
+          "It is often served as a bed for curries or stir-fries."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-b5fda00f703f-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "APPLE",
+        "ORANGE"
+      ],
+      "category": "fresh-fruit-and-edible-seeds",
+      "sense_notes": "A = apple fruit; B = orange fruit",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: edible plant food; raw; sweet; has skin; contains seeds; sold fresh. Distinct: A: round; red or green skin; crisp flesh; central core. B: round; orange dimpled skin; juicy segments; citrus.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-c67a194076ec",
+      "feedback": {
+        "9": "Failed conservative semantic review gate: [2, 1, 2, 2, 1, 1, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-c67a194076ec",
+        "accept": true,
+        "pair_comment": "Common fruits with clear sensory and culinary differences; revised shared clues to avoid weak seed and juice-processing claims.",
+        "shared": [
+          "They are round fruits commonly eaten raw as a snack.",
+          "They have a protective outer skin that is either eaten or removed before consumption.",
+          "They are often sold fresh in grocery produce sections.",
+          "They are used in sweet baked desserts and fresh salads.",
+          "They provide natural sweetness and moisture when eaten fresh.",
+          "They grow on trees in orchards and are harvested seasonally."
+        ],
+        "a": [
+          "Its flesh is crisp and pale, with a small central core holding pips.",
+          "Its smooth skin is commonly red, green, or yellow.",
+          "It is often baked whole with cinnamon or sliced into pies.",
+          "It grows in temperate orchards and is harvested in autumn."
+        ],
+        "b": [
+          "Its thick peel is dimpled and easy to remove in pieces.",
+          "Its interior separates into juicy segments wrapped in thin membranes.",
+          "It is a citrus fruit rich in vitamin C and commonly squeezed for juice.",
+          "It grows in warm climates and is often peeled by hand before eating."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-c67a194076ec-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "VINEGAR",
+        "OLIVE OIL"
+      ],
+      "category": "cooking liquids",
+      "sense_notes": "An acidic fermented liquid and oil pressed from olives.",
+      "relationship": "Different salad-dressing components.",
+      "quality_concerns": [],
+      "authoring": "AI curated in Codex; not human validated",
+      "candidate_origin": "codex_curated",
+      "id": "v3-e4762dd6ef5b",
+      "feedback": {
+        "7": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-e4762dd6ef5b",
+        "accept": true,
+        "pair_comment": "Distinct culinary liquids with reliable sensory, composition, and use differences; shared clues are natural for both and avoid weak generic claims.",
+        "shared": [
+          "A liquid used in kitchens to add flavor or texture to food.",
+          "Sold in bottles in grocery stores and home pantries.",
+          "Used in salad dressings and marinades.",
+          "Comes in varieties distinguished by ingredients, origin, or processing.",
+          "Can be combined with herbs and spices to make a seasoned mixture.",
+          "Poured in small amounts when preparing or finishing a dish."
+        ],
+        "a": [
+          "Has a sharp sour taste that makes the mouth pucker.",
+          "Contains acetic acid produced by fermentation.",
+          "Used to preserve cucumbers and other vegetables in jars.",
+          "Can dissolve mineral deposits in kettles and coffee makers."
+        ],
+        "b": [
+          "A green-gold culinary fat pressed from a small Mediterranean fruit.",
+          "Used as a base for sautéing vegetables in a pan.",
+          "Contains dietary fats and calories.",
+          "Often drizzled over bread or finished dishes."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-e4762dd6ef5b-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "OAK TREE",
+        "PINE TREE"
+      ],
+      "category": "trees-shrubs-and-their-parts",
+      "sense_notes": "oak tree = broadleaf deciduous tree of the genus Quercus; pine tree = coniferous evergreen tree of the genus Pinus",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are common large trees, but an oak is broadleaf and deciduous while a pine is coniferous and evergreen.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-ee47e96acc08",
+      "feedback": {
+        "13": "Weak target-specific clue: pine wood is often soft and used for lumber/paper, but this varies by species and is not as cleanly exclusive as the other pine clues; still acceptable as a qualified descriptor."
+      },
+      "previous_descriptions": {
+        "id": "v3-ee47e96acc08",
+        "accept": true,
+        "pair_comment": "Clear tree pair with reliable shared properties and strong leaf, seed, and wood distinctions.",
+        "shared": [
+          "They are tall woody plants with a trunk and branches.",
+          "They have roots that anchor them in the soil.",
+          "They produce seeds for reproduction.",
+          "They provide food and shelter for wildlife.",
+          "They are harvested for timber and wood products.",
+          "They can live for many decades or centuries."
+        ],
+        "a": [
+          "It has broad, lobed leaves that turn brown and fall in autumn.",
+          "It produces acorns that squirrels and jays bury.",
+          "Its wood is dense and valued for furniture and barrels.",
+          "It is a deciduous tree, losing all its leaves each winter."
+        ],
+        "b": [
+          "It has needle-shaped leaves grouped in bundles.",
+          "It produces woody cones that hold its seeds.",
+          "It stays green through winter and keeps its needles year-round.",
+          "Its wood is soft and often used for lumber and paper."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-ee47e96acc08-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "CAVE",
+        "CLIFF"
+      ],
+      "category": "rivers-lakes-coasts-and-landforms",
+      "sense_notes": "cave = natural underground hollow; cliff = steep exposed rock face",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: rock landform; natural; erosion-formed; can be large; named feature; habitat. Cave distinguishes: underground hollow; enclosed dark space; opening to surface; solution or erosional void. Cliff distinguishes: exposed vertical face; surface rock; steep drop; erosional scarp.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-026d5d1ade60",
+      "feedback": {
+        "2": "Moderate ambiguity: both caves and cliffs may be mapped, but many smaller examples are not; still broadly applicable.",
+        "8": "Requires some geological sense of dissolution/erosion, but understandable."
+      },
+      "previous_descriptions": {
+        "id": "v3-026d5d1ade60",
+        "accept": true,
+        "pair_comment": "Distinct natural landforms with reliable shared rock/erosion features and clear underground versus exposed-face distinctions.",
+        "shared": [
+          "A natural rock formation shaped over long periods by erosion.",
+          "A landscape feature that can be found along coasts or in mountains.",
+          "A geological feature that may be large enough to appear on maps.",
+          "A rocky place that offers shelter or habitat to wildlife.",
+          "A feature formed in solid stone by natural forces.",
+          "A natural landmark that can attract hikers and explorers."
+        ],
+        "a": [
+          "An underground hollow with an opening to the surface.",
+          "A dark enclosed space where sunlight does not reach.",
+          "A void in rock formed by water dissolving or wearing away stone.",
+          "A place where bats may roost in constant darkness."
+        ],
+        "b": [
+          "A steep vertical face of exposed rock.",
+          "A high drop-off overlooking water or land below.",
+          "A rock wall often used by nesting seabirds.",
+          "A sheer wall of stone rising above the ground below."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-026d5d1ade60-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "WREATH",
+        "GARLAND"
+      ],
+      "category": "birthday-holiday-and-celebration-objects",
+      "sense_notes": "wreath = circular arrangement of greenery hung on a door; garland = long strand of greenery for draping",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: greenery decoration, hung, festive, made of leaves, reusable, decorative. Distinguishing: wreath is circular ring on door, evergreen, decorated with bow, single ring; garland is long strand draped, flexible, multiple pieces, no ring.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-16ca5c189f25",
+      "feedback": {
+        "2": "A garland can also be hung, so the contrast is weak if read as a shared clue; as a shared clue it is fine but not distinctive.",
+        "9": "A wreath can be laid around a candle, but this is a less common/qualified use; not seriously ambiguous."
+      },
+      "previous_descriptions": {
+        "id": "v3-16ca5c189f25",
+        "accept": true,
+        "pair_comment": "Distinct shapes and display uses; revised clues avoid weak reusability and ornament claims.",
+        "shared": [
+          "It is a festive decoration made from leaves, branches, or similar plant material.",
+          "It is often associated with winter holidays and seasonal celebrations.",
+          "It can be hung or draped as part of a decorative display.",
+          "It is commonly made from evergreen foliage.",
+          "It can be displayed indoors or outdoors.",
+          "It is used to decorate a home or public space for celebrations."
+        ],
+        "a": [
+          "It forms a closed ring with an open center.",
+          "It is usually hung flat against a front door.",
+          "Its foliage is joined into a loop with no loose ends.",
+          "It can be laid flat around a candle as a centerpiece."
+        ],
+        "b": [
+          "It is a long flexible strand meant for draping.",
+          "It can be wound along a staircase railing or mantel.",
+          "It has two ends and is often hung in curved loops.",
+          "It can be wrapped around a pole or banister."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-16ca5c189f25-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "WHEAT",
+        "CORN"
+      ],
+      "category": "farm-objects-and-food-production",
+      "sense_notes": "wheat = cereal grain crop; corn = maize cereal/vegetable crop",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: cereal grain crops; grown in fields; annual plants; harvested for food or feed; seeds edible; stored dry. Wheat-only: thin stalks with seed heads; golden; milled into flour; combine-harvested. Corn-only: tall stalks with cobs; yellow kernels; husks; eaten as vegetable or feed.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-4987b8834b81",
+      "feedback": {
+        "8": "Golden ripe stalks can also describe corn in some contexts, though seed-head bending is more characteristic of wheat.",
+        "9": "Corn also grows densely with grass-like blades when young, so this clue is somewhat weak against corn despite favoring wheat."
+      },
+      "previous_descriptions": {
+        "id": "v3-4987b8834b81",
+        "accept": true,
+        "pair_comment": "Distinct crops; revised clues remove weak storage, harvest, and feed claims.",
+        "shared": [
+          "It is a cereal crop grown in large fields.",
+          "It is an annual plant raised from seed.",
+          "It is harvested for human food or animal feed.",
+          "It is a staple crop in many agricultural regions.",
+          "It needs soil, sunlight, and seasonal rainfall to grow.",
+          "Its edible seeds are processed into many food products."
+        ],
+        "a": [
+          "Its grains are milled into flour for bread.",
+          "It has thin seed spikes at the top of slender stems.",
+          "Its ripe stalks turn golden and bend under seed heads.",
+          "It grows as a dense field of narrow, grass-like blades."
+        ],
+        "b": [
+          "It grows tall stalks with broad leaves and ears.",
+          "Its kernels grow in rows on a cob wrapped in husks.",
+          "It is often eaten as a vegetable on the cob.",
+          "Each ear has fine silk threads at its tip."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-4987b8834b81-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "SHRIMP",
+        "BARNACLE"
+      ],
+      "category": "fish-and-sea-animals",
+      "sense_notes": "shrimp: free-swimming crustacean; barnacle: sessile adult crustacean",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: marine crustaceans, exoskeleton, jointed legs, molt, filter/scavenge, ocean habitat. Shrimp differs: free-swimming, elongated segmented body, thin shell, edible. Barnacle differs: sessile, hard plates, attaches to rocks, filter feeds.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-617988363d84",
+      "feedback": {
+        "7": "Barnacle larvae and some adults may have antennae or sensory structures, so this clue is not a clean shrimp-only discriminator; applicability_B is only possible/weak and ambiguity is moderate.",
+        "12": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-617988363d84",
+        "accept": true,
+        "pair_comment": "Distinct crustaceans; shared traits are broadly true, and adult lifestyle differences are strong and reliable.",
+        "shared": [
+          "Is a marine crustacean with a hard outer covering.",
+          "Has jointed limbs at some stage of its life cycle.",
+          "Grows by shedding and replacing its exoskeleton.",
+          "Begins life as a free-swimming larval form.",
+          "Lives in saltwater habitats such as oceans or coastal waters.",
+          "Serves as food for larger fish, birds, or marine predators."
+        ],
+        "a": [
+          "Has a long, segmented body and swims freely through the water.",
+          "Uses long antennae to sense its surroundings.",
+          "Can move quickly by flexing its abdomen.",
+          "Is commonly served as seafood in cocktails or stir-fries."
+        ],
+        "b": [
+          "As an adult, cements itself to rocks, docks, or ship hulls.",
+          "Has a cone-shaped shell made of hard plates.",
+          "Filter feeds by sweeping feathery legs through the water.",
+          "Remains fixed in one place for most of its adult life."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-617988363d84-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "FIRST AID KIT",
+        "AED"
+      ],
+      "category": "safety-rescue-and-warning-objects",
+      "sense_notes": "Shared: emergency medical equipment; portable; stored for sudden illness/injury; used before professionals arrive; common in public buildings; can save lives. First aid kit: box/pouch; contains bandages/antiseptic; no electronics; treats wounds. AED: defibrillator; has pads/voice prompts; analyzes heart rhythm; can deliver shock.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are first-response medical aids, but a kit treats injuries while an AED analyzes and shocks the heart.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-68cb66583f6f",
+      "feedback": {
+        "5": "Weak distinction: both may contain items/components with expiration dates requiring replacement, though this is more salient for kits and AED pads/batteries.",
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-68cb66583f6f",
+        "accept": true,
+        "pair_comment": "Distinct emergency medical aids with clear functional and component differences; shared clues avoid the weak wall-mounting claim.",
+        "shared": [
+          "Kept in workplaces and public buildings for sudden medical emergencies.",
+          "Designed to be portable and quickly accessible when urgent help is needed.",
+          "Used by bystanders before trained medical professionals arrive at the scene.",
+          "Can help stabilize a person during a sudden health crisis.",
+          "Included in workplace safety and emergency preparedness plans.",
+          "Has supplies or components that expire and need periodic replacement."
+        ],
+        "a": [
+          "Contains bandages, gauze, and antiseptic for treating cuts and scrapes.",
+          "Usually stored in a box or pouch with basic medical supplies.",
+          "Used for minor wounds, burns, and other everyday injuries.",
+          "Has no battery, electronic circuitry, or voice prompts."
+        ],
+        "b": [
+          "Analyzes heart rhythm and may deliver an electric shock.",
+          "Includes adhesive pads and spoken step-by-step instructions.",
+          "Has a battery and electronic circuitry inside its case.",
+          "Used on someone who has collapsed and is not breathing normally."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-68cb66583f6f-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "TOAST",
+        "BISCUIT"
+      ],
+      "category": "breakfast-and-baked-foods",
+      "sense_notes": "toast = sliced bread browned by heat; biscuit = small quick bread common in breakfasts, especially with gravy or butter",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are simple bread-like breakfast staples served warm, but toast is made by browning existing bread while biscuits are formed and baked from dough.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-75d7d7991bd3",
+      "feedback": {
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "11": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-75d7d7991bd3",
+        "accept": true,
+        "pair_comment": "Clear contrast between browning pre-baked bread and baking shaped dough; revised shared clues avoid weak warmth and flour-water overlap, and biscuit specifics avoid culturally narrow gravy clue.",
+        "shared": [
+          "They are grain-based foods commonly eaten at breakfast.",
+          "They are often served with butter.",
+          "They can be topped with jam or preserves.",
+          "They are commonly served alongside eggs.",
+          "They can be used to make a breakfast sandwich.",
+          "They are made from wheat flour."
+        ],
+        "a": [
+          "It is made by browning slices of bread that are already baked.",
+          "A pop-up appliance is commonly used to brown it.",
+          "It usually keeps the rectangular shape of a bread slice.",
+          "It can be made from white, wheat, or rye sandwich bread."
+        ],
+        "b": [
+          "It is a small quick bread leavened with baking powder or soda.",
+          "The dough is rolled out and cut into rounds before baking.",
+          "It is often split and filled with butter, meat, or gravy.",
+          "It is formed from dough and baked rather than sliced from a loaf."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-75d7d7991bd3-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "SUNDIAL",
+        "HOURGLASS"
+      ],
+      "category": "time-measurement-and-navigation-objects",
+      "sense_notes": "sundial = shadow-based outdoor timekeeper; hourglass = sand-based duration timekeeper",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are simple timekeeping objects. Shared (6): measure time; no electricity; human-made; use a physical process; have markings; simple construction. Distinguish sundial (4): uses sun/shadow; has gnomon; fixed outdoors; daytime only. Distinguish hourglass (4): uses sand/gravity; portable; measures a set duration; two glass bulbs.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-cf4f3459dc1f",
+      "feedback": {
+        "2": "Mild ambiguity: both use natural physical processes, but the specific process differs; acceptable as a broad shared clue.",
+        "8": "Sundials are usually outdoors in a fixed sunny place, but portable sundials exist, so the wording is slightly qualified."
+      },
+      "previous_descriptions": {
+        "id": "v3-cf4f3459dc1f",
+        "accept": true,
+        "pair_comment": "Valid pair of simple timekeeping devices; revised clues focus on distinct mechanisms and operating conditions.",
+        "shared": [
+          "A device used to indicate the passage of time.",
+          "Works without electricity, batteries, or clockwork machinery.",
+          "Relies on a natural physical process to show time.",
+          "Has a simple design with few or no moving parts.",
+          "Can be made from basic materials by a skilled craftsperson.",
+          "Used historically before reliable mechanical clocks became common."
+        ],
+        "a": [
+          "Shows time by the shadow cast by a raised pointer.",
+          "Requires direct sunlight to work properly.",
+          "Usually placed outdoors in a fixed sunny location.",
+          "Its face is marked with hour lines around a central pointer."
+        ],
+        "b": [
+          "Measures a fixed interval as sand falls through a narrow opening.",
+          "Contains two glass chambers joined at a narrow neck.",
+          "Must be turned over to begin timing again.",
+          "Portable enough to be carried and used indoors."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-cf4f3459dc1f-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "HAIL",
+        "SLEET"
+      ],
+      "category": "weather-and-frozen-water-forms",
+      "sense_notes": "hail = ice balls/lumps falling from thunderstorms; sleet = small ice pellets from refrozen raindrops",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: frozen precipitation, ice, falls from clouds, cold hazard, can bounce, can melt. Distinguishing: hail forms in convective thunderstorms, is larger and irregular, often warm-season, can damage property; sleet forms from refreezing raindrops, is small and pellet-like, winter-associated, makes surfaces slick.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-f67ef3a9a4b8",
+      "feedback": {
+        "8": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-f67ef3a9a4b8",
+        "accept": true,
+        "pair_comment": "Accepted: distinct frozen precipitation types; specific clues target formation, size, and seasonal context.",
+        "shared": [
+          "Frozen water that falls from clouds",
+          "Falls as solid pieces rather than liquid drops",
+          "Can accumulate on surfaces during a storm",
+          "Makes a tapping sound on roofs and windows",
+          "Melts after landing when temperatures rise",
+          "A hazard for drivers and pedestrians"
+        ],
+        "a": [
+          "Falls as irregular lumps of ice from thunderstorms",
+          "Can grow large enough to dent vehicles or break glass",
+          "Forms in strong upward air currents inside storm clouds",
+          "Often occurs during warmer months when thunderstorms develop"
+        ],
+        "b": [
+          "Falls as tiny ice pellets formed from frozen raindrops",
+          "Commonly occurs in winter when rain freezes before landing",
+          "Creates a slick glaze on roads and walkways",
+          "Pellets are usually small and roughly uniform in size"
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-f67ef3a9a4b8-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "LIFE JACKET",
+        "SWIM RING"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "life jacket = wearable flotation device; swim ring = inflatable ring used as a flotation aid in water",
+      "synonyms": [
+        [
+          "life vest",
+          "personal flotation device"
+        ],
+        [
+          "swim tube",
+          "pool ring",
+          "inflatable ring"
+        ]
+      ],
+      "relationship": "Both are flotation aids used in water, but one is worn on the body as safety equipment while the other is typically held or sat in as a recreational aid.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-128267a1fb2c",
+      "feedback": {
+        "2": "Failed conservative semantic review gate: [2, 2, 2, 2, 0, 0, 0, 0, 1, 0]",
+        "4": "Weak/qualified shared clue: many modern life jackets and swim rings may not require leak checks depending on construction, though it can apply.",
+        "7": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-128267a1fb2c",
+        "accept": true,
+        "pair_comment": "Clear contrast between wearable safety flotation and a recreational inflatable aid; reliable shared and distinguishing features.",
+        "shared": [
+          "It helps a person stay afloat in water.",
+          "It is used during swimming, boating, or other water activities.",
+          "It contains buoyant material or trapped air to provide lift.",
+          "It is often brightly colored so it can be seen easily.",
+          "It should be checked for leaks or damage before use.",
+          "It comes in sizes for children and adults."
+        ],
+        "a": [
+          "It fastens with straps and buckles across the chest and waist.",
+          "It is designed to turn an unconscious wearer face-up in the water.",
+          "It is required safety equipment on many boats and watercraft.",
+          "It has arm openings and is worn over the shoulders."
+        ],
+        "b": [
+          "It is an inflatable circle placed around the waist or chest.",
+          "It has a small valve for adding or releasing air.",
+          "It can be deflated and folded for storage.",
+          "It is often used by children for play in shallow pools."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-128267a1fb2c-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "MAPLE",
+        "BIRCH"
+      ],
+      "category": "trees-shrubs-and-their-parts",
+      "sense_notes": "maple = broadleaf tree known for palmate leaves and winged seeds; birch = slender broadleaf tree with papery bark and small catkin seeds",
+      "synonyms": [
+        [
+          "maple tree"
+        ],
+        [
+          "birch tree"
+        ]
+      ],
+      "relationship": "Both are common deciduous trees, but maple has distinctive lobed leaves and paired winged seeds, while birch has thin bark and small catkins.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-7498423f126b",
+      "feedback": {
+        "4": "Moderate ambiguity: both maples and birches have traditional sap/bark uses, but the specific uses differ; also somewhat specialized.",
+        "9": "Some cultural knowledge of the Canadian flag is needed, though the maple leaf is widely recognized.",
+        "13": "Birch-bark canoes and writing material involve some cultural/specialized knowledge."
+      },
+      "previous_descriptions": {
+        "id": "v3-7498423f126b",
+        "accept": true,
+        "pair_comment": "Distinct deciduous trees with clear leaf, bark, seed, and sap differences; reliable clues can avoid naming either tree.",
+        "shared": [
+          "Deciduous trees common in temperate forests and planted in parks.",
+          "Their wood is used for furniture, flooring, and small wooden items.",
+          "They lose their leaves in autumn after they turn yellow.",
+          "Many species are grown as ornamental shade trees in gardens.",
+          "Their bark and sap have traditional food or medicinal uses.",
+          "They provide habitat and food for birds and caterpillars."
+        ],
+        "a": [
+          "Its leaves have deep lobes and often turn brilliant red in autumn.",
+          "Paired winged seeds spin like helicopters when they fall.",
+          "Its sap is collected in late winter and boiled into sweet syrup.",
+          "A stylized leaf of this tree appears on Canada's national flag."
+        ],
+        "b": [
+          "Its white bark peels away in thin papery strips.",
+          "Slender trunks often grow in clusters in cool northern forests.",
+          "Small catkins dangle from twigs in early spring.",
+          "Its bark was traditionally used for canoes and writing material."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-7498423f126b-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "MARBLE",
+        "DICE"
+      ],
+      "category": "toys-puzzles-and-playground-objects",
+      "sense_notes": "marble = small glass ball used in play; dice = small cubes used in games",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: small hard game objects; tabletop use; rolled or thrown; involve chance or aim; come in sets; used by children. marble-only: sphere; glass; collected or aimed; no markings. dice-only: cube; pips; generate random numbers; thrown.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-799442b25fcb",
+      "feedback": {
+        "3": "Children frequently use dice in informal games too, so this shared clue is weaker for DICE.",
+        "5": "Both can involve chance or aim depending on the game; the contrast is not strong in the shared clue.",
+        "13": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-799442b25fcb",
+        "accept": true,
+        "pair_comment": "Distinct game objects with clear shared and specific features.",
+        "shared": [
+          "Small hard objects handled during tabletop play.",
+          "They are often kept in sets for games.",
+          "They can be rolled across a flat surface.",
+          "Children frequently use them in informal games.",
+          "They may be tossed or flicked as part of play.",
+          "Their outcomes can depend on chance or careful aim."
+        ],
+        "a": [
+          "A small glass sphere often collected in various colors.",
+          "It is aimed at targets in a shooting game.",
+          "It may contain a twisted ribbon of color inside.",
+          "It can be won or lost in playground games."
+        ],
+        "b": [
+          "A small cube marked with dots on each face.",
+          "It is thrown to produce a random number.",
+          "Several are often shaken in a cup before a game.",
+          "Its opposite faces usually add up to seven."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-799442b25fcb-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "WATER FILTER",
+        "PURIFICATION TABLETS"
+      ],
+      "category": "camping-hiking-and-outdoor-equipment",
+      "sense_notes": "water filter = physical cartridge water cleaner; purification tablets = chemical water-treatment tablets",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: water treatment, portable, outdoor, makes water safe, small, camping. Distinguish water filter: physical cartridge, pump/squeeze, removes particles, reusable. Distinguish purification tablets: chemical dose, dissolve, wait time, lightweight.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-7d94df74ec31",
+      "feedback": {
+        "6": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "7": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "9": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-7d94df74ec31",
+        "accept": true,
+        "pair_comment": "Distinct portable treatment methods with clear mechanism differences; revised weak filter and compactness clues.",
+        "shared": [
+          "It is a portable method for making outdoor water safer to drink.",
+          "It is commonly packed for camping and hiking trips.",
+          "It helps remove or neutralize contaminants from natural water sources.",
+          "It is lightweight enough to carry in a backpack.",
+          "It is used when clean tap water is unavailable.",
+          "It is designed for treating water collected from lakes or streams."
+        ],
+        "a": [
+          "It uses a physical cartridge to trap particles and microorganisms.",
+          "It may be operated by pumping or squeezing water through a membrane.",
+          "It can produce drinkable water without adding chemicals.",
+          "It is a reusable device with a replaceable cartridge."
+        ],
+        "b": [
+          "It is a small chemical dose that dissolves in a bottle of water.",
+          "It requires a waiting period before the water is safe to drink.",
+          "It is added to a measured volume of water to kill germs.",
+          "It comes as small solid doses in a foil packet."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-7d94df74ec31-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "CHRONOMETER",
+        "STOPWATCH"
+      ],
+      "category": "time-measurement-and-navigation-objects",
+      "sense_notes": "chronometer = highly accurate timepiece for navigation; stopwatch = elapsed-time counter",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are precise timekeeping objects. Shared (6): measure time; portable; human-made; have display; used for precise timing; common specialized tools. Distinguish chronometer (4): long-term accuracy; used in marine navigation; continuous running; not start/stop. Distinguish stopwatch (4): measures elapsed time; start/stop buttons; short intervals; often used in sports.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-e46a8127da2d",
+      "feedback": {
+        "6": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 1, 1, 0]",
+        "7": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "8": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 2, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-e46a8127da2d",
+        "accept": true,
+        "pair_comment": "Clear functional distinction between a navigation-grade timepiece and an elapsed-time timer; revised clues avoid weak portability claims and keep shared properties natural for both.",
+        "shared": [
+          "Measures time and shows the result on a dial or display.",
+          "Built to provide more precise timing than an ordinary clock.",
+          "Can be calibrated or checked against a trusted time standard.",
+          "Uses a mechanical movement or electronic circuit to keep time.",
+          "Has markings or digits that let a user read time intervals.",
+          "Used by people who need reliable timing in their work or activity."
+        ],
+        "a": [
+          "Marine navigators relied on it to find longitude during long ocean voyages.",
+          "Designed to maintain steady accuracy over months of continuous operation.",
+          "Its rate may be certified after tests in varying temperatures and positions.",
+          "Runs continuously rather than being started and stopped for each measurement."
+        ],
+        "b": [
+          "Measures how long a single event lasts from start to finish.",
+          "Has controls for starting, stopping, and resetting the timing.",
+          "Often used to time races, laps, or athletic performances.",
+          "Can display short intervals down to fractions of a second."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-e46a8127da2d-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "SEED",
+        "FERTILIZER"
+      ],
+      "category": "farm-objects-and-food-production",
+      "sense_notes": "seed = living plant reproductive unit sown for crops; fertilizer = nutrient material applied to soil or plants",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: crop inputs; small or granular; applied to soil; sold in bags; stored dry; used to grow crops. Seed-only: living reproductive unit; germinates; comes from a plant; variety-specific. Fertilizer-only: nutrient material; not living; dissolves or releases nutrients; mineral, chemical, or organic.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-f4d7d9979924",
+      "feedback": {
+        "7": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "11": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "12": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-f4d7d9979924",
+        "accept": true,
+        "pair_comment": "Accepted: distinct farm inputs with clear practical shared properties and strong living-reproduction versus nutrient-supply differences.",
+        "shared": [
+          "A common input on crop farms",
+          "Usually sold in bags or bulk containers",
+          "Handled with equipment that places it in fields",
+          "Its quality affects the resulting harvest",
+          "Stored away from moisture before field use",
+          "Available in types suited to particular crops or soils"
+        ],
+        "a": [
+          "A living reproductive unit that can sprout into a new plant",
+          "Contains an embryo and stored food to support germination",
+          "Produced by a mature plant as part of reproduction",
+          "Selected by variety to produce desired crop traits"
+        ],
+        "b": [
+          "A nutrient material added to soil to promote plant growth",
+          "Releases minerals that roots absorb for development",
+          "Often manufactured from chemical compounds or processed organic matter",
+          "Applying too much can damage roots or pollute water"
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-f4d7d9979924-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "CRATE",
+        "BASKET"
+      ],
+      "category": "everyday-containers-and-packaging",
+      "sense_notes": "crate = rigid slatted or solid open container for transport; basket = woven open container, often with handle",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): open-top, portable, carries/stores items, common household/retail, reusable, often has handles. Crate-only (4): rigid slatted wood/plastic; rectangular; stackable; heavy goods. Basket-only (4): woven; often one handle; lightweight; shopping/laundry.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-0d7fa19b4536",
+      "feedback": {
+        "6": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "7": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "8": "A crate may be moved by forklift or pallet jack, but this is not a normal defining property of all crates; baskets generally are not.",
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-0d7fa19b4536",
+        "accept": true,
+        "pair_comment": "Distinct container types; revised clues avoid weak shape, stacking, and weight claims and rely on clearer construction and use differences.",
+        "shared": [
+          "An open-topped container used to hold and move loose items.",
+          "A portable holder commonly used in homes, shops, and farms.",
+          "It can be lifted by hand and set down elsewhere.",
+          "A reusable vessel for organizing or transporting assorted goods.",
+          "It has sides that keep contents from spilling during movement.",
+          "Commonly found holding produce, tools, or household supplies."
+        ],
+        "a": [
+          "A sturdy shipping container with slatted wooden sides for bulk goods.",
+          "Built with reinforced corners and nailed planks for heavy freight.",
+          "Designed to be moved by forklift or pallet jack in warehouses.",
+          "Its sides are formed from rigid boards or slats, not flexible strands."
+        ],
+        "b": [
+          "Made by weaving flexible materials such as willow, cane, or plastic strips.",
+          "Often carried with a single arched handle over the forearm.",
+          "Used for gathering eggs, produce, or laundry around the home.",
+          "Flexible sides yield slightly when filled and carried by hand."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-0d7fa19b4536-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "ENGLISH MUFFIN",
+        "BAGEL"
+      ],
+      "category": "breakfast-and-baked-foods",
+      "sense_notes": "english muffin = small round griddle-baked bread with nooks and crannies; bagel = boiled-and-baked chewy ring bread",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are popular bases for breakfast sandwiches, but they differ in shape, interior texture, and preparation method.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-1417b623f4dc",
+      "feedback": {
+        "3": "Failed conservative semantic review gate: [2, 2, 2, 2, 0, 0, 0, 0, 1, 0]",
+        "6": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "8": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-1417b623f4dc",
+        "accept": true,
+        "pair_comment": "Distinct baked goods; revised weak cornmeal and fork clues into stronger griddle, crumb, eggs Benedict, and splitting features.",
+        "shared": [
+          "It is a round bread product served at breakfast.",
+          "It is often split and toasted before eating.",
+          "It can be used as the base for a breakfast sandwich.",
+          "It is made from a yeast-leavened dough.",
+          "It is sold in packages at grocery stores and bakeries.",
+          "It has a firm crust and a softer interior."
+        ],
+        "a": [
+          "It is cooked on a griddle rather than in an oven.",
+          "Its split interior is full of small holes and crevices.",
+          "It is often used as the base for eggs Benedict.",
+          "It is usually separated into halves by piercing its edge with a fork."
+        ],
+        "b": [
+          "It is boiled in water before being baked.",
+          "It has a dense, chewy interior and a glossy crust.",
+          "It is shaped as a circle with a hole in the middle.",
+          "It is often topped with sesame seeds or poppy seeds."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-1417b623f4dc-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "WIRE CUTTERS",
+        "WIRE STRIPPERS"
+      ],
+      "category": "hand-tools-and-common-hardware",
+      "sense_notes": "wire cutters = pliers-like hand tool with sharp jaws for cutting wire; wire strippers = hand tool with notched jaws for removing insulation from wire",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are wire-working hand tools; have metal jaws; have handles; use a pivot; used in electrical work; common in a toolbox. Distinguish: wire cutters shear wire with sharp jaws; wire strippers remove insulation with notched jaws; cutters have no sizing gauges; strippers have sized holes or notches; cutters discard wire ends; strippers expose the conductor.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-9dccf6cd3988",
+      "feedback": {
+        "4": "Wire strippers are normally used on insulated wire; wire cutters can be used on insulated or bare wire but are less specifically associated with insulation removal.",
+        "6": "Wire strippers can cut wire, but cutting mesh, fencing, and floral stems is more characteristic of cutters/pliers; moderate overlap.",
+        "7": "Some strippers can cut wire, but hardened-wire cutting is more characteristic of cutters; moderate overlap.",
+        "8": "Some heavy-duty strippers may trim small nails or screws, but this is much more characteristic of cutters; alternative applicability is weak."
+      },
+      "previous_descriptions": {
+        "id": "v3-9dccf6cd3988",
+        "accept": true,
+        "pair_comment": "Distinct wire-working hand tools; shared pliers-like form and electrical use, with revised cutting versus insulation-removal specifics.",
+        "shared": [
+          "They are hand tools used in electrical work.",
+          "They have two handles joined by a pivot.",
+          "Their jaws are made of metal.",
+          "They are commonly kept in a toolbox.",
+          "They are used on insulated or bare wire.",
+          "They require squeezing the handles to operate."
+        ],
+        "a": [
+          "They are commonly used to cut wire mesh, fencing, and floral stems.",
+          "Their jaws can sever hardened wire that ordinary scissors cannot cut.",
+          "They are often used to trim small nails, screws, or chains.",
+          "Their cutting jaws lack the marked openings used to size insulation."
+        ],
+        "b": [
+          "Notched jaws grip insulation and pull it off.",
+          "Sized holes match common wire gauges.",
+          "They expose the metal conductor without cutting it.",
+          "They remove the outer plastic or rubber covering."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-9dccf6cd3988-ds-author-r1.json"
+    },
+    {
+      "words": [
+        "JUMP ROPE",
+        "HULA HOOP"
+      ],
+      "category": "toys-puzzles-and-playground-objects",
+      "sense_notes": "jump rope = rope used for skipping; hula hoop = large ring spun around the body",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: inexpensive playground toys; portable; rhythmic physical activity; require coordination; usable alone or in groups; often plastic/nylon. jump-rope-only: flexible cord; swung around body; jumped over; has handles. hula-hoop-only: rigid ring; rotated around waist or limbs; kept spinning by hip motion; large circular plastic.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-e4e77256211c",
+      "feedback": {
+        "1": "Failed conservative semantic review gate: [2, 2, 2, 2, 0, 1, 0, 1, 0, 0]",
+        "4": "Failed conservative semantic review gate: [2, 2, 1, 2, 1, 1, 0, 0, 0, 0]",
+        "8": "Failed conservative semantic review gate: [2, 0, 1, 2, 0, 2, 0, 0, 0, 0]",
+        "12": "Failed conservative semantic review gate: [0, 2, 1, 2, 0, 2, 0, 0, 0, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-e4e77256211c",
+        "accept": true,
+        "pair_comment": "Distinct playground toys with clear shared properties and strong, reliable distinguishing features; revised clues avoid weak generic material and keep specific descriptions strongly targeted.",
+        "shared": [
+          "It is a lightweight plaything often used for active indoor or outdoor games.",
+          "Children often use it during recess, physical education classes, or backyard play.",
+          "Using it well requires rhythm, timing, and body coordination.",
+          "It can be enjoyed alone or in a group activity with friends.",
+          "It is commonly made from inexpensive plastic or synthetic materials.",
+          "It is sold in toy stores and general sporting goods sections."
+        ],
+        "a": [
+          "A flexible cord with a handle at each end is swung in a wide arc.",
+          "The user repeatedly leaps over the moving cord as it passes beneath the feet.",
+          "Its length can often be adjusted to match the height of the person using it.",
+          "Skipping games and speed contests commonly feature this item."
+        ],
+        "b": [
+          "A large rigid ring is set spinning around the waist.",
+          "Hip movements keep the ring rotating without letting it fall.",
+          "It can also be rolled along the ground or spun on an arm.",
+          "Its circular plastic frame is much wider than a person's body."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-e4e77256211c-ds-author-r2.json"
+    },
+    {
+      "words": [
+        "SANDSTONE",
+        "LIMESTONE"
+      ],
+      "category": "rocks-minerals-and-everyday-natural-materials",
+      "sense_notes": "sandstone = clastic sedimentary rock made of sand grains; limestone = sedimentary rock rich in calcium carbonate",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: sedimentary rock, bedded/layered, quarried, common building stone, earthy colors, composed of granular material. Sandstone distinguishes: quartz-rich clastic grains, gritty feel, usually harder, resistant to acid. Limestone distinguishes: calcite-rich, reacts with acid, softer, often fossil-bearing.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-3910eb423155",
+      "feedback": {
+        "3": "Muted earthy colors such as tan or gray are common for sandstone but limestone is often gray/white/beige too; the clue is somewhat broad and factually qualified.",
+        "8": "Sandstone generally does not fizz in weak acid, but some cement or impurities can complicate this; limestone fizzes more reliably.",
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "12": "Limestone is often relatively easy to carve, but sandstone can also be soft/easy to carve depending on type, so the contrast is qualified.",
+        "13": "Coral reefs and shell-rich sediments are characteristic of limestone, not sandstone; some specialized geology knowledge is needed."
+      },
+      "previous_descriptions": {
+        "id": "v3-3910eb423155",
+        "accept": true,
+        "pair_comment": "Strong same-category rock pair with reliable shared properties and clear mineral, texture, and acid-reaction distinctions.",
+        "shared": [
+          "A sedimentary rock that often occurs in layers.",
+          "Commonly quarried and cut into blocks for building.",
+          "Can show bands or layers from gradual deposits.",
+          "Usually comes in muted earthy colors such as tan or gray.",
+          "May preserve fossils or traces of ancient organisms.",
+          "Can be used for walls, paving, or decorative stonework."
+        ],
+        "a": [
+          "Made mainly of cemented grains of quartz and other minerals.",
+          "Feels gritty when rubbed because of its granular texture.",
+          "Tends to resist weak acids without fizzing.",
+          "Commonly forms from compacted sand in deserts or riverbeds."
+        ],
+        "b": [
+          "Made largely of calcium carbonate from shells and marine deposits.",
+          "Fizzes or bubbles when a drop of acid is applied.",
+          "Often softer and easier to carve than many other building stones.",
+          "Can form from coral reefs and shell-rich seafloor sediments."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-3910eb423155-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "DOLPHIN",
+        "PORPOISE"
+      ],
+      "category": "fish-and-sea-animals",
+      "sense_notes": "dolphin = toothed marine mammal with a beak and often a curved dorsal fin; porpoise = smaller toothed marine mammal with a blunt snout",
+      "synonyms": [
+        [
+          "dolphin mammal"
+        ],
+        [
+          "sea pig"
+        ]
+      ],
+      "relationship": "Both are small cetaceans that surface to breathe and use echolocation, but their shape, social behavior, and typical appearance are reliably different.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-a86803ea0812",
+      "feedback": {
+        "5": "Failed conservative semantic review gate: [2, 2, 2, 2, 0, 0, 0, 0, 1, 0]",
+        "7": "Some dolphins also have curved dorsal fins, so this is only a weak dolphin-specific clue.",
+        "8": "Porpoises can also be playful, though less famously acrobatic; the clue is somewhat behavioral and qualified.",
+        "9": "Porpoises also have conical teeth and catch fish, so this is not strongly exclusive to dolphins.",
+        "13": "Temperament descriptions can vary by species and context, so this is somewhat qualified despite being a useful contrast."
+      },
+      "previous_descriptions": {
+        "id": "v3-a86803ea0812",
+        "accept": true,
+        "pair_comment": "Two distinct marine mammals with well-known anatomical and behavioral differences; good candidate.",
+        "shared": [
+          "Marine mammals that breathe air through a blowhole.",
+          "They use echolocation to find prey.",
+          "They give birth to live young.",
+          "They have smooth skin and a dorsal fin.",
+          "They are commonly seen near the ocean surface.",
+          "They are toothed whales."
+        ],
+        "a": [
+          "It has a long beak-like snout.",
+          "It often has a curved dorsal fin.",
+          "It is known for being playful and acrobatic.",
+          "It uses conical teeth to catch fish."
+        ],
+        "b": [
+          "It has a blunt, rounded snout.",
+          "It is a smaller animal.",
+          "It has a triangular dorsal fin.",
+          "It tends to be shy and less acrobatic."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-a86803ea0812-ds-author-r0.json"
+    },
+    {
+      "words": [
+        "SWORDFISH",
+        "MARLIN"
+      ],
+      "category": "fish-and-sea-animals",
+      "sense_notes": "swordfish: billfish with flat sword; marlin: billfish with round spear",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: large billfish, marine, predatory, fast, dorsal fin, commercial/sport. Swordfish differs: flat sword bill, single dorsal, deep water. Marlin differs: round spear bill, sail-like dorsal, tropical surface.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-bea395875a80",
+      "feedback": {
+        "0": "Failed conservative semantic review gate: [2, 2, 2, 2, 0, 1, 0, 0, 1, 0]",
+        "3": "Failed conservative semantic review gate: [2, 2, 2, 2, 1, 1, 0, 0, 1, 0]",
+        "6": "Failed conservative semantic review gate: [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "7": "Swordfish do have a stiff dorsal fin, but this is not a strong everyday distinguishing feature and may be ambiguous to non-specialists.",
+        "8": "Swordfish can swim deep offshore, but marlin can also occupy offshore/deep waters, so the contrast is weak.",
+        "10": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "11": "Failed conservative semantic review gate: [0, 2, 2, 2, 0, 2, 0, 0, 1, 0]",
+        "12": "Failed conservative semantic review gate: [0, 2, 2, 2, 1, 2, 0, 0, 0, 0]"
+      },
+      "previous_descriptions": {
+        "id": "v3-bea395875a80",
+        "accept": true,
+        "pair_comment": "Distinct billfish with clear morphological and habitat differences; suitable.",
+        "shared": [
+          "They are large ocean fish with a long, pointed upper jaw.",
+          "They hunt smaller fish and squid in open water.",
+          "They are powerful swimmers built for speed.",
+          "They have streamlined bodies and prominent dorsal fins.",
+          "They are found in temperate and tropical seas worldwide.",
+          "They are targeted by recreational anglers for their fighting strength."
+        ],
+        "a": [
+          "Its upper jaw is broad, flat, and shaped like a blade.",
+          "Its dorsal fin is short and stiff along the back.",
+          "It often swims in deep offshore waters.",
+          "Its meat is sold in seafood markets."
+        ],
+        "b": [
+          "Its bill is rounded and spear-shaped.",
+          "A tall dorsal fin can be raised like a sail.",
+          "It often swims near the surface in warm tropical seas.",
+          "It is famous for acrobatic leaps when hooked."
+        ]
+      },
+      "repair_source": "data_sources/v3/items/v3-bea395875a80-ds-author-r0.json"
+    }
+  ]
+}

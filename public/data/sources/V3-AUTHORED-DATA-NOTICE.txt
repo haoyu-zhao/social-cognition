@@ -1,0 +1,27 @@
+MINDFOLD stimulus bank 3.0.0 and reserved pilot 3.0.0-pilot
+
+The newly authored pair records, project category/sense annotations, and newly
+authored descriptions are dedicated under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Main release: 600 unique pairs and 8,400 pair-specific description records.
+Separately reserved pilot: 100 different pairs and 1,400 description records.
+All descriptions were AI-authored for their specific pair context and reviewed
+by a different model family. Additional AI editorial coverage and revision
+history are reported separately. No human validation or calibrated difficulty
+scale is claimed. Lexical diversity does not establish semantic independence.
+
+Imported/verified exact source-pair matches retain their original licenses:
+Apache-2.0 for the pinned CK-Arena Hugging Face records and CC-BY-4.0 for the
+CoMet article Figures 20–21. Per-pair provenance preserves the actual candidate
+origin, source spelling/row, revision and attribution, including cases where
+an authored candidate is subsequently verified as an exact source overlap.
+The accompanying source records and license texts are not covered by this CC0
+dedication. All source-pair descriptions were newly authored by this project.
+
+CSLB, McRae semantic feature norms and Small World of Words were researched as
+methodological/access references only. No restricted feature, frequency or
+association records from those resources are redistributed in this release.
+
+Version2.0.0, its original dedication, frozen bytes and historical experiment
+logs remain preserved. A new release does not retroactively change old results.

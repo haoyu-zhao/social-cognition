@@ -1,0 +1,7 @@
+import {chromium} from '@playwright/test';
+import {mkdirSync,writeFileSync} from 'node:fs';
+const base=process.argv[2]||'http://127.0.0.1:4176',folder=process.argv[3]||'evidence/pilot-followup/screenshots';mkdirSync(folder,{recursive:true});
+const browser=await chromium.launch({headless:true}),report=[];
+try{for(const [layout,width] of [['desktop',1440],['mobile',390]])for(const language of ['en','zh']){
+ const page=await browser.newPage({viewport:{width,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));await page.addInitScript(language=>localStorage.setItem('mindfold-language',language),language);await page.goto(base+'/#/method');const section=page.locator('#prompt-investigation');await section.waitFor();await page.waitForFunction(()=>document.fonts.status==='loaded');await section.screenshot({path:`${folder}/${layout}-${language}.png`});if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('Page overflow');if(!await section.getByText('44,047',{exact:true}).isVisible())throw Error('Missing actual usage');await page.goto(base+'/#/settings');if(await page.locator('input[type="number"][min="16"]').inputValue()!=='')throw Error('Unexpected output cap');report.push({layout,language,errors,output_cap_omitted_by_default:true});await page.close();
+}writeFileSync(folder+'/report.json',JSON.stringify({at:new Date().toISOString(),base,checks:report},null,2)+'\n');console.log(JSON.stringify(report));}finally{await browser.close();}

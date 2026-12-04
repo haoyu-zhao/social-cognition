@@ -1,0 +1,21 @@
+{
+  "name": "hy4-flash-disabled",
+  "schedule_sha256": "2afbf1ec45353f05e34e62b987370438bc10f780ea00f5f1c3962368080756fc",
+  "valid": 100,
+  "calls": 200,
+  "accuracy": 0.71,
+  "submission_rate": 0.97,
+  "finish_reasons": {
+    "stop": 200
+  },
+  "reasoning_tokens": 0,
+  "cost": 0.003659034000000003,
+  "transport": "Production API adapter on Huawei; not a browser CORS test",
+  "limitations": [
+    "Reserved pilot items only. Main items never selected by these outcomes.",
+    "Two families with different reasoning settings; not an isolated causal model-family comparison.",
+    "Both families also participated in stimulus authoring/review. Evaluation contexts are fresh, but this is not an independent model-family holdout.",
+    "One seed,20 observations per payoff,one observation per item per model; descriptive item errors are not calibrated difficulty.",
+    "Provider routing unpinned. No client max_tokens/max_completion_tokens; provider limits apply."
+  ]
+}

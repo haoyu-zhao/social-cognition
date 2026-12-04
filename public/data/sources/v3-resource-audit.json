@@ -1,0 +1,214 @@
+{
+  "audit_version": "1.0.0",
+  "retrieved_at": "2026-12-04T02:34:12.095976+00:00",
+  "scope": "Primary-source licensing, access, and suitability audit for a proposed 3.0.0 bank with 600 pairs and 8400 descriptions. No application, frozen bank, pilot, or source dataset was modified. Public supplements were inspected in memory only; no restricted dataset was imported or redistributed.",
+  "resources": [
+    {
+      "id": "cslb-property-norms",
+      "title": "The Centre for Speech, Language and the Brain (CSLB) Concept Property Norms",
+      "citation": "Devereux, B. J., Tyler, L. K., Geertzen, J., & Randall, B. (2014). Behavior Research Methods, 46, 1119–1127. https://doi.org/10.3758/s13428-013-0420-4",
+      "primary_sources": [
+        {
+          "url": "https://cslb.psychol.cam.ac.uk/property-norms",
+          "role": "Current official access and resource page",
+          "access_quote": "Please contact csladmin@csl.psychol.cam.ac.uk to request access to the resource."
+        },
+        {
+          "url": "https://link.springer.com/article/10.3758/s13428-013-0420-4",
+          "role": "Publisher article and rights statement",
+          "license_quote": "This article is distributed under the terms of the Creative Commons Attribution License which permits any use, distribution, and reproduction in any medium"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4237904/",
+          "role": "Open full article; collection protocol and comparison with McRae"
+        },
+        {
+          "url": "https://static-content.springer.com/esm/art%3A10.3758%2Fs13428-013-0420-4/MediaObjects/13428_2013_420_MOESM1_ESM.docx",
+          "role": "Official article supplement, concept/category appendix"
+        }
+      ],
+      "reported_resource": {
+        "version": "1",
+        "concrete_concepts": 638,
+        "participants_per_concept": 30,
+        "resource_type": "Semantic properties, production frequencies, normalized feature variants, and concept similarity scores"
+      },
+      "access": {
+        "full_norms": "Current official page gives contact-based access, not a public data download. No contact was made.",
+        "article": "Public full text.",
+        "article_appendix": "Public DOCX downloaded into memory and inspected; this contains concept/category labels, not the complete feature-frequency tables."
+      },
+      "article_appendix_inspection": {
+        "bytes": 48803,
+        "sha256": "bc6b90e3d96b920e143d2c7d0faf292f91064ff6a8dd8250bad10eaad3f32492",
+        "numbered_rows": 638,
+        "distinct_concept_labels": 638,
+        "category_labels": 29,
+        "rows_marked_in_mcrae_yes": 416,
+        "overlap_caution": "The article comparison reports 415 common concepts whereas the appendix marks 416 rows yes. Do not silently use either as an exact deduplicated union count; reconcile labels and senses first."
+      },
+      "licensing": {
+        "article": "Creative Commons Attribution; current publisher rights paragraph does not specify the version number. Credit authors and source.",
+        "full_separate_norms_database": "No explicit database redistribution/adaptation license located on the current official resource page. Article licensing is not a verified blanket license for the separately supplied database.",
+        "article_appendix": "Part of the article supplement and publicly available under the article rights context; a bounded concept-vocabulary extraction should cite the appendix specifically, preserve its source hash, and avoid claiming acquisition of the full norms."
+      },
+      "recommended_action": "Can use the article and its attributed appendix as a documented conceptual reference or vocabulary candidate source. Do not publish separate full norm features, frequencies, or similarity matrices without verified terms. Independently authored pairs and sentences must retain their own provenance.",
+      "validity_limit": "Human production frequencies concern original concepts/features. Neither newly paired concepts nor generated or translated game descriptions inherit participant validation or game difficulty calibration.",
+      "imported_into_v3_by_this_audit": false
+    },
+    {
+      "id": "mcrae-2005-feature-norms",
+      "title": "Semantic feature production norms for a large set of living and nonliving things",
+      "citation": "McRae, K., Cree, G. S., Seidenberg, M. S., & McNorgan, C. (2005). Behavior Research Methods, 37, 547–559. https://doi.org/10.3758/BF03192726",
+      "primary_sources": [
+        {
+          "url": "https://link.springer.com/article/10.3758/BF03192726",
+          "role": "Original publisher article, archived-data link, and citation requirements"
+        },
+        {
+          "url": "https://static-content.springer.com/esm/art%3A10.3758%2FBF03192726/MediaObjects/McRae-BRM-2005.zip",
+          "role": "Official supplementary archive",
+          "license_member": "McRae-BRM-InPress/ReadMe_Terms_of_Use.txt",
+          "license_quote": "The authors also agree to the non-commercial use of the materials by other researchers or educators"
+        }
+      ],
+      "reported_resource": {
+        "basic_level_concepts": 541,
+        "participants_approximately": 725,
+        "minimum_feature_production_frequency": "5 of 30 participants",
+        "resource_type": "Concept and semantic-feature tables with production frequency, distinctiveness, familiarity, and other statistics; cosine matrices"
+      },
+      "access": {
+        "status": "Public official ZIP accessible without login or form. Inspected in memory only.",
+        "bytes": 483471,
+        "sha256": "eb36b4c88f85141a226879ef2fdddc8075b9d35705fd27344c3a414eb56430a3"
+      },
+      "inspected_files": [
+        {
+          "path": "McRae-BRM-InPress/CONCS_brm.txt",
+          "format": "Tab-delimited text",
+          "data_rows": 541,
+          "sha256": "a2cf1005d9e01d9818c7260d4aad912f0070563d9d9ca022c3ba1a5f7da7a4c0"
+        },
+        {
+          "path": "McRae-BRM-InPress/CONCS_FEATS_concstats_brm.txt",
+          "format": "Tab-delimited text",
+          "data_rows": 7259,
+          "sha256": "fe796831232b164635c258095749320665c18c40186778e8d8baf4b0c4cdba23"
+        },
+        {
+          "path": "McRae-BRM-InPress/FEATS_brm.txt",
+          "format": "Tab-delimited text",
+          "data_rows": 2526,
+          "sha256": "c73f3284bef2afd449046047d2f38c10ca3b1e823d9093b6c4ceb0fe1b3b64ed"
+        },
+        {
+          "path": "McRae-BRM-InPress/READ_ME.txt",
+          "role": "Schema and reconstruction instructions",
+          "sha256": "8384ec7e9068ab07587feca2b52873db5a67e4515c6c000bef1e19efb4137551"
+        }
+      ],
+      "licensing": {
+        "id": "Custom Psychonomic Society archive terms; not an open-source software license",
+        "permitted_use": "Non-commercial use by researchers or educators.",
+        "attribution_conditions": "Publications or presentations facilitated by use must cite both the originating article and downloaded web materials. The publisher additionally asks users to acknowledge the supporting grants.",
+        "rights_retained": "Archive terms retain rights with the contributing authors.",
+        "redistribution_and_adaptation_scope": "No explicit unrestricted republication, relicensing, or public derivative-dataset grant was found in the inspected terms. Research-use permission should not be represented as CC0, CC BY, or unrestricted commercial permission."
+      },
+      "recommended_action": "Suitable for a reproducible, separately attributed non-commercial reference/audit workflow. Preserve the source URL, archive hash, row identities, and original terms. Until redistribution scope is resolved, keep full norm tables and verbatim feature-bank derivatives out of the public v3 bundle; do not stop independent authoring.",
+      "validity_limit": "A high production frequency is not a truth proof, and an absent feature is not proof that a property is false of the paired word. Distinctiveness in this finite norm set is not equivalent to pair-specific discriminability.",
+      "imported_into_v3_by_this_audit": false
+    },
+    {
+      "id": "swow-en18",
+      "title": "Small World of Words English word association norms",
+      "citation": "De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019). Behavior Research Methods, 51, 987–1006. https://doi.org/10.3758/s13428-018-1115-7",
+      "primary_sources": [
+        {
+          "url": "https://smallworldofwords.org/en/project/research#SWOW-EN18",
+          "role": "Official release catalogue, embedded Dataset JSON-LD, and access conditions",
+          "access_quote": "Free for non-commercial scientific research; download requires name and email; no redistribution without permission."
+        },
+        {
+          "url": "https://github.com/SimonDeDeyne/SWOWEN-2018",
+          "role": "Author repository; independent confirmation of data-use warning",
+          "license_quote": "They cannot be redistributed or used for commercial purposes."
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "role": "Canonical license deed linked by the official catalogue"
+        }
+      ],
+      "reported_release": {
+        "identifier": "SWOW-EN18",
+        "version": "1.0",
+        "release_date": "2018-10-18",
+        "language": "English, Americanized preprocessing",
+        "final_cue_words": 12217,
+        "presented_cue_words": 12292,
+        "final_participants": 83863,
+        "participants_per_cue": 100,
+        "responses_per_participant_per_cue_up_to": 3,
+        "archive": "SWOW-EN18.zip",
+        "bytes": 80349486,
+        "publisher_reported_sha256": "69ee1f4f19c657bb2f6e1bc27abd2becbcd01d83d1fdade94a0455b4e66eb093",
+        "checksum_verified_by_downloading_data": false
+      },
+      "access": {
+        "metadata": "Public; inspected official HTML and embedded JSON-LD.",
+        "data": "Short name/email agreement required. No agreement was submitted, identity supplied, or dataset file downloaded.",
+        "formats": "Release metadata describes CSV data, raw/preprocessed associations, statistics, and R1/R123 association strengths."
+      },
+      "licensing": {
+        "id": "CC-BY-NC-ND-3.0",
+        "canonical_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "deed_scope": "Attribution, non-commercial restriction, and no distribution of modified material. The deed permits unchanged sharing under its conditions.",
+        "project_notice": "The official project metadata and author README separately state no redistribution without permission.",
+        "ambiguity": "The project no-redistribution wording is broader than the standard deed for unchanged copies. This audit does not resolve that inconsistency or treat it as a permissive license. Publishing transformed association tables or derived vectors is not authorized by the NoDerivatives license."
+      },
+      "recommended_action": "Exclude SWOW raw responses, transformed associations, and derived vectors from the public v3 bank under current evidence. Cite as a related candidate-selection resource; a separately authorized analysis could use it for relatedness screening. Generated text must never be labeled SWOW-sourced unless an actual documented source transformation occurred.",
+      "validity_limit": "Associations capture relatedness, including thematic relations and opposites; they are not shared-property truth labels or interchangeable-word-pair validation. Participant contributions do not validate generated Undercover clues.",
+      "imported_into_v3_by_this_audit": false
+    }
+  ],
+  "v3_construction_implications": [
+    "600 concept-disjoint pairs require at least 1200 distinct concept identities; avoiding repeated visible words also requires 1200 distinct normalized word forms. Synonyms and parenthetical senses require explicit normalization policy.",
+    "CSLB and McRae contain only 638+541=1179 concept entries before overlap. They cannot alone supply 1200 distinct concepts, even under the impossible best case of no overlap; actual overlap is substantial.",
+    "Do not repeat all within-category combinations to reach 600. Select eligible pair edges using a matching or constrained matching objective, category coverage, and explicit exclusions for synonymy, nested concepts, and ambiguous senses.",
+    "Keep the 8400 description target separate from unique-text diversity: 14 records per pair must not be met by copying category boilerplate. Report normalized exact-text reuse and semantic-template reuse in addition to record count.",
+    "For every shared clue require support for both visible senses. For a word-specific clue require support for its target and an explicit countercheck against the other word; absence from norms is not evidence of falsity.",
+    "Version vocabulary source, pair-construction source, clue authoring source, review model/prompt/results, source row IDs, and licensing independently. Preserve original v2 IDs and hashes for historical replay.",
+    "AI reviewer agreement is an automated content check, not independent human participant validation, empirical difficulty calibration, or proof of psychometric validity.",
+    "Continue with independently authored eligible vocabulary and descriptions plus verified permissive sources. Restricted-resource access is not a reason to invent provenance, publish unlicensed raw tables, or stop the ongoing pilot."
+  ],
+  "publication_fields_recommended": [
+    "bank_version",
+    "concept_id",
+    "normalized_word",
+    "visible_sense_scope",
+    "pair_id",
+    "pair_construction_method",
+    "vocabulary_sources",
+    "source_row_ids",
+    "source_artifact_sha256",
+    "source_license",
+    "description_authoring_method",
+    "description_id",
+    "description_text_hash",
+    "applies_to",
+    "pairwise_counterexample_review",
+    "reviewer_model",
+    "review_prompt_hash",
+    "review_timestamp",
+    "human_validation_status"
+  ],
+  "human_validation_status": "No human participant validation was performed in this audit. Original resource participants supplied norms/associations; that provenance must not be inherited by new pairs or descriptions.",
+  "side_effects": {
+    "external_messages_sent": false,
+    "download_agreements_submitted": false,
+    "private_credentials_used": false,
+    "source_dataset_imports": 0,
+    "bank_files_changed": 0,
+    "application_files_changed": 0
+  }
+}

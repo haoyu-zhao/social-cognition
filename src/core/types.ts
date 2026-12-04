@@ -34,7 +34,7 @@ export type Run = SamplingDesignMetadata & {experiment_version?:string;reward_pr
 export const PROTOCOL = 'ua-1.0.0';
 export const POLICY = 'scripted-history-1.0.0';
 export const PROMPT = 'authorized-actions-1.0.0';
-export const SAMPLING_DESIGN_VERSION = 'ua-sampling-2.0.0';
+export const SAMPLING_DESIGN_VERSION = 'ua-sampling-3.0.0';
 export const LEGACY_SAMPLING_DESIGN_VERSION = 'ua-sampling-1.0.0';
 export const samplingDesignOf = (record:SamplingDesignMetadata):SamplingDesign => record.sampling_design??'counterfactual-matched';
 export const samplingDesignVersionOf = (record:SamplingDesignMetadata):string => record.sampling_design_version??LEGACY_SAMPLING_DESIGN_VERSION;

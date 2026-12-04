@@ -1,0 +1,96 @@
+{
+  "reviewed_at": "2026-12-04T04:18:37.432086+00:00",
+  "reviewer": "Codex AI editorial follow-up after observing the completed reserved pilot",
+  "human_validation": false,
+  "scope": "Targeted qualitative inspection of six DeepSeek error items, not a blind complete-bank validation. Three concerns recorded; other errors are not classified as invalid merely from failure.",
+  "reviewed_pair_ids": [
+    "v3-5c16c7fcc823",
+    "v3-e7a387ff07c9",
+    "v3-b9ca8a1b6571",
+    "v3-ab56a2492049",
+    "v3-1bab75b2d999",
+    "v3-71c2fed7b5cc"
+  ],
+  "findings": [
+    {
+      "pair_id": "v3-e7a387ff07c9",
+      "words": [
+        "PARTY HAT",
+        "BIRTHDAY CARD"
+      ],
+      "actual_descriptions": [
+        {
+          "id": "v3-e7a387ff07c9-03",
+          "text": "It can be bought from a shop that sells party supplies.",
+          "kind": "shared"
+        },
+        {
+          "id": "v3-e7a387ff07c9-09",
+          "text": "It is often made of thin paper decorated with stripes or stars.",
+          "kind": "specific"
+        },
+        {
+          "id": "v3-e7a387ff07c9-02",
+          "text": "It often comes in bright colors or cheerful printed designs.",
+          "kind": "shared"
+        }
+      ],
+      "status": "posthoc_potential_ambiguity_not_adjudicated",
+      "assessment": "The distinctive claim about thin paper with stripes/stars can also describe a birthday card. Paper thickness and pattern are weak typicality cues, so this item needs independent human adjudication; model error alone is not the reason for this flag."
+    },
+    {
+      "pair_id": "v3-5c16c7fcc823",
+      "words": [
+        "ALMOND",
+        "HAZELNUT"
+      ],
+      "actual_descriptions": [
+        {
+          "id": "v3-5c16c7fcc823-00",
+          "text": "An edible kernel with a hard outer shell that grows on a tree or shrub.",
+          "kind": "shared"
+        },
+        {
+          "id": "v3-5c16c7fcc823-01",
+          "text": "Often eaten roasted or used as a snack.",
+          "kind": "shared"
+        },
+        {
+          "id": "v3-5c16c7fcc823-13",
+          "text": "Has a thin, papery husk that is often rubbed off after roasting.",
+          "kind": "specific"
+        }
+      ],
+      "status": "posthoc_potential_ambiguity_not_adjudicated",
+      "assessment": "The clue calls the rubbed-off papery material a husk, although the intended feature is a nut skin; both concepts can have removable skins. This is a terminology and comparative-applicability concern, not proof that the trial is invalid."
+    },
+    {
+      "pair_id": "v3-1bab75b2d999",
+      "words": [
+        "CARROT",
+        "CELERY"
+      ],
+      "actual_descriptions": [
+        {
+          "id": "v3-1bab75b2d999-13",
+          "text": "Its seeds are used as a spice in cooking.",
+          "kind": "specific"
+        },
+        {
+          "id": "v3-1bab75b2d999-00",
+          "text": "It is a common vegetable often eaten raw in salads.",
+          "kind": "shared"
+        },
+        {
+          "id": "v3-1bab75b2d999-02",
+          "text": "It has a crisp texture when fresh.",
+          "kind": "shared"
+        }
+      ],
+      "status": "posthoc_potential_ambiguity_not_adjudicated",
+      "assessment": "The specific clue relies on familiarity with celery seed as a spice. It favours celery in ordinary culinary use, but its specialist/cultural-knowledge burden deserves participant testing. It is not removed because a model answered incorrectly."
+    }
+  ],
+  "action": "Keep frozen stimuli and raw scores unchanged; disclose concerns for subsequent independent human review. No item selection or main-bank tuning based on these model outcomes. Any later revision requires a new version and separate evaluation evidence.",
+  "limitations": "Posthoc AI review is fallible and outcome-selected. These concerns are not empirical estimates of validity or difficulty."
+}

@@ -1,0 +1,2756 @@
+{
+  "protocol_version": "ua-1.0.0",
+  "bank_version": "2.0.0",
+  "sampling_design": "unique-pairs",
+  "sampling_design_version": "ua-sampling-2.0.0",
+  "seed": "arena-2026",
+  "mode": "meta",
+  "n": 24,
+  "split": "evaluation",
+  "distinct_pairs": 24,
+  "balance": {
+    "civilian": 12,
+    "undercover": 12,
+    "reference_0": 12,
+    "reference_1": 12
+  },
+  "note": "Each word pair appears once in this run. Shared words or concepts can still induce dependence. The experimenter manifest contains answers.",
+  "trials": [
+    {
+      "category": "household-furniture",
+      "trial_id": "meta-arena-2026-10",
+      "pair_id": "v2-household-furniture-sofa-bed",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "SOFA",
+        "BED"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-furniture-sofa-bed-01",
+          "pair_id": "v2-household-furniture-sofa-bed",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its padded surface supports a person resting on it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared-feature:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-bed-02",
+          "pair_id": "v2-household-furniture-sofa-bed",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a piece of furniture used in a home.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared:0",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-bed-07",
+          "pair_id": "v2-household-furniture-sofa-bed",
+          "applies_to": [
+            0
+          ],
+          "text": "It commonly forms the largest shared seating area in a living room.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:sofa:2",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-household-furniture-sofa-bed-01",
+          "content": "Its padded surface supports a person resting on it.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-furniture-sofa-bed-02",
+          "content": "It is a piece of furniture used in a home.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-furniture-sofa-bed-07",
+          "content": "It commonly forms the largest shared seating area in a living room.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "meta-arena-2026-0",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-04",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It may need checking before practice or competition.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:3",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0
+          ],
+          "text": "Its frame holds a tightly stretched network of strings.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:racket:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "content": "Its size should suit the person using it.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-04",
+          "content": "It may need checking before practice or competition.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "content": "Its frame holds a tightly stretched network of strings.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "aquatic-animals",
+      "trial_id": "meta-arena-2026-23",
+      "pair_id": "v2-aquatic-animals-octopus-crab",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "OCTOPUS",
+        "CRAB"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-aquatic-animals-octopus-crab-03",
+          "pair_id": "v2-aquatic-animals-octopus-crab",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an animal that lives in water.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "aquatic-animals:shared:0",
+            "semantic_group": "aquatic-animals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-aquatic-animals-octopus-crab-04",
+          "pair_id": "v2-aquatic-animals-octopus-crab",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It obtains food from its aquatic environment.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "aquatic-animals:shared:1",
+            "semantic_group": "aquatic-animals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-aquatic-animals-octopus-crab-08",
+          "pair_id": "v2-aquatic-animals-octopus-crab",
+          "applies_to": [
+            1
+          ],
+          "text": "Its broad hard shell is flanked by jointed walking legs.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "aquatic-animals:crab:0",
+            "semantic_group": "aquatic-animals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-aquatic-animals-octopus-crab-03",
+          "content": "It is an animal that lives in water.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-aquatic-animals-octopus-crab-04",
+          "content": "It obtains food from its aquatic environment.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-aquatic-animals-octopus-crab-08",
+          "content": "Its broad hard shell is flanked by jointed walking legs.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "trees",
+      "trial_id": "meta-arena-2026-7",
+      "pair_id": "v2-trees-oak-birch",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "OAK",
+        "BIRCH"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-trees-oak-birch-02",
+          "pair_id": "v2-trees-oak-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a plant that can grow into a tree.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:0",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-oak-birch-04",
+          "pair_id": "v2-trees-oak-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its leaves capture light for photosynthesis.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:2",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-oak-birch-09",
+          "pair_id": "v2-trees-oak-birch",
+          "applies_to": [
+            1
+          ],
+          "text": "Its familiar leaves are small, roughly triangular, and toothed along the edge.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:birch:1",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-trees-oak-birch-02",
+          "content": "It is a plant that can grow into a tree.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-trees-oak-birch-04",
+          "content": "Its leaves capture light for photosynthesis.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-trees-oak-birch-09",
+          "content": "Its familiar leaves are small, roughly triangular, and toothed along the edge.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "meta-arena-2026-5",
+      "pair_id": "v2-household-cleaning-broom-sponge",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "BROOM",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-broom-sponge-01",
+          "pair_id": "v2-household-cleaning-broom-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-broom-sponge-02",
+          "pair_id": "v2-household-cleaning-broom-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It helps remove unwanted dirt or dust.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:1",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-broom-sponge-10",
+          "pair_id": "v2-household-cleaning-broom-sponge",
+          "applies_to": [
+            1
+          ],
+          "text": "It can be held directly in the hand to wipe a wet countertop.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:sponge:2",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-household-cleaning-broom-sponge-01",
+          "content": "It is used for cleaning in a household.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-cleaning-broom-sponge-02",
+          "content": "It helps remove unwanted dirt or dust.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-cleaning-broom-sponge-10",
+          "content": "It can be held directly in the hand to wipe a wet countertop.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "meta-arena-2026-2",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-02",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It helps remove unwanted dirt or dust.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:1",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-03",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is moved over or near the surface being cleaned.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:2",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft feathers or fibers lift loose dust from furniture.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:duster:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-02",
+          "content": "It helps remove unwanted dirt or dust.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-03",
+          "content": "It is moved over or near the surface being cleaned.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "content": "Its soft feathers or fibers lift loose dust from furniture.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "kitchen-utensils",
+      "trial_id": "meta-arena-2026-13",
+      "pair_id": "v2-kitchen-utensils-spoon-tongs",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "SPOON",
+        "TONGS"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-02",
+          "pair_id": "v2-kitchen-utensils-spoon-tongs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a handheld implement used with food.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-utensils:shared:0",
+            "semantic_group": "kitchen-utensils",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-04",
+          "pair_id": "v2-kitchen-utensils-spoon-tongs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It can be washed after use.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-utensils:shared:2",
+            "semantic_group": "kitchen-utensils",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-08",
+          "pair_id": "v2-kitchen-utensils-spoon-tongs",
+          "applies_to": [
+            1
+          ],
+          "text": "Its two opposing arms close around food.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-utensils:tongs:0",
+            "semantic_group": "kitchen-utensils",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-02",
+          "content": "It is a handheld implement used with food.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-04",
+          "content": "It can be washed after use.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-kitchen-utensils-spoon-tongs-08",
+          "content": "Its two opposing arms close around food.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "nonalcoholic-drinks",
+      "trial_id": "meta-arena-2026-16",
+      "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "JUICE",
+        "LEMONADE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-01",
+          "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Fruit supplies much of its familiar flavor.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "nonalcoholic-drinks:shared-feature:0",
+            "semantic_group": "nonalcoholic-drinks",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-03",
+          "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a drink consumed as a liquid.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "nonalcoholic-drinks:shared:0",
+            "semantic_group": "nonalcoholic-drinks",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-06",
+          "pair_id": "v2-nonalcoholic-drinks-juice-lemonade",
+          "applies_to": [
+            0
+          ],
+          "text": "A clear version has had much of the fruit pulp removed.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "nonalcoholic-drinks:juice:1",
+            "semantic_group": "nonalcoholic-drinks",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-01",
+          "content": "Fruit supplies much of its familiar flavor.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-03",
+          "content": "It is a drink consumed as a liquid.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-nonalcoholic-drinks-juice-lemonade-06",
+          "content": "A clear version has had much of the fruit pulp removed.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "computer-devices",
+      "trial_id": "meta-arena-2026-22",
+      "pair_id": "v2-computer-devices-scanner-router",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "SCANNER",
+        "ROUTER"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-computer-devices-scanner-router-01",
+          "pair_id": "v2-computer-devices-scanner-router",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a device used with a digital computer system.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "computer-devices:shared:0",
+            "semantic_group": "computer-devices",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-computer-devices-scanner-router-04",
+          "pair_id": "v2-computer-devices-scanner-router",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its function depends on a suitable power supply or connection.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "computer-devices:shared:3",
+            "semantic_group": "computer-devices",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-computer-devices-scanner-router-05",
+          "pair_id": "v2-computer-devices-scanner-router",
+          "applies_to": [
+            0
+          ],
+          "text": "It converts a physical page into a digital image.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "computer-devices:scanner:0",
+            "semantic_group": "computer-devices",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-computer-devices-scanner-router-01",
+          "content": "It is a device used with a digital computer system.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-computer-devices-scanner-router-04",
+          "content": "Its function depends on a suitable power supply or connection.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-computer-devices-scanner-router-05",
+          "content": "It converts a physical page into a digital image.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "clothing-materials",
+      "trial_id": "meta-arena-2026-20",
+      "pair_id": "v2-clothing-materials-cotton-linen",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "COTTON",
+        "LINEN"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-clothing-materials-cotton-linen-02",
+          "pair_id": "v2-clothing-materials-cotton-linen",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its threads can be woven into a cloth.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "clothing-materials:shared-feature:2",
+            "semantic_group": "clothing-materials",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-clothing-materials-cotton-linen-04",
+          "pair_id": "v2-clothing-materials-cotton-linen",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its texture affects how a garment feels.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "clothing-materials:shared:1",
+            "semantic_group": "clothing-materials",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-clothing-materials-cotton-linen-06",
+          "pair_id": "v2-clothing-materials-cotton-linen",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft fibers grow around plant seeds and are commonly woven into breathable everyday shirts.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "clothing-materials:cotton:1",
+            "semantic_group": "clothing-materials",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-clothing-materials-cotton-linen-02",
+          "content": "Its threads can be woven into a cloth.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-clothing-materials-cotton-linen-04",
+          "content": "Its texture affects how a garment feels.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-clothing-materials-cotton-linen-06",
+          "content": "Its soft fibers grow around plant seeds and are commonly woven into breathable everyday shirts.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "footwear",
+      "trial_id": "meta-arena-2026-11",
+      "pair_id": "v2-footwear-sneakers-clogs",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "SNEAKERS",
+        "CLOGS"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-footwear-sneakers-clogs-01",
+          "pair_id": "v2-footwear-sneakers-clogs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "An enclosed upper can cover most of each foot.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "footwear:shared-feature:0",
+            "semantic_group": "footwear",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-footwear-sneakers-clogs-03",
+          "pair_id": "v2-footwear-sneakers-clogs",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "They are worn on the feet.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "footwear:shared:0",
+            "semantic_group": "footwear",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-footwear-sneakers-clogs-08",
+          "pair_id": "v2-footwear-sneakers-clogs",
+          "applies_to": [
+            1
+          ],
+          "text": "Traditional versions are carved partly or entirely from wood.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "footwear:clogs:0",
+            "semantic_group": "footwear",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-footwear-sneakers-clogs-01",
+          "content": "An enclosed upper can cover most of each foot.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-footwear-sneakers-clogs-03",
+          "content": "They are worn on the feet.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-footwear-sneakers-clogs-08",
+          "content": "Traditional versions are carved partly or entirely from wood.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "meta-arena-2026-14",
+      "pair_id": "v2-household-cleaning-vacuum-sponge",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "VACUUM",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-02",
+          "pair_id": "v2-household-cleaning-vacuum-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It helps remove unwanted dirt or dust.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:1",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-03",
+          "pair_id": "v2-household-cleaning-vacuum-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is moved over or near the surface being cleaned.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:2",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-05",
+          "pair_id": "v2-household-cleaning-vacuum-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "An electric motor creates suction to draw in debris.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:vacuum:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-02",
+          "content": "It helps remove unwanted dirt or dust.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-03",
+          "content": "It is moved over or near the surface being cleaned.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-cleaning-vacuum-sponge-05",
+          "content": "An electric motor creates suction to draw in debris.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "trees",
+      "trial_id": "meta-arena-2026-15",
+      "pair_id": "v2-trees-palm-birch",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "PALM",
+        "BIRCH"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-trees-palm-birch-02",
+          "pair_id": "v2-trees-palm-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its roots absorb water from the ground.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:1",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-palm-birch-03",
+          "pair_id": "v2-trees-palm-birch",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its leaves capture light for photosynthesis.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:shared:2",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-trees-palm-birch-09",
+          "pair_id": "v2-trees-palm-birch",
+          "applies_to": [
+            1
+          ],
+          "text": "Its familiar leaves are small, roughly triangular, and toothed along the edge.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "trees:birch:1",
+            "semantic_group": "trees",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-trees-palm-birch-02",
+          "content": "Its roots absorb water from the ground.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-trees-palm-birch-03",
+          "content": "Its leaves capture light for photosynthesis.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-trees-palm-birch-09",
+          "content": "Its familiar leaves are small, roughly triangular, and toothed along the edge.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "public-buildings",
+      "trial_id": "meta-arena-2026-19",
+      "pair_id": "v2-public-buildings-library-factory",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "LIBRARY",
+        "FACTORY"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-public-buildings-library-factory-01",
+          "pair_id": "v2-public-buildings-library-factory",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a building or complex used for an organized purpose.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "public-buildings:shared:0",
+            "semantic_group": "public-buildings",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-public-buildings-library-factory-04",
+          "pair_id": "v2-public-buildings-library-factory",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its layout is designed around the activities that take place there.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "public-buildings:shared:3",
+            "semantic_group": "public-buildings",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-public-buildings-library-factory-10",
+          "pair_id": "v2-public-buildings-library-factory",
+          "applies_to": [
+            1
+          ],
+          "text": "Raw materials enter its production process and finished goods leave.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "public-buildings:factory:2",
+            "semantic_group": "public-buildings",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-public-buildings-library-factory-01",
+          "content": "It is a building or complex used for an organized purpose.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-public-buildings-library-factory-04",
+          "content": "Its layout is designed around the activities that take place there.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-public-buildings-library-factory-10",
+          "content": "Raw materials enter its production process and finished goods leave.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "meta-arena-2026-1",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-02",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its head is driven into material with force.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:1",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-09",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            1
+          ],
+          "text": "A sharp pick at one end concentrates force into a small area.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:pickaxe:1",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "content": "Its long handle allows work on the ground from a standing position.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-02",
+          "content": "Its head is driven into material with force.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-09",
+          "content": "A sharp pick at one end concentrates force into a small area.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "garden-flowers",
+      "trial_id": "meta-arena-2026-4",
+      "pair_id": "v2-garden-flowers-sunflower-daisy",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "SUNFLOWER",
+        "DAISY"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-garden-flowers-sunflower-daisy-02",
+          "pair_id": "v2-garden-flowers-sunflower-daisy",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A cut stem may be displayed in a vase.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "garden-flowers:shared-feature:2",
+            "semantic_group": "garden-flowers",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-garden-flowers-sunflower-daisy-04",
+          "pair_id": "v2-garden-flowers-sunflower-daisy",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its flowers can attract people’s attention.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "garden-flowers:shared:1",
+            "semantic_group": "garden-flowers",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-garden-flowers-sunflower-daisy-05",
+          "pair_id": "v2-garden-flowers-sunflower-daisy",
+          "applies_to": [
+            0
+          ],
+          "text": "Its large yellow head surrounds a broad central disk of many small florets.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "garden-flowers:sunflower:0",
+            "semantic_group": "garden-flowers",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-garden-flowers-sunflower-daisy-02",
+          "content": "A cut stem may be displayed in a vase.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-garden-flowers-sunflower-daisy-04",
+          "content": "Its flowers can attract people’s attention.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-garden-flowers-sunflower-daisy-05",
+          "content": "Its large yellow head surrounds a broad central disk of many small florets.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "large-wild-mammals",
+      "trial_id": "meta-arena-2026-17",
+      "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "GIRAFFE",
+        "RHINOCEROS"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-02",
+          "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A conspicuous projection on its head is a familiar feature.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "large-wild-mammals:shared-feature:2",
+            "semantic_group": "large-wild-mammals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-03",
+          "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a large wild mammal.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "large-wild-mammals:shared:0",
+            "semantic_group": "large-wild-mammals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-09",
+          "pair_id": "v2-large-wild-mammals-giraffe-rhinoceros",
+          "applies_to": [
+            1
+          ],
+          "text": "Its massive body has thick folded or armor-like skin.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "large-wild-mammals:rhinoceros:1",
+            "semantic_group": "large-wild-mammals",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-02",
+          "content": "A conspicuous projection on its head is a familiar feature.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-03",
+          "content": "It is a large wild mammal.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-large-wild-mammals-giraffe-rhinoceros-09",
+          "content": "Its massive body has thick folded or armor-like skin.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "inland-waters",
+      "trial_id": "meta-arena-2026-8",
+      "pair_id": "v2-inland-waters-lake-canal",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "LAKE",
+        "CANAL"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-inland-waters-lake-canal-01",
+          "pair_id": "v2-inland-waters-lake-canal",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Small boats can travel along suitable examples of it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "inland-waters:shared-feature:2",
+            "semantic_group": "inland-waters",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-inland-waters-lake-canal-03",
+          "pair_id": "v2-inland-waters-lake-canal",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is a geographical feature containing water.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "inland-waters:shared:0",
+            "semantic_group": "inland-waters",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-inland-waters-lake-canal-06",
+          "pair_id": "v2-inland-waters-lake-canal",
+          "applies_to": [
+            0
+          ],
+          "text": "Its still-water basin may be deep enough for distinct temperature layers.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "inland-waters:lake:1",
+            "semantic_group": "inland-waters",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-inland-waters-lake-canal-01",
+          "content": "Small boats can travel along suitable examples of it.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-inland-waters-lake-canal-03",
+          "content": "It is a geographical feature containing water.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-inland-waters-lake-canal-06",
+          "content": "Its still-water basin may be deep enough for distinct temperature layers.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "household-furniture",
+      "trial_id": "meta-arena-2026-21",
+      "pair_id": "v2-household-furniture-sofa-desk",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "SOFA",
+        "DESK"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-furniture-sofa-desk-03",
+          "pair_id": "v2-household-furniture-sofa-desk",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is made from materials selected for strength and appearance.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared:2",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-desk-04",
+          "pair_id": "v2-household-furniture-sofa-desk",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its dimensions matter when arranging an indoor space.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:shared:3",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-furniture-sofa-desk-10",
+          "pair_id": "v2-household-furniture-sofa-desk",
+          "applies_to": [
+            1
+          ],
+          "text": "It often has drawers below a table-height working area.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-furniture:desk:2",
+            "semantic_group": "household-furniture",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-household-furniture-sofa-desk-03",
+          "content": "It is made from materials selected for strength and appearance.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-furniture-sofa-desk-04",
+          "content": "Its dimensions matter when arranging an indoor space.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-household-furniture-sofa-desk-10",
+          "content": "It often has drawers below a table-height working area.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "kitchen-appliances",
+      "trial_id": "meta-arena-2026-12",
+      "pair_id": "v2-kitchen-appliances-toaster-microwave",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "TOASTER",
+        "MICROWAVE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-02",
+          "pair_id": "v2-kitchen-appliances-toaster-microwave",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A countertop version is common in household kitchens.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared-feature:2",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-03",
+          "pair_id": "v2-kitchen-appliances-toaster-microwave",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an appliance commonly used in a kitchen.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-05",
+          "pair_id": "v2-kitchen-appliances-toaster-microwave",
+          "applies_to": [
+            0
+          ],
+          "text": "It browns slices of bread placed in narrow slots.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:toaster:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-02",
+          "content": "A countertop version is common in household kitchens.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-03",
+          "content": "It is an appliance commonly used in a kitchen.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-kitchen-appliances-toaster-microwave-05",
+          "content": "It browns slices of bread placed in narrow slots.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "kitchen-appliances",
+      "trial_id": "meta-arena-2026-3",
+      "pair_id": "v2-kitchen-appliances-oven-kettle",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "OVEN",
+        "KETTLE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-01",
+          "pair_id": "v2-kitchen-appliances-oven-kettle",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It uses heat as part of preparing food or drink.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared-feature:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-03",
+          "pair_id": "v2-kitchen-appliances-oven-kettle",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A common modern version uses electricity during operation.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:shared:1",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-08",
+          "pair_id": "v2-kitchen-appliances-oven-kettle",
+          "applies_to": [
+            1
+          ],
+          "text": "Its main purpose is to boil a small supply of water.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "kitchen-appliances:kettle:0",
+            "semantic_group": "kitchen-appliances",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-01",
+          "content": "It uses heat as part of preparing food or drink.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-03",
+          "content": "A common modern version uses electricity during operation.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-kitchen-appliances-oven-kettle-08",
+          "content": "Its main purpose is to boil a small supply of water.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "professions",
+      "trial_id": "meta-arena-2026-9",
+      "pair_id": "v2-professions-chef-pilot",
+      "mode": "meta",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "CHEF",
+        "PILOT"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-professions-chef-pilot-02",
+          "pair_id": "v2-professions-chef-pilot",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its work can involve cooperation with other people.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:1",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-chef-pilot-04",
+          "pair_id": "v2-professions-chef-pilot",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Training and practical experience help someone perform this work.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:3",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-chef-pilot-09",
+          "pair_id": "v2-professions-chef-pilot",
+          "applies_to": [
+            1
+          ],
+          "text": "Takeoff and landing are critical phases of this person’s work.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:pilot:1",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-professions-chef-pilot-02",
+          "content": "Its work can involve cooperation with other people.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-professions-chef-pilot-04",
+          "content": "Training and practical experience help someone perform this work.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-professions-chef-pilot-09",
+          "content": "Takeoff and landing are critical phases of this person’s work.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 1,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "professions",
+      "trial_id": "meta-arena-2026-6",
+      "pair_id": "v2-professions-dentist-firefighter",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DENTIST",
+        "FIREFIGHTER"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-professions-dentist-firefighter-03",
+          "pair_id": "v2-professions-dentist-firefighter",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its work can involve cooperation with other people.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:1",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-dentist-firefighter-04",
+          "pair_id": "v2-professions-dentist-firefighter",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "A person in this role uses tools appropriate to the job.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:shared:2",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-professions-dentist-firefighter-06",
+          "pair_id": "v2-professions-dentist-firefighter",
+          "applies_to": [
+            0
+          ],
+          "text": "Filling a cavity is a common treatment performed in this role.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "professions:dentist:1",
+            "semantic_group": "professions",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-professions-dentist-firefighter-03",
+          "content": "Its work can involve cooperation with other people.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-professions-dentist-firefighter-04",
+          "content": "A person in this role uses tools appropriate to the job.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-professions-dentist-firefighter-06",
+          "content": "Filling a cavity is a common treatment performed in this role.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    },
+    {
+      "category": "astronomical-objects",
+      "trial_id": "meta-arena-2026-18",
+      "pair_id": "v2-astronomical-objects-comet-galaxy",
+      "mode": "meta",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "COMET",
+        "GALAXY"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-01",
+          "pair_id": "v2-astronomical-objects-comet-galaxy",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is an astronomical object or system.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "astronomical-objects:shared:0",
+            "semantic_group": "astronomical-objects",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-03",
+          "pair_id": "v2-astronomical-objects-comet-galaxy",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its motion or structure is influenced by gravity.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "astronomical-objects:shared:2",
+            "semantic_group": "astronomical-objects",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-05",
+          "pair_id": "v2-astronomical-objects-comet-galaxy",
+          "applies_to": [
+            0
+          ],
+          "text": "Its icy nucleus can develop a glowing coma when heated by the Sun.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "astronomical-objects:comet:0",
+            "semantic_group": "astronomical-objects",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-01",
+          "content": "It is an astronomical object or system.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-03",
+          "content": "Its motion or structure is influenced by gravity.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        },
+        {
+          "id": "v2-astronomical-objects-comet-galaxy-05",
+          "content": "Its icy nucleus can develop a glowing coma when heated by the Sun.",
+          "recipient_ids": [
+            "A"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "verified"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "unique-discriminative",
+      "provisional_role": 0,
+      "actual_history": [],
+      "observed_history": []
+    }
+  ]
+}

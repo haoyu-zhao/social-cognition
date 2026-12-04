@@ -1,0 +1,152 @@
+{
+  "version": "3.0.0-pilot",
+  "counts": {
+    "pairs": 100,
+    "evaluation_pairs": 0,
+    "pilot_pairs": 100,
+    "descriptions": 1400,
+    "shared": 600,
+    "specific": 800,
+    "specific_per_word": 400,
+    "semantic_groups": 38,
+    "concept_entries": 200,
+    "unique_word_forms": 189,
+    "unique_normalized_concepts": 188,
+    "unique_description_texts": 1400,
+    "unique_normalized_description_texts": 1400,
+    "external_pairs": 5,
+    "external_source_counts": {
+      "ck-arena-hf": 3,
+      "comet-paper": 3
+    },
+    "pairs_with_multiple_external_sources": 1,
+    "independently_authored_pairs": 95
+  },
+  "concept_reuse_distribution": {
+    "1": 176,
+    "2": 12
+  },
+  "maximum_occurrences_per_concept": 2,
+  "reused_concepts": {
+    "pizza": 2,
+    "jam": 2,
+    "seal": 2,
+    "sneaker": 2,
+    "potato masher": 2,
+    "wallpaper": 2,
+    "coffee table": 2,
+    "playing card": 2,
+    "carrot": 2,
+    "door": 2,
+    "pencil": 2,
+    "desk lamp": 2
+  },
+  "word_form_reuse_distribution": {
+    "1": 178,
+    "2": 11
+  },
+  "category_distribution": {
+    "birthday-holiday-and-celebration-objects": 1,
+    "common-clothes-and-fasteners": 2,
+    "common-fast-foods-and-desserts": 3,
+    "computer-phone-and-household-media-objects": 2,
+    "construction-materials-and-surfaces": 3,
+    "cooking-vessels-and-appliances": 2,
+    "doors-windows-walls-and-fittings": 4,
+    "drawing-painting-and-craft-materials": 2,
+    "drinks-and-table-condiments": 3,
+    "familiar-wild-mammals": 2,
+    "farm-objects-and-food-production": 2,
+    "fish-and-sea-animals": 3,
+    "flowers-and-other-familiar-plants": 1,
+    "food-containers-and-tableware": 1,
+    "footwear-and-wearable-accessories": 2,
+    "fresh-fruit-and-edible-seeds": 1,
+    "garden-tools-and-plant-care": 3,
+    "hand-tools-and-common-hardware": 1,
+    "home-furniture-and-furnishings": 6,
+    "household-cleaning-and-laundry": 2,
+    "kitchen-hand-tools": 3,
+    "lighting-and-electrical-household-objects": 5,
+    "musical-instruments-and-sound-equipment": 1,
+    "paper-documents-and-everyday-printed-objects": 3,
+    "personal-hygiene-and-grooming": 1,
+    "river-and-landform-features": 2,
+    "safety-rescue-and-warning-objects": 1,
+    "school-and-office-supplies": 7,
+    "sewing-knitting-and-textile-objects": 1,
+    "shops-public-buildings-and-everyday-places": 5,
+    "sports-equipment-and-protective-objects": 4,
+    "time-measurement-and-navigation-objects": 2,
+    "toys-puzzles-and-playground-objects": 2,
+    "travel-bags-and-storage-cases": 5,
+    "vegetables-and-cooking-ingredients": 3,
+    "vehicles-for-land-travel": 4,
+    "water-travel-and-shore-objects": 4,
+    "weather-and-frozen-water-forms": 1
+  },
+  "pair_license_distribution": {
+    "CC0-1.0": 95,
+    "CC-BY-4.0": 2,
+    "Apache-2.0": 2,
+    "Apache-2.0 AND CC-BY-4.0": 1
+  },
+  "pair_source_distribution": {
+    "authored": 95,
+    "external": 5
+  },
+  "exact_duplicate_record_rate": 0.0,
+  "normalized_duplicate_record_rate": 0.0,
+  "near_duplicates": {
+    "method": "Exact token-set Jaccard ≥0.80 among distinct normalized texts; global-frequency prefix filtering",
+    "threshold": 0.8,
+    "near_duplicate_text_pairs": 2,
+    "affected_unique_texts": 4,
+    "affected_records": 4,
+    "examples": [
+      {
+        "a": "can be made from leather cloth or synthetic materials",
+        "b": "can be made from leather fabric or synthetic materials",
+        "jaccard": 0.8
+      },
+      {
+        "a": "comes in many sizes colors and designs",
+        "b": "it comes in many sizes colors and designs",
+        "jaccard": 0.875
+      }
+    ]
+  },
+  "description_word_count": {
+    "5": 8,
+    "6": 46,
+    "7": 121,
+    "8": 225,
+    "9": 313,
+    "10": 284,
+    "11": 211,
+    "12": 113,
+    "13": 52,
+    "14": 21,
+    "15": 6
+  },
+  "review": {
+    "automated_coverage": 1,
+    "independent_llm_description_coverage": 1,
+    "human_review_coverage": 0,
+    "revised_pairs": 46,
+    "reviewer_models": [
+      "deepseek/deepseek-v4.1-flash-1017",
+      "tencent/hy4-flash"
+    ],
+    "author_models": [
+      "deepseek/deepseek-v4.1-flash-1017",
+      "tencent/hy4-flash"
+    ]
+  },
+  "limitations": [
+    "LLM review is fallible and is not human participant validation.",
+    "Lexical uniqueness and low near-duplicate rates do not establish semantic or statistical independence.",
+    "The concept normalisation table covers named lexical variants, not all synonymous or overlapping concepts.",
+    "No empirical task difficulty labels are inferred from lexical similarity."
+  ]
+}

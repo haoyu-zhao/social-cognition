@@ -1,0 +1,1080 @@
+{
+  "schema_version": "1.0.0",
+  "review_type": "additional_ai_editorial_spotcheck",
+  "reviewer": "Codex editorial agent, separate from the Tencent author and DeepSeek reviewer",
+  "human_validation": false,
+  "coverage": "partial; incremental non-random early accepted-record sample, not complete-bank certification",
+  "selection_method": "Initial 23 accepted files in lexical filename order; subsequent previously unseen accepted files appended in lexical filename order. Every listed record was read as words, sense notes, and all 14 clue texts, not merely review ratings. After the first 39 records, future allocation is even final hexadecimal ID digits; a separate agent reviews odd IDs.",
+  "reviewed_at_utc": "2026-12-04T02:51:23.595Z",
+  "indexing": "Zero-based concatenation: shared[0..5], a[0..3] at 6..9, b[0..3] at 10..13. group_index is zero-based inside the indicated author array.",
+  "reviewed_pair_count": 39,
+  "reviewed_description_count": 546,
+  "latest_available_count": 39,
+  "reviewed_pair_ids": [
+    "v3-011fbb3a422b",
+    "v3-1a21020f6e42",
+    "v3-20165e5de5de",
+    "v3-2501c5061c00",
+    "v3-281d159ecc34",
+    "v3-374f916ec5f8",
+    "v3-421f53b1373a",
+    "v3-4bd3bcdda408",
+    "v3-58046a3495ba",
+    "v3-58ebefef63da",
+    "v3-5f702d09403d",
+    "v3-5f8df4140480",
+    "v3-6c5e2d118c72",
+    "v3-78febaf98755",
+    "v3-8a3ff5dbc1c0",
+    "v3-a51e3f9e5007",
+    "v3-b792ed4fe79c",
+    "v3-bb44129b40b3",
+    "v3-d67064e4d4f1",
+    "v3-e96b3fe92453",
+    "v3-ed562edaf6f1",
+    "v3-ef3611b58578",
+    "v3-f94df16923a1",
+    "v3-15c66ebb9e6e",
+    "v3-1d6830b97be4",
+    "v3-208aa5f5f4fb",
+    "v3-4aa5a3c5cbf9",
+    "v3-4c4aa0aa2888",
+    "v3-6c303d7bf36a",
+    "v3-79676875ed72",
+    "v3-b2ea5e6d862e",
+    "v3-4203687ac8c5",
+    "v3-50ae22e0cb67",
+    "v3-7597ccbc2a53",
+    "v3-7ea5a5445672",
+    "v3-974252b6b15c",
+    "v3-a4d7653b3318",
+    "v3-d2048e8028b5",
+    "v3-f41415253a01"
+  ],
+  "snapshots": [
+    {
+      "pair_id": "v3-011fbb3a422b",
+      "words": [
+        "BUCKET",
+        "SPRAY BOTTLE"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-011fbb3a422b.json",
+      "sha256": "e75b8ab3553c075476f435c5b499f02645a68e3d9f085597a1a4f25b96252ad8",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-1a21020f6e42",
+      "words": [
+        "KAYAK",
+        "DINGHY"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-1a21020f6e42.json",
+      "sha256": "48710536874d9f785856c91ec333df52764b0348a93fe67666bf07bf431e0012",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-20165e5de5de",
+      "words": [
+        "GAS STATION",
+        "CAR WASH"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-20165e5de5de.json",
+      "sha256": "38917be7bb4c531846485e3b153ff6f1a20492d7556adaeebcaafba64ac1eb86",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-2501c5061c00",
+      "words": [
+        "MEASURING JUG",
+        "KITCHEN SCALE"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-2501c5061c00.json",
+      "sha256": "cfa765366c0587844014841626e941185405c5ba92c77ca50bffbec5dd6289bf",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-281d159ecc34",
+      "words": [
+        "TOOTHBRUSH",
+        "DENTAL FLOSS"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-281d159ecc34.json",
+      "sha256": "8240fda157b6a8c0a9ca0e3203782cbdac0e2762a3aaf369b4bd8b812981ef7c",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-374f916ec5f8",
+      "words": [
+        "FLEA",
+        "LOUSE"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-374f916ec5f8.json",
+      "sha256": "b9068c96885740134491d58af07dbb90f95088ef76933a0d515d840a7cf48a0e",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-421f53b1373a",
+      "words": [
+        "COMIC STRIP",
+        "CROSSWORD PUZZLE"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-421f53b1373a.json",
+      "sha256": "74b6c5b98691df566dbd658790affd634d3cc311429ef57123ec8fdcab7f0e37",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-4bd3bcdda408",
+      "words": [
+        "STRAWBERRY PLANT",
+        "BLUEBERRY BUSH"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-4bd3bcdda408.json",
+      "sha256": "5f276d72268ee8819be149528c7ab8a498a31f8c87ef2186496bde2dc451bf01",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-58046a3495ba",
+      "words": [
+        "PAPER CLIP",
+        "BINDER CLIP"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-58046a3495ba.json",
+      "sha256": "49d8a334fe2258f61fd5eb68be75726798dd0682d7d6f5c2616ec54db1b9160f",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-58ebefef63da",
+      "words": [
+        "ASPARAGUS",
+        "ARTICHOKE"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-58ebefef63da.json",
+      "sha256": "279e55c01f798d196d1d3bbdf5c58c298a667348663012a1d5a1a89effab8025",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-5f702d09403d",
+      "words": [
+        "SWIMMING POOL",
+        "GYM"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-5f702d09403d.json",
+      "sha256": "0a79e210596949b6dffdc04a3183d6e6cacab132e79b6ef59fdbb345ffcba0be",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-5f8df4140480",
+      "words": [
+        "AIRPORT",
+        "RAILWAY STATION"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-5f8df4140480.json",
+      "sha256": "cb970e2e2b0cded6d35ace667fd8ac226ec2cb4556ee7b7877f9ab92f8d4ab12",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-6c5e2d118c72",
+      "words": [
+        "LIP",
+        "TONGUE"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-6c5e2d118c72.json",
+      "sha256": "c862a02497615c3b2257592cc282bdbf59024f5a9e2198036c200410e57fc91b",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-78febaf98755",
+      "words": [
+        "HARDWOOD FLOORING",
+        "LAMINATE FLOORING"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-78febaf98755.json",
+      "sha256": "b7a7db838914671301eb32271d75a83f48aeda584d945acc813b756b41a6e805",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-8a3ff5dbc1c0",
+      "words": [
+        "SNOWMOBILE",
+        "DUNE BUGGY"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-8a3ff5dbc1c0.json",
+      "sha256": "86bcf46f0ef8404803afd529d583c04329556cb7204bfd80936d739346b60287",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-a51e3f9e5007",
+      "words": [
+        "BANK STATEMENT",
+        "PAY STUB"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-a51e3f9e5007.json",
+      "sha256": "93d384f2c7df35401b1815660ad85c1c7fb762a73b9b917450a1f2cd518679e2",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-b792ed4fe79c",
+      "words": [
+        "TRAIL MAP",
+        "ROUTE MARKER"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-b792ed4fe79c.json",
+      "sha256": "1de9e8d5eb36a92727db6b89e2d0a572e07a218f7abe51d866383166f97edbd1",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-bb44129b40b3",
+      "words": [
+        "TREADMILL",
+        "EXERCISE BIKE"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-bb44129b40b3.json",
+      "sha256": "9ff1686814ad617d83afbd07af1df3468a69105eb2a5d607c1ed4ed69efedb09",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-d67064e4d4f1",
+      "words": [
+        "TRASH BAG",
+        "LAUNDRY BAG"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-d67064e4d4f1.json",
+      "sha256": "2dab2c2fe6cd0c90b9aecfe039a509c108cfe3f4a17acc466af3b735715559f8",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-e96b3fe92453",
+      "words": [
+        "SEALANT",
+        "PAINT"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-e96b3fe92453.json",
+      "sha256": "5cc0fc06a39abe278d90d3e22094993dd6947f25c3356ba3fbd5728e11c8336f",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-ed562edaf6f1",
+      "words": [
+        "TOY TRUCK",
+        "TOY AIRPLANE"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-ed562edaf6f1.json",
+      "sha256": "4d6a7073ccb207d072cb115e812bb3c6bc2f0ac3227d2584afb1dea598ede4c0",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-ef3611b58578",
+      "words": [
+        "KANGAROO",
+        "EMU"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-ef3611b58578.json",
+      "sha256": "0cd8d0277c77621eaac52d11a022e2c5cc75d5c33a848b62763796d636f4c324",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-f94df16923a1",
+      "words": [
+        "GLIDER",
+        "HOT-AIR BALLOON"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-f94df16923a1.json",
+      "sha256": "57ff70d37407d81c854340bde71eab29a49e20c41fa6c118ba0d65b5c20137b0",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-15c66ebb9e6e",
+      "words": [
+        "ISLAND",
+        "PENINSULA"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-15c66ebb9e6e.json",
+      "sha256": "2a84b5e1c4f4c344711de4abea7bd9c413f94ffcc2f6d13683d2e63068d40b17",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-1d6830b97be4",
+      "words": [
+        "BEADS",
+        "SEQUINS"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-1d6830b97be4.json",
+      "sha256": "cbe8eee614dedbc5042449a735d3fff5e5a7ff2f7f8b9eeccf32cad5d1aaf03a",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-208aa5f5f4fb",
+      "words": [
+        "SPRUCE",
+        "FIR"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-208aa5f5f4fb.json",
+      "sha256": "cc321672e008078edf1781170f0cc547a8e4e8f556ed55871203b1eaf01d2762",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-4aa5a3c5cbf9",
+      "words": [
+        "CLOTHES IRON",
+        "IRONING BOARD"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-4aa5a3c5cbf9.json",
+      "sha256": "4583e5fc22e1ca9f49f1e00d0686b9695a1f99ec6d37592679cb8869475cd2ca",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-4c4aa0aa2888",
+      "words": [
+        "FISHING ROD",
+        "FISHING NET"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-4c4aa0aa2888.json",
+      "sha256": "ca270f66ff6304fc343b3d990ae754255009ccae600d3c0edd37cd5f41c081f0",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-6c303d7bf36a",
+      "words": [
+        "OTTER",
+        "SEAL"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-6c303d7bf36a.json",
+      "sha256": "72814dac2693239ba997d3fa68c0cdf50d9d4988b014ab6985ad4ea3b09e0464",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-79676875ed72",
+      "words": [
+        "SHOVEL",
+        "RAKE"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-79676875ed72.json",
+      "sha256": "4cf338f69973e8d8a400277efa6ab2113ebcd37551354c1e8b97cda79c37b540",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-b2ea5e6d862e",
+      "words": [
+        "LEOPARD",
+        "CHEETAH"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-b2ea5e6d862e.json",
+      "sha256": "dc7c5cfc0cc54987877819d4f69995f883762bddb3cfc07443d2b37ba75fb325",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-4203687ac8c5",
+      "words": [
+        "INTERCITY TRAIN",
+        "TRAM"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-4203687ac8c5.json",
+      "sha256": "4a4fcad44bfde6031926f2cb13869e99f533003e25dd316de71b3c4126406188",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-50ae22e0cb67",
+      "words": [
+        "STUCCO",
+        "BRICK VENEER"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-50ae22e0cb67.json",
+      "sha256": "99fa3ffab5b6958861d40283c3c723b8d7d74955e3aeeb303869eb74da12ca46",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-7597ccbc2a53",
+      "words": [
+        "RACCOON",
+        "SKUNK"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-7597ccbc2a53.json",
+      "sha256": "8cf032a9f53da562fe98ed3bf2c120e054fd3c1ce0041a5e2419983722be09c5",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-7ea5a5445672",
+      "words": [
+        "POSTER",
+        "FLYER"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-7ea5a5445672.json",
+      "sha256": "fde73964af42f7d84cda197d6f7f69e03ff1a35f917bf058f6711003ee3a7281",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-974252b6b15c",
+      "words": [
+        "WATER TABLE",
+        "SAND TABLE"
+      ],
+      "revision": 0,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-974252b6b15c.json",
+      "sha256": "37ff94fd0bdcbf1dace3449ab33fe12c59b38ef0bf372705dfe6d0dd4645452a",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-a4d7653b3318",
+      "words": [
+        "COYOTE",
+        "BOBCAT"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-a4d7653b3318.json",
+      "sha256": "d1d6ea9c6c9ae9d2889f4e03f11eb48e8a6714921ac542d8d9d802d5b63d42bb",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-d2048e8028b5",
+      "words": [
+        "ROOT",
+        "SHOOT"
+      ],
+      "revision": 1,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-d2048e8028b5.json",
+      "sha256": "3d7702cf46cba2372ba382903d8ca1485226b53ed6d9b6c35d9043a1c40544b8",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "pair_id": "v3-f41415253a01",
+      "words": [
+        "BUSINESS CARD",
+        "GREETING CARD"
+      ],
+      "revision": 2,
+      "source_file": "/home/h50057111/undercover-arena/data_sources/v3/accepted/v3-f41415253a01.json",
+      "sha256": "643ffa0c6693be456ddd84788d5763ef0d66ec39286035cf833857f9a11c6ab9",
+      "author_model": "tencent/hy4-flash",
+      "reviewer_model": "deepseek/deepseek-v4.1-flash-1017"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "V3-ED-001",
+      "pair_id": "v3-011fbb3a422b",
+      "words": [
+        "BUCKET",
+        "SPRAY BOTTLE"
+      ],
+      "revision": 0,
+      "source_sha256": "e75b8ab3553c075476f435c5b499f02645a68e3d9f085597a1a4f25b96252ad8",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "It is often filled with cleaner for windows or counters.",
+          "original_review_rating": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Window-cleaning buckets are routinely filled with cleaning solution. Filling a container with window cleaner does not distinguish SPRAY BOTTLE from BUCKET.",
+      "recommended_action": "Replace this B-specific use clue with a construction or dispensing property that remains distinctive after re-review.",
+      "sources": [
+        "https://ettore.com/collections/ettore-professional-tools/products/window-cleaning-bucket-3-5-gal"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-002",
+      "pair_id": "v3-2501c5061c00",
+      "words": [
+        "MEASURING JUG",
+        "KITCHEN SCALE"
+      ],
+      "revision": 1,
+      "source_sha256": "cfa765366c0587844014841626e941185405c5ba92c77ca50bffbec5dd6289bf",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 8,
+          "group": "a",
+          "group_index": 2,
+          "text": "It is often used for milk, water, oil, or batter.",
+          "original_review_rating": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Kitchen scales routinely weigh milk, water, and oil. The ingredient list is not exclusive to a measuring jug and contains no reference to a volume-reading mechanism.",
+      "recommended_action": "Replace with an intrinsic graduated-vessel property; ingredient names alone must not determine applicability.",
+      "sources": [
+        "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+        "https://www.kingarthurbaking.com/blog/2025/07/28/dry-vs-liquid-measuring-cups"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-003",
+      "pair_id": "v3-2501c5061c00",
+      "words": [
+        "MEASURING JUG",
+        "KITCHEN SCALE"
+      ],
+      "revision": 1,
+      "source_sha256": "cfa765366c0587844014841626e941185405c5ba92c77ca50bffbec5dd6289bf",
+      "severity": "medium",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 12,
+          "group": "b",
+          "group_index": 2,
+          "text": "It is used for flour, sugar, butter, and other portions.",
+          "original_review_rating": [
+            1,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "counterexample": "A graduated measuring jug can also measure dry ingredients such as flour and sugar by volume, and melted butter. The same record's shared clue 3 expressly permits dry ingredients; the B-specific clue never says mass or weight.",
+      "recommended_action": "Replace with a scale-specific operation such as taring, with wording checked across ordinary mechanical and digital designs.",
+      "sources": [],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-004",
+      "pair_id": "v3-374f916ec5f8",
+      "words": [
+        "FLEA",
+        "LOUSE"
+      ],
+      "revision": 1,
+      "source_sha256": "b9068c96885740134491d58af07dbb90f95088ef76933a0d515d840a7cf48a0e",
+      "severity": "high",
+      "kind": "false_shared_generalization",
+      "descriptions": [
+        {
+          "index": 1,
+          "group": "shared",
+          "group_index": 1,
+          "text": "It feeds by taking blood from its host.",
+          "original_review_rating": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "LOUSE is explicitly defined here to include hair- or feather-dwelling lice. Chewing lice can feed on skin debris or feathers rather than taking blood from a host. The unconditional blood-feeding clue is not true of that stated scope.",
+      "recommended_action": "Replace the shared clue with a property of both named taxa; do not silently restrict LOUSE to a human sucking louse in hidden notes.",
+      "sources": [
+        "https://entomology.mgcafe.uky.edu/ef516",
+        "https://www.ecdc.europa.eu/en/all-topics-z/disease-vectors/facts/factsheet-lice-phthiraptera"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-005",
+      "pair_id": "v3-58ebefef63da",
+      "words": [
+        "ASPARAGUS",
+        "ARTICHOKE"
+      ],
+      "revision": 1,
+      "source_sha256": "279e55c01f798d196d1d3bbdf5c58c298a667348663012a1d5a1a89effab8025",
+      "severity": "high",
+      "kind": "incorrect_target_fact",
+      "descriptions": [
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "It has a sturdy central core that is usually cut out before eating.",
+          "original_review_rating": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "The edible artichoke heart is a fleshy receptacle. The part normally removed is the fuzzy immature-floret choke, not a sturdy central core. This clue confuses those structures and gives misleading preparation information.",
+      "recommended_action": "Replace with an accurate clue about removing the fuzzy choke while retaining the edible heart; independently check that this does not paraphrase another clue.",
+      "sources": [
+        "https://extension.umaine.edu/publications/2075e/"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-006",
+      "pair_id": "v3-5f8df4140480",
+      "words": [
+        "AIRPORT",
+        "RAILWAY STATION"
+      ],
+      "revision": 0,
+      "source_sha256": "cb970e2e2b0cded6d35ace667fd8ac226ec2cb4556ee7b7877f9ab92f8d4ab12",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 6,
+          "group": "a",
+          "group_index": 0,
+          "text": "Travelers pass through security before reaching departure gates.",
+          "original_review_rating": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "index": 9,
+          "group": "a",
+          "group_index": 3,
+          "text": "Passengers may wait at gates before boarding.",
+          "original_review_rating": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Railway passengers also undergo security checks and wait for gated boarding. Eurostar documents station security and departure lounges; railway boarding gates are a normal facility in several countries. These clues cannot be treated as airport-only and introduce geographical-familiarity dependence.",
+      "recommended_action": "Use aviation-specific infrastructure or procedures whose wording identifies aircraft travel; re-review both clues for railway counterexamples.",
+      "sources": [
+        "https://help.eurostar.com/faq/uk-en/question/What-do-I-need-to-do-at-security-checks-when-travelling-to-from-London",
+        "https://www.eurostar.com/uk-en/travel-info/your-trip/check-in",
+        "https://www.ier.com/en/easier-and-eurostar-international-limited-renew-their-agreement-for-the-supply-of-boarding-gates-on-the-cross-channel-network-stations/"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-007",
+      "pair_id": "v3-78febaf98755",
+      "words": [
+        "HARDWOOD FLOORING",
+        "LAMINATE FLOORING"
+      ],
+      "revision": 2,
+      "source_sha256": "b7a7db838914671301eb32271d75a83f48aeda584d945acc813b756b41a6e805",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 11,
+          "group": "b",
+          "group_index": 1,
+          "text": "It has a manufactured protective layer over the pattern.",
+          "original_review_rating": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "Its boards often click together over an underlay.",
+          "original_review_rating": [
+            1,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Engineered hardwood is explicitly inside A's sense. Common engineered hardwood has a factory-applied protective lacquer above its natural grain and click-lock boards installed over underlay. Neither a manufactured protective layer over a pattern nor click-over-underlay installation is laminate-only. The first review already acknowledges the click-lock counterexample but still accepts the record.",
+      "recommended_action": "Replace both B-specific clues with properties of laminate's printed image/core construction, taking care not to produce four paraphrases of the same fact.",
+      "sources": [
+        "https://www.kahrs.com/globalassets/kahrs/consumer/documents/technical-specifications/en/kahrs-techspec-original-15mm-exp.pdf",
+        "https://www.kahrs.com/us/accessories/installation-products-for-floors"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-008",
+      "pair_id": "v3-b792ed4fe79c",
+      "words": [
+        "TRAIL MAP",
+        "ROUTE MARKER"
+      ],
+      "revision": 1,
+      "source_sha256": "1de9e8d5eb36a92727db6b89e2d0a572e07a218f7abe51d866383166f97edbd1",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "It can guide hikers without needing to be held.",
+          "original_review_rating": [
+            1,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Trail maps are routinely mounted on trailhead kiosks and read without being held. A portable map can also be set on a surface. The clue's 'can' construction directly applies to TRAIL MAP as well as ROUTE MARKER.",
+      "recommended_action": "Replace with a directional-blaze or route-marking property; do not rely on an unstated hand-held-only restriction for maps.",
+      "sources": [
+        "https://www.nps.gov/iatr/getinvolved/upload/2021-508_Ice-Age-National-Scenic-Trail-Handbook.pdf"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-009",
+      "pair_id": "v3-bb44129b40b3",
+      "words": [
+        "TREADMILL",
+        "EXERCISE BIKE"
+      ],
+      "revision": 2,
+      "source_sha256": "9ff1686814ad617d83afbd07af1df3468a69105eb2a5d607c1ed4ed69efedb09",
+      "severity": "high",
+      "kind": "false_target_universal",
+      "descriptions": [
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "A seat supports the rider throughout the workout.",
+          "original_review_rating": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Exercise-bike workouts commonly include standing out-of-saddle intervals. A seat therefore does not support the rider 'throughout the workout'. This is an ordinary training mode, not a rare device exception.",
+      "recommended_action": "Qualify the claim to describe the presence and purpose of a saddle, and check redundancy with B-specific clue 10.",
+      "sources": [
+        "https://www.onepeloton.com/en-GB/blog/indoor-cycling-tips"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-010",
+      "pair_id": "v3-d67064e4d4f1",
+      "words": [
+        "TRASH BAG",
+        "LAUNDRY BAG"
+      ],
+      "revision": 1,
+      "source_sha256": "2dab2c2fe6cd0c90b9aecfe039a509c108cfe3f4a17acc466af3b735715559f8",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 9,
+          "group": "a",
+          "group_index": 3,
+          "text": "It is often tied shut before being carried outside.",
+          "original_review_rating": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Laundry bags commonly have drawstrings, are tied or cinched shut, and are carried outside to a laundrette or laundry room. Tying a bag before outdoor transport does not distinguish refuse from clothes.",
+      "recommended_action": "Replace the closure/transport clue with a waste-disposal-specific feature or procedure.",
+      "sources": [],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-011",
+      "pair_id": "v3-4c4aa0aa2888",
+      "words": [
+        "FISHING ROD",
+        "FISHING NET"
+      ],
+      "revision": 0,
+      "source_sha256": "ca270f66ff6304fc343b3d990ae754255009ccae600d3c0edd37cd5f41c081f0",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 9,
+          "group": "a",
+          "group_index": 3,
+          "text": "It usually catches one fish at a time.",
+          "original_review_rating": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "A landing net is an ordinary fishing net and routinely brings in one fish at a time. The A-specific count-of-fish clue therefore also fits the paired concept, especially the hoop/frame net already invoked by B-specific clue 13.",
+      "recommended_action": "Replace with a rod/line-specific feature; do not rely on silently restricting all nets to mass-capture nets.",
+      "sources": [],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-012",
+      "pair_id": "v3-4203687ac8c5",
+      "words": [
+        "INTERCITY TRAIN",
+        "TRAM"
+      ],
+      "revision": 0,
+      "source_sha256": "4a4fcad44bfde6031926f2cb13869e99f533003e25dd316de71b3c4126406188",
+      "severity": "high",
+      "kind": "misleading_target_mechanics",
+      "descriptions": [
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "It may use traffic signals and weave between cars and buses.",
+          "original_review_rating": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "counterexample": "A tram follows fixed rails. It may obey traffic signals and pass through mixed traffic, but 'weave between cars and buses' implies free lateral manoeuvring that a rail-bound vehicle cannot perform. The wording substitutes road-vehicle behaviour for a valid rail-specific fact.",
+      "recommended_action": "Replace with a correct tram feature distinct from the already-used shared-street clue; do not preserve the weaving language.",
+      "sources": [],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-013",
+      "pair_id": "v3-974252b6b15c",
+      "words": [
+        "WATER TABLE",
+        "SAND TABLE"
+      ],
+      "revision": 0,
+      "source_sha256": "37ff94fd0bdcbf1dace3449ab33fe12c59b38ef0bf372705dfe6d0dd4645452a",
+      "severity": "high",
+      "kind": "ambiguous_participant_vocabulary",
+      "descriptions": [],
+      "counterexample": "WATER TABLE has an established geological sense unrelated to a children's play table. Hidden author sense_notes choose the toy sense, but that qualification is absent from the pair word itself. A participant receiving only WATER TABLE may reasonably interpret groundwater; this tests sense selection and specialized familiarity rather than the intended contrast.",
+      "recommended_action": "Replace this pair or use an established explicit toy name such as WATER PLAY TABLE and re-author/re-review every clue; check global concept reuse and word leakage.",
+      "sources": [
+        "https://www.usgs.gov/publications/water-table"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    },
+    {
+      "finding_id": "V3-ED-014",
+      "pair_id": "v3-a4d7653b3318",
+      "words": [
+        "COYOTE",
+        "BOBCAT"
+      ],
+      "revision": 1,
+      "source_sha256": "d1d6ea9c6c9ae9d2889f4e03f11eb48e8a6714921ac542d8d9d802d5b63d42bb",
+      "severity": "high",
+      "kind": "specific_clue_has_ordinary_other_word_counterexample",
+      "descriptions": [
+        {
+          "index": 13,
+          "group": "b",
+          "group_index": 3,
+          "text": "It often stalks prey from cover before pouncing.",
+          "original_review_rating": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counterexample": "Coyotes routinely stalk and pounce on small mammals. The National Park Service describes these as usual hunting behaviours for rodents and rabbits. Stalking prey before pouncing is not bobcat-specific.",
+      "recommended_action": "Replace with a verified feline structural feature or a behaviour that actually distinguishes the two animals; do not use generic carnivore hunting actions.",
+      "sources": [
+        "https://www.nps.gov/parkhistory/online_books/acad/guides_guide.pdf",
+        "https://www.nps.gov/jeca/learn/nature/coyote-canis-latrans.htm"
+      ],
+      "status": "requires_repair_and_independent_re_review_or_exclusion"
+    }
+  ],
+  "limitations": [
+    "No participant validation or empirical difficulty calibration was performed.",
+    "Lack of a finding is not a pass certificate. This review prioritizes clear factual errors and ordinary other-word counterexamples.",
+    "Some distinctions are conventional or regional; the final protocol must not equate an accepted model rating with demonstrated human semantic agreement.",
+    "No accepted record, bank, app, or pipeline file was modified by this review."
+  ],
+  "pair_vocabulary_observation": "WATER TABLE is a serious sense ambiguity documented in finding V3-ED-013. Other inspected compounds were ordinary phrases, but global reuse of their underlying concepts still requires checking. SHOVEL/RAKE source sense_notes retains an unrelated six-item legacy category list; this is a metadata cleanup issue rather than a counted clue error."
+}

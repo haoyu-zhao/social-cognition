@@ -1,0 +1,3414 @@
+[
+  {
+    "id": "v3-e7a387ff07c9",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PARTY HAT",
+      "BIRTHDAY CARD"
+    ],
+    "concept_ids": [
+      "party hat",
+      "birthday card"
+    ],
+    "category": "birthday-holiday-and-celebration-objects",
+    "original_candidate_category": "birthday-holiday-and-celebration-objects",
+    "split": "pilot",
+    "sense_notes": "party hat: a decorative cone or cap worn at celebrations; birthday card: a folded greeting sent or given to wish someone happy birthday",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "celebration hat",
+        "paper hat"
+      ],
+      [
+        "birthday greeting card",
+        "greeting card"
+      ]
+    ],
+    "review_record": "reviews.json#v3-e7a387ff07c9"
+  },
+  {
+    "id": "v3-120ef63cbb43",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BOOT",
+      "SLIPPER"
+    ],
+    "concept_ids": [
+      "boot",
+      "slipper"
+    ],
+    "category": "common-clothes-and-fasteners",
+    "original_candidate_category": "common-clothes-and-fasteners",
+    "split": "pilot",
+    "sense_notes": "Intended senses: boot = sturdy footwear covering ankle/leg; slipper = soft indoor footwear. Shared: footwear; sole; upper; come in pairs; sized; worn on feet. Distinguish boot: covers ankle/leg; sturdy outdoor sole; closed; often laces. Distinguish slipper: indoor use; soft sole; slip-on; less durable.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-120ef63cbb43"
+  },
+  {
+    "id": "v3-b4f8e34e1fa1",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PIZZA",
+      "TACO"
+    ],
+    "concept_ids": [
+      "pizza",
+      "taco"
+    ],
+    "category": "common-fast-foods-and-desserts",
+    "original_candidate_category": "common-fast-foods-and-desserts",
+    "split": "pilot",
+    "sense_notes": "Pizza = baked flat dough with sauce and toppings, cut into wedges; taco = folded tortilla with savory filling.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b4f8e34e1fa1"
+  },
+  {
+    "id": "v3-fd95c4dc4160",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SMARTPHONE",
+      "LANDLINE"
+    ],
+    "concept_ids": [
+      "smartphone",
+      "landline"
+    ],
+    "category": "computer-phone-and-household-media-objects",
+    "original_candidate_category": "computer-phone-and-household-media-objects",
+    "split": "pilot",
+    "sense_notes": "smartphone = portable mobile phone with computing and internet functions; landline = telephone connected by a physical line to a fixed location",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "mobile phone",
+        "cell phone"
+      ],
+      [
+        "fixed telephone",
+        "house phone"
+      ]
+    ],
+    "review_record": "reviews.json#v3-fd95c4dc4160"
+  },
+  {
+    "id": "v3-b9ca8a1b6571",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BRICK",
+      "CERAMIC TILE"
+    ],
+    "concept_ids": [
+      "brick",
+      "ceramic tile"
+    ],
+    "category": "construction-materials-and-surfaces",
+    "original_candidate_category": "construction-materials-and-surfaces",
+    "split": "pilot",
+    "sense_notes": "brick = fired-clay masonry unit for walls or paving; ceramic tile = thin fired-clay or ceramic surfacing unit for walls or floors.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b9ca8a1b6571"
+  },
+  {
+    "id": "v3-b50bdcfa5683",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "OVEN",
+      "MICROWAVE"
+    ],
+    "concept_ids": [
+      "oven",
+      "microwave"
+    ],
+    "category": "cooking-vessels-and-appliances",
+    "original_candidate_category": "cooking-vessels-and-appliances",
+    "split": "pilot",
+    "sense_notes": "oven = enclosed baking/roasting appliance; microwave = enclosed appliance using microwaves to heat food quickly",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b50bdcfa5683"
+  },
+  {
+    "id": "v3-00383e22469b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WALL",
+      "CEILING"
+    ],
+    "concept_ids": [
+      "wall",
+      "ceiling"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "doors-windows-walls-and-fittings",
+    "split": "pilot",
+    "sense_notes": "wall = vertical room surface; ceiling = overhead room surface",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-00383e22469b"
+  },
+  {
+    "id": "v3-a20002b6b30e",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "RULER",
+      "COMPASS"
+    ],
+    "concept_ids": [
+      "ruler",
+      "compass"
+    ],
+    "category": "drawing-painting-and-craft-materials",
+    "original_candidate_category": "drawing-painting-and-craft-materials",
+    "split": "pilot",
+    "sense_notes": "ruler = straight measuring and line-drawing tool; compass = hinged instrument for drawing circles or arcs",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "straightedge",
+        "measuring ruler"
+      ],
+      [
+        "drawing compass",
+        "pair of compasses"
+      ]
+    ],
+    "review_record": "reviews.json#v3-a20002b6b30e"
+  },
+  {
+    "id": "v3-f82b9113c33a",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "JAM",
+      "PEANUT BUTTER"
+    ],
+    "concept_ids": [
+      "jam",
+      "peanut butter"
+    ],
+    "category": "drinks-and-table-condiments",
+    "original_candidate_category": "drinks-and-table-condiments",
+    "split": "pilot",
+    "sense_notes": "jam: fruit spread; peanut butter: ground peanut spread",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-f82b9113c33a"
+  },
+  {
+    "id": "v3-7597ccbc2a53",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "RACCOON",
+      "SKUNK"
+    ],
+    "concept_ids": [
+      "raccoon",
+      "skunk"
+    ],
+    "category": "familiar-wild-mammals",
+    "original_candidate_category": "familiar-wild-mammals",
+    "split": "pilot",
+    "sense_notes": "raccoon = masked nocturnal mammal with ringed tail; skunk = mammal known for defensive scent spray and black-and-white coloring",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "coon",
+        "ringtail"
+      ],
+      [
+        "polecat",
+        "striped skunk"
+      ]
+    ],
+    "review_record": "reviews.json#v3-7597ccbc2a53"
+  },
+  {
+    "id": "v3-ad5305145904",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CHICKEN",
+      "COW"
+    ],
+    "concept_ids": [
+      "chicken",
+      "cow"
+    ],
+    "category": "farm-objects-and-food-production",
+    "original_candidate_category": "farm-objects-and-food-production",
+    "split": "pilot",
+    "sense_notes": "chicken = domesticated poultry bird; cow = mature female bovine livestock animal",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-ad5305145904"
+  },
+  {
+    "id": "v3-6c303d7bf36a",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "OTTER",
+      "SEAL"
+    ],
+    "concept_ids": [
+      "otter",
+      "seal"
+    ],
+    "category": "fish-and-sea-animals",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://arxiv.org/html/2505.18218v1",
+      "license": "CC-BY-4.0",
+      "sources": [
+        {
+          "source_id": "comet-paper",
+          "license": "CC-BY-4.0",
+          "revision": "arXiv:2505.18218v1",
+          "source_url": "https://arxiv.org/html/2505.18218v1",
+          "attribution": "Shuhang Xu and Fangwei Zhong (2025). CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games. arXiv:2505.18218v1, Figures 20–21. https://arxiv.org/html/2505.18218v1 . CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Changes: extracted and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "figure": 20,
+            "path": "latex/words1.pdf",
+            "row_index": 33,
+            "visual_locator": "top band, column 4 from left, row 4 from top",
+            "words": [
+              "otter",
+              "seal"
+            ],
+            "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+            "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+          }
+        }
+      ],
+      "candidate_origin": "comet-paper",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6c303d7bf36a"
+  },
+  {
+    "id": "v3-9a8ebf0518e1",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PINE",
+      "MAPLE"
+    ],
+    "concept_ids": [
+      "pine",
+      "maple"
+    ],
+    "category": "flowers-and-other-familiar-plants",
+    "original_candidate_category": "flowers-and-other-familiar-plants",
+    "split": "pilot",
+    "sense_notes": "pine = common evergreen conifer tree; maple = common deciduous broadleaf tree",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-9a8ebf0518e1"
+  },
+  {
+    "id": "v3-fc7a091a30e7",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CUP",
+      "PLATE"
+    ],
+    "concept_ids": [
+      "cup",
+      "plate"
+    ],
+    "category": "food-containers-and-tableware",
+    "original_candidate_category": "tableware",
+    "split": "pilot",
+    "sense_notes": "A small drinking vessel and a flat dish for food.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fc7a091a30e7"
+  },
+  {
+    "id": "v3-a907dc06d18a",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SNEAKER",
+      "LOAFER"
+    ],
+    "concept_ids": [
+      "sneaker",
+      "loafer"
+    ],
+    "category": "footwear-and-wearable-accessories",
+    "original_candidate_category": "footwear-and-wearable-accessories",
+    "split": "pilot",
+    "sense_notes": "sneaker = casual athletic-style shoe with a flexible sole; loafer = slip-on dress/casual shoe with a low profile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "trainer",
+        "running shoe",
+        "tennis shoe"
+      ],
+      [
+        "slip-on",
+        "dress loafer",
+        "penny loafer"
+      ]
+    ],
+    "review_record": "reviews.json#v3-a907dc06d18a"
+  },
+  {
+    "id": "v3-5c16c7fcc823",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ALMOND",
+      "HAZELNUT"
+    ],
+    "concept_ids": [
+      "almond",
+      "hazelnut"
+    ],
+    "category": "fresh-fruit-and-edible-seeds",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://arxiv.org/html/2505.18218v1",
+      "license": "CC-BY-4.0",
+      "sources": [
+        {
+          "source_id": "comet-paper",
+          "license": "CC-BY-4.0",
+          "revision": "arXiv:2505.18218v1",
+          "source_url": "https://arxiv.org/html/2505.18218v1",
+          "attribution": "Shuhang Xu and Fangwei Zhong (2025). CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games. arXiv:2505.18218v1, Figures 20–21. https://arxiv.org/html/2505.18218v1 . CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Changes: extracted and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "figure": 21,
+            "path": "latex/words2.pdf",
+            "row_index": 98,
+            "visual_locator": "bottom band, column 5 from left, row 9 from top",
+            "words": [
+              "almond",
+              "hazelnut"
+            ],
+            "sha256": "9a47163d7b2309425f26c321185fd2faab359dc908efed6c2e16189e93ea6e9a",
+            "url": "https://arxiv.org/html/2505.18218v1#A7.F21"
+          }
+        }
+      ],
+      "candidate_origin": "comet-paper",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-5c16c7fcc823"
+  },
+  {
+    "id": "v3-878124366fef",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WATERING CAN",
+      "GARDEN HOSE"
+    ],
+    "concept_ids": [
+      "watering can",
+      "garden hose"
+    ],
+    "category": "garden-tools-and-plant-care",
+    "original_candidate_category": "watering equipment",
+    "split": "pilot",
+    "sense_notes": "A portable water vessel with a spout and a flexible water-supply tube.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-878124366fef"
+  },
+  {
+    "id": "v3-fd4e6f4fe307",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PLIERS",
+      "TONGS"
+    ],
+    "concept_ids": [
+      "pliers",
+      "tongs"
+    ],
+    "category": "hand-tools-and-common-hardware",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+      "license": "Apache-2.0",
+      "sources": [
+        {
+          "source_id": "ck-arena-hf",
+          "license": "Apache-2.0",
+          "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+          "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+            "row_index": 6,
+            "json_pointer": "/6",
+            "words": [
+              "pliers",
+              "tongs"
+            ],
+            "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+            "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+            "locator_note": "Zero-based array row after documented comment removal, where applicable."
+          }
+        }
+      ],
+      "candidate_origin": "ck-arena-hf",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fd4e6f4fe307"
+  },
+  {
+    "id": "v3-0b618d06520f",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "DRESSER",
+      "BOOKSHELF"
+    ],
+    "concept_ids": [
+      "dresser",
+      "bookshelf"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "dresser = a bedroom storage piece with drawers for clothes; bookshelf = a shelf unit for storing books",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-0b618d06520f"
+  },
+  {
+    "id": "v3-1c4874c11c85",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LAUNDRY BASKET",
+      "WASHING MACHINE"
+    ],
+    "concept_ids": [
+      "laundry basket",
+      "washing machine"
+    ],
+    "category": "household-cleaning-and-laundry",
+    "original_candidate_category": "laundry",
+    "split": "pilot",
+    "sense_notes": "A container for clothes awaiting washing and a powered clothes-washing appliance.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-1c4874c11c85"
+  },
+  {
+    "id": "v3-aad6514d1889",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "POTATO MASHER",
+      "WHISK"
+    ],
+    "concept_ids": [
+      "potato masher",
+      "whisk"
+    ],
+    "category": "kitchen-hand-tools",
+    "original_candidate_category": "kitchen-hand-tools",
+    "split": "pilot",
+    "sense_notes": "potato masher = perforated pressing tool; whisk = wire-loop aerating tool",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-aad6514d1889"
+  },
+  {
+    "id": "v3-a08954b888da",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TABLE LAMP",
+      "FLASHLIGHT"
+    ],
+    "concept_ids": [
+      "table lamp",
+      "flashlight"
+    ],
+    "category": "lighting-and-electrical-household-objects",
+    "original_candidate_category": "lighting-and-electrical-household-objects",
+    "split": "pilot",
+    "sense_notes": "table lamp = movable plug-in lamp for a table or desk; flashlight = battery-powered handheld torch",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      [
+        "torch"
+      ]
+    ],
+    "review_record": "reviews.json#v3-a08954b888da"
+  },
+  {
+    "id": "v3-511f54fc9fdb",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "GUITAR",
+      "VIOLIN"
+    ],
+    "concept_ids": [
+      "guitar",
+      "violin"
+    ],
+    "category": "musical-instruments-and-sound-equipment",
+    "original_candidate_category": "musical-instruments-and-sound-equipment",
+    "split": "pilot",
+    "sense_notes": "guitar = acoustic guitar; violin = bowed orchestral violin",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-511f54fc9fdb"
+  },
+  {
+    "id": "v3-c9c112c015c1",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "RECEIPT",
+      "TICKET"
+    ],
+    "concept_ids": [
+      "receipt",
+      "ticket"
+    ],
+    "category": "paper-documents-and-everyday-printed-objects",
+    "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+    "split": "pilot",
+    "sense_notes": "receipt = printed proof of purchase from a seller; ticket = printed slip entitling holder to admission, travel, or an event",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-c9c112c015c1"
+  },
+  {
+    "id": "v3-4e19f048bed5",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TOOTHBRUSH",
+      "TOOTHPASTE"
+    ],
+    "concept_ids": [
+      "toothbrush",
+      "toothpaste"
+    ],
+    "category": "personal-hygiene-and-grooming",
+    "original_candidate_category": "personal-hygiene-and-grooming",
+    "split": "pilot",
+    "sense_notes": "toothbrush = handheld brush with bristles for cleaning teeth; toothpaste = paste/gel applied to a toothbrush for cleaning teeth",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-4e19f048bed5"
+  },
+  {
+    "id": "v3-a6753d4dd86c",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BRIDGE",
+      "FERRY"
+    ],
+    "concept_ids": [
+      "bridge",
+      "ferry"
+    ],
+    "category": "river-and-landform-features",
+    "original_candidate_category": "crossing structures",
+    "split": "pilot",
+    "sense_notes": "A fixed structure crossing a gap and a passenger-carrying crossing vessel.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-a6753d4dd86c"
+  },
+  {
+    "id": "v3-91d466a2da23",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "REFLECTIVE VEST",
+      "WARNING SIGN"
+    ],
+    "concept_ids": [
+      "reflective vest",
+      "warning sign"
+    ],
+    "category": "safety-rescue-and-warning-objects",
+    "original_candidate_category": "safety-rescue-and-warning-objects",
+    "split": "pilot",
+    "sense_notes": "Shared: high-visibility warning objects; common in safety zones; draw attention; use bright/reflective materials; placed or worn before hazards; require no power. Reflective vest: worn on torso; fabric with retroreflective strips; moves with person; sized as clothing. Warning sign: posted flat panel; printed symbol/text; fixed or temporary; marks a location.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-91d466a2da23"
+  },
+  {
+    "id": "v3-c8d0ffcaa66b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "NOTEBOOK",
+      "FOLDER"
+    ],
+    "concept_ids": [
+      "notebook",
+      "folder"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "school-and-office-supplies",
+    "split": "pilot",
+    "sense_notes": "notebook = a bound pad of paper for writing notes; folder = a folded cover used to hold loose papers",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "notepad",
+        "exercise book"
+      ],
+      [
+        "file folder",
+        "paper folder"
+      ]
+    ],
+    "review_record": "reviews.json#v3-c8d0ffcaa66b"
+  },
+  {
+    "id": "v3-94a540535066",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LINEN",
+      "DENIM"
+    ],
+    "concept_ids": [
+      "linen",
+      "denim"
+    ],
+    "category": "sewing-knitting-and-textile-objects",
+    "original_candidate_category": "sewing-knitting-and-textile-objects",
+    "split": "pilot",
+    "sense_notes": "linen = fabric made from flax fibers; denim = sturdy cotton twill fabric commonly used for jeans",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "flax linen",
+        "linen cloth"
+      ],
+      [
+        "jean fabric",
+        "cotton denim"
+      ]
+    ],
+    "review_record": "reviews.json#v3-94a540535066"
+  },
+  {
+    "id": "v3-b9a5e8d47e12",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PHARMACY",
+      "SUPERMARKET"
+    ],
+    "concept_ids": [
+      "pharmacy",
+      "supermarket"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops",
+    "split": "pilot",
+    "sense_notes": "A medicine-dispensing shop and a broad grocery retail store.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b9a5e8d47e12"
+  },
+  {
+    "id": "v3-950fe092a9b7",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "STADIUM",
+      "SWIMMING POOL"
+    ],
+    "concept_ids": [
+      "stadium",
+      "swimming pool"
+    ],
+    "category": "sports-equipment-and-protective-objects",
+    "original_candidate_category": "sports facilities",
+    "split": "pilot",
+    "sense_notes": "A large spectator sports venue and a water-filled swimming basin.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-950fe092a9b7"
+  },
+  {
+    "id": "v3-023f3c2738cb",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CALENDAR",
+      "CLOCK"
+    ],
+    "concept_ids": [
+      "calendar",
+      "clock"
+    ],
+    "category": "time-measurement-and-navigation-objects",
+    "original_candidate_category": "time-measurement-and-navigation-objects",
+    "split": "pilot",
+    "sense_notes": "calendar = date/month/year display; clock = time-of-day display",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-023f3c2738cb"
+  },
+  {
+    "id": "v3-e4e77256211c",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "JUMP ROPE",
+      "HULA HOOP"
+    ],
+    "concept_ids": [
+      "jump rope",
+      "hula hoop"
+    ],
+    "category": "toys-puzzles-and-playground-objects",
+    "original_candidate_category": "toys-puzzles-and-playground-objects",
+    "split": "pilot",
+    "sense_notes": "jump rope = rope used for skipping; hula hoop = large ring spun around the body",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-e4e77256211c"
+  },
+  {
+    "id": "v3-ed8cc3483fea",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CRATE",
+      "HAMPER"
+    ],
+    "concept_ids": [
+      "crate",
+      "hamper"
+    ],
+    "category": "travel-bags-and-storage-cases",
+    "original_candidate_category": "travel-bags-and-storage-cases",
+    "split": "pilot",
+    "sense_notes": "crate = open or slatted rigid container for carrying or storing goods; hamper = large lidded basket or container often used for laundry or gift food items",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "shipping crate",
+        "storage crate"
+      ],
+      [
+        "gift hamper",
+        "laundry hamper"
+      ]
+    ],
+    "review_record": "reviews.json#v3-ed8cc3483fea"
+  },
+  {
+    "id": "v3-6e2f52eb1496",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "FLOUR",
+      "SUGAR"
+    ],
+    "concept_ids": [
+      "flour",
+      "sugar"
+    ],
+    "category": "vegetables-and-cooking-ingredients",
+    "original_candidate_category": "vegetables-and-cooking-ingredients",
+    "split": "pilot",
+    "sense_notes": "flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6e2f52eb1496"
+  },
+  {
+    "id": "v3-0292ff7c35f4",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TAXI",
+      "AMBULANCE"
+    ],
+    "concept_ids": [
+      "taxi",
+      "ambulance"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "road vehicles",
+    "split": "pilot",
+    "sense_notes": "A hired passenger car and an emergency medical transport vehicle.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-0292ff7c35f4"
+  },
+  {
+    "id": "v3-67733a5718db",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CANOE",
+      "KAYAK"
+    ],
+    "concept_ids": [
+      "canoe",
+      "kayak"
+    ],
+    "category": "water-travel-and-shore-objects",
+    "original_candidate_category": "paddled boats",
+    "split": "pilot",
+    "sense_notes": "An open canoe normally using a single-bladed paddle and a kayak normally using a double-bladed paddle.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-67733a5718db"
+  },
+  {
+    "id": "v3-2087129497fa",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ICICLE",
+      "GLACIER"
+    ],
+    "concept_ids": [
+      "icicle",
+      "glacier"
+    ],
+    "category": "weather-and-frozen-water-forms",
+    "original_candidate_category": "weather-and-frozen-water-forms",
+    "split": "pilot",
+    "sense_notes": "icicle = a hanging, pointed spike of ice formed by dripping or freezing water; glacier = a large, slow-moving mass of ice on land.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "ice spike"
+      ],
+      [
+        "ice sheet",
+        "river of ice"
+      ]
+    ],
+    "review_record": "reviews.json#v3-2087129497fa"
+  },
+  {
+    "id": "v3-22d43b749d9f",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "FRENCH TOAST",
+      "PANCAKES"
+    ],
+    "concept_ids": [
+      "french toast",
+      "pancake"
+    ],
+    "category": "common-fast-foods-and-desserts",
+    "original_candidate_category": "common-fast-foods-and-desserts",
+    "split": "pilot",
+    "sense_notes": "french toast: bread slices dipped in egg-milk mixture and cooked on a griddle; pancakes: round flat cakes made from batter and cooked on a griddle",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "egg bread",
+        "toast"
+      ],
+      [
+        "hotcakes",
+        "flapjacks"
+      ]
+    ],
+    "review_record": "reviews.json#v3-22d43b749d9f"
+  },
+  {
+    "id": "v3-bf91eb733c61",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "MOUSE",
+      "TRACKPAD"
+    ],
+    "concept_ids": [
+      "mouse",
+      "trackpad"
+    ],
+    "category": "computer-phone-and-household-media-objects",
+    "original_candidate_category": "computer-phone-and-household-media-objects",
+    "split": "pilot",
+    "sense_notes": "mouse = handheld pointing device used on a surface; trackpad = flat touch-sensitive pointing surface on a laptop",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "computer mouse",
+        "pointing device"
+      ],
+      [
+        "touchpad",
+        "track pad"
+      ]
+    ],
+    "review_record": "reviews.json#v3-bf91eb733c61"
+  },
+  {
+    "id": "v3-37f47fe85cd8",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CARPET",
+      "LINOLEUM"
+    ],
+    "concept_ids": [
+      "carpet",
+      "linoleum"
+    ],
+    "category": "construction-materials-and-surfaces",
+    "original_candidate_category": "construction-materials-and-surfaces",
+    "split": "pilot",
+    "sense_notes": "carpet = textile floor covering; linoleum = smooth resilient sheet floor covering.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-37f47fe85cd8"
+  },
+  {
+    "id": "v3-ea3c97bfbfc7",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "MEASURING CUP",
+      "MIXING BOWL"
+    ],
+    "concept_ids": [
+      "measuring cup",
+      "mixing bowl"
+    ],
+    "category": "cooking-vessels-and-appliances",
+    "original_candidate_category": "cooking-vessels-and-appliances",
+    "split": "pilot",
+    "sense_notes": "measuring cup: marked cup-shaped container for measuring volume of liquids or dry ingredients; mixing bowl: unmarked or minimally marked bowl for combining foods.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "volume cup",
+        "graduated cup"
+      ],
+      [
+        "large bowl",
+        "mixing basin"
+      ]
+    ],
+    "review_record": "reviews.json#v3-ea3c97bfbfc7"
+  },
+  {
+    "id": "v3-710205a2f259",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WALLPAPER",
+      "WINDOW BLIND"
+    ],
+    "concept_ids": [
+      "wallpaper",
+      "window blind"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "doors-windows-walls-and-fittings",
+    "split": "pilot",
+    "sense_notes": "wallpaper: decorative material pasted onto walls; window blind: a covering with slats or fabric used to block or filter light at a window",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "wall covering",
+        "paper hanging"
+      ],
+      [
+        "window shade",
+        "blind"
+      ]
+    ],
+    "review_record": "reviews.json#v3-710205a2f259"
+  },
+  {
+    "id": "v3-b08b0cba5a55",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LEMONADE",
+      "ICED TEA"
+    ],
+    "concept_ids": [
+      "lemonade",
+      "iced tea"
+    ],
+    "category": "drinks-and-table-condiments",
+    "original_candidate_category": "drinks-and-table-condiments",
+    "split": "pilot",
+    "sense_notes": "lemonade: cold drink made from lemon juice, water, and sweetener; iced tea: chilled brewed tea served over ice",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "lemon drink",
+        "lemonade drink"
+      ],
+      [
+        "cold tea",
+        "tea over ice"
+      ]
+    ],
+    "review_record": "reviews.json#v3-b08b0cba5a55"
+  },
+  {
+    "id": "v3-eabf3ee39ece",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WOLF",
+      "TIGER"
+    ],
+    "concept_ids": [
+      "wolf",
+      "tiger"
+    ],
+    "category": "familiar-wild-mammals",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "sources": [
+        {
+          "source_id": "ck-arena-hf",
+          "license": "Apache-2.0",
+          "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+          "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+            "row_index": 2,
+            "json_pointer": "/2",
+            "words": [
+              "wolf",
+              "tiger"
+            ],
+            "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae",
+            "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+            "locator_note": "Zero-based array row after documented comment removal, where applicable."
+          }
+        },
+        {
+          "source_id": "comet-paper",
+          "license": "CC-BY-4.0",
+          "revision": "arXiv:2505.18218v1",
+          "source_url": "https://arxiv.org/html/2505.18218v1",
+          "attribution": "Shuhang Xu and Fangwei Zhong (2025). CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games. arXiv:2505.18218v1, Figures 20–21. https://arxiv.org/html/2505.18218v1 . CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Changes: extracted and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "figure": 20,
+            "path": "latex/words1.pdf",
+            "row_index": 1,
+            "visual_locator": "top band, column 1 from left, row 2 from top",
+            "words": [
+              "wolf",
+              "tiger"
+            ],
+            "sha256": "ae283699c7d77465a5938c7b3f7d1b8ce0f5d1fb920d83bd04917b18bfb07aa1",
+            "url": "https://arxiv.org/html/2505.18218v1#A7.F20"
+          }
+        }
+      ],
+      "candidate_origin": "ck-arena-hf",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-eabf3ee39ece"
+  },
+  {
+    "id": "v3-3d81ae96f253",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PENGUIN",
+      "SEA SNAKE"
+    ],
+    "concept_ids": [
+      "penguin",
+      "sea snake"
+    ],
+    "category": "fish-and-sea-animals",
+    "original_candidate_category": "fish-and-sea-animals",
+    "split": "pilot",
+    "sense_notes": "penguin: flightless marine bird; sea snake: venomous marine reptile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3d81ae96f253"
+  },
+  {
+    "id": "v3-fab10f96fd85",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BELT",
+      "SCARF"
+    ],
+    "concept_ids": [
+      "belt",
+      "scarf"
+    ],
+    "category": "footwear-and-wearable-accessories",
+    "original_candidate_category": "footwear-and-wearable-accessories",
+    "split": "pilot",
+    "sense_notes": "belt = strap worn around the waist; scarf = fabric strip worn around the neck, head, or shoulders",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "waist belt",
+        "leather belt"
+      ],
+      [
+        "neck scarf",
+        "wrap",
+        "muffler"
+      ]
+    ],
+    "review_record": "reviews.json#v3-fab10f96fd85"
+  },
+  {
+    "id": "v3-47d7b1341fdb",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TROWEL",
+      "PRUNING SHEARS"
+    ],
+    "concept_ids": [
+      "trowel",
+      "pruning shears"
+    ],
+    "category": "garden-tools-and-plant-care",
+    "original_candidate_category": "garden tools",
+    "split": "pilot",
+    "sense_notes": "A small hand digging scoop and plant-stem cutting shears.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-47d7b1341fdb"
+  },
+  {
+    "id": "v3-5ceebe15cbe6",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "OTTOMAN",
+      "COFFEE TABLE"
+    ],
+    "concept_ids": [
+      "ottoman",
+      "coffee table"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "ottoman = a padded low seat or footrest; coffee table = a low table in front of a sofa",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-5ceebe15cbe6"
+  },
+  {
+    "id": "v3-c42fceac7f76",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SCRUB BRUSH",
+      "SPONGE"
+    ],
+    "concept_ids": [
+      "scrub brush",
+      "sponge"
+    ],
+    "category": "household-cleaning-and-laundry",
+    "original_candidate_category": "household-cleaning-and-laundry",
+    "split": "pilot",
+    "sense_notes": "scrub brush = stiff-bristled cleaning brush; sponge = porous absorbent cleaning pad.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-c42fceac7f76"
+  },
+  {
+    "id": "v3-63a4c25cb062",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ROLLING PIN",
+      "DOUGH SCRAPER"
+    ],
+    "concept_ids": [
+      "rolling pin",
+      "dough scraper"
+    ],
+    "category": "kitchen-hand-tools",
+    "original_candidate_category": "kitchen-hand-tools",
+    "split": "pilot",
+    "sense_notes": "rolling pin: a cylindrical tool for flattening dough; dough scraper: a flat blade or card for cutting, lifting, and scraping dough",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "rolling pin with handles"
+      ],
+      [
+        "bench scraper",
+        "pastry scraper"
+      ]
+    ],
+    "review_record": "reviews.json#v3-63a4c25cb062"
+  },
+  {
+    "id": "v3-f85b25744684",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ELECTRIC BLANKET",
+      "SPACE HEATER"
+    ],
+    "concept_ids": [
+      "electric blanket",
+      "space heater"
+    ],
+    "category": "lighting-and-electrical-household-objects",
+    "original_candidate_category": "lighting-and-electrical-household-objects",
+    "split": "pilot",
+    "sense_notes": "electric blanket = fabric blanket with built-in heating wires; space heater = portable or floor-standing appliance for warming a room",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "heated blanket"
+      ],
+      [
+        "heater"
+      ]
+    ],
+    "review_record": "reviews.json#v3-f85b25744684"
+  },
+  {
+    "id": "v3-421f53b1373a",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "COMIC STRIP",
+      "CROSSWORD PUZZLE"
+    ],
+    "concept_ids": [
+      "comic strip",
+      "crossword puzzle"
+    ],
+    "category": "paper-documents-and-everyday-printed-objects",
+    "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+    "split": "pilot",
+    "sense_notes": "comic strip = a short sequence of cartoon panels printed in a newspaper or magazine; crossword puzzle = a printed grid of numbered squares with clues requiring words to be filled in",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "cartoon strip",
+        "comic panel series"
+      ],
+      [
+        "word puzzle",
+        "crossword"
+      ]
+    ],
+    "review_record": "reviews.json#v3-421f53b1373a"
+  },
+  {
+    "id": "v3-1dd5e47715e6",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "STREAM",
+      "POND"
+    ],
+    "concept_ids": [
+      "stream",
+      "pond"
+    ],
+    "category": "river-and-landform-features",
+    "original_candidate_category": "rivers-lakes-coasts-and-landforms",
+    "split": "pilot",
+    "sense_notes": "stream = small natural flowing freshwater course; pond = small natural standing freshwater body",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-1dd5e47715e6"
+  },
+  {
+    "id": "v3-9696bd10cf90",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PAPERCLIP",
+      "RUBBER BAND"
+    ],
+    "concept_ids": [
+      "paperclip",
+      "rubber band"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "school-and-office-supplies",
+    "split": "pilot",
+    "sense_notes": "paperclip = bent metal wire clip; rubber band = elastic rubber loop",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-9696bd10cf90"
+  },
+  {
+    "id": "v3-a9446697cdf8",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ZOO",
+      "AQUARIUM"
+    ],
+    "concept_ids": [
+      "zoo",
+      "aquarium"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops-public-buildings-and-everyday-places",
+    "split": "pilot",
+    "sense_notes": "zoo = place where land animals are kept for public viewing; aquarium = place where fish and aquatic animals are kept for public viewing",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-a9446697cdf8"
+  },
+  {
+    "id": "v3-6afd57468738",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PUNCHING BAG",
+      "TRAMPOLINE"
+    ],
+    "concept_ids": [
+      "punching bag",
+      "trampoline"
+    ],
+    "category": "sports-equipment-and-protective-objects",
+    "original_candidate_category": "exercise equipment",
+    "split": "pilot",
+    "sense_notes": "A suspended striking target and a stretched rebounding surface.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6afd57468738"
+  },
+  {
+    "id": "v3-fef503392a08",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WATCH",
+      "STOPWATCH"
+    ],
+    "concept_ids": [
+      "watch",
+      "stopwatch"
+    ],
+    "category": "time-measurement-and-navigation-objects",
+    "original_candidate_category": "time-measurement-and-navigation-objects",
+    "split": "pilot",
+    "sense_notes": "watch = wrist timepiece; stopwatch = elapsed-time counter",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fef503392a08"
+  },
+  {
+    "id": "v3-4ebeccdce310",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PLAYING CARDS",
+      "DOMINOES"
+    ],
+    "concept_ids": [
+      "playing card",
+      "dominoes"
+    ],
+    "category": "toys-puzzles-and-playground-objects",
+    "original_candidate_category": "toys-puzzles-and-playground-objects",
+    "split": "pilot",
+    "sense_notes": "playing cards = deck of thin cards for games; dominoes = rectangular tiles with pips",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-4ebeccdce310"
+  },
+  {
+    "id": "v3-95bcfc55e821",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "DUFFEL BAG",
+      "GARMENT BAG"
+    ],
+    "concept_ids": [
+      "duffel bag",
+      "garment bag"
+    ],
+    "category": "travel-bags-and-storage-cases",
+    "original_candidate_category": "travel-bags-and-storage-cases",
+    "split": "pilot",
+    "sense_notes": "duffel bag = cylindrical or soft rectangular bag with a long handle or shoulder strap; garment bag = tall folded bag designed to keep hanging clothes relatively unwrinkled",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "duffle bag",
+        "kit bag"
+      ],
+      [
+        "suit bag",
+        "hanging bag"
+      ]
+    ],
+    "review_record": "reviews.json#v3-95bcfc55e821"
+  },
+  {
+    "id": "v3-1bab75b2d999",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CARROT",
+      "CELERY"
+    ],
+    "concept_ids": [
+      "carrot",
+      "celery"
+    ],
+    "category": "vegetables-and-cooking-ingredients",
+    "original_candidate_category": "vegetables-and-cooking-ingredients",
+    "split": "pilot",
+    "sense_notes": "carrot = the orange taproot vegetable; celery = the green stalky vegetable commonly eaten raw or in soups",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [],
+    "review_record": "reviews.json#v3-1bab75b2d999"
+  },
+  {
+    "id": "v3-bda4666e35bc",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "STEERING WHEEL",
+      "SEAT BELT"
+    ],
+    "concept_ids": [
+      "steering wheel",
+      "seat belt"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicle interior",
+    "split": "pilot",
+    "sense_notes": "A circular steering control and a passenger restraint strap.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-bda4666e35bc"
+  },
+  {
+    "id": "v3-4c425f99c008",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "OAR",
+      "PADDLE"
+    ],
+    "concept_ids": [
+      "oar",
+      "paddle"
+    ],
+    "category": "water-travel-and-shore-objects",
+    "original_candidate_category": "water-travel-and-shore-objects",
+    "split": "pilot",
+    "sense_notes": "hand-held tools for propelling or steering boats: oar as a long blade used with a rowlock on a rowboat; paddle as a shorter or double-ended blade used by hand, often from a canoe or kayak",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-4c425f99c008"
+  },
+  {
+    "id": "v3-c9d783f2fd9e",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "DOOR",
+      "HINGE"
+    ],
+    "concept_ids": [
+      "door",
+      "hinge"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "doors-windows-walls-and-fittings",
+    "split": "pilot",
+    "sense_notes": "door = movable panel; hinge = pivoting joint fitting",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-c9d783f2fd9e"
+  },
+  {
+    "id": "v3-6d98c517f0cf",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "STAKE",
+      "TRELLIS"
+    ],
+    "concept_ids": [
+      "stake",
+      "trellis"
+    ],
+    "category": "garden-tools-and-plant-care",
+    "original_candidate_category": "garden-tools-and-plant-care",
+    "split": "pilot",
+    "sense_notes": "stake = single rigid pole for supporting a plant; trellis = lattice frame for supporting/climbing plants",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6d98c517f0cf"
+  },
+  {
+    "id": "v3-b110dcb58b74",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BATHTUB",
+      "BATHROOM SINK"
+    ],
+    "concept_ids": [
+      "bathtub",
+      "bathroom sink"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "bathtub = a large basin for bathing; bathroom sink = a small basin for washing hands and face",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b110dcb58b74"
+  },
+  {
+    "id": "v3-ca1ecb3c1f63",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TOASTER",
+      "ELECTRIC KETTLE"
+    ],
+    "concept_ids": [
+      "toaster",
+      "electric kettle"
+    ],
+    "category": "lighting-and-electrical-household-objects",
+    "original_candidate_category": "lighting-and-electrical-household-objects",
+    "split": "pilot",
+    "sense_notes": "toaster = countertop appliance for browning bread; electric kettle = countertop appliance for boiling water",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      [
+        "kettle"
+      ]
+    ],
+    "review_record": "reviews.json#v3-ca1ecb3c1f63"
+  },
+  {
+    "id": "v3-f7637dbbbf29",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PENCIL",
+      "BALLPOINT PEN"
+    ],
+    "concept_ids": [
+      "pencil",
+      "ballpoint pen"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "writing tools",
+    "split": "pilot",
+    "sense_notes": "A graphite-core writing implement and an ink implement with a tiny rolling ball.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-f7637dbbbf29"
+  },
+  {
+    "id": "v3-6eb6b7030964",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BOOKSTORE",
+      "HARDWARE STORE"
+    ],
+    "concept_ids": [
+      "bookstore",
+      "hardware store"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops-public-buildings-and-everyday-places",
+    "split": "pilot",
+    "sense_notes": "bookstore = shop selling books; hardware store = shop selling tools and building supplies",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6eb6b7030964"
+  },
+  {
+    "id": "v3-60d656dab335",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SKATEBOARD",
+      "SKIS"
+    ],
+    "concept_ids": [
+      "skateboard",
+      "skis"
+    ],
+    "category": "sports-equipment-and-protective-objects",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+      "license": "Apache-2.0",
+      "sources": [
+        {
+          "source_id": "ck-arena-hf",
+          "license": "Apache-2.0",
+          "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+          "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+            "row_index": 0,
+            "json_pointer": "/0",
+            "words": [
+              "skateboard",
+              "skis"
+            ],
+            "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433",
+            "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+            "locator_note": "Zero-based array row after documented comment removal, where applicable."
+          }
+        }
+      ],
+      "candidate_origin": "ck-arena-hf",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-60d656dab335"
+  },
+  {
+    "id": "v3-d7a4547b202b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WALLET",
+      "COIN PURSE"
+    ],
+    "concept_ids": [
+      "wallet",
+      "coin purse"
+    ],
+    "category": "travel-bags-and-storage-cases",
+    "original_candidate_category": "travel-bags-and-storage-cases",
+    "split": "pilot",
+    "sense_notes": "wallet = flat small case for money, cards, and identification; coin purse = small pouch mainly for coins and small change",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "billfold",
+        "money case"
+      ],
+      [
+        "change purse",
+        "coin pouch"
+      ]
+    ],
+    "review_record": "reviews.json#v3-d7a4547b202b"
+  },
+  {
+    "id": "v3-ab56a2492049",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "EGG",
+      "MILK"
+    ],
+    "concept_ids": [
+      "egg",
+      "milk"
+    ],
+    "category": "vegetables-and-cooking-ingredients",
+    "original_candidate_category": "vegetables-and-cooking-ingredients",
+    "split": "pilot",
+    "sense_notes": "egg = oval shelled reproductive body of a hen used as food; milk = white liquid from cows used as a drink/ingredient",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-ab56a2492049"
+  },
+  {
+    "id": "v3-e83531a014fc",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUS",
+      "TRAIN"
+    ],
+    "concept_ids": [
+      "bus",
+      "train"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicles-for-land-travel",
+    "split": "pilot",
+    "sense_notes": "bus: road vehicle carrying many passengers along streets or highways; train: rail vehicle running on tracks, often in multiple cars",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "coach",
+        "omnibus"
+      ],
+      [
+        "railway train",
+        "rail train"
+      ]
+    ],
+    "review_record": "reviews.json#v3-e83531a014fc"
+  },
+  {
+    "id": "v3-3806308e19d4",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "YACHT",
+      "DINGHY"
+    ],
+    "concept_ids": [
+      "yacht",
+      "dinghy"
+    ],
+    "category": "water-travel-and-shore-objects",
+    "original_candidate_category": "water-travel-and-shore-objects",
+    "split": "pilot",
+    "sense_notes": "yacht = larger recreational boat often used for cruising; dinghy = small boat often used as a tender or for short trips",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3806308e19d4"
+  },
+  {
+    "id": "v3-373f4f12d8f5",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "MATTRESS",
+      "PILLOW"
+    ],
+    "concept_ids": [
+      "mattress",
+      "pillow"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "mattress = a large padded support for sleeping on; pillow = a small stuffed cushion for the head",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-373f4f12d8f5"
+  },
+  {
+    "id": "v3-e3c9cde0b155",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "COFFEE MAKER",
+      "BLENDER"
+    ],
+    "concept_ids": [
+      "coffee maker",
+      "blender"
+    ],
+    "category": "lighting-and-electrical-household-objects",
+    "original_candidate_category": "lighting-and-electrical-household-objects",
+    "split": "pilot",
+    "sense_notes": "coffee maker = countertop appliance that brews coffee; blender = countertop appliance with blades for pureeing or mixing",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "coffee machine"
+      ],
+      []
+    ],
+    "review_record": "reviews.json#v3-e3c9cde0b155"
+  },
+  {
+    "id": "v3-c6b8f30175da",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BACKPACK",
+      "BRIEFCASE"
+    ],
+    "concept_ids": [
+      "backpack",
+      "briefcase"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "school-and-office-supplies",
+    "split": "pilot",
+    "sense_notes": "backpack = a bag carried on the back with shoulder straps; briefcase = a rectangular handled case for carrying papers and work items",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "school bag",
+        "rucksack"
+      ],
+      [
+        "document case",
+        "business case"
+      ]
+    ],
+    "review_record": "reviews.json#v3-c6b8f30175da"
+  },
+  {
+    "id": "v3-6d0b6b78669a",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUS STOP",
+      "TRAIN STATION"
+    ],
+    "concept_ids": [
+      "bus stop",
+      "train station"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops-public-buildings-and-everyday-places",
+    "split": "pilot",
+    "sense_notes": "bus stop = roadside place where buses pick up and drop off passengers; train station = building and platforms where trains stop",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6d0b6b78669a"
+  },
+  {
+    "id": "v3-9fdffed1f594",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WRISTBAND",
+      "ANKLE BRACE"
+    ],
+    "concept_ids": [
+      "wristband",
+      "ankle brace"
+    ],
+    "category": "sports-equipment-and-protective-objects",
+    "original_candidate_category": "sports-equipment-and-protective-objects",
+    "split": "pilot",
+    "sense_notes": "wristband = band worn around the wrist for sweat, support, or identification; ankle brace = supportive garment worn around the ankle",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "wrist band",
+        "sweatband"
+      ],
+      [
+        "ankle support",
+        "ankle wrap"
+      ]
+    ],
+    "review_record": "reviews.json#v3-9fdffed1f594"
+  },
+  {
+    "id": "v3-cf3195363141",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ENVELOPE",
+      "FILE FOLDER"
+    ],
+    "concept_ids": [
+      "envelope",
+      "file folder"
+    ],
+    "category": "travel-bags-and-storage-cases",
+    "original_candidate_category": "travel-bags-and-storage-cases",
+    "split": "pilot",
+    "sense_notes": "envelope = flat paper container for a letter or document, usually sealed; file folder = folded paper or card container for organizing loose papers",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "mailer",
+        "paper envelope"
+      ],
+      [
+        "document folder",
+        "filing folder"
+      ]
+    ],
+    "review_record": "reviews.json#v3-cf3195363141"
+  },
+  {
+    "id": "v3-432a20744a57",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TRACTOR",
+      "CAR"
+    ],
+    "concept_ids": [
+      "tractor",
+      "car"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicles-for-land-travel",
+    "split": "pilot",
+    "sense_notes": "tractor = farm/utility engine vehicle; car = common passenger automobile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-432a20744a57"
+  },
+  {
+    "id": "v3-5e1e0ff1cfb8",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SAILBOAT",
+      "ROWBOAT"
+    ],
+    "concept_ids": [
+      "sailboat",
+      "rowboat"
+    ],
+    "category": "water-travel-and-shore-objects",
+    "original_candidate_category": "small boats",
+    "split": "pilot",
+    "sense_notes": "A small boat primarily propelled by wind and a boat primarily propelled by oars.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-5e1e0ff1cfb8"
+  },
+  {
+    "id": "v3-6fbb5f841524",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CEILING FAN",
+      "FLOOR LAMP"
+    ],
+    "concept_ids": [
+      "ceiling fan",
+      "floor lamp"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "ceiling fan = ceiling-mounted fan with rotating blades for air circulation; floor lamp = tall freestanding lamp that provides localized lighting",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "ceiling fan unit",
+        "overhead fan"
+      ],
+      [
+        "standing lamp",
+        "torchiere"
+      ]
+    ],
+    "review_record": "reviews.json#v3-6fbb5f841524"
+  },
+  {
+    "id": "v3-c67a37ba77ae",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ERASER",
+      "CORRECTION TAPE"
+    ],
+    "concept_ids": [
+      "eraser",
+      "correction tape"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "school-and-office-supplies",
+    "split": "pilot",
+    "sense_notes": "eraser = a rubber or vinyl block used to remove pencil marks; correction tape = a dispenser that applies white tape to cover writing errors",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "rubber",
+        "rubber eraser"
+      ],
+      [
+        "correction film",
+        "white-out tape"
+      ]
+    ],
+    "review_record": "reviews.json#v3-c67a37ba77ae"
+  },
+  {
+    "id": "v3-90e3e6cf13e4",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LIBRARY",
+      "BOOKSHOP"
+    ],
+    "concept_ids": [
+      "library",
+      "bookshop"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops-public-buildings-and-everyday-places",
+    "split": "pilot",
+    "sense_notes": "library = a public building where books are borrowed and read; bookshop = a retail shop where books are sold",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "public library",
+        "lending library"
+      ],
+      [
+        "bookstore",
+        "book store"
+      ]
+    ],
+    "review_record": "reviews.json#v3-90e3e6cf13e4"
+  },
+  {
+    "id": "v3-bb7a35ed6491",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PENCIL CASE",
+      "MAKEUP BAG"
+    ],
+    "concept_ids": [
+      "pencil case",
+      "makeup bag"
+    ],
+    "category": "travel-bags-and-storage-cases",
+    "original_candidate_category": "travel-bags-and-storage-cases",
+    "split": "pilot",
+    "sense_notes": "pencil case = small zippered or flap case for pens, pencils, and stationery; makeup bag = small bag for cosmetics and toiletries",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "stationery case",
+        "pen case"
+      ],
+      [
+        "cosmetics bag",
+        "beauty bag"
+      ]
+    ],
+    "review_record": "reviews.json#v3-bb7a35ed6491"
+  },
+  {
+    "id": "v3-f4723e1a39ee",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "DESK LAMP",
+      "CEILING LIGHT"
+    ],
+    "concept_ids": [
+      "desk lamp",
+      "ceiling light"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "school-and-office-supplies",
+    "split": "pilot",
+    "sense_notes": "desk lamp = a small movable lamp placed on a work surface; ceiling light = a fixed light fixture mounted on a ceiling",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "table lamp",
+        "task lamp"
+      ],
+      [
+        "ceiling fixture",
+        "overhead light"
+      ]
+    ],
+    "review_record": "reviews.json#v3-f4723e1a39ee"
+  },
+  {
+    "id": "v3-47cd2560e8d2",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "GLUE STICK",
+      "TAPE"
+    ],
+    "concept_ids": [
+      "glue stick",
+      "tape"
+    ],
+    "category": "school-and-office-supplies",
+    "original_candidate_category": "school-and-office-supplies",
+    "split": "pilot",
+    "sense_notes": "glue stick = solid adhesive in twist tube; tape = adhesive-coated film on a roll",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-47cd2560e8d2"
+  },
+  {
+    "id": "v3-2d079da48f72",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SNEAKER",
+      "SANDAL"
+    ],
+    "concept_ids": [
+      "sneaker",
+      "sandal"
+    ],
+    "category": "common-clothes-and-fasteners",
+    "original_candidate_category": "common-clothes-and-fasteners",
+    "split": "pilot",
+    "sense_notes": "Intended senses: sneaker = closed athletic shoe; sandal = open-strap warm-weather footwear. Shared: footwear; sole; upper; pairs; sized; protect feet. Distinguish sneaker: closed; laces; rubber athletic sole; covers foot. Distinguish sandal: open straps; no laces; thin sole; exposes foot.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-2d079da48f72"
+  },
+  {
+    "id": "v3-71c2fed7b5cc",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PIZZA",
+      "SANDWICH"
+    ],
+    "concept_ids": [
+      "pizza",
+      "sandwich"
+    ],
+    "category": "common-fast-foods-and-desserts",
+    "original_candidate_category": "prepared foods",
+    "split": "pilot",
+    "sense_notes": "A baked topped dough base and fillings held between bread slices.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-71c2fed7b5cc"
+  },
+  {
+    "id": "v3-08580a814eca",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PAINT",
+      "WALLPAPER"
+    ],
+    "concept_ids": [
+      "paint",
+      "wallpaper"
+    ],
+    "category": "construction-materials-and-surfaces",
+    "original_candidate_category": "construction-materials-and-surfaces",
+    "split": "pilot",
+    "sense_notes": "paint = liquid coating for walls; wallpaper = sheet wall covering.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-08580a814eca"
+  },
+  {
+    "id": "v3-5b47b5906233",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WINDOW",
+      "DOOR"
+    ],
+    "concept_ids": [
+      "window",
+      "door"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "building fixtures",
+    "split": "pilot",
+    "sense_notes": "A glazed opening and a movable entrance barrier.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-5b47b5906233"
+  },
+  {
+    "id": "v3-830fe784751b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PENCIL",
+      "CRAYON"
+    ],
+    "concept_ids": [
+      "pencil",
+      "crayon"
+    ],
+    "category": "drawing-painting-and-craft-materials",
+    "original_candidate_category": "drawing-painting-and-craft-materials",
+    "split": "pilot",
+    "sense_notes": "pencil = common wooden writing/drawing stick with a graphite core; crayon = wax-based colored drawing stick",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-830fe784751b"
+  },
+  {
+    "id": "v3-0457b83602ca",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "HONEY",
+      "JAM"
+    ],
+    "concept_ids": [
+      "honey",
+      "jam"
+    ],
+    "category": "drinks-and-table-condiments",
+    "original_candidate_category": "sweet spreads",
+    "split": "pilot",
+    "sense_notes": "Bee-produced nectar concentrate and a cooked fruit preserve.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-0457b83602ca"
+  },
+  {
+    "id": "v3-07d7cb0eaa2e",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CARROT",
+      "POTATO"
+    ],
+    "concept_ids": [
+      "carrot",
+      "potato"
+    ],
+    "category": "farm-objects-and-food-production",
+    "original_candidate_category": "farm-objects-and-food-production",
+    "split": "pilot",
+    "sense_notes": "carrot = orange taproot vegetable; potato = starchy underground tuber",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-07d7cb0eaa2e"
+  },
+  {
+    "id": "v3-025c8e8e447d",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SEA OTTER",
+      "SEAL"
+    ],
+    "concept_ids": [
+      "sea otter",
+      "seal"
+    ],
+    "category": "fish-and-sea-animals",
+    "original_candidate_category": "fish-and-sea-animals",
+    "split": "pilot",
+    "sense_notes": "sea otter: furred marine mustelid; seal: blubber-insulated true seal",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-025c8e8e447d"
+  },
+  {
+    "id": "v3-0ff100f61367",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "COFFEE TABLE",
+      "DINING TABLE"
+    ],
+    "concept_ids": [
+      "coffee table",
+      "dining table"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "coffee table = low table in a living room for drinks, books, and decorative items; dining table = table for eating meals",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "low table",
+        "living-room table"
+      ],
+      [
+        "kitchen table",
+        "meal table"
+      ]
+    ],
+    "review_record": "reviews.json#v3-0ff100f61367"
+  },
+  {
+    "id": "v3-8c1e54133d6c",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "GRATER",
+      "POTATO MASHER"
+    ],
+    "concept_ids": [
+      "grater",
+      "potato masher"
+    ],
+    "category": "kitchen-hand-tools",
+    "original_candidate_category": "food preparation",
+    "split": "pilot",
+    "sense_notes": "A perforated shredding tool and a pressing tool for cooked food.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-8c1e54133d6c"
+  },
+  {
+    "id": "v3-4d3c869b9dad",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "DESK LAMP",
+      "CHANDELIER"
+    ],
+    "concept_ids": [
+      "desk lamp",
+      "chandelier"
+    ],
+    "category": "lighting-and-electrical-household-objects",
+    "original_candidate_category": "lighting-and-electrical-household-objects",
+    "split": "pilot",
+    "sense_notes": "desk lamp: small movable lamp placed on a desk for task lighting; chandelier: decorative ceiling-hung light fixture with multiple arms or lights",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "table task lamp",
+        "writing lamp"
+      ],
+      [
+        "ceiling chandelier",
+        "hanging light fixture"
+      ]
+    ],
+    "review_record": "reviews.json#v3-4d3c869b9dad"
+  },
+  {
+    "id": "v3-3f0b464f0fdf",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUSINESS CARD",
+      "PLAYING CARD"
+    ],
+    "concept_ids": [
+      "business card",
+      "playing card"
+    ],
+    "category": "paper-documents-and-everyday-printed-objects",
+    "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+    "split": "pilot",
+    "sense_notes": "business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3f0b464f0fdf"
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "version": "2.0.0",
+  "seed": 20261204,
+  "created_at": "2026-12-04T00:00:00Z",
+  "protocol_version": "ua-1.0.0",
+  "sampling_design_version": "ua-sampling-2.0.0",
+  "pool": "evaluation",
+  "counts": {
+    "pairs": 600,
+    "evaluation_pairs": 600,
+    "descriptions": 6000,
+    "shared": 2400,
+    "specific": 3600,
+    "specific_per_word": 1800,
+    "semantic_groups": 40,
+    "concept_entries": 240,
+    "unique_word_forms": 237,
+    "unique_description_texts": 1026,
+    "authored_description_templates": 1026,
+    "available_authored_templates": 1028,
+    "pair_specific_shared_descriptions": 538,
+    "external_pairs": 28,
+    "independently_authored_pairs": 572,
+    "external_source_counts": {
+      "ck-arena-hf": 20,
+      "comet-paper": 10
+    },
+    "pairs_with_multiple_external_sources": 2
+  },
+  "sha256": {
+    "word_pairs.json": "1f931f0de0727f9d339ba584bb1af3094adf5777bf8e8bb6d8664742fbda252d",
+    "descriptions.json": "83c58a53d47905b70af7797bc57ee20ff1ddbdb3fc56e6a9113591f81950c0f4"
+  },
+  "license": "CC0-1.0 AND Apache-2.0 AND CC-BY-4.0",
+  "licenses": {
+    "authored_words_and_descriptions": "CC0-1.0",
+    "imported_ck_arena_word_pairs": "Apache-2.0",
+    "imported_comet_figure_word_pairs": "CC-BY-4.0"
+  },
+  "review_status": "author_reviewed_not_human_validated",
+  "calibration_status": "not_empirically_calibrated",
+  "split_policy": "All 600 active pairs form one evaluation pool. No arbitrary calibration or test split is claimed. Legacy v1 splits are archived only.",
+  "provenance": "40 AI-authored semantic groups of six concepts generate 600 distinct unordered pairs, with shared descriptions enriched from reviewed pair-level feature intersections. Exact licensed CK-Arena and CoMet-paper overlaps are imported with pinned source rows; all descriptions are independently authored.",
+  "semantic_review": {
+    "reviewer": "AI author; no independent human reviewer",
+    "scope": "Each group-level shared clue considered for applicability to all six concepts; additional shared features have explicitly reviewed concept memberships and are selected only for pairs inside those memberships; each concept-specific clue considered against the other five concepts. Conventional senses and qualified tendencies are recorded in sense_notes.",
+    "limitations": "Author judgement is not external factual verification or psychometric validation. Some descriptors express typical uses or relative distinctions. Templates can be repetitive and lexical/category shortcuts remain possible.",
+    "checks": [
+      "Nonempty distinct unordered pairs",
+      "Exactly 4 shared and 3 descriptions per word",
+      "No pair word appears as a case-insensitive substring in its clues",
+      "No duplicate clue text within a pair",
+      "Per-record provenance and licensing"
+    ],
+    "independent_human_validation": false,
+    "additional_ai_review": {
+      "reviewer": "Separate AI review agent, followed by author corrections",
+      "scope": "Reviewed the 40 semantic groups for non-discriminative specific clues and the complete shared-feature membership map. This is an additional AI review, not independent human validation or an empirical participant study.",
+      "corrected_examples": [
+        "Replaced overlapping or underspecified concepts: denim with nylon, rectangle with crescent, ferry with raft, generic pen with ballpoint, marker with charcoal, and doctor with physician.",
+        "Replaced the cereal group with cooking spices rather than depending on obscure botanical distinctions to make overlapping cereal descriptions exclusive.",
+        "Strengthened parrot, moon, tool, tree, graphite, mineral-marking, and textile descriptions where an earlier clue also applied to its alternative.",
+        "Selected additional shared clues from explicitly reviewed pair-feature intersections; qualified the wooden musical-instrument feature to cover traditional versions rather than all drums."
+      ],
+      "remaining_limitations": "The review does not establish that all ambiguity, template reuse, or semantic shortcuts have been eliminated. Difficulty has not been empirically calibrated."
+    }
+  },
+  "dependence": {
+    "unit": "distinct unordered word pair",
+    "semantic_groups": 40,
+    "concepts_per_group": 6,
+    "pairs_per_group": 15,
+    "maximum_group_shared_template_reuse": 15,
+    "specific_template_reuse_per_concept": 5,
+    "pair_specific_shared_feature_membership": "Declared in SHARED_FEATURES in scripts/build-bank-v2.py; selected from actual feature intersections before category-wide fallbacks.",
+    "note": "Pair uniqueness is not independence: words, concept descriptions, and four category clues repeat across multiple pairs; some word forms occur in more than one sense group. Analyze category/concept dependence as appropriate."
+  },
+  "formal_benchmark": {
+    "pairs_without_replacement": 600,
+    "role_balance": {
+      "civilian": 300,
+      "undercover": 300
+    },
+    "note": "Trial generator must use each pair once. Matched counterfactual repeats belong to a separate experimental design."
+  },
+  "source_artifacts": [
+    {
+      "path": "sources/ck-arena/NOTICE.txt",
+      "sha256": "6e41f3e6525b73fd4b9afc507f68b3bc2ec6747cf12d5675a041223cfd8c75f4"
+    },
+    {
+      "path": "sources/ck-arena/LICENSE-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "sources/comet-paper/NOTICE.txt",
+      "sha256": "270d5324eaf34a3bf257940d7f071a85c386bd34e108fe12b7e690340566bc9a"
+    },
+    {
+      "path": "sources/comet-paper/license.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "sources/AUTHORED-DATA-NOTICE.txt",
+      "sha256": "2069664da231eb62b69db48537ee969861cfae043763822f5e93c3ffc255799a"
+    }
+  ],
+  "authored_data_notice_path": "sources/AUTHORED-DATA-NOTICE.txt",
+  "source_audit": {
+    "selected_unique_pair_imports": 28,
+    "selected_keys": [
+      "birch|willow",
+      "biscuit|cake",
+      "bread|cake",
+      "broom|vacuum",
+      "bus|car",
+      "canyon|valley",
+      "carrot|pumpkin",
+      "comet|star",
+      "cotton|linen",
+      "drill|screwdriver",
+      "elephant|giraffe",
+      "eraser|ruler",
+      "fork|spoon",
+      "galaxy|moon",
+      "giraffe|zebra",
+      "hippopotamus|rhinoceros",
+      "juice|smoothie",
+      "juice|soda",
+      "ketchup|mustard",
+      "lake|river",
+      "maple|oak",
+      "mouse|squirrel",
+      "pliers|wrench",
+      "rake|shovel",
+      "river|stream",
+      "rose|tulip",
+      "silk|wool",
+      "soy sauce|vinegar"
+    ],
+    "overlap_count": 2,
+    "sources": [
+      {
+        "source_id": "ck-arena-hf",
+        "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "available_unique_pairs": 210,
+        "notice_path": "sources/ck-arena/NOTICE.txt",
+        "license_path": "sources/ck-arena/LICENSE-2.0.txt",
+        "selected_pair_imports": 20,
+        "selected_keys": [
+          "birch|willow",
+          "bread|cake",
+          "broom|vacuum",
+          "bus|car",
+          "canyon|valley",
+          "comet|star",
+          "cotton|linen",
+          "drill|screwdriver",
+          "elephant|giraffe",
+          "eraser|ruler",
+          "fork|spoon",
+          "galaxy|moon",
+          "juice|smoothie",
+          "lake|river",
+          "maple|oak",
+          "pliers|wrench",
+          "rake|shovel",
+          "river|stream",
+          "rose|tulip",
+          "silk|wool"
+        ],
+        "external_pair_index_sha256": "26b11d68587a1cc9fc5674604309577af07ada984d1fa7993e6854b39a6a1056"
+      },
+      {
+        "source_id": "comet-paper",
+        "revision": "arXiv:2505.18218v1",
+        "license": "CC-BY-4.0",
+        "available_unique_pairs": 197,
+        "notice_path": "sources/comet-paper/NOTICE.txt",
+        "license_path": "sources/comet-paper/license.txt",
+        "selected_pair_imports": 10,
+        "selected_keys": [
+          "biscuit|cake",
+          "bread|cake",
+          "carrot|pumpkin",
+          "elephant|giraffe",
+          "giraffe|zebra",
+          "hippopotamus|rhinoceros",
+          "juice|soda",
+          "ketchup|mustard",
+          "mouse|squirrel",
+          "soy sauce|vinegar"
+        ],
+        "external_pair_index_sha256": "60a744b93889258b30171e8a90899ecd021911b967aba9e275bccdec7c0aae67"
+      }
+    ]
+  },
+  "reproduction": {
+    "command": "python3 scripts/build-bank-v2.py",
+    "source": "scripts/build-bank-v2.py",
+    "inputs": [
+      "data_sources/ck-arena/external_pairs.json",
+      "data_sources/comet-paper/external_pairs.json"
+    ],
+    "authoring_source_sha256": "7feb91b9963d45af56581e77b788820e1b4e19f6e2763f37e4f5dbc41e61ba45"
+  },
+  "legacy": {
+    "directory": "legacy-v1",
+    "version": "1.0.0",
+    "note": "Original 40 pairs, 400 descriptions, and repeated-pair manifests preserved unchanged."
+  }
+}

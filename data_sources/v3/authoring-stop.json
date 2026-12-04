@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-04T03:51:31.283267+00:00",
+  "reason": "Frozen600main+100pilot selection passed candidate quality gates. Stop remaining unselected curation requests; no scored evaluation trial interrupted.",
+  "stopped_authoring_processes": 2,
+  "pending_requests": "May be incomplete; not counted as reviewed or accepted. Provider charges for issued requests may still apply.",
+  "release_sha256": "d4a1ef5d0281cb94a4afbb49dd569df17018ef86c0e46ad7b8dbe8dcb0ffc0fb"
+}

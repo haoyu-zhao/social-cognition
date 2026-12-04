@@ -1,0 +1,392 @@
+{
+  "version": "3.0.0",
+  "counts": {
+    "pairs": 600,
+    "evaluation_pairs": 600,
+    "pilot_pairs": 0,
+    "descriptions": 8400,
+    "shared": 3600,
+    "specific": 4800,
+    "specific_per_word": 2400,
+    "semantic_groups": 52,
+    "concept_entries": 1200,
+    "unique_word_forms": 1121,
+    "unique_normalized_concepts": 1120,
+    "unique_description_texts": 8389,
+    "unique_normalized_description_texts": 8388,
+    "external_pairs": 38,
+    "external_source_counts": {
+      "ck-arena-hf": 27,
+      "comet-paper": 15
+    },
+    "pairs_with_multiple_external_sources": 4,
+    "independently_authored_pairs": 562
+  },
+  "concept_reuse_distribution": {
+    "1": 1040,
+    "2": 80
+  },
+  "maximum_occurrences_per_concept": 2,
+  "reused_concepts": {
+    "penguin": 2,
+    "french toast": 2,
+    "scarf": 2,
+    "pine": 2,
+    "buckle": 2,
+    "knee pad": 2,
+    "earthworm": 2,
+    "globe": 2,
+    "carrot": 2,
+    "egg": 2,
+    "croissant": 2,
+    "webcam": 2,
+    "seal": 2,
+    "cockroach": 2,
+    "notebook": 2,
+    "boulder": 2,
+    "peanut butter": 2,
+    "laptop": 2,
+    "clay": 2,
+    "coffee table": 2,
+    "rolling pin": 2,
+    "whistle": 2,
+    "shrub": 2,
+    "confetti": 2,
+    "stucco": 2,
+    "bottle": 2,
+    "tongs": 2,
+    "headphones": 2,
+    "seat belt": 2,
+    "scone": 2,
+    "microwave": 2,
+    "crate": 2,
+    "lavender": 2,
+    "compost heap": 2,
+    "bookcase": 2,
+    "velvet": 2,
+    "birdcage": 2,
+    "salt": 2,
+    "pig": 2,
+    "milk": 2,
+    "wheelbarrow": 2,
+    "envelope": 2,
+    "factory": 2,
+    "cow": 2,
+    "rice cooker": 2,
+    "juice": 2,
+    "sponge": 2,
+    "nail clipper": 2,
+    "needle": 2,
+    "pharmacy": 2,
+    "laundry bag": 2,
+    "binoculars": 2,
+    "axe": 2,
+    "screwdriver": 2,
+    "mop": 2,
+    "bookmark": 2,
+    "computer mouse": 2,
+    "curtain": 2,
+    "garden": 2,
+    "glider": 2,
+    "pitcher": 2,
+    "ribbon": 2,
+    "rope": 2,
+    "crayon": 2,
+    "washer": 2,
+    "toothbrush": 2,
+    "violin": 2,
+    "shovel": 2,
+    "whisk": 2,
+    "birthday cake": 2,
+    "oven mitt": 2,
+    "hair dryer": 2,
+    "ferry": 2,
+    "tugboat": 2,
+    "wallpaper": 2,
+    "lawn mower": 2,
+    "hedge trimmer": 2,
+    "carton": 2,
+    "hammer": 2,
+    "cruise ship": 2
+  },
+  "word_form_reuse_distribution": {
+    "1": 1042,
+    "2": 79
+  },
+  "category_distribution": {
+    "air-travel-and-flight-objects": 11,
+    "animals-and-birds": 1,
+    "astronomy-and-space": 1,
+    "birds-and-bird-related-objects": 12,
+    "birthday-holiday-and-celebration-objects": 15,
+    "breakfast-and-baked-foods": 10,
+    "camping-hiking-and-outdoor-equipment": 10,
+    "common-clothes-and-fasteners": 12,
+    "common-fast-foods-and-desserts": 13,
+    "common-pets-and-farm-animals": 9,
+    "computer-phone-and-household-media-objects": 10,
+    "construction-materials-and-surfaces": 8,
+    "cooking-vessels-and-appliances": 15,
+    "doors-windows-walls-and-fittings": 16,
+    "drawing-painting-and-craft-materials": 12,
+    "drinks-and-table-condiments": 14,
+    "everyday-containers-and-packaging": 11,
+    "familiar-wild-mammals": 12,
+    "farm-objects-and-food-production": 15,
+    "fish-and-sea-animals": 5,
+    "flowers-and-other-familiar-plants": 8,
+    "food-containers-and-tableware": 11,
+    "footwear-and-wearable-accessories": 13,
+    "fresh-fruit-and-edible-seeds": 8,
+    "garden-tools-and-plant-care": 23,
+    "hand-tools-and-common-hardware": 14,
+    "home-furniture-and-furnishings": 19,
+    "household-cleaning-and-laundry": 15,
+    "human-body-parts-and-simple-care-objects": 11,
+    "insects-and-small-invertebrates": 8,
+    "kitchen-hand-tools": 13,
+    "lighting-and-electrical-household-objects": 14,
+    "musical-instruments-and-sound-equipment": 12,
+    "paper-documents-and-everyday-printed-objects": 14,
+    "people-and-family": 1,
+    "personal-hygiene-and-grooming": 11,
+    "reptiles-and-amphibians": 3,
+    "river-and-landform-features": 8,
+    "rocks-minerals-and-everyday-natural-materials": 7,
+    "safety-rescue-and-warning-objects": 16,
+    "school-and-office-supplies": 10,
+    "sewing-knitting-and-textile-objects": 11,
+    "shops-public-buildings-and-everyday-places": 21,
+    "sports-equipment-and-protective-objects": 18,
+    "time-measurement-and-navigation-objects": 8,
+    "toys-puzzles-and-playground-objects": 17,
+    "travel-bags-and-storage-cases": 12,
+    "trees-shrubs-and-their-parts": 13,
+    "vegetables-and-cooking-ingredients": 11,
+    "vehicles-for-land-travel": 11,
+    "water-travel-and-shore-objects": 16,
+    "weather-and-frozen-water-forms": 11
+  },
+  "pair_license_distribution": {
+    "CC0-1.0": 562,
+    "CC-BY-4.0": 11,
+    "Apache-2.0": 23,
+    "Apache-2.0 AND CC-BY-4.0": 4
+  },
+  "pair_source_distribution": {
+    "authored": 562,
+    "external": 38
+  },
+  "exact_duplicate_record_rate": 0.0013095238095238095,
+  "normalized_duplicate_record_rate": 0.0014285714285714286,
+  "near_duplicates": {
+    "method": "Exact token-set Jaccard ≥0.80 among distinct normalized texts; global-frequency prefix filtering",
+    "threshold": 0.8,
+    "near_duplicate_text_pairs": 33,
+    "affected_unique_texts": 62,
+    "affected_records": 68,
+    "examples": [
+      {
+        "a": "a sweet baked dessert often served at celebrations",
+        "b": "a sweet baked dessert often served in slices at celebrations",
+        "jaccard": 0.8
+      },
+      {
+        "a": "comes from cows goats or other mammals",
+        "b": "comes from cows or other mammals",
+        "jaccard": 0.857143
+      },
+      {
+        "a": "a flat item used on or near a dining table",
+        "b": "flat item used on or near the dining table",
+        "jaccard": 0.8
+      },
+      {
+        "a": "it can be made from plastic wood or metal",
+        "b": "it can be made from wood metal or plastic",
+        "jaccard": 1.0
+      },
+      {
+        "a": "it can be made from plastic wood or metal",
+        "b": "it can be made from wood metal plastic or padded material",
+        "jaccard": 0.818182
+      },
+      {
+        "a": "it can be made from wood metal or plastic",
+        "b": "it can be made from wood metal plastic or padded material",
+        "jaccard": 0.818182
+      },
+      {
+        "a": "it can be placed on a countertop in a sink or on a table",
+        "b": "it can be placed on a table or countertop",
+        "jaccard": 0.818182
+      },
+      {
+        "a": "can be washed and reused many times",
+        "b": "it can be washed and reused many times",
+        "jaccard": 0.875
+      },
+      {
+        "a": "comes in many sizes colors and patterns",
+        "b": "it comes in many colors patterns and sizes",
+        "jaccard": 0.875
+      },
+      {
+        "a": "it has a handle designed for gripping during use",
+        "b": "it has a handle for gripping during use",
+        "jaccard": 0.888889
+      },
+      {
+        "a": "it has a handle attached to a metal working head",
+        "b": "it has a handle joined to a metal working head",
+        "jaccard": 0.8
+      },
+      {
+        "a": "has a long body divided into many segments",
+        "b": "it has a long narrow body divided into many segments",
+        "jaccard": 0.8
+      },
+      {
+        "a": "has a sharp point that passes through cloth",
+        "b": "it has a sharp point that passes through cloth",
+        "jaccard": 0.888889
+      },
+      {
+        "a": "it helps push the body forward while walking",
+        "b": "it helps push the body forward while walking or running",
+        "jaccard": 0.8
+      },
+      {
+        "a": "it is an adult female of the cattle species",
+        "b": "it is an adult male of the cattle species",
+        "jaccard": 0.8
+      },
+      {
+        "a": "an edible tree nut with a hard outer shell",
+        "b": "it is an edible tree nut with a hard outer shell",
+        "jaccard": 0.818182
+      },
+      {
+        "a": "it is commonly made from metal or heavy plastic",
+        "b": "it is commonly made from metal or plastic",
+        "jaccard": 0.888889
+      },
+      {
+        "a": "it is commonly kept in a shed or garage",
+        "b": "it is commonly stored in a garage or shed",
+        "jaccard": 0.8
+      },
+      {
+        "a": "held under the chin and supported by the shoulder",
+        "b": "it is held under the chin and supported by the shoulder",
+        "jaccard": 0.8
+      },
+      {
+        "a": "it is often split and spread with butter jam or clotted cream",
+        "b": "it is often split open and spread with butter jam or cream",
+        "jaccard": 0.846154
+      },
+      {
+        "a": "it is sold in hardware stores and home improvement aisles",
+        "b": "it is sold in home improvement and hardware stores",
+        "jaccard": 0.9
+      },
+      {
+        "a": "it is typically made of metal or sturdy plastic",
+        "b": "it is usually made of metal or sturdy plastic",
+        "jaccard": 0.8
+      },
+      {
+        "a": "it keeps regular opening hours and may close on holidays",
+        "b": "it keeps regular opening hours and may close on public holidays",
+        "jaccard": 0.909091
+      },
+      {
+        "a": "it stocks cages toys food and other supplies for household animals",
+        "b": "it stocks food cages and toys for household animals",
+        "jaccard": 0.818182
+      },
+      {
+        "a": "it often closes with a drawstring or zipper",
+        "b": "often closes with a zipper or drawstring",
+        "jaccard": 0.875
+      },
+      {
+        "a": "made from plastic or metal",
+        "b": "often made from plastic or metal",
+        "jaccard": 0.833333
+      },
+      {
+        "a": "often made of wood or plastic",
+        "b": "often made of wood plastic or metal",
+        "jaccard": 0.857143
+      },
+      {
+        "a": "parents might introduce this child to others as their boy",
+        "b": "parents might introduce this child to others as their girl",
+        "jaccard": 0.818182
+      },
+      {
+        "a": "they are eaten by birds and other small predators",
+        "b": "they are eaten by birds frogs and other predators",
+        "jaccard": 0.8
+      },
+      {
+        "a": "they are commonly made from metal plastic silicone or wood",
+        "b": "they are made from wood metal or plastic",
+        "jaccard": 0.8
+      },
+      {
+        "a": "they are made from wood metal or plastic",
+        "b": "they are often made from wood metal or plastic",
+        "jaccard": 0.888889
+      },
+      {
+        "a": "they are often small enough to hold in one hand",
+        "b": "they are small enough to hold in one hand",
+        "jaccard": 0.9
+      },
+      {
+        "a": "this child may grow up to become a father",
+        "b": "this child may grow up to become a mother",
+        "jaccard": 0.8
+      }
+    ]
+  },
+  "description_word_count": {
+    "5": 56,
+    "6": 227,
+    "7": 647,
+    "8": 1357,
+    "9": 1739,
+    "10": 1769,
+    "11": 1292,
+    "12": 733,
+    "13": 376,
+    "14": 147,
+    "15": 44,
+    "16": 11,
+    "17": 1,
+    "18": 1
+  },
+  "review": {
+    "automated_coverage": 1,
+    "independent_llm_description_coverage": 1,
+    "human_review_coverage": 0,
+    "revised_pairs": 337,
+    "reviewer_models": [
+      "deepseek/deepseek-v4.1-flash-1017",
+      "tencent/hy4-flash"
+    ],
+    "author_models": [
+      "deepseek/deepseek-v4.1-flash-1017",
+      "tencent/hy4-flash"
+    ]
+  },
+  "limitations": [
+    "LLM review is fallible and is not human participant validation.",
+    "Lexical uniqueness and low near-duplicate rates do not establish semantic or statistical independence.",
+    "The concept normalisation table covers named lexical variants, not all synonymous or overlapping concepts.",
+    "No empirical task difficulty labels are inferred from lexical similarity."
+  ]
+}

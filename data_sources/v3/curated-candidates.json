@@ -1,0 +1,4102 @@
+[
+  {
+    "words": [
+      "SOFA",
+      "ARMCHAIR"
+    ],
+    "category": "home furniture",
+    "sense_notes": "A multi-person upholstered seat and a single-person upholstered seat.",
+    "relationship": "Related seating with contrasting capacity.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BED",
+      "HAMMOCK"
+    ],
+    "category": "home furniture",
+    "sense_notes": "A conventional mattress-supporting bed and a suspended fabric or rope sleeping sling.",
+    "relationship": "Different supports for resting or sleeping.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WARDROBE",
+      "CHEST OF DRAWERS"
+    ],
+    "category": "home furniture",
+    "sense_notes": "A tall clothes cupboard with hanging space and a low unit of sliding drawers.",
+    "relationship": "Contrasting ways to store clothing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DESK",
+      "DINING TABLE"
+    ],
+    "category": "home furniture",
+    "sense_notes": "A work desk and a table intended for shared meals.",
+    "relationship": "Related flat-surface furniture with different primary uses.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STOOL",
+      "BENCH"
+    ],
+    "category": "home furniture",
+    "sense_notes": "A small usually single-person backless seat and a long shared seat.",
+    "relationship": "Different forms of simple seating.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CUPBOARD",
+      "SHELF"
+    ],
+    "category": "home storage",
+    "sense_notes": "An enclosed storage cabinet and an individual horizontal storage ledge.",
+    "relationship": "Enclosed versus open storage structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CURTAIN",
+      "WINDOW BLIND"
+    ],
+    "category": "window coverings",
+    "sense_notes": "A hanging fabric curtain and a slatted or rolling window blind.",
+    "relationship": "Different adjustable window coverings.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CARPET",
+      "FLOOR TILE"
+    ],
+    "category": "floor coverings",
+    "sense_notes": "Textile floor covering and a hard individual flooring tile.",
+    "relationship": "Soft versus hard floor materials.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PILLOW",
+      "DUVET"
+    ],
+    "category": "bedding",
+    "sense_notes": "A head-supporting bed pillow and a filled bed covering.",
+    "relationship": "Different bedding functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MIRROR",
+      "PAINTING"
+    ],
+    "category": "wall objects",
+    "sense_notes": "A reflecting mirror and an image made with paint.",
+    "relationship": "Different objects that present visible images.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WALL CLOCK",
+      "CALENDAR"
+    ],
+    "category": "household timekeeping",
+    "sense_notes": "A wall-mounted time-of-day clock and a date calendar.",
+    "relationship": "Time of day versus dates.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CANDLE",
+      "DESK LAMP"
+    ],
+    "category": "household lighting",
+    "sense_notes": "A wax candle with a wick and an electric desk light.",
+    "relationship": "Combustion versus electrical lighting.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COAT RACK",
+      "SHOE RACK"
+    ],
+    "category": "home storage",
+    "sense_notes": "A rack for hanging outer garments and a rack for storing footwear.",
+    "relationship": "Different clothing-storage structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DOORMAT",
+      "DOORSTOP"
+    ],
+    "category": "door accessories",
+    "sense_notes": "A floor mat used near an entrance and an object that holds or limits a door.",
+    "relationship": "Different entrance accessories.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BOOKCASE",
+      "NOTICEBOARD"
+    ],
+    "category": "home furnishings",
+    "sense_notes": "Furniture for storing books and a board for displaying pinned notices.",
+    "relationship": "Storage versus public display of written material.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COFFEE TABLE",
+      "TV STAND"
+    ],
+    "category": "living room furniture",
+    "sense_notes": "A low table near seating and furniture supporting a television.",
+    "relationship": "Different living-room support surfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WINDOW",
+      "DOOR"
+    ],
+    "category": "building fixtures",
+    "sense_notes": "A glazed opening and a movable entrance barrier.",
+    "relationship": "Different openings in a building.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STAIRCASE",
+      "LADDER"
+    ],
+    "category": "access equipment",
+    "sense_notes": "A fixed flight of steps and a portable climbing frame with rungs.",
+    "relationship": "Different ways to reach another height.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BALCONY",
+      "PORCH"
+    ],
+    "category": "building features",
+    "sense_notes": "An elevated exterior platform and a sheltered entrance area.",
+    "relationship": "Different outdoor parts of a building.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FIREPLACE",
+      "RADIATOR"
+    ],
+    "category": "home heating",
+    "sense_notes": "A hearth for a fire and a conventional central-heating radiator.",
+    "relationship": "Different room-heating fixtures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FORK",
+      "SPOON"
+    ],
+    "category": "dining utensils",
+    "sense_notes": "A pronged dining utensil and a small bowl-shaped eating utensil.",
+    "relationship": "Piercing versus scooping food.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KITCHEN KNIFE",
+      "VEGETABLE PEELER"
+    ],
+    "category": "food preparation",
+    "sense_notes": "A general kitchen cutting blade and a tool for removing thin skins.",
+    "relationship": "Different food-cutting tasks.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WHISK",
+      "SPATULA"
+    ],
+    "category": "food preparation",
+    "sense_notes": "A wire mixing whisk and a flat lifting or spreading spatula.",
+    "relationship": "Mixing versus lifting or spreading food.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LADLE",
+      "TONGS"
+    ],
+    "category": "food serving",
+    "sense_notes": "A deep serving scoop and a pair of gripping arms.",
+    "relationship": "Serving liquid versus gripping pieces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SIEVE",
+      "COLANDER"
+    ],
+    "category": "food preparation",
+    "sense_notes": "A fine-mesh kitchen sieve and a bowl-shaped coarse-hole drainer.",
+    "relationship": "Different forms of straining equipment.",
+    "quality_concerns": [
+      "Some draining uses overlap; clues should distinguish construction rather than purpose alone."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GRATER",
+      "POTATO MASHER"
+    ],
+    "category": "food preparation",
+    "sense_notes": "A perforated shredding tool and a pressing tool for cooked food.",
+    "relationship": "Shredding versus crushing food.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ROLLING PIN",
+      "PASTRY BRUSH"
+    ],
+    "category": "baking tools",
+    "sense_notes": "A cylindrical dough roller and a brush used to apply liquid to food.",
+    "relationship": "Different pastry preparation tools.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CORKSCREW",
+      "NUTCRACKER"
+    ],
+    "category": "kitchen tools",
+    "sense_notes": "A spiral tool for extracting a cork and a tool for breaking a hard nut shell.",
+    "relationship": "Different leverage-based kitchen tools.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CAN OPENER",
+      "KITCHEN SHEARS"
+    ],
+    "category": "kitchen tools",
+    "sense_notes": "A tool that opens metal food cans and heavy food-preparation scissors.",
+    "relationship": "Different kitchen cutting mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MEASURING JUG",
+      "KITCHEN SCALE"
+    ],
+    "category": "kitchen measurement",
+    "sense_notes": "A graduated liquid jug and a device for measuring ingredient mass.",
+    "relationship": "Volume versus mass measurement.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CUTTING BOARD",
+      "TRIVET"
+    ],
+    "category": "kitchen surfaces",
+    "sense_notes": "A surface for cutting food and a heat-protective stand under cookware.",
+    "relationship": "Different protective kitchen supports.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SAUCEPAN",
+      "FRYING PAN"
+    ],
+    "category": "cookware",
+    "sense_notes": "A deep handled cooking pan and a shallow broad frying pan.",
+    "relationship": "Contrasting cookware shapes and uses.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WOK",
+      "CASSEROLE DISH"
+    ],
+    "category": "cookware",
+    "sense_notes": "A deep curved stir-frying vessel and an oven-safe lidded baking dish.",
+    "relationship": "Stovetop tossing versus enclosed oven cooking.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KETTLE",
+      "TEAPOT"
+    ],
+    "category": "drink preparation",
+    "sense_notes": "A vessel for boiling water and a vessel for infusing and serving tea.",
+    "relationship": "Heating water versus brewing leaves.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOASTER",
+      "WAFFLE IRON"
+    ],
+    "category": "kitchen appliances",
+    "sense_notes": "A bread-browning appliance and a patterned heated batter press.",
+    "relationship": "Different breakfast cooking appliances.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CONVENTIONAL OVEN",
+      "MICROWAVE"
+    ],
+    "category": "kitchen appliances",
+    "sense_notes": "A conventional hot-air baking oven and a microwave cooking appliance.",
+    "relationship": "Different food-heating mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "REFRIGERATOR",
+      "FREEZER"
+    ],
+    "category": "food storage appliances",
+    "sense_notes": "A chilled-food compartment and a below-freezing food-storage compartment.",
+    "relationship": "Different storage temperatures.",
+    "quality_concerns": [
+      "Combined appliances exist; clues must refer to the named compartment or function."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GRINDING MORTAR",
+      "PESTLE"
+    ],
+    "category": "food preparation",
+    "sense_notes": "The bowl used for grinding and the hand-held grinding implement.",
+    "relationship": "Complementary parts of a grinding set.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RICE COOKER",
+      "DEEP FRYER"
+    ],
+    "category": "kitchen appliances",
+    "sense_notes": "An appliance for cooking grains in water and an appliance for frying in hot oil.",
+    "relationship": "Different cooking media.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CUP",
+      "PLATE"
+    ],
+    "category": "tableware",
+    "sense_notes": "A small drinking vessel and a flat dish for food.",
+    "relationship": "Drinking versus supporting food.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WINE GLASS",
+      "SHOT GLASS"
+    ],
+    "category": "drinkware",
+    "sense_notes": "A stemmed glass for wine and a small glass for a measured spirit serving.",
+    "relationship": "Different drinking-glass forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BOWL",
+      "PLATTER"
+    ],
+    "category": "tableware",
+    "sense_notes": "A deep open dish and a broad shallow serving dish.",
+    "relationship": "Holding contents versus displaying a shared serving.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "NAPKIN",
+      "TABLECLOTH"
+    ],
+    "category": "table linens",
+    "sense_notes": "A small cloth used by a diner and a cloth covering a dining table.",
+    "relationship": "Personal versus table covering.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "THERMOS",
+      "PITCHER"
+    ],
+    "category": "drink containers",
+    "sense_notes": "An insulated vacuum flask and a broad pouring jug.",
+    "relationship": "Temperature retention versus easy serving.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LUNCHBOX",
+      "PICNIC BASKET"
+    ],
+    "category": "food containers",
+    "sense_notes": "A compact packed-meal box and a basket used for an outdoor meal.",
+    "relationship": "Different portable meal containers.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SALT SHAKER",
+      "PEPPER MILL"
+    ],
+    "category": "table accessories",
+    "sense_notes": "A perforated seasoning dispenser and a hand-operated spice grinder.",
+    "relationship": "Dispensing grains versus grinding them.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SUGAR BOWL",
+      "BUTTER DISH"
+    ],
+    "category": "table accessories",
+    "sense_notes": "A small bowl for granulated sweetener and a covered dish for a solid dairy spread.",
+    "relationship": "Different tabletop food holders.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SERVING TRAY",
+      "CAKE STAND"
+    ],
+    "category": "serving equipment",
+    "sense_notes": "A flat portable tray and a raised support for displaying a baked dessert.",
+    "relationship": "Transporting versus elevated display.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PAPER STRAW",
+      "TOOTHPICK"
+    ],
+    "category": "table accessories",
+    "sense_notes": "A hollow drinking tube and a thin pointed stick for teeth or small food pieces.",
+    "relationship": "Different small dining accessories.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BROOM",
+      "MOP"
+    ],
+    "category": "household cleaning",
+    "sense_notes": "A dry sweeping brush and an absorbent floor-washing tool.",
+    "relationship": "Dry sweeping versus wet cleaning.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "VACUUM CLEANER",
+      "DUSTPAN"
+    ],
+    "category": "household cleaning",
+    "sense_notes": "A powered suction cleaner and a small pan for collected sweepings.",
+    "relationship": "Suction versus manual debris collection.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SPONGE",
+      "DUSTING CLOTH"
+    ],
+    "category": "household cleaning",
+    "sense_notes": "A porous absorbent cleaning pad and a soft cloth used to remove dust.",
+    "relationship": "Different cleaning materials.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BUCKET",
+      "SPRAY BOTTLE"
+    ],
+    "category": "household containers",
+    "sense_notes": "An open handled vessel and a bottle that dispenses a mist.",
+    "relationship": "Bulk holding versus fine liquid dispensing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SOAP",
+      "SHAMPOO"
+    ],
+    "category": "personal care",
+    "sense_notes": "Ordinary washing soap and a product formulated for cleaning hair.",
+    "relationship": "Different cleansing products.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOOTHBRUSH",
+      "DENTAL FLOSS"
+    ],
+    "category": "oral hygiene",
+    "sense_notes": "A bristled tooth-cleaning tool and a strand for cleaning between teeth.",
+    "relationship": "Different tooth-cleaning methods.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HAIRBRUSH",
+      "COMB"
+    ],
+    "category": "hair care",
+    "sense_notes": "A bristled grooming brush and a row of rigid grooming teeth.",
+    "relationship": "Different hair-arranging structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RAZOR",
+      "NAIL CLIPPER"
+    ],
+    "category": "personal care",
+    "sense_notes": "A shaving blade tool and a small lever-operated nail cutter.",
+    "relationship": "Different grooming cuts.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOWEL",
+      "BATHROBE"
+    ],
+    "category": "bathroom textiles",
+    "sense_notes": "An absorbent drying cloth and an absorbent garment worn after bathing.",
+    "relationship": "Drying cloth versus wearable covering.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BATHTUB",
+      "SHOWER HEAD"
+    ],
+    "category": "bathroom fixtures",
+    "sense_notes": "A bathing basin and a perforated water-spray fitting.",
+    "relationship": "Immersion versus directed water spray.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WASHBASIN",
+      "TOILET"
+    ],
+    "category": "bathroom fixtures",
+    "sense_notes": "A sink for washing and a sanitary fixture for waste.",
+    "relationship": "Different plumbed bathroom functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOILET PAPER",
+      "TISSUE BOX"
+    ],
+    "category": "paper hygiene",
+    "sense_notes": "A roll of sanitary paper and a dispenser containing facial tissues.",
+    "relationship": "Different paper-hygiene formats.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LAUNDRY BASKET",
+      "WASHING MACHINE"
+    ],
+    "category": "laundry",
+    "sense_notes": "A container for clothes awaiting washing and a powered clothes-washing appliance.",
+    "relationship": "Holding laundry versus cleaning it.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CLOTHES PEG",
+      "COAT HANGER"
+    ],
+    "category": "laundry accessories",
+    "sense_notes": "A clip securing clothing to a line and a shaped support for hanging a garment.",
+    "relationship": "Different ways to suspend clothing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CLOTHES IRON",
+      "IRONING BOARD"
+    ],
+    "category": "laundry equipment",
+    "sense_notes": "A heated pressing appliance and its padded supporting board.",
+    "relationship": "Active pressing tool versus support surface.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SEWING MACHINE",
+      "SEWING NEEDLE"
+    ],
+    "category": "sewing",
+    "sense_notes": "A powered or treadle stitching device and a hand-held sewing needle.",
+    "relationship": "Machine stitching versus hand stitching.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COAT BUTTON",
+      "ZIPPER"
+    ],
+    "category": "clothing fasteners",
+    "sense_notes": "A clothing button passed through a hole and an interlocking toothed fastener.",
+    "relationship": "Different garment closure mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SAFETY PIN",
+      "THIMBLE"
+    ],
+    "category": "sewing accessories",
+    "sense_notes": "A guarded fastening pin and a finger protector used while sewing.",
+    "relationship": "Fastening versus finger protection.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DETERGENT",
+      "FABRIC SOFTENER"
+    ],
+    "category": "laundry products",
+    "sense_notes": "A cleaning agent for laundry and a fabric-conditioning product.",
+    "relationship": "Different laundry additives.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SHIRT",
+      "JACKET"
+    ],
+    "category": "clothing",
+    "sense_notes": "An ordinary upper-body shirt and an outer jacket.",
+    "relationship": "Different layers of upper-body clothing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TROUSERS",
+      "SHORTS"
+    ],
+    "category": "clothing",
+    "sense_notes": "Full-length leg garments and short leg garments.",
+    "relationship": "Different leg coverage.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SKIRT",
+      "DRESS"
+    ],
+    "category": "clothing",
+    "sense_notes": "A garment hanging from the waist and a one-piece garment covering torso and lower body.",
+    "relationship": "Different garment coverage.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SWEATER",
+      "WAISTCOAT"
+    ],
+    "category": "clothing",
+    "sense_notes": "A knitted upper-body garment and a sleeveless tailored vest.",
+    "relationship": "Different upper-body garment forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SCARF",
+      "NECKTIE"
+    ],
+    "category": "clothing accessories",
+    "sense_notes": "A cloth wrapped around the neck and a narrow neck accessory tied at a collar.",
+    "relationship": "Warmth or draping versus a formal tied accessory.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FINGERED GLOVES",
+      "MITTENS"
+    ],
+    "category": "cold-weather clothing",
+    "sense_notes": "Hand coverings with separate finger sections and hand coverings with a shared finger compartment.",
+    "relationship": "Different finger enclosure.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SOCKS",
+      "TIGHTS"
+    ],
+    "category": "legwear",
+    "sense_notes": "Short foot coverings and a joined close-fitting waist-to-foot garment.",
+    "relationship": "Different extent of leg coverage.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BOOTS",
+      "SANDALS"
+    ],
+    "category": "footwear",
+    "sense_notes": "Tall enclosed footwear and open strapped footwear.",
+    "relationship": "Different foot enclosure.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SNEAKERS",
+      "SLIPPERS"
+    ],
+    "category": "footwear",
+    "sense_notes": "Athletic shoes and soft indoor footwear.",
+    "relationship": "Different intended walking settings.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HIGH HEELS",
+      "FLIP-FLOPS"
+    ],
+    "category": "footwear",
+    "sense_notes": "Shoes with an elevated heel and flat toe-post sandals.",
+    "relationship": "Different support structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BASEBALL CAP",
+      "BERET"
+    ],
+    "category": "headwear",
+    "sense_notes": "A soft cap with a projecting front visor and a round flat brimless hat.",
+    "relationship": "Different headwear shapes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HELMET",
+      "TURBAN"
+    ],
+    "category": "headwear",
+    "sense_notes": "A rigid protective head covering and a wrapped cloth head covering.",
+    "relationship": "Protection shell versus wrapped fabric.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SUNHAT",
+      "WOOL HAT"
+    ],
+    "category": "headwear",
+    "sense_notes": "A brimmed sun-shading hat and a knitted warm hat.",
+    "relationship": "Different weather protection.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BELT",
+      "TROUSER BRACES"
+    ],
+    "category": "clothing accessories",
+    "sense_notes": "A waist strap and shoulder straps supporting trousers.",
+    "relationship": "Different trouser-support mechanisms.",
+    "quality_concerns": [
+      "The second term is regional British English; check participant familiarity."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "APRON",
+      "OVERALLS"
+    ],
+    "category": "workwear",
+    "sense_notes": "A front protective covering and a joined protective garment covering the body and legs.",
+    "relationship": "Different coverage during work.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RAINCOAT",
+      "UMBRELLA"
+    ],
+    "category": "wet-weather equipment",
+    "sense_notes": "A waterproof outer garment and a hand-held overhead canopy.",
+    "relationship": "Wearable versus held rain protection.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PYJAMAS",
+      "NIGHTDRESS"
+    ],
+    "category": "nightwear",
+    "sense_notes": "A two-piece sleeping outfit and a single loose sleeping dress.",
+    "relationship": "Different nightwear forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "EARMUFFS",
+      "BALACLAVA"
+    ],
+    "category": "cold-weather clothing",
+    "sense_notes": "Insulated covers over the ears and a close-fitting covering around the head and neck.",
+    "relationship": "Different head coverage.",
+    "quality_concerns": [
+      "Check familiarity with the second word."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BACKPACK",
+      "HANDBAG"
+    ],
+    "category": "bags",
+    "sense_notes": "A bag carried on the back and a bag usually carried by hand or at the shoulder.",
+    "relationship": "Different carrying arrangements.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COIN PURSE",
+      "PASSPORT HOLDER"
+    ],
+    "category": "accessories",
+    "sense_notes": "A small money pouch and a protective cover for a travel document.",
+    "relationship": "Different personal-storage purposes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SUITCASE",
+      "DUFFEL BAG"
+    ],
+    "category": "travel bags",
+    "sense_notes": "A structured travel case and a flexible cylindrical travel bag.",
+    "relationship": "Different luggage construction.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SUNGLASSES",
+      "READING GLASSES"
+    ],
+    "category": "eyewear",
+    "sense_notes": "Tinted eyewear for bright light and corrective eyewear for near reading.",
+    "relationship": "Different optical purposes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BRACELET",
+      "NECKLACE"
+    ],
+    "category": "jewelry",
+    "sense_notes": "An ornament around the wrist and an ornament around the neck.",
+    "relationship": "Different jewelry placement.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FINGER RING",
+      "BROOCH"
+    ],
+    "category": "jewelry",
+    "sense_notes": "An ornament worn around a finger and a pin-fastened garment ornament.",
+    "relationship": "Different ways of wearing jewelry.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "EARRINGS",
+      "CUFFLINKS"
+    ],
+    "category": "jewelry",
+    "sense_notes": "Ear ornaments and fasteners for shirt cuffs.",
+    "relationship": "Different jewelry attachment points.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HAIR CLIP",
+      "HEADBAND"
+    ],
+    "category": "hair accessories",
+    "sense_notes": "A small gripping hair fastener and a band around the head.",
+    "relationship": "Different ways to hold hair.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PERFUME",
+      "DEODORANT"
+    ],
+    "category": "personal care products",
+    "sense_notes": "A fragrance product and a product intended to control body odor.",
+    "relationship": "Different personal-care functions.",
+    "quality_concerns": [
+      "Some formulations combine functions; avoid claims based only on fragrance."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WALKING STICK",
+      "CRUTCH"
+    ],
+    "category": "mobility aids",
+    "sense_notes": "A hand-held support cane and a support designed for greater weight-bearing assistance.",
+    "relationship": "Different walking-support forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BICYCLE",
+      "MOTORCYCLE"
+    ],
+    "category": "road vehicles",
+    "sense_notes": "A pedal-powered two-wheeler and an engine-powered two-wheeler.",
+    "relationship": "Different power sources.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CAR",
+      "BUS"
+    ],
+    "category": "road vehicles",
+    "sense_notes": "A small private passenger vehicle and a large public passenger vehicle.",
+    "relationship": "Different passenger capacities and uses.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "INTERCITY TRAIN",
+      "TRAM"
+    ],
+    "category": "rail transport",
+    "sense_notes": "A train for longer-distance travel and a street-running urban tram.",
+    "relationship": "Different rail-transport settings.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TAXI",
+      "AMBULANCE"
+    ],
+    "category": "road vehicles",
+    "sense_notes": "A hired passenger car and an emergency medical transport vehicle.",
+    "relationship": "Different passenger-transport services.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FIRE ENGINE",
+      "DELIVERY VAN"
+    ],
+    "category": "service vehicles",
+    "sense_notes": "An emergency firefighting vehicle and a goods-delivery vehicle.",
+    "relationship": "Different specialized road services.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TRACTOR",
+      "BULLDOZER"
+    ],
+    "category": "work vehicles",
+    "sense_notes": "A farm pulling vehicle and a tracked earth-pushing vehicle.",
+    "relationship": "Different heavy-work functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FORKLIFT",
+      "EXCAVATOR"
+    ],
+    "category": "work vehicles",
+    "sense_notes": "A load-lifting warehouse vehicle and a digging vehicle with an articulated arm.",
+    "relationship": "Lifting pallets versus digging earth.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KICK SCOOTER",
+      "SKATEBOARD"
+    ],
+    "category": "small wheeled transport",
+    "sense_notes": "A foot-propelled platform with handlebars and a wheeled board without handlebars.",
+    "relationship": "Different balance and steering arrangements.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ROLLER SKATES",
+      "ICE SKATES"
+    ],
+    "category": "recreational equipment",
+    "sense_notes": "Footwear with wheels and footwear with metal gliding blades.",
+    "relationship": "Different travel surfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "AIRPLANE",
+      "HELICOPTER"
+    ],
+    "category": "aircraft",
+    "sense_notes": "A conventional fixed-wing airplane and a rotorcraft capable of hovering.",
+    "relationship": "Different lift mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GLIDER",
+      "HOT-AIR BALLOON"
+    ],
+    "category": "aircraft",
+    "sense_notes": "An unpowered fixed-wing aircraft and an aircraft lifted by heated air.",
+    "relationship": "Aerodynamic lift versus buoyancy.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SPACE CAPSULE",
+      "LUNAR ROVER"
+    ],
+    "category": "space equipment",
+    "sense_notes": "An enclosed spacecraft cabin and a wheeled vehicle used on the Moon.",
+    "relationship": "Different forms of space exploration transport.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CANOE",
+      "KAYAK"
+    ],
+    "category": "paddled boats",
+    "sense_notes": "An open canoe normally using a single-bladed paddle and a kayak normally using a double-bladed paddle.",
+    "relationship": "Different paddling arrangements.",
+    "quality_concerns": [
+      "Real designs vary; avoid absolute open-deck claims."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SAILBOAT",
+      "ROWBOAT"
+    ],
+    "category": "small boats",
+    "sense_notes": "A small boat primarily propelled by wind and a boat primarily propelled by oars.",
+    "relationship": "Different ordinary propulsion methods.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SUBMARINE",
+      "HOVERCRAFT"
+    ],
+    "category": "water transport",
+    "sense_notes": "A vessel designed for submerged travel and a craft riding on an air cushion.",
+    "relationship": "Different relation to the water surface.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CATAMARAN",
+      "GONDOLA"
+    ],
+    "category": "boats",
+    "sense_notes": "A twin-hulled boat and a traditional narrow Venetian rowing boat.",
+    "relationship": "Different hull structures.",
+    "quality_concerns": [
+      "The second concept may depend on travel or cultural familiarity."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CRUISE SHIP",
+      "TUGBOAT"
+    ],
+    "category": "ships",
+    "sense_notes": "A large leisure passenger ship and a compact vessel for maneuvering other vessels.",
+    "relationship": "Passenger leisure versus towing assistance.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ANCHOR",
+      "PROPELLER"
+    ],
+    "category": "boat equipment",
+    "sense_notes": "A device that holds a vessel in place and a rotating thrust-producing device.",
+    "relationship": "Holding position versus producing motion.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "OAR",
+      "LIFE JACKET"
+    ],
+    "category": "boating equipment",
+    "sense_notes": "A levered rowing implement and a wearable buoyancy aid.",
+    "relationship": "Propulsion versus flotation safety.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STEERING WHEEL",
+      "SEAT BELT"
+    ],
+    "category": "vehicle interior",
+    "sense_notes": "A circular steering control and a passenger restraint strap.",
+    "relationship": "Direction control versus restraint.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KEYBOARD",
+      "COMPUTER MOUSE"
+    ],
+    "category": "computer input",
+    "sense_notes": "A typing device and a pointing device.",
+    "relationship": "Different computer input actions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MONITOR",
+      "PRINTER"
+    ],
+    "category": "computer output",
+    "sense_notes": "An electronic display and a device producing paper output.",
+    "relationship": "Screen display versus physical output.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SCANNER",
+      "PHOTOCOPIER"
+    ],
+    "category": "document equipment",
+    "sense_notes": "A device digitizing physical pages and a machine reproducing pages on paper.",
+    "relationship": "Digital capture versus paper copying.",
+    "quality_concerns": [
+      "Multifunction devices combine these functions; clues must refer to the named operation."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LAPTOP",
+      "TABLET COMPUTER"
+    ],
+    "category": "portable computers",
+    "sense_notes": "A folding computer with an attached keyboard and a flat touch-screen computer.",
+    "relationship": "Different portable-computer forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SMARTPHONE",
+      "LANDLINE TELEPHONE"
+    ],
+    "category": "communication devices",
+    "sense_notes": "A handheld mobile computing phone and a fixed-line telephone.",
+    "relationship": "Different communication connections and forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CAMERA",
+      "BINOCULARS"
+    ],
+    "category": "optical equipment",
+    "sense_notes": "An image-recording device and a paired-eye distant-viewing instrument.",
+    "relationship": "Recording images versus viewing directly.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TELESCOPE",
+      "MICROSCOPE"
+    ],
+    "category": "optical equipment",
+    "sense_notes": "An instrument for viewing distant objects and one for viewing very small objects.",
+    "relationship": "Different observational scales.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HEADPHONES",
+      "LOUDSPEAKER"
+    ],
+    "category": "audio equipment",
+    "sense_notes": "Ear-worn sound output and room-facing sound output.",
+    "relationship": "Personal versus shared listening.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MICROPHONE",
+      "MEGAPHONE"
+    ],
+    "category": "audio equipment",
+    "sense_notes": "A sound-input transducer and a directional voice-amplifying device.",
+    "relationship": "Capturing versus projecting sound.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RADIO",
+      "TELEVISION"
+    ],
+    "category": "media devices",
+    "sense_notes": "An audio broadcast receiver and an audiovisual broadcast display.",
+    "relationship": "Different broadcast output modes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "REMOTE CONTROL",
+      "GAME CONTROLLER"
+    ],
+    "category": "electronic controls",
+    "sense_notes": "A hand-held appliance control and a hand-held video-game input device.",
+    "relationship": "Different control purposes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "USB FLASH DRIVE",
+      "MEMORY CARD"
+    ],
+    "category": "data storage",
+    "sense_notes": "A portable storage device with a USB connector and a small removable storage card.",
+    "relationship": "Different storage interfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CD",
+      "VINYL RECORD"
+    ],
+    "category": "recorded media",
+    "sense_notes": "An optical disc and a grooved analog audio disc.",
+    "relationship": "Different recording and playback mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WALL CHARGER",
+      "POWER BANK"
+    ],
+    "category": "electrical accessories",
+    "sense_notes": "A mains-powered charging adapter and a portable rechargeable energy store.",
+    "relationship": "External supply conversion versus stored portable power.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LIGHT BULB",
+      "BATTERY"
+    ],
+    "category": "electrical objects",
+    "sense_notes": "An electric light source and an electrochemical energy source.",
+    "relationship": "Producing light versus supplying electrical energy.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FLASHLIGHT",
+      "LASER POINTER"
+    ],
+    "category": "handheld lights",
+    "sense_notes": "A broad-beam portable lamp and a narrow-beam pointing light.",
+    "relationship": "Illumination versus pointing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ELECTRIC FAN",
+      "AIR CONDITIONER"
+    ],
+    "category": "climate control",
+    "sense_notes": "An air-moving fan and a refrigerant-based room-cooling appliance.",
+    "relationship": "Air circulation versus heat removal.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SPACE HEATER",
+      "DEHUMIDIFIER"
+    ],
+    "category": "climate control",
+    "sense_notes": "A room-warming appliance and a moisture-removal appliance.",
+    "relationship": "Temperature versus moisture control.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DOORBELL",
+      "SMOKE ALARM"
+    ],
+    "category": "household signals",
+    "sense_notes": "An entrance notification device and a smoke-detection alarm.",
+    "relationship": "Different alert triggers.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HAMMER",
+      "SCREWDRIVER"
+    ],
+    "category": "hand tools",
+    "sense_notes": "A nail-striking tool and a recessed-screw turning tool.",
+    "relationship": "Impact versus rotation.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WRENCH",
+      "PLIERS"
+    ],
+    "category": "hand tools",
+    "sense_notes": "A nut-and-bolt turning tool and a squeezing gripping tool.",
+    "relationship": "Different jaw actions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HANDSAW",
+      "POWER DRILL"
+    ],
+    "category": "workshop tools",
+    "sense_notes": "A manually moved toothed cutting blade and a powered hole-boring tool.",
+    "relationship": "Cutting apart versus boring holes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "AXE",
+      "PICKAXE"
+    ],
+    "category": "outdoor tools",
+    "sense_notes": "A wood-chopping wedge tool and a pointed hard-ground breaking tool.",
+    "relationship": "Different materials and head forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SHOVEL",
+      "RAKE"
+    ],
+    "category": "garden tools",
+    "sense_notes": "A soil-lifting scoop and a toothed ground-gathering tool.",
+    "relationship": "Scooping versus gathering.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HOE",
+      "GARDEN FORK"
+    ],
+    "category": "garden tools",
+    "sense_notes": "A transverse weeding blade and a pronged digging implement.",
+    "relationship": "Cutting weeds versus loosening soil.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TROWEL",
+      "PRUNING SHEARS"
+    ],
+    "category": "garden tools",
+    "sense_notes": "A small hand digging scoop and plant-stem cutting shears.",
+    "relationship": "Digging versus trimming plants.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WATERING CAN",
+      "GARDEN HOSE"
+    ],
+    "category": "watering equipment",
+    "sense_notes": "A portable water vessel with a spout and a flexible water-supply tube.",
+    "relationship": "Carried water versus connected water supply.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WHEELBARROW",
+      "LAWN MOWER"
+    ],
+    "category": "garden equipment",
+    "sense_notes": "A single-wheel load carrier and a grass-cutting machine.",
+    "relationship": "Moving material versus cutting grass.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SCREW",
+      "NAIL"
+    ],
+    "category": "fasteners",
+    "sense_notes": "A threaded shaft fastener and a smooth driven fastener.",
+    "relationship": "Turning versus driving into material.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FASTENING NUT",
+      "BOLT"
+    ],
+    "category": "fasteners",
+    "sense_notes": "An internally threaded fitting and a headed threaded shaft.",
+    "relationship": "Complementary threaded fasteners.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "METAL WASHER",
+      "RIVET"
+    ],
+    "category": "fasteners",
+    "sense_notes": "A flat ring used beneath a fastener and a permanently deformed joining pin.",
+    "relationship": "Load spreading versus permanent joining.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PADLOCK",
+      "DOOR KEY"
+    ],
+    "category": "security objects",
+    "sense_notes": "A portable lock with a shackle and a shaped object that opens a matching door lock.",
+    "relationship": "Locking device versus opening credential.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHAIN",
+      "ROPE"
+    ],
+    "category": "work materials",
+    "sense_notes": "A length of joined rigid links and a length of twisted or braided fibers.",
+    "relationship": "Different flexible load-bearing structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STAPLER",
+      "HOLE PUNCH"
+    ],
+    "category": "office tools",
+    "sense_notes": "A device fastening paper with wire and one cutting holes in paper.",
+    "relationship": "Different ways to prepare or join pages.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TAPE MEASURE",
+      "SPIRIT LEVEL"
+    ],
+    "category": "measurement tools",
+    "sense_notes": "A flexible distance scale and a bubble-based leveling instrument.",
+    "relationship": "Length versus level measurement.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PAINTBRUSH",
+      "PAINT ROLLER"
+    ],
+    "category": "decorating tools",
+    "sense_notes": "A bristled paint applicator and a cylindrical rolling paint applicator.",
+    "relationship": "Different paint-application surfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SANDPAPER",
+      "METAL FILE"
+    ],
+    "category": "finishing tools",
+    "sense_notes": "An abrasive-coated sheet and a toothed rigid metal finishing tool.",
+    "relationship": "Different abrasion structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PENCIL",
+      "BALLPOINT PEN"
+    ],
+    "category": "writing tools",
+    "sense_notes": "A graphite-core writing implement and an ink implement with a tiny rolling ball.",
+    "relationship": "Solid graphite versus delivered ink.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CRAYON",
+      "CHARCOAL"
+    ],
+    "category": "drawing materials",
+    "sense_notes": "A wax-based coloring stick and a carbon drawing stick.",
+    "relationship": "Different solid drawing materials.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HIGHLIGHTER",
+      "WHITEBOARD MARKER"
+    ],
+    "category": "writing tools",
+    "sense_notes": "A translucent text-emphasis pen and an erasable board-writing pen.",
+    "relationship": "Different ink functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHALK",
+      "OIL PASTEL"
+    ],
+    "category": "drawing materials",
+    "sense_notes": "A mineral classroom marking stick and an oil-and-wax pigment stick.",
+    "relationship": "Different marking binders and textures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ERASER",
+      "PENCIL SHARPENER"
+    ],
+    "category": "stationery",
+    "sense_notes": "A graphite-removal tool and a tool that reshapes a pencil point.",
+    "relationship": "Correcting marks versus restoring a point.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RULER",
+      "PROTRACTOR"
+    ],
+    "category": "school measurement",
+    "sense_notes": "A straight length scale and an angle-measuring scale.",
+    "relationship": "Length versus angle measurement.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DRAWING COMPASS",
+      "MAGNIFYING GLASS"
+    ],
+    "category": "school tools",
+    "sense_notes": "A hinged circle-drawing tool and a handheld magnifying lens.",
+    "relationship": "Constructing a figure versus enlarging a view.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "NOTEBOOK",
+      "TEXTBOOK"
+    ],
+    "category": "school books",
+    "sense_notes": "A book of blank or ruled pages and a published instructional book.",
+    "relationship": "Recording personal writing versus reading instruction.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DICTIONARY",
+      "ATLAS"
+    ],
+    "category": "reference books",
+    "sense_notes": "A word-reference book and a book of maps.",
+    "relationship": "Different reference content.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "NEWSPAPER",
+      "MAGAZINE"
+    ],
+    "category": "print publications",
+    "sense_notes": "A periodically issued news paper and a bound or stapled periodical magazine.",
+    "relationship": "Different conventional publication forms.",
+    "quality_concerns": [
+      "Publishing frequency and paper quality vary; avoid relying on one absolute feature."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ENVELOPE",
+      "POSTCARD"
+    ],
+    "category": "postal stationery",
+    "sense_notes": "A folded enclosure for a letter and a card mailed without an envelope.",
+    "relationship": "Enclosed versus exposed correspondence.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "POSTAGE STAMP",
+      "ADDRESS LABEL"
+    ],
+    "category": "postal stationery",
+    "sense_notes": "A mark showing paid postage and a label naming a destination.",
+    "relationship": "Different information on mail.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PAPERCLIP",
+      "BINDER CLIP"
+    ],
+    "category": "office fasteners",
+    "sense_notes": "A bent-wire paper holder and a spring-jaw stack holder.",
+    "relationship": "Different removable paper-clamping forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FOLDER",
+      "RING BINDER"
+    ],
+    "category": "document storage",
+    "sense_notes": "A folded document cover and a document holder with opening metal rings.",
+    "relationship": "Different page-storage mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CLIPBOARD",
+      "WHITEBOARD"
+    ],
+    "category": "office boards",
+    "sense_notes": "A portable writing support with a clip and a reusable erasable display board.",
+    "relationship": "Supporting paper versus writing on a surface.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CORRECTION TAPE",
+      "GLUE STICK"
+    ],
+    "category": "stationery",
+    "sense_notes": "An opaque error-covering strip dispenser and a solid adhesive applicator.",
+    "relationship": "Covering marks versus attaching surfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RUBBER BAND",
+      "ADHESIVE TAPE"
+    ],
+    "category": "stationery",
+    "sense_notes": "An elastic loop and a sticky strip.",
+    "relationship": "Elastic binding versus adhesion.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CALCULATOR",
+      "ABACUS"
+    ],
+    "category": "arithmetic tools",
+    "sense_notes": "An electronic calculating device and a frame of movable counting beads.",
+    "relationship": "Electronic versus manual calculation.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHESSBOARD",
+      "DOMINOES"
+    ],
+    "category": "tabletop games",
+    "sense_notes": "An alternating-square game board and a set of marked rectangular game tiles.",
+    "relationship": "Different tabletop game materials.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "JIGSAW PUZZLE",
+      "PLAYING CARDS"
+    ],
+    "category": "tabletop games",
+    "sense_notes": "Interlocking image pieces and a deck of printed game cards.",
+    "relationship": "Image assembly versus card play.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DOLL",
+      "TEDDY BEAR"
+    ],
+    "category": "toys",
+    "sense_notes": "A human-shaped play figure and a stuffed bear toy.",
+    "relationship": "Different toy figures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "YO-YO",
+      "SPINNING TOP"
+    ],
+    "category": "toys",
+    "sense_notes": "A spool toy on a string and a balanced spinning toy.",
+    "relationship": "Different spinning-toy mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KITE",
+      "PAPER AIRPLANE"
+    ],
+    "category": "flying toys",
+    "sense_notes": "A tethered wind-supported toy and a folded paper glider.",
+    "relationship": "Tethered versus freely thrown flight.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MARBLES",
+      "BUILDING BLOCKS"
+    ],
+    "category": "toys",
+    "sense_notes": "Small glass game balls and pieces used to construct toy structures.",
+    "relationship": "Rolling game pieces versus construction pieces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOY ROBOT",
+      "ROCKING HORSE"
+    ],
+    "category": "toys",
+    "sense_notes": "A robot-shaped play figure and a ride-on horse-shaped rocking toy.",
+    "relationship": "Different imaginative-play objects.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HAND PUPPET",
+      "SHADOW SCREEN"
+    ],
+    "category": "theatrical play",
+    "sense_notes": "A figure operated with a hand inside and a screen used to display silhouettes.",
+    "relationship": "Performer object versus projection surface.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PARTY BALLOON",
+      "BUBBLE WAND"
+    ],
+    "category": "party toys",
+    "sense_notes": "An inflated decorative balloon and a ring tool that forms soap bubbles.",
+    "relationship": "Enclosed inflated skin versus temporary liquid films.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KALEIDOSCOPE",
+      "SNOW GLOBE"
+    ],
+    "category": "visual toys",
+    "sense_notes": "A tube producing mirrored patterns and a transparent ornament with floating particles.",
+    "relationship": "Different enclosed visual displays.",
+    "quality_concerns": [
+      "Check familiarity with the first word."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PALETTE",
+      "EASEL"
+    ],
+    "category": "art equipment",
+    "sense_notes": "A surface for mixing paint and a support holding artwork upright.",
+    "relationship": "Different painter's tools.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SKETCHBOOK",
+      "CANVAS"
+    ],
+    "category": "art materials",
+    "sense_notes": "A bound collection of drawing pages and a stretched painting fabric.",
+    "relationship": "Different supports for making artwork.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PIANO",
+      "GUITAR"
+    ],
+    "category": "musical instruments",
+    "sense_notes": "A keyed hammer-string instrument and a fretted plucked-string instrument.",
+    "relationship": "Different ways to sound and control strings.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "VIOLIN",
+      "CELLO"
+    ],
+    "category": "musical instruments",
+    "sense_notes": "A small shoulder-held bowed instrument and a larger floor-supported bowed instrument.",
+    "relationship": "Different sizes and playing postures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FLUTE",
+      "TRUMPET"
+    ],
+    "category": "musical instruments",
+    "sense_notes": "A side-blown orchestral wind instrument and a lip-buzzed valved brass instrument.",
+    "relationship": "Different sound-production mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HARP",
+      "ACCORDION"
+    ],
+    "category": "musical instruments",
+    "sense_notes": "A frame of plucked strings and a bellows-driven free-reed instrument.",
+    "relationship": "Different musical structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DRUM",
+      "XYLOPHONE"
+    ],
+    "category": "percussion",
+    "sense_notes": "A struck membrane instrument and a set of tuned struck bars.",
+    "relationship": "Membrane versus bar vibration.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CYMBALS",
+      "TAMBOURINE"
+    ],
+    "category": "percussion",
+    "sense_notes": "Metal percussion plates and a handheld frame with jingles.",
+    "relationship": "Different percussion construction.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CLARINET",
+      "SAXOPHONE"
+    ],
+    "category": "wind instruments",
+    "sense_notes": "A cylindrical single-reed woodwind and a conical single-reed instrument.",
+    "relationship": "Different wind-instrument bores and forms.",
+    "quality_concerns": [
+      "Both use single reeds; verify distinctions instead of treating reed use as specific."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TUBA",
+      "TROMBONE"
+    ],
+    "category": "brass instruments",
+    "sense_notes": "A large low brass instrument with valves and a brass instrument with a movable slide.",
+    "relationship": "Different pitch-control mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BANJO",
+      "UKULELE"
+    ],
+    "category": "string instruments",
+    "sense_notes": "A string instrument with a membrane-covered round body and a small wooden-bodied strummed instrument.",
+    "relationship": "Different string-instrument bodies.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TENNIS RACKET",
+      "BASEBALL BAT"
+    ],
+    "category": "sports equipment",
+    "sense_notes": "A strung striking frame and a solid bat for a pitched ball.",
+    "relationship": "Different striking surfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SOCCER BALL",
+      "RUGBY BALL"
+    ],
+    "category": "sports equipment",
+    "sense_notes": "A spherical football and an elongated oval game ball.",
+    "relationship": "Different ball shapes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GOLF CLUB",
+      "HOCKEY STICK"
+    ],
+    "category": "sports equipment",
+    "sense_notes": "A club for striking a stationary small ball and a stick for guiding and striking a game puck or ball.",
+    "relationship": "Different striking-tool forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SHUTTLECOCK",
+      "TENNIS BALL"
+    ],
+    "category": "sports equipment",
+    "sense_notes": "A skirted light projectile and a felt-covered bouncing ball.",
+    "relationship": "Different flight and bounce behavior.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SKIS",
+      "SNOWBOARD"
+    ],
+    "category": "snow sports",
+    "sense_notes": "Two narrow sliding runners and one broad snow-riding board.",
+    "relationship": "Different snow-travel equipment.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SWIMMING GOGGLES",
+      "SNORKEL"
+    ],
+    "category": "water sports",
+    "sense_notes": "Sealed eye covers and a breathing tube used at the surface.",
+    "relationship": "Vision protection versus air access.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DIVING FINS",
+      "SCUBA TANK"
+    ],
+    "category": "diving equipment",
+    "sense_notes": "Foot-mounted propulsion blades and a compressed breathing-gas cylinder.",
+    "relationship": "Movement assistance versus breathing supply.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BOXING GLOVES",
+      "FENCING MASK"
+    ],
+    "category": "protective sportswear",
+    "sense_notes": "Padded striking-hand protection and a mesh-covered face protector.",
+    "relationship": "Different protective coverage.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DUMBBELL",
+      "BARBELL"
+    ],
+    "category": "exercise equipment",
+    "sense_notes": "A short one-hand weight and a longer two-hand weighted bar.",
+    "relationship": "Different strength-training weight forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TREADMILL",
+      "EXERCISE BIKE"
+    ],
+    "category": "exercise machines",
+    "sense_notes": "A moving walking belt and a stationary pedaling machine.",
+    "relationship": "Different stationary exercise motions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SKIPPING ROPE",
+      "HULA HOOP"
+    ],
+    "category": "exercise toys",
+    "sense_notes": "A flexible jumping cord and a large rotating body hoop.",
+    "relationship": "Different rhythmic exercise objects.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BASEBALL GLOVE",
+      "CATCHER'S MASK"
+    ],
+    "category": "sports protection",
+    "sense_notes": "A padded catching hand covering and a face protector used behind the batter.",
+    "relationship": "Different baseball equipment functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GOALPOST",
+      "GOAL NET"
+    ],
+    "category": "sports structures",
+    "sense_notes": "A rigid goal-frame upright and a mesh behind the scoring opening.",
+    "relationship": "Complementary goal structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PUNCHING BAG",
+      "TRAMPOLINE"
+    ],
+    "category": "exercise equipment",
+    "sense_notes": "A suspended striking target and a stretched rebounding surface.",
+    "relationship": "Striking versus bouncing exercise.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PARACHUTE",
+      "HANG GLIDER"
+    ],
+    "category": "flight equipment",
+    "sense_notes": "A fabric canopy that slows descent and a wing-shaped personal gliding craft.",
+    "relationship": "Drag-supported descent versus gliding lift.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FISHING ROD",
+      "FISHING NET"
+    ],
+    "category": "fishing equipment",
+    "sense_notes": "A flexible pole controlling a hooked line and an open-mesh capture device.",
+    "relationship": "Different capture mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TENT",
+      "SLEEPING BAG"
+    ],
+    "category": "camping equipment",
+    "sense_notes": "A portable fabric shelter and an insulated sleeping enclosure.",
+    "relationship": "Shelter versus personal insulation.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CAMPING STOVE",
+      "COOL BOX"
+    ],
+    "category": "camping equipment",
+    "sense_notes": "A portable cooking burner and an insulated food-cooling container.",
+    "relationship": "Heating food versus keeping it cool.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WHISTLE",
+      "STOPWATCH"
+    ],
+    "category": "sports officials' tools",
+    "sense_notes": "A small blown signal device and an elapsed-time instrument.",
+    "relationship": "Signaling versus timing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "APPLE",
+      "PEAR"
+    ],
+    "category": "fruit",
+    "sense_notes": "The ordinary fresh edible tree fruits.",
+    "relationship": "Related seeded fruits with different characteristic forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ORANGE",
+      "LEMON"
+    ],
+    "category": "citrus fruit",
+    "sense_notes": "The sweet orange fruit and the sour yellow lemon fruit.",
+    "relationship": "Different citrus flavor and appearance profiles.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LIME",
+      "GRAPEFRUIT"
+    ],
+    "category": "citrus fruit",
+    "sense_notes": "The small green citrus fruit and the large bitter-sweet citrus fruit.",
+    "relationship": "Different citrus size and flavor profiles.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BANANA",
+      "PINEAPPLE"
+    ],
+    "category": "fruit",
+    "sense_notes": "The curved peelable fruit and the large composite fruit with a rough rind.",
+    "relationship": "Different tropical fruit structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PEACH",
+      "PLUM"
+    ],
+    "category": "stone fruit",
+    "sense_notes": "The familiar fuzzy-skinned stone fruit and the smooth-skinned stone fruit.",
+    "relationship": "Different stone-fruit surfaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHERRY",
+      "APRICOT"
+    ],
+    "category": "stone fruit",
+    "sense_notes": "The small stalked fruit and the larger velvety orange fruit.",
+    "relationship": "Different stone-fruit forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GRAPE",
+      "STRAWBERRY"
+    ],
+    "category": "fruit",
+    "sense_notes": "The small bunch-growing fruit and the red fleshy fruit with external achenes.",
+    "relationship": "Different fruit structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BLUEBERRY",
+      "RASPBERRY"
+    ],
+    "category": "berries",
+    "sense_notes": "The small blue-skinned berry and the red aggregate fruit.",
+    "relationship": "Different edible berry structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BLACKBERRY",
+      "CRANBERRY"
+    ],
+    "category": "berries",
+    "sense_notes": "The dark aggregate fruit and the tart red berry.",
+    "relationship": "Different edible fruits and growth forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WATERMELON",
+      "CANTALOUPE"
+    ],
+    "category": "melons",
+    "sense_notes": "The large watery red-fleshed melon and the orange-fleshed muskmelon.",
+    "relationship": "Different familiar melon types.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MANGO",
+      "PAPAYA"
+    ],
+    "category": "tropical fruit",
+    "sense_notes": "The fleshy fruit with a large flat stone and the fruit with a cavity of small dark seeds.",
+    "relationship": "Different tropical fruit interiors.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KIWI FRUIT",
+      "PASSION FRUIT"
+    ],
+    "category": "fruit",
+    "sense_notes": "The brown fuzzy fruit with green flesh and the rind-covered fruit with seedy pulp.",
+    "relationship": "Different fruit surfaces and interiors.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COCONUT",
+      "AVOCADO"
+    ],
+    "category": "fruit",
+    "sense_notes": "The hard fibrous-husked fruit and the soft oily-fleshed fruit with a large seed.",
+    "relationship": "Different high-fat plant foods.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FIG",
+      "DATE FRUIT"
+    ],
+    "category": "fruit",
+    "sense_notes": "The soft many-seeded fig and the sweet palm fruit.",
+    "relationship": "Different sweet fruits.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WALNUT",
+      "ALMOND"
+    ],
+    "category": "nuts",
+    "sense_notes": "The lobed kernel in a ridged shell and the elongated kernel in a pitted shell.",
+    "relationship": "Different edible nut forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PEANUT",
+      "CASHEW"
+    ],
+    "category": "nuts",
+    "sense_notes": "The ground-grown legume seed and the curved tree seed sold as a nut.",
+    "relationship": "Different familiar snack seeds.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PISTACHIO",
+      "HAZELNUT"
+    ],
+    "category": "nuts",
+    "sense_notes": "The greenish kernel in a split shell and the round kernel in a hard brown shell.",
+    "relationship": "Different edible nuts.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHESTNUT",
+      "PECAN"
+    ],
+    "category": "nuts",
+    "sense_notes": "The starchy glossy brown nut and the elongated oily nut.",
+    "relationship": "Different culinary nut textures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CARROT",
+      "RADISH"
+    ],
+    "category": "root vegetables",
+    "sense_notes": "The familiar long orange root and the small pungent root vegetable.",
+    "relationship": "Different root crop forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "POTATO",
+      "SWEET POTATO"
+    ],
+    "category": "root crops",
+    "sense_notes": "The starchy stem tuber and the unrelated sweet storage root.",
+    "relationship": "Different crop organs and culinary flavors.",
+    "quality_concerns": [
+      "The names overlap lexically; keep complete names out of clue text and verify distinction from names alone."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ONION",
+      "GARLIC"
+    ],
+    "category": "bulb vegetables",
+    "sense_notes": "A layered edible bulb and a bulb made of separate cloves.",
+    "relationship": "Different bulb structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LEEK",
+      "CELERY"
+    ],
+    "category": "vegetables",
+    "sense_notes": "A layered allium stalk and a bundle of crisp ribbed leaf stalks.",
+    "relationship": "Different edible stalk structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BROCCOLI",
+      "CAULIFLOWER"
+    ],
+    "category": "vegetables",
+    "sense_notes": "The green branching flower-bud crop and the compact pale curd crop.",
+    "relationship": "Different edible flowering heads.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CABBAGE",
+      "LETTUCE"
+    ],
+    "category": "leaf vegetables",
+    "sense_notes": "A dense leafy brassica head and a leafy salad crop.",
+    "relationship": "Different familiar leaf crops.",
+    "quality_concerns": [
+      "Many leaf characteristics overlap; avoid universal color or crunch claims."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CUCUMBER",
+      "COURGETTE"
+    ],
+    "category": "vegetables",
+    "sense_notes": "The watery salad fruit and the immature summer squash.",
+    "relationship": "Different culinary uses and fruit textures.",
+    "quality_concerns": [
+      "The second term is British English; zucchini is an equivalent regional name."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PUMPKIN",
+      "AUBERGINE"
+    ],
+    "category": "vegetables",
+    "sense_notes": "The large ribbed winter-squash fruit and the glossy purple egg-shaped fruit.",
+    "relationship": "Different culinary fruit structures.",
+    "quality_concerns": [
+      "The second term is British English; eggplant is an equivalent regional name."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOMATO",
+      "BELL PEPPER"
+    ],
+    "category": "vegetables",
+    "sense_notes": "The juicy many-seeded fruit and the hollow mild capsicum fruit.",
+    "relationship": "Different culinary fruit interiors.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PEAS",
+      "GREEN BEANS"
+    ],
+    "category": "vegetables",
+    "sense_notes": "The round seeds commonly removed from pods and the edible slender pods.",
+    "relationship": "Different parts harvested from legumes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ASPARAGUS",
+      "ARTICHOKE"
+    ],
+    "category": "vegetables",
+    "sense_notes": "Young edible shoots and a large edible flower bud.",
+    "relationship": "Different harvested plant organs.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BEETROOT",
+      "TURNIP"
+    ],
+    "category": "root vegetables",
+    "sense_notes": "The familiar dark red storage root and the pale round storage root.",
+    "relationship": "Different root vegetables.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MUSHROOM",
+      "EDIBLE SEAWEED"
+    ],
+    "category": "food ingredients",
+    "sense_notes": "Cultivated edible fungal bodies and edible marine algae.",
+    "relationship": "Different non-flowering food organisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BREAD",
+      "CAKE"
+    ],
+    "category": "baked foods",
+    "sense_notes": "An ordinary savory yeast loaf and a sweet batter-based cake.",
+    "relationship": "Different baked-food roles and structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BAGEL",
+      "PRETZEL"
+    ],
+    "category": "baked foods",
+    "sense_notes": "A dense boiled-then-baked ring and a twisted salted baked item.",
+    "relationship": "Different shaped breads.",
+    "quality_concerns": [
+      "Preparation methods overlap; do not treat water pretreatment alone as exclusive."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CROISSANT",
+      "DOUGHNUT"
+    ],
+    "category": "baked foods",
+    "sense_notes": "A flaky laminated crescent and a sweet fried ring or filled dough piece.",
+    "relationship": "Different pastry processes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BISCUIT",
+      "CRACKER"
+    ],
+    "category": "snack foods",
+    "sense_notes": "A crisp sweet British biscuit and a thin savory cracker.",
+    "relationship": "Different conventional snack flavors.",
+    "quality_concerns": [
+      "Biscuit has different regional meanings; use an explicit participant-visible sense if retained."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PANCAKE",
+      "WAFFLE"
+    ],
+    "category": "breakfast foods",
+    "sense_notes": "A flat griddle-cooked batter cake and a patterned iron-cooked batter cake.",
+    "relationship": "Different cooking surfaces and texture patterns.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BLUEBERRY MUFFIN",
+      "SCONE"
+    ],
+    "category": "baked foods",
+    "sense_notes": "A berry-filled batter muffin and a small crumbly quick-bread scone.",
+    "relationship": "Different breakfast baking forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PIZZA",
+      "SANDWICH"
+    ],
+    "category": "prepared foods",
+    "sense_notes": "A baked topped dough base and fillings held between bread slices.",
+    "relationship": "Different assembled meal structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PASTA",
+      "RICE"
+    ],
+    "category": "staple foods",
+    "sense_notes": "Dried or fresh dough shapes and cereal grains prepared for eating.",
+    "relationship": "Processed dough versus whole grains.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DUMPLING",
+      "SPRING ROLL"
+    ],
+    "category": "prepared foods",
+    "sense_notes": "A filled dough parcel and a filled thin-wrapper roll.",
+    "relationship": "Different wrapped-food forms.",
+    "quality_concerns": [
+      "Many regional variants exist; avoid one universal cooking method."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SUSHI",
+      "TACO"
+    ],
+    "category": "prepared foods",
+    "sense_notes": "Vinegared-rice Japanese food and a filled folded Mexican tortilla.",
+    "relationship": "Different recognizable prepared-food forms.",
+    "quality_concerns": [
+      "Cuisine familiarity should be assessed across participant populations."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SAUSAGE",
+      "BACON"
+    ],
+    "category": "meat products",
+    "sense_notes": "Ground seasoned meat in a casing and cured sliced pork belly or back.",
+    "relationship": "Different processed-meat structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HAM",
+      "SALAMI"
+    ],
+    "category": "meat products",
+    "sense_notes": "Cured whole pork leg meat and cured ground-meat sausage.",
+    "relationship": "Whole muscle versus ground cured meat.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STEAK",
+      "MEATBALL"
+    ],
+    "category": "meat dishes",
+    "sense_notes": "A solid cut of meat and a formed ball of ground meat.",
+    "relationship": "Cut muscle versus formed mince.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "EGG",
+      "CHEESE"
+    ],
+    "category": "protein foods",
+    "sense_notes": "An edible bird egg and a coagulated dairy product.",
+    "relationship": "Different animal-derived foods.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BUTTER",
+      "YOGURT"
+    ],
+    "category": "dairy foods",
+    "sense_notes": "A churned milk-fat product and a cultured milk product.",
+    "relationship": "Different dairy processing.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DAIRY CREAM",
+      "ICE CREAM"
+    ],
+    "category": "dairy foods",
+    "sense_notes": "Liquid milk fat-rich cream and a frozen churned dessert.",
+    "relationship": "Different dairy states and uses.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MILK",
+      "FRUIT JUICE"
+    ],
+    "category": "drinks",
+    "sense_notes": "Animal dairy milk and liquid extracted from fruit.",
+    "relationship": "Different beverage sources.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COFFEE",
+      "TEA"
+    ],
+    "category": "drinks",
+    "sense_notes": "Roasted-bean infusion and tea-leaf infusion.",
+    "relationship": "Different caffeinated plant beverages.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HOT CHOCOLATE",
+      "LEMONADE"
+    ],
+    "category": "drinks",
+    "sense_notes": "A warm cacao-flavored drink and a sweetened citrus drink.",
+    "relationship": "Different drink bases and typical serving styles.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COLA DRINK",
+      "SPARKLING WATER"
+    ],
+    "category": "drinks",
+    "sense_notes": "A flavored sweet carbonated drink and unflavored carbonated water.",
+    "relationship": "Different carbonated drinks.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HONEY",
+      "JAM"
+    ],
+    "category": "sweet spreads",
+    "sense_notes": "Bee-produced nectar concentrate and a cooked fruit preserve.",
+    "relationship": "Different sweet-spread origins.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MARMALADE",
+      "PEANUT BUTTER"
+    ],
+    "category": "spreads",
+    "sense_notes": "A citrus preserve containing peel and a ground roasted-legume spread.",
+    "relationship": "Different spread ingredients and textures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "KETCHUP",
+      "MUSTARD"
+    ],
+    "category": "condiments",
+    "sense_notes": "A tomato-based red sauce and a pungent seed-based paste.",
+    "relationship": "Different savory condiments.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MAYONNAISE",
+      "SOY SAUCE"
+    ],
+    "category": "condiments",
+    "sense_notes": "A pale egg-and-oil emulsion and a dark fermented savory liquid.",
+    "relationship": "Different condiment structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "VINEGAR",
+      "OLIVE OIL"
+    ],
+    "category": "cooking liquids",
+    "sense_notes": "An acidic fermented liquid and oil pressed from olives.",
+    "relationship": "Different salad-dressing components.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SALT",
+      "SUGAR"
+    ],
+    "category": "cooking ingredients",
+    "sense_notes": "Table sodium chloride and table sucrose.",
+    "relationship": "Different crystalline seasonings.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CINNAMON",
+      "VANILLA"
+    ],
+    "category": "flavorings",
+    "sense_notes": "Aromatic tree bark and cured aromatic orchid pods.",
+    "relationship": "Different baking flavoring sources.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GINGER",
+      "TURMERIC"
+    ],
+    "category": "spices",
+    "sense_notes": "A pungent pale rhizome and an orange rhizome yielding yellow pigment.",
+    "relationship": "Different cooking rhizomes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CLOVE",
+      "SAFFRON"
+    ],
+    "category": "spices",
+    "sense_notes": "A dried unopened flower bud and dried flower stigmas.",
+    "relationship": "Different floral spices.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BASIL",
+      "MINT"
+    ],
+    "category": "herbs",
+    "sense_notes": "Culinary basil leaves and culinary mint leaves.",
+    "relationship": "Different aromatic cooking herbs.",
+    "quality_concerns": [
+      "Aroma descriptions are culturally variable and should not be treated as objectively exclusive."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHILI",
+      "BLACK PEPPER"
+    ],
+    "category": "spices",
+    "sense_notes": "Hot capsicum fruit and dried pungent vine berries.",
+    "relationship": "Different sources of culinary heat.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHOCOLATE",
+      "CARAMEL"
+    ],
+    "category": "sweets",
+    "sense_notes": "A cacao-based confection and browned-sugar confection.",
+    "relationship": "Different sweet ingredients.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MARSHMALLOW",
+      "GUMMY BEAR"
+    ],
+    "category": "sweets",
+    "sense_notes": "A light aerated confection and a chewy molded gelatin confection.",
+    "relationship": "Different confection textures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "POPCORN",
+      "POTATO CRISPS"
+    ],
+    "category": "snacks",
+    "sense_notes": "Expanded heated corn kernels and thin fried potato slices.",
+    "relationship": "Different crisp snack structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CUSTARD",
+      "GELATIN DESSERT"
+    ],
+    "category": "desserts",
+    "sense_notes": "A thickened milk-based dessert and a set translucent gel dessert.",
+    "relationship": "Different setting and texture mechanisms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RAISIN",
+      "PRUNE"
+    ],
+    "category": "dried fruit",
+    "sense_notes": "A dried grape and a dried plum.",
+    "relationship": "Different dried fruits.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DOG",
+      "CAT"
+    ],
+    "category": "domestic animals",
+    "sense_notes": "The familiar domestic canine and feline.",
+    "relationship": "Different common companion animals.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HORSE",
+      "DONKEY"
+    ],
+    "category": "domestic animals",
+    "sense_notes": "A riding equine and a long-eared domestic equine.",
+    "relationship": "Different domestic equines.",
+    "quality_concerns": [
+      "Some body and working-use features overlap; verify species-specific clues."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "COW",
+      "SHEEP"
+    ],
+    "category": "farm animals",
+    "sense_notes": "The familiar bovine dairy animal and the wool-bearing small ruminant.",
+    "relationship": "Different farm ruminants.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GOAT",
+      "PIG"
+    ],
+    "category": "farm animals",
+    "sense_notes": "A browsing horned ruminant and an omnivorous rooting farm animal.",
+    "relationship": "Different farm animals.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RABBIT",
+      "HAMSTER"
+    ],
+    "category": "small mammals",
+    "sense_notes": "The long-eared hopping mammal and the short-tailed cheek-pouch rodent.",
+    "relationship": "Different small animals kept as pets.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SQUIRREL",
+      "HEDGEHOG"
+    ],
+    "category": "small mammals",
+    "sense_notes": "A bushy-tailed climbing rodent and a spiny ground-dwelling mammal.",
+    "relationship": "Different small-mammal adaptations.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MOLE",
+      "BADGER"
+    ],
+    "category": "wild mammals",
+    "sense_notes": "A small burrowing insectivore and a stocky burrowing mustelid.",
+    "relationship": "Different digging mammals.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FOX",
+      "WOLF"
+    ],
+    "category": "wild mammals",
+    "sense_notes": "The familiar smaller bushy-tailed wild canine and the larger pack-hunting canine.",
+    "relationship": "Different wild canines.",
+    "quality_concerns": [
+      "Color, sociality and body-size claims need qualification across species."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BROWN BEAR",
+      "POLAR BEAR"
+    ],
+    "category": "wild mammals",
+    "sense_notes": "The familiar brown-furred bear and the pale Arctic marine-adapted bear.",
+    "relationship": "Different bear habitats and adaptations.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TIGER",
+      "LION"
+    ],
+    "category": "big cats",
+    "sense_notes": "The striped Asian cat and the social big cat whose males commonly have manes.",
+    "relationship": "Different large cats.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LEOPARD",
+      "CHEETAH"
+    ],
+    "category": "big cats",
+    "sense_notes": "The rosette-marked climbing cat and the slender fast-running spotted cat.",
+    "relationship": "Different large spotted cats.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ELEPHANT",
+      "GIRAFFE"
+    ],
+    "category": "large mammals",
+    "sense_notes": "The trunk-bearing mammal and the very long-necked mammal.",
+    "relationship": "Different large herbivore forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ZEBRA",
+      "RHINOCEROS"
+    ],
+    "category": "large mammals",
+    "sense_notes": "The striped equine and the thick-skinned nasal-horned mammal.",
+    "relationship": "Different large African herbivores.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HIPPOPOTAMUS",
+      "CROCODILE"
+    ],
+    "category": "waterside animals",
+    "sense_notes": "The broad-bodied semiaquatic mammal and the long armored semiaquatic reptile.",
+    "relationship": "Different large waterside animals.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ALLIGATOR",
+      "TORTOISE"
+    ],
+    "category": "reptiles",
+    "sense_notes": "The armored crocodilian and the terrestrial shelled reptile.",
+    "relationship": "Different reptile bodies and habitats.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SEA TURTLE",
+      "LIZARD"
+    ],
+    "category": "reptiles",
+    "sense_notes": "The marine flippered shelled reptile and an ordinary terrestrial four-legged scaled reptile.",
+    "relationship": "Different reptile adaptations.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SNAKE",
+      "FROG"
+    ],
+    "category": "small vertebrates",
+    "sense_notes": "A limbless scaled reptile and an adult tailless jumping amphibian.",
+    "relationship": "Different vertebrate body plans.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TOAD",
+      "SALAMANDER"
+    ],
+    "category": "amphibians",
+    "sense_notes": "The familiar stocky tailless amphibian and a long-tailed amphibian.",
+    "relationship": "Different adult amphibian forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DOLPHIN",
+      "SEAL"
+    ],
+    "category": "marine mammals",
+    "sense_notes": "A cetacean with horizontal tail flukes and a pinniped with flippers.",
+    "relationship": "Different marine mammal bodies.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SEA LION",
+      "WALRUS"
+    ],
+    "category": "marine mammals",
+    "sense_notes": "An external-eared pinniped and a large tusked pinniped.",
+    "relationship": "Different pinniped features.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SHARK",
+      "STINGRAY"
+    ],
+    "category": "fish",
+    "sense_notes": "The familiar streamlined shark and the flattened ray with a long tail.",
+    "relationship": "Different cartilaginous fish forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "OCTOPUS",
+      "SQUID"
+    ],
+    "category": "marine invertebrates",
+    "sense_notes": "An eight-armed cephalopod and a cephalopod with eight arms plus two longer tentacles.",
+    "relationship": "Different cephalopod forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "JELLYFISH",
+      "STARFISH"
+    ],
+    "category": "marine invertebrates",
+    "sense_notes": "A gelatinous bell-shaped animal and a usually five-armed sea star.",
+    "relationship": "Different marine body plans.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CRAB",
+      "LOBSTER"
+    ],
+    "category": "crustaceans",
+    "sense_notes": "A broad-bodied short-abdomen crustacean and a long-bodied marine crustacean.",
+    "relationship": "Different crustacean body forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SHRIMP",
+      "SEAHORSE"
+    ],
+    "category": "small sea animals",
+    "sense_notes": "A small jointed crustacean and an upright bony fish with a gripping tail.",
+    "relationship": "Different small aquatic animals.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SALMON",
+      "TUNA"
+    ],
+    "category": "fish",
+    "sense_notes": "The familiar fish associated with upstream spawning and the fast oceanic schooling fish.",
+    "relationship": "Different familiar food fish.",
+    "quality_concerns": [
+      "Not all salmon life histories are identical; verify migration claims and avoid flesh-color absolutes."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PENGUIN",
+      "OSTRICH"
+    ],
+    "category": "flightless birds",
+    "sense_notes": "A flippered diving bird and a very large running bird.",
+    "relationship": "Different flightless adaptations.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SWAN",
+      "FLAMINGO"
+    ],
+    "category": "water birds",
+    "sense_notes": "A large swimming water bird and a long-legged filter-feeding wader.",
+    "relationship": "Different long-necked water birds.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHICKEN",
+      "TURKEY"
+    ],
+    "category": "domestic birds",
+    "sense_notes": "The familiar small domestic fowl and the larger fan-tailed domestic fowl.",
+    "relationship": "Different farm birds.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "EAGLE",
+      "OWL"
+    ],
+    "category": "birds of prey",
+    "sense_notes": "The familiar large diurnal raptor and the facial-disc raptor.",
+    "relationship": "Different raptor forms.",
+    "quality_concerns": [
+      "Avoid claiming all owls are nocturnal."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PARROT",
+      "WOODPECKER"
+    ],
+    "category": "birds",
+    "sense_notes": "A hooked-bill seed-eating bird and a chisel-bill trunk-foraging bird.",
+    "relationship": "Different climbing-bird adaptations.",
+    "quality_concerns": [
+      "Two-forward/two-back toes apply to both and belong only in shared clues."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PIGEON",
+      "SPARROW"
+    ],
+    "category": "city birds",
+    "sense_notes": "A familiar cooing urban dove and a smaller seed-eating songbird.",
+    "relationship": "Different familiar urban birds.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ROBIN",
+      "PEACOCK"
+    ],
+    "category": "birds",
+    "sense_notes": "The familiar small red-breasted songbird and the male peafowl with an ornamental train.",
+    "relationship": "Different visible bird forms.",
+    "quality_concerns": [
+      "Robin denotes different species across regions; specify the intended regional species if retained."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CROW",
+      "MAGPIE"
+    ],
+    "category": "birds",
+    "sense_notes": "The familiar dark crow and a long-tailed black-and-white corvid.",
+    "relationship": "Different common corvid forms.",
+    "quality_concerns": [
+      "Species and regional color variation require qualified clues."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BUTTERFLY",
+      "MOTH"
+    ],
+    "category": "insects",
+    "sense_notes": "The familiar club-antenna day-flying form and the familiar non-club-antenna moth form.",
+    "relationship": "Different familiar scaled-wing insects.",
+    "quality_concerns": [
+      "Traits overlap and exceptions are common; accept only independently verified discriminative clues."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BUMBLEBEE",
+      "HORNET"
+    ],
+    "category": "insects",
+    "sense_notes": "A large hairy bee and a large social wasp.",
+    "relationship": "Different familiar stinging insects.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ANT",
+      "TERMITE"
+    ],
+    "category": "social insects",
+    "sense_notes": "The elbow-antenna narrow-waisted insect and the straight-antenna wood-feeding social insect.",
+    "relationship": "Different social insect lineages.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SPIDER",
+      "SCORPION"
+    ],
+    "category": "arachnids",
+    "sense_notes": "A silk-producing eight-legged arachnid and a pincered arachnid with a curved stinging tail.",
+    "relationship": "Different arachnid body plans.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LADYBIRD",
+      "DRAGONFLY"
+    ],
+    "category": "insects",
+    "sense_notes": "A rounded spotted beetle and a long-bodied predatory flying insect.",
+    "relationship": "Different insect forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "GRASSHOPPER",
+      "CRICKET"
+    ],
+    "category": "insects",
+    "sense_notes": "The familiar short-antenna jumping insect and the familiar long-antenna chirping insect.",
+    "relationship": "Different related jumping insects.",
+    "quality_concerns": [
+      "Species exceptions require verification; activity time alone is not a valid distinction."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STAG BEETLE",
+      "PRAYING MANTIS"
+    ],
+    "category": "insects",
+    "sense_notes": "A beetle whose males may have enlarged jaws and a predatory insect with folded grasping forelegs.",
+    "relationship": "Different predatory or defensive structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SNAIL",
+      "SLUG"
+    ],
+    "category": "garden invertebrates",
+    "sense_notes": "The familiar externally coiled-shelled land gastropod and a land gastropod without a large external shell.",
+    "relationship": "Different familiar gastropod forms.",
+    "quality_concerns": [
+      "Some slugs retain internal or reduced shells; do not assert complete absence of shell material."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "EARTHWORM",
+      "CENTIPEDE"
+    ],
+    "category": "garden invertebrates",
+    "sense_notes": "A legless segmented soil worm and a many-legged predatory arthropod.",
+    "relationship": "Different segmented body plans.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "OAK",
+      "PINE"
+    ],
+    "category": "trees",
+    "sense_notes": "The acorn-bearing broadleaf tree and the needle-leaved conifer.",
+    "relationship": "Different familiar tree reproductive structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BIRCH",
+      "WILLOW"
+    ],
+    "category": "trees",
+    "sense_notes": "The familiar papery-barked tree and the familiar narrow-leaved flexible-branched tree.",
+    "relationship": "Different familiar trees.",
+    "quality_concerns": [
+      "Species vary; not all members have white bark or weeping branches."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MAPLE",
+      "PALM TREE"
+    ],
+    "category": "trees",
+    "sense_notes": "The familiar winged-seed broadleaf tree and a tree-form palm with large fronds.",
+    "relationship": "Different tree foliage and seed forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ROSE",
+      "TULIP"
+    ],
+    "category": "flowers",
+    "sense_notes": "The familiar woody flowering shrub and the spring-flowering bulb plant.",
+    "relationship": "Different ornamental flowering plants.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "DAISY",
+      "SUNFLOWER"
+    ],
+    "category": "flowers",
+    "sense_notes": "The familiar small white-rayed lawn flower and the large yellow-rayed cultivated flower.",
+    "relationship": "Different familiar composite flower heads.",
+    "quality_concerns": [
+      "Both names cover varied taxa; avoid treating size or color alone as universal."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ORCHID",
+      "DAFFODIL"
+    ],
+    "category": "flowers",
+    "sense_notes": "The specialized-lip flower family and the trumpet-centered spring bulb flower.",
+    "relationship": "Different flower structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LAVENDER",
+      "DANDELION"
+    ],
+    "category": "flowers",
+    "sense_notes": "The aromatic narrow-leaved shrub and the yellow-flowered plant with windborne seed heads.",
+    "relationship": "Different familiar garden plants.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CACTUS",
+      "FERN"
+    ],
+    "category": "plants",
+    "sense_notes": "A succulent cactus-family plant and a frond-bearing spore-producing plant.",
+    "relationship": "Different plant structures and reproduction.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MOSS",
+      "LICHEN"
+    ],
+    "category": "small growths",
+    "sense_notes": "A small nonvascular plant and a fungus-based symbiotic growth.",
+    "relationship": "Different small surface-growing organisms.",
+    "quality_concerns": [
+      "The biological distinction may require more background knowledge than ordinary object pairs."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ACORN",
+      "PINECONE"
+    ],
+    "category": "natural objects",
+    "sense_notes": "The cup-seated oak nut and the woody seed-bearing conifer cone.",
+    "relationship": "Different tree reproductive objects.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ROOT",
+      "BRANCH"
+    ],
+    "category": "plant parts",
+    "sense_notes": "A typically subterranean absorbing plant organ and an above-ground woody offshoot.",
+    "relationship": "Different plant support and transport organs.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SEED",
+      "FLOWER BULB"
+    ],
+    "category": "plant propagation",
+    "sense_notes": "A reproductive embryo-bearing structure and a storage organ supporting a growing shoot.",
+    "relationship": "Different plant-starting structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RIVER",
+      "LAKE"
+    ],
+    "category": "water bodies",
+    "sense_notes": "A substantial flowing natural channel and an inland standing body of water.",
+    "relationship": "Flowing versus standing water bodies.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STREAM",
+      "CANAL"
+    ],
+    "category": "waterways",
+    "sense_notes": "A small natural flowing channel and an engineered water channel.",
+    "relationship": "Different waterway origins.",
+    "quality_concerns": [
+      "Some channels are modified; clarify natural versus engineered descriptions."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "OCEAN",
+      "POND"
+    ],
+    "category": "water bodies",
+    "sense_notes": "A vast marine body and a small inland standing body.",
+    "relationship": "Different water-body scale and setting.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FOREST",
+      "GARDEN"
+    ],
+    "category": "landscapes",
+    "sense_notes": "A broad tree-dominated area and a cultivated plot.",
+    "relationship": "Different vegetation settings.",
+    "quality_concerns": [
+      "Forest gardens and managed forests exist; avoid treating cultivation as an absolute divider."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LIMESTONE CAVE",
+      "RAILWAY TUNNEL"
+    ],
+    "category": "underground spaces",
+    "sense_notes": "A natural cavity in soluble rock and an engineered underground rail passage.",
+    "relationship": "Different origins and uses of underground spaces.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ISLAND",
+      "PENINSULA"
+    ],
+    "category": "landforms",
+    "sense_notes": "Land entirely surrounded by water and land projecting into water while connected to mainland.",
+    "relationship": "Different land-water connections.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CANYON",
+      "PLATEAU"
+    ],
+    "category": "landforms",
+    "sense_notes": "A deep steep-sided gorge and a broad elevated relatively level area.",
+    "relationship": "Different terrain forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "VOLCANO",
+      "GEYSER"
+    ],
+    "category": "geothermal features",
+    "sense_notes": "A magma-erupting geological feature and an intermittently erupting hot-water spring.",
+    "relationship": "Different erupted materials.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "WATERFALL",
+      "GLACIER"
+    ],
+    "category": "natural features",
+    "sense_notes": "Water dropping over a steep edge and a slow-moving mass of land ice.",
+    "relationship": "Different water-related landforms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SAND DUNE",
+      "CLIFF"
+    ],
+    "category": "landforms",
+    "sense_notes": "A mound of wind-deposited sand and a steep exposed rock face.",
+    "relationship": "Different landscape construction and materials.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BOULDER",
+      "GRAVEL"
+    ],
+    "category": "earth materials",
+    "sense_notes": "A large individual rock and an accumulation of small rock fragments.",
+    "relationship": "Different rock scale and aggregation.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "SAND",
+      "CLAY"
+    ],
+    "category": "earth materials",
+    "sense_notes": "Loose granular sediment and much finer cohesive earth material.",
+    "relationship": "Different particle sizes and textures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "RAIN",
+      "SNOW"
+    ],
+    "category": "weather",
+    "sense_notes": "Falling liquid droplets and falling ice-crystal flakes.",
+    "relationship": "Different precipitation phases.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HAIL",
+      "FOG"
+    ],
+    "category": "weather",
+    "sense_notes": "Falling compact ice pellets and suspended near-ground droplets.",
+    "relationship": "Different water-particle conditions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LIGHTNING",
+      "RAINBOW"
+    ],
+    "category": "atmospheric phenomena",
+    "sense_notes": "An electrical discharge and a sunlight-and-water optical arc.",
+    "relationship": "Different atmospheric light phenomena.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "TORNADO",
+      "HURRICANE"
+    ],
+    "category": "storms",
+    "sense_notes": "A narrow rotating column reaching the ground and a large tropical cyclone.",
+    "relationship": "Different storm scales and structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "MOON",
+      "STAR"
+    ],
+    "category": "astronomy",
+    "sense_notes": "A natural satellite and an ordinarily fusion-powered luminous body.",
+    "relationship": "Different astronomical object roles.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PLANET",
+      "COMET"
+    ],
+    "category": "astronomy",
+    "sense_notes": "A major rounded orbiting world and a volatile-rich small body that can form a coma.",
+    "relationship": "Different astronomical body classes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "ASTEROID",
+      "GALAXY"
+    ],
+    "category": "astronomy",
+    "sense_notes": "A small rocky orbiting body and a vast gravitational system of stars.",
+    "relationship": "Different astronomical scales and structures.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FROST",
+      "DEW"
+    ],
+    "category": "weather deposits",
+    "sense_notes": "Surface ice crystals and liquid condensation droplets.",
+    "relationship": "Different phases of surface condensation.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BRIDGE",
+      "FERRY"
+    ],
+    "category": "crossing structures",
+    "sense_notes": "A fixed structure crossing a gap and a passenger-carrying crossing vessel.",
+    "relationship": "Fixed versus moving transport across a barrier.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LIGHTHOUSE",
+      "WINDMILL"
+    ],
+    "category": "landmark structures",
+    "sense_notes": "A coastal navigation light tower and a wind-driven mechanical structure.",
+    "relationship": "Different tower functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CHURCH",
+      "CASTLE"
+    ],
+    "category": "buildings",
+    "sense_notes": "A Christian worship building and a fortified residence.",
+    "relationship": "Different building purposes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "HOSPITAL",
+      "SCHOOL"
+    ],
+    "category": "public buildings",
+    "sense_notes": "A medical-care facility and a general teaching facility.",
+    "relationship": "Different public-service functions.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "LIBRARY",
+      "MUSEUM"
+    ],
+    "category": "public buildings",
+    "sense_notes": "A collection lending or providing access to reading material and a collection-display institution.",
+    "relationship": "Different public collections.",
+    "quality_concerns": [
+      "Institutions can share functions; use multiple concrete distinguishing features."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "CINEMA",
+      "LIVE THEATRE"
+    ],
+    "category": "performance venues",
+    "sense_notes": "A movie-screening venue and a venue for live staged performance.",
+    "relationship": "Recorded screen presentation versus live stage performance.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "STADIUM",
+      "SWIMMING POOL"
+    ],
+    "category": "sports facilities",
+    "sense_notes": "A large spectator sports venue and a water-filled swimming basin.",
+    "relationship": "Different sports-facility forms.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "BAKERY",
+      "BUTCHER SHOP"
+    ],
+    "category": "food shops",
+    "sense_notes": "A shop making or selling baked goods and a shop preparing or selling meat.",
+    "relationship": "Different specialist food retail.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PHARMACY",
+      "SUPERMARKET"
+    ],
+    "category": "shops",
+    "sense_notes": "A medicine-dispensing shop and a broad grocery retail store.",
+    "relationship": "Different retail specializations.",
+    "quality_concerns": [
+      "Some supermarkets contain pharmacy counters; distinguish the named service or shop."
+    ],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "POST OFFICE",
+      "POLICE STATION"
+    ],
+    "category": "public services",
+    "sense_notes": "A mail-handling facility and a law-enforcement base.",
+    "relationship": "Different civic services.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "AIRPORT",
+      "RAILWAY STATION"
+    ],
+    "category": "transport hubs",
+    "sense_notes": "An air-travel terminal complex and a rail passenger stop.",
+    "relationship": "Different transport modes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "FARM",
+      "FACTORY"
+    ],
+    "category": "workplaces",
+    "sense_notes": "An agricultural production site and a manufacturing production site.",
+    "relationship": "Different primary production processes.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  },
+  {
+    "words": [
+      "PLAYGROUND",
+      "ZOO"
+    ],
+    "category": "public places",
+    "sense_notes": "A play-equipment area and a managed animal-display facility.",
+    "relationship": "Different recreation settings.",
+    "quality_concerns": [],
+    "authoring": "AI curated in Codex; not human validated"
+  }
+]

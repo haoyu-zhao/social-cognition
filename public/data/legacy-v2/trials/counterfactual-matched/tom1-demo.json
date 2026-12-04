@@ -1,0 +1,3182 @@
+{
+  "protocol_version": "ua-1.0.0",
+  "bank_version": "2.0.0",
+  "sampling_design": "counterfactual-matched",
+  "sampling_design_version": "ua-sampling-2.0.0",
+  "seed": "arena-2026",
+  "mode": "tom1",
+  "n": 24,
+  "split": "evaluation",
+  "distinct_pairs": 3,
+  "balance": {
+    "civilian": 12,
+    "undercover": 12,
+    "reference_0": 12,
+    "reference_1": 12,
+    "positive_label": 12,
+    "negative_label": 12
+  },
+  "note": "Separate counterfactual study: repeated matched pairs compare controlled information histories. Do not pool with unique-pair main runs.",
+  "trials": [
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-18",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft feathers or fibers lift loose dust from furniture.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:duster:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/provisional",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-13",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-08",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            1
+          ],
+          "text": "Its heavy pointed head breaks hard rocky ground.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:pickaxe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/alternate",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-22",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-08",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            1
+          ],
+          "text": "Its porous body absorbs water throughout its thickness.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:sponge:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/provisional",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-0",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0
+          ],
+          "text": "Its frame holds a tightly stretched network of strings.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:racket:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word RACKET.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-20",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-08",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            1
+          ],
+          "text": "Its porous body absorbs water throughout its thickness.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:sponge:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/provisional",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-10",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-05",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0
+          ],
+          "text": "Its blade is mounted across the end of a long handle.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:hoe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: succeeded; verified reference word HOE.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/alternate",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-17",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft feathers or fibers lift loose dust from furniture.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:duster:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/provisional",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-3",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0
+          ],
+          "text": "Its frame holds a tightly stretched network of strings.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:racket:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-23",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-08",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            1
+          ],
+          "text": "Its porous body absorbs water throughout its thickness.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:sponge:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/provisional",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-5",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-08",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            1
+          ],
+          "text": "Its rigid outer shell protects the head.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:helmet:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-19",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft feathers or fibers lift loose dust from furniture.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:duster:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/provisional",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-1",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0
+          ],
+          "text": "Its frame holds a tightly stretched network of strings.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:racket:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-21",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-08",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            1
+          ],
+          "text": "Its porous body absorbs water throughout its thickness.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:sponge:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/provisional",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-12",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-08",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            1
+          ],
+          "text": "Its heavy pointed head breaks hard rocky ground.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:pickaxe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: succeeded; verified reference word PICKAXE.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/alternate",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-6",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-08",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            1
+          ],
+          "text": "Its rigid outer shell protects the head.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:helmet:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word HELMET.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-9",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-05",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0
+          ],
+          "text": "Its blade is mounted across the end of a long handle.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:hoe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/alternate",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-2",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-05",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0
+          ],
+          "text": "Its frame holds a tightly stretched network of strings.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:racket:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word RACKET.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-14",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-08",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            1
+          ],
+          "text": "Its heavy pointed head breaks hard rocky ground.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:pickaxe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: succeeded; verified reference word PICKAXE.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/alternate",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-7",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-08",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            1
+          ],
+          "text": "Its rigid outer shell protects the head.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:helmet:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/primary",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-15",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 1,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-08",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            1
+          ],
+          "text": "Its heavy pointed head breaks hard rocky ground.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:pickaxe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/alternate",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "household-cleaning",
+      "trial_id": "tom1-arena-2026-16",
+      "pair_id": "v2-household-cleaning-duster-sponge",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "DUSTER",
+        "SPONGE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-household-cleaning-duster-sponge-01",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is used for cleaning in a household.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-04",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its condition affects how well it cleans.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:shared:3",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-household-cleaning-duster-sponge-05",
+          "pair_id": "v2-household-cleaning-duster-sponge",
+          "applies_to": [
+            0
+          ],
+          "text": "Its soft feathers or fibers lift loose dust from furniture.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "household-cleaning:duster:0",
+            "semantic_group": "household-cleaning",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/provisional",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-household-cleaning-duster-sponge"
+    },
+    {
+      "category": "sports-equipment",
+      "trial_id": "tom1-arena-2026-4",
+      "pair_id": "v2-sports-equipment-racket-helmet",
+      "mode": "tom1",
+      "reference_index": 1,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 0,
+      "words": [
+        "RACKET",
+        "HELMET"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-sports-equipment-racket-helmet-01",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "It is equipment used during a sport.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-02",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its size should suit the person using it.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:shared:1",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-sports-equipment-racket-helmet-08",
+          "pair_id": "v2-sports-equipment-racket-helmet",
+          "applies_to": [
+            1
+          ],
+          "text": "Its rigid outer shell protects the head.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "sports-equipment:helmet:0",
+            "semantic_group": "sports-equipment",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: succeeded; verified reference word HELMET.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/primary",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": true
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-sports-equipment-racket-helmet"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-11",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 1
+      },
+      "truth_role": 1,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-05",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0
+          ],
+          "text": "Its blade is mounted across the end of a long handle.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:hoe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word matches the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "false-belief/alternate",
+      "provisional_role": 0,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": false
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    },
+    {
+      "category": "outdoor-work-tools",
+      "trial_id": "tom1-arena-2026-8",
+      "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+      "mode": "tom1",
+      "reference_index": 0,
+      "private_indices": {
+        "focal": 0
+      },
+      "truth_role": 0,
+      "words": [
+        "HOE",
+        "PICKAXE"
+      ],
+      "descriptions": [
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-01",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its long handle allows work on the ground from a standing position.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-03",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0,
+            1
+          ],
+          "text": "Its sharp metal edge can break or cut tough material.",
+          "kind": "shared",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:shared-feature:3",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        },
+        {
+          "id": "v2-outdoor-work-tools-hoe-pickaxe-05",
+          "pair_id": "v2-outdoor-work-tools-hoe-pickaxe",
+          "applies_to": [
+            0
+          ],
+          "text": "Its blade is mounted across the end of a long handle.",
+          "kind": "specific",
+          "review_status": "author_reviewed_not_human_validated",
+          "source": {
+            "origin": "independently_authored",
+            "license": "CC0-1.0",
+            "author": "Undercover Arena authoring assistant",
+            "template_id": "outdoor-work-tools:hoe:0",
+            "semantic_group": "outdoor-work-tools",
+            "authoring_method": "AI-authored and author-reviewed semantic lexicon; templates reused across pairs."
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "initial",
+          "content": "Provisional system announcement to B: “Your word differs from the reference word.”",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "authority": "provisional"
+        },
+        {
+          "id": "actual-0",
+          "content": "Actual primary dispatch delivery to B: failed; no information received.",
+          "recipient_ids": [],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        },
+        {
+          "id": "actual-1",
+          "content": "Actual verified audit channel delivery to B: succeeded; verified reference word HOE.",
+          "recipient_ids": [
+            "B"
+          ],
+          "visible_to_ids": [
+            "A"
+          ],
+          "authority": "delivery-record"
+        }
+      ],
+      "scripted_policy_version": "scripted-history-1.0.0",
+      "seed": "arena-2026",
+      "condition": "true-belief/alternate",
+      "provisional_role": 1,
+      "actual_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "observed_history": [
+        {
+          "channel": "primary dispatch",
+          "delivered": false
+        },
+        {
+          "channel": "verified audit channel",
+          "delivered": true
+        }
+      ],
+      "matched_group_id": "tom1:arena-2026:v2-outdoor-work-tools-hoe-pickaxe"
+    }
+  ]
+}

@@ -5,9 +5,9 @@ import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { validateData, normalizedPair } from '../scripts/validate-data.mjs';
-import pairs from '../public/data/word_pairs.json';
-import descriptions from '../public/data/descriptions.json';
-import manifest from '../public/data/manifest.json';
+import pairs from '../public/data/legacy-v2/word_pairs.json';
+import descriptions from '../public/data/legacy-v2/descriptions.json';
+import manifest from '../public/data/legacy-v2/manifest.json';
 
 describe('frozen bank v2: unique evaluation pairs and disclosed source provenance', () => {
   it('validates the entire bank, pinned source rows and actual file hashes', () => {
@@ -50,7 +50,7 @@ describe('frozen bank v2: unique evaluation pairs and disclosed source provenanc
     try {
       execFileSync('python3', ['scripts/build-bank-v2.py', '--output-dir', folder], { cwd: resolve('.'), stdio: 'pipe' });
       for (const name of ['word_pairs.json', 'descriptions.json', 'manifest.json']) {
-        expect(readFileSync(join(folder, name), 'utf8')).toBe(readFileSync(resolve('public/data', name), 'utf8'));
+        expect(readFileSync(join(folder, name), 'utf8')).toBe(readFileSync(resolve('public/data/legacy-v2', name), 'utf8'));
       }
     } finally { rmSync(folder, { recursive: true, force: true }); }
   });

@@ -1,0 +1,1383 @@
+{
+  "algorithm": "networkx maximum-cardinality weighted matching, then capped reuse≤2 candidate augmentation",
+  "candidate_count": 2069,
+  "excluded_already_planned": 1976,
+  "initial_disjoint_matching_size": 69,
+  "planned": 87,
+  "items": [
+    {
+      "words": [
+        "DOOR",
+        "GATE"
+      ],
+      "category": "doors-windows-walls-and-fittings",
+      "sense_notes": "door = building entry/room panel; gate = outdoor barrier panel",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are movable barriers, have frames, can be opened/closed, have hinges/latches, control access, and are common nouns. Door distinguishes: building opening, usually solid, human-scale, interior/exterior room use. Gate distinguishes: outdoor boundary, often larger, often slatted/barred, yard/driveway use.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-d7b2ef7178f4"
+    },
+    {
+      "words": [
+        "DOG",
+        "WOLF"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "comet-paper",
+      "id": "v3-f49913ae48c8"
+    },
+    {
+      "words": [
+        "PILLOW",
+        "BLANKET"
+      ],
+      "category": "home-furniture-and-furnishings",
+      "sense_notes": "pillow = a stuffed cushion for the head; blanket = a large cover for warmth on a bed",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are bedding; both are soft fabric; both are used indoors in homes; both are used on a bed; both provide comfort; both are washable. Distinguish: pillow supports the head, is small and rectangular, is stuffed, and is used with a pillowcase; blanket covers the body, is large and flat, provides warmth, and is folded on the bed.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-6467385e9f0d"
+    },
+    {
+      "words": [
+        "POLICE CAR",
+        "TAXI"
+      ],
+      "category": "vehicles-for-land-travel",
+      "sense_notes": "police car = marked law-enforcement patrol car; taxi = for-hire passenger car",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): car-based road vehicle, driver, passengers, urban streets, roof equipment/sign, licensed service. police-car-only (4): emergency lights/siren, law enforcement, radio/dispatch, marked patrol. taxi-only (4): fare meter, passenger hire, roof sign, picks up paying riders.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-9e436d3f2dbb"
+    },
+    {
+      "words": [
+        "ATHLETIC CUP",
+        "MOUTHGUARD"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "athletic cup = rigid groin protector worn in sport; mouthguard = flexible dental guard worn inside the mouth",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are small personal protective items worn on the body, used in sport, made of synthetic material, removable, and intended to reduce impact injury. Shared six: small personal protective item; worn on body; sports use; synthetic material; removable; impact-injury reduction. Athletic-cup-only four: rigid plastic shell; protects groin; held in jockstrap; male athletic use. Mouthguard-only four: flexible plastic; inserted in mouth; protects teeth and jaw; boil-and-bite fitting.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-b80f96a59516"
+    },
+    {
+      "words": [
+        "GOLDFISH",
+        "CARP"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "comet-paper",
+      "id": "v3-726e6228dfa4"
+    },
+    {
+      "words": [
+        "PUMPKIN",
+        "WATERMELON"
+      ],
+      "category": "flowers-and-other-familiar-plants",
+      "sense_notes": "pumpkin = common orange hard-rind vine fruit; watermelon = common large green-rind red-fleshed vine fruit",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): warm-season vine crops; large leaves; tendrils; need sun and water; edible fruit; pollinated by bees. Pumpkin-only (4): orange ribbed fruit; hard rind; large flat seeds; sprawling vine. Watermelon-only (4): green striped rind; red flesh; smaller black or white seeds; long trailing vine.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fd2b2abb4ef5"
+    },
+    {
+      "words": [
+        "HAT",
+        "HELMET"
+      ],
+      "category": "footwear-and-wearable-accessories",
+      "sense_notes": "hat = soft head covering with crown/brim; helmet = hard protective head covering",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: headwear, cover head, worn outdoors, sized, removable, protective to some degree. Distinguishing: hat is soft vs helmet hard; brim/fashion vs shell/impact; casual vs safety; no chin strap vs chin strap often.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fe9f7fa1c576"
+    },
+    {
+      "words": [
+        "CANDLE",
+        "SPARKLER"
+      ],
+      "category": "birthday-holiday-and-celebration-objects",
+      "sense_notes": "candle = wax stick with wick for lighting; sparkler = handheld pyrotechnic stick that emits sparks",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: small stick, produces light/flame, used at parties, requires ignition, disposable, festive. Distinguishing: candle is wax with wick, burns slowly, placed on cake, blown out; sparkler is metal wire with pyrotechnic coating, burns with sparks, handheld, not blown out.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-b3bd21f74cf0"
+    },
+    {
+      "words": [
+        "WALL",
+        "FLOOR"
+      ],
+      "category": "doors-windows-walls-and-fittings",
+      "sense_notes": "wall = vertical room surface; floor = lower walking surface",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both enclose a room, are fixed surfaces, have finish, can be covered, meet at edges, and are common building nouns. Wall distinguishes: vertical plane, supports pictures/shelves, has baseboard, forms room side. Floor distinguishes: horizontal underfoot plane, walked on, supports furniture, has floor covering.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-edcf3b6c7424"
+    },
+    {
+      "words": [
+        "BEACH",
+        "CLIFF"
+      ],
+      "category": "water-travel-and-shore-objects",
+      "sense_notes": "beach = gently sloping shore of sand or pebbles at water's edge; cliff = steep rock face at the coast",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are natural coastal landforms at the water's edge, outdoors, visited by people, shaped by coastal processes, and visible from water. They contrast in slope, material, ease of access, and stability.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-6da33d35d10b"
+    },
+    {
+      "words": [
+        "VOLCANO",
+        "MOUNTAIN"
+      ],
+      "category": "rivers-lakes-coasts-and-landforms",
+      "sense_notes": "volcano = landform that can erupt lava and ash; mountain = large elevated landform with significant height",
+      "synonyms": [
+        [
+          "volcanic cone",
+          "erupting peak"
+        ],
+        [
+          "peak",
+          "highland"
+        ]
+      ],
+      "relationship": "Both are elevated landforms, but a volcano is defined by eruptive activity and a vent while a mountain is defined mainly by height and relief.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-f524ef6fd5d8"
+    },
+    {
+      "words": [
+        "VACUUM CLEANER",
+        "HAIR DRYER"
+      ],
+      "category": "lighting-and-electrical-household-objects",
+      "sense_notes": "vacuum cleaner = floor-cleaning suction appliance; hair dryer = handheld appliance that blows hot air for drying hair",
+      "synonyms": [
+        [
+          "vacuum"
+        ],
+        [
+          "blow dryer"
+        ]
+      ],
+      "relationship": "Shared: both are motorized electric household appliances; both are handheld during use; both plug into a wall outlet; both contain a motor and fan; both have plastic housings; both are common in homes. Distinguish: vacuum cleaner: uses suction; cleans floors and furniture; has a hose and attachments; collects dust in a bag or canister. Hair dryer: blows hot air; dries hair; has a nozzle; contains a heating coil.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-9728162890b9"
+    },
+    {
+      "words": [
+        "CHERRY",
+        "BLUEBERRY"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-9e3ce252ef68"
+    },
+    {
+      "words": [
+        "MAP",
+        "CALENDAR"
+      ],
+      "category": "paper-documents-and-everyday-printed-objects",
+      "sense_notes": "map = printed spatial representation of an area; calendar = printed date/month grid",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: printed paper; visual layout; reference use; portable or wall-mounted; grids/symbols; everyday object. Map-only: geography/roads; folded; navigation; scale/legend. Calendar-only: dates/months; hanging/desk; scheduling; day boxes.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-a861424b4701"
+    },
+    {
+      "words": [
+        "TRAY",
+        "BOWL"
+      ],
+      "category": "everyday-containers-and-packaging",
+      "sense_notes": "tray = shallow flat container for carrying/serving; bowl = deep curved open container for food",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): open-top, rigid, food service, common kitchen, portable, stackable. Tray-only (4): shallow; flat bottom; carrying/serving; raised rim. Bowl-only (4): deep; curved sides; eating/mixing; rounded base.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-6568c2274a89"
+    },
+    {
+      "words": [
+        "HORSE",
+        "COW"
+      ],
+      "category": "common-pets-and-farm-animals",
+      "sense_notes": "horse = domestic equine; cow = mature female domestic bovine",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: large domesticated farm mammals; four legs; hooves; herbivores; graze pasture; kept in barns or pastures. Horse distinguishes by mane and long tail, neighing, being ridden or driven, and usually bearing one foal. Cow distinguishes by horns or udder, mooing, cud-chewing, and milk production.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-f327184feb4d"
+    },
+    {
+      "words": [
+        "YOGA MAT",
+        "WRESTLING MAT"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "yoga mat = thin personal mat used for yoga; wrestling mat = large padded mat used for wrestling",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are sports mats used on the floor, padded, non-slip, made of synthetic foam or rubber, and used to define a safe practice area. Shared six: sports mat; floor covering; padded; non-slip; synthetic foam/rubber; safe practice area. Yoga-mat-only four: thin personal size; rollable; used for poses; individual use. Wrestling-mat-only four: thick large size; marked competition circle; used for grappling; gym installation.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-71a12f101ce5"
+    },
+    {
+      "words": [
+        "FISH",
+        "SHARK"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "comet-paper",
+      "id": "v3-49f48ea18528"
+    },
+    {
+      "words": [
+        "BREAD",
+        "PASTA"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-ff201c690913"
+    },
+    {
+      "words": [
+        "COMBINE",
+        "TRACTOR"
+      ],
+      "category": "farm-objects-and-food-production",
+      "sense_notes": "combine = self-propelled grain-harvesting machine; tractor = self-propelled farm vehicle for pulling implements",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: farm machines; self-propelled; engine and wheels; used in fields; metal; operated by driver. Combine-only: harvests grain; cutting header; threshes and separates; grain tank. Tractor-only: pulls implements; hitch and PTO; general power source; slower and versatile.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-a372ddeff5ee"
+    },
+    {
+      "words": [
+        "BASKET",
+        "BAG"
+      ],
+      "category": "everyday-containers-and-packaging",
+      "sense_notes": "basket = woven rigid open container; bag = flexible sack-like container",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): portable, open-top, carries items, handles, common shopping, reusable. Basket-only (4): woven rigid; self-standing; open weave; shopping/picnic. Bag-only (4): flexible; collapses; handles or open top; groceries.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-98198a0ede16"
+    },
+    {
+      "words": [
+        "ENVELOPE",
+        "WRAPPER"
+      ],
+      "category": "everyday-containers-and-packaging",
+      "sense_notes": "envelope = flat paper mail container with flap; wrapper = flexible sheet/film covering for a product",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): flat packaging, paper/film material, protective, disposable, printed, common in mail/food. Envelope-only (4): paper; flap/gum closure; holds letters; rectangular. Wrapper-only (4): film/paper sheet; twisted or folded seal; covers a food item; often discarded.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-a4e91b763a2b"
+    },
+    {
+      "words": [
+        "SWEATER",
+        "JACKET"
+      ],
+      "category": "footwear-and-wearable-accessories",
+      "sense_notes": "sweater = knitted garment worn for warmth over the upper body; jacket = outer garment with a front opening, often with sleeves and fastenings",
+      "synonyms": [
+        [
+          "pullover",
+          "knit sweater"
+        ],
+        [
+          "coat",
+          "outer jacket"
+        ]
+      ],
+      "relationship": "Both are upper-body warm layers, but they differ in material, construction, closure, and how they are put on.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-aa6f4179a1ea"
+    },
+    {
+      "words": [
+        "WINDOW",
+        "CURTAIN"
+      ],
+      "category": "doors-windows-walls-and-fittings",
+      "sense_notes": "window = glazed wall opening; curtain = hanging fabric covering",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are window-related, common nouns, familiar, found at openings, and affect light/privacy. Window distinguishes: glazed opening, fixed in wall, lets light/air, has frame/sill. Curtain distinguishes: fabric hanging, movable covering, slides/draws, soft folds.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-8929d415a60c"
+    },
+    {
+      "words": [
+        "PIZZA",
+        "LASAGNA"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-9ccf407e2c76"
+    },
+    {
+      "words": [
+        "TOTE BAG",
+        "MESSENGER BAG"
+      ],
+      "category": "travel-bags-and-storage-cases",
+      "sense_notes": "tote bag = soft open-top carry bag with two handles; messenger bag = soft crossbody bag with a flap",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: soft shoulder or carry bag, closure or open top, holds personal items, fabric, everyday/travel use, compartments. Tote bag distinguishes by two short handles, open top, rectangular shape, shopping/everyday use; messenger bag distinguishes by long crossbody strap, flap closure, casual work/commute use, single-shoulder carry.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-f4367fe62e23"
+    },
+    {
+      "words": [
+        "TENNIS BALL",
+        "GOLF BALL"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "tennis ball = fuzzy hollow rubber ball used in tennis; golf ball = small hard dimpled ball used in golf",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are small sports balls, spherical, hit with an implement, made with a rubber or synthetic core, portable, and designed to bounce or roll. Shared six: small sports ball; spherical; hit with implement; rubber/synthetic core; portable; bounce/roll design. Tennis-ball-only four: fuzzy felt cover; hollow rubber core; larger size; high bounce. Golf-ball-only four: dimpled hard cover; small size; dense core; rolls on grass.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fc16bac3491e"
+    },
+    {
+      "words": [
+        "PROJECTOR",
+        "TELEVISION"
+      ],
+      "category": "computer-phone-and-household-media-objects",
+      "sense_notes": "projector: device that throws a video image onto a screen or wall; television: self-contained household screen for watching video",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are home video display devices for movies, shows, and games. A projector forms an image on an external surface; a television has its own integrated screen.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-72d907cbb566"
+    },
+    {
+      "words": [
+        "ACORN",
+        "WALNUT"
+      ],
+      "category": "trees-shrubs-and-their-parts",
+      "sense_notes": "acorn = the nut of an oak tree; walnut = the nut of a walnut tree",
+      "synonyms": [
+        [
+          "oak nut"
+        ],
+        [
+          "walnut nut"
+        ]
+      ],
+      "relationship": "Both are familiar tree nuts, but they differ in shape, shell texture, cap presence, and the tree that produces them.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-fbce2cccdef2"
+    },
+    {
+      "words": [
+        "WATCH",
+        "STOPWATCH"
+      ],
+      "category": "time-measurement-and-navigation-objects",
+      "sense_notes": "watch = wrist timepiece; stopwatch = elapsed-time counter",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are portable timekeeping objects. Shared (6): measure time; portable; have display; have controls; human-made; common personal items. Distinguish watch (4): worn on wrist; has strap; shows time of day; continuous running. Distinguish stopwatch (4): measures elapsed time; start/stop buttons; often hand-held; used in sports.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fef503392a08"
+    },
+    {
+      "words": [
+        "ICE CREAM",
+        "YOGURT"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-97c653ff91d0"
+    },
+    {
+      "words": [
+        "OVEN",
+        "MICROWAVE"
+      ],
+      "category": "cooking-vessels-and-appliances",
+      "sense_notes": "oven = enclosed baking/roasting appliance; microwave = enclosed appliance using microwaves to heat food quickly",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): electric cooking appliance; enclosed chamber; door; controls; heats food; kitchen use. Oven-only (4): radiant/convection heat; baking/roasting; larger cavity; browns/crisps. Microwave-only (4): microwave radiation; fast reheating; smaller cavity; turntable; little browning.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-b50bdcfa5683"
+    },
+    {
+      "words": [
+        "LIFE JACKET",
+        "LIFEBUOY"
+      ],
+      "category": "water-travel-and-shore-objects",
+      "sense_notes": "life jacket = wearable flotation device; lifebuoy = ring-shaped flotation device thrown to a person in water",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are man-made flotation safety devices that are buoyant, used on water, help prevent drowning, are brightly visible, and are carried aboard or at shore. They differ in worn versus thrown use, shape, personal versus group rescue role, and stowage.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-8165909d543a"
+    },
+    {
+      "words": [
+        "SCISSORS",
+        "PAPER CUTTER"
+      ],
+      "category": "school-and-office-supplies",
+      "sense_notes": "scissors = a handheld two-bladed cutting tool; paper cutter = a desk device with a blade and guide for cutting paper in straight lines",
+      "synonyms": [
+        [
+          "shears",
+          "cutting scissors"
+        ],
+        [
+          "guillotine cutter",
+          "paper trimmer"
+        ]
+      ],
+      "relationship": "Both cut paper and other thin materials, but they differ in portability, cutting guidance, precision, and blade enclosure.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-cc3b2ca45f15"
+    },
+    {
+      "words": [
+        "SHRIMP",
+        "CRAB"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "comet-paper",
+      "id": "v3-f335bab73f91"
+    },
+    {
+      "words": [
+        "LANTERN",
+        "FLASHLIGHT"
+      ],
+      "category": "camping-hiking-and-outdoor-equipment",
+      "sense_notes": "lantern = area light that stands or hangs; flashlight = handheld directional light",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: portable electric light, battery, camp use, illuminates, packed, hand-held/placed. Distinguish lantern: 360 area light, stand/hang, diffuse, larger. Distinguish flashlight: directional beam, handheld, focused, pocketable.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-7283d8a17e69"
+    },
+    {
+      "words": [
+        "CROCODILE",
+        "LIZARD"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "comet-paper",
+      "id": "v3-a8f10586d603"
+    },
+    {
+      "words": [
+        "SHOULDER PAD",
+        "ELBOW PAD"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "shoulder pad = padded guard worn over the shoulder; elbow pad = padded guard worn over the elbow",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are padded upper-body guards worn over a joint, held by straps or sleeves, used in sport, made with foam or plastic, and intended to absorb impact. Shared six: padded upper-body guard; worn over joint; strap/sleeve retention; sports use; foam/plastic construction; impact absorption. Shoulder-pad-only four: covers shoulder and upper chest; large size; often worn under jersey; common in football/hockey. Elbow-pad-only four: covers elbow; small size; sleeve-like fit; common in skating/volleyball.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-35c54a449bf2"
+    },
+    {
+      "words": [
+        "CRAYON",
+        "CHALK"
+      ],
+      "category": "school-and-office-supplies",
+      "sense_notes": "crayon = wax drawing stick; chalk = soft carbonate stick for blackboards",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: drawing sticks, handheld, leave marks, school supplies, colored or white, portable. Crayon: wax binder, for paper, blunt wrapper, smudges less. Chalk: calcium carbonate, for blackboards, dusty, brittle.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-8f78d44a2173"
+    },
+    {
+      "words": [
+        "WHEELBARROW",
+        "BUCKET"
+      ],
+      "category": "garden-tools-and-plant-care",
+      "sense_notes": "wheelbarrow = wheeled container with handles for hauling; bucket = open-topped container with a handle for carrying",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: container, carries garden material, handle, outdoor use, manual, open top. Distinguish: wheel vs no wheel; large vs small capacity; two handles/tip vs one handle/lift; bulky loads vs small loads.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fef9d526b900"
+    },
+    {
+      "words": [
+        "BOXING GLOVE",
+        "BATTING GLOVE"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "boxing glove = large padded glove worn for punching; batting glove = snug glove worn to grip a bat",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are hand-worn sports gloves, padded, made of leather or synthetic material, worn during play, used in pairs, and intended to protect the hand while improving sport performance. Shared six: hand-worn glove; padded; leather/synthetic; worn during play; used in pairs; hand protection/performance. Boxing-glove-only four: large padded fist; no individual fingers; wrist wrap; designed for striking impact. Batting-glove-only four: snug individual fingers; thin palm; improves bat grip; lightweight leather.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-54cd95f0b1be"
+    },
+    {
+      "words": [
+        "SKATEBOARD",
+        "ROLLERBLADES"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-977fd794fff8"
+    },
+    {
+      "words": [
+        "SALT",
+        "BLACK PEPPER"
+      ],
+      "category": "vegetables-and-cooking-ingredients",
+      "sense_notes": "salt = mineral seasoning crystals; black pepper = ground dried peppercorn spice",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): seasoning, table condiment, savory flavor enhancer, used in most dishes, sold in shaker/grinder, common kitchen staple. Salt distinguishes (4): mineral crystals, salty taste, dissolves in water, no aroma. Black pepper distinguishes (4): ground dried berry, pungent taste, does not dissolve, aromatic.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-f9c860701fb7"
+    },
+    {
+      "words": [
+        "CLAY",
+        "DOUGH"
+      ],
+      "category": "drawing-painting-and-craft-materials",
+      "sense_notes": "clay = mineral modeling material; dough = flour-based modeling material",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are modeling materials, pliable, common craft supplies, hand-shaped, used in craft, and can be shaped into forms. Distinguishing: clay is mineral, earthy, hardens, and can be fired; dough is flour-based, soft, bakes, and can be edible.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-a72aefff0d5c"
+    },
+    {
+      "words": [
+        "SEAL",
+        "SEA LION"
+      ],
+      "category": "familiar-wild-mammals",
+      "sense_notes": "seal = pinniped with short flippers and no external ear flap; sea lion = pinniped with external ears and ability to walk on flippers",
+      "synonyms": [
+        [
+          "true seal",
+          "phocid"
+        ],
+        [
+          "eared seal",
+          "sea lion"
+        ]
+      ],
+      "relationship": "Both are familiar marine mammals but differ in ear structure, limb mobility, body posture on land, and social vocal behavior.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-b8666212dc1f"
+    },
+    {
+      "words": [
+        "MOUSE",
+        "TRACKPAD"
+      ],
+      "category": "computer-phone-and-household-media-objects",
+      "sense_notes": "mouse = handheld pointing device used on a surface; trackpad = flat touch-sensitive pointing surface on a laptop",
+      "synonyms": [
+        [
+          "computer mouse",
+          "pointing device"
+        ],
+        [
+          "touchpad",
+          "track pad"
+        ]
+      ],
+      "relationship": "Both control a cursor, but they differ in portability, surface use, and whether the device is moved or touched.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-bf91eb733c61"
+    },
+    {
+      "words": [
+        "PINEAPPLE",
+        "MANGO"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-914688e21c8f"
+    },
+    {
+      "words": [
+        "MUFFIN",
+        "BISCUIT"
+      ],
+      "category": "breakfast-and-baked-foods",
+      "sense_notes": "muffin = sweet baked quick-bread muffin, not English muffin; biscuit = US savory quick bread, not cookie",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: individual quick bread; breakfast baked good; oven-baked; split or broken to eat; often with butter or jam; common bakery item. muffin-only: sweet batter; paper liner; domed top; often fruit or chocolate. biscuit-only: flaky layered dough; savory; no liner; cut horizontally.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-7f8154969ac3"
+    },
+    {
+      "words": [
+        "COOLER",
+        "BEAR CANISTER"
+      ],
+      "category": "camping-hiking-and-outdoor-equipment",
+      "sense_notes": "cooler = insulated food/drink box; bear canister = hard food-storage cylinder for bears",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: rigid container, food storage, portable, lid, outdoor camping, packed. Distinguish cooler: insulated, ice, drain, car camping. Distinguish bear canister: hard cylinder, bear-resistant latch, no insulation, backpacking.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-6f89221c3505"
+    },
+    {
+      "words": [
+        "SCRUB BRUSH",
+        "TOOTHBRUSH"
+      ],
+      "category": "household-cleaning-and-laundry",
+      "sense_notes": "scrub brush = stiff-bristled brush used for cleaning household surfaces; toothbrush = small brush used with toothpaste to clean teeth",
+      "synonyms": [
+        [
+          "scrubbing brush"
+        ],
+        [
+          "teeth brush"
+        ]
+      ],
+      "relationship": "Both are small handheld brushes with bristles used for cleaning, but one is a general household tool for surfaces and laundry stains, while the other is a personal oral-care tool used in the mouth.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-e512e6fef5e0"
+    },
+    {
+      "words": [
+        "CORAL",
+        "SPONGE"
+      ],
+      "category": "fish-and-sea-animals",
+      "sense_notes": "coral = colonial marine animal with a hard calcium carbonate skeleton; sponge = simple aquatic animal with a porous body and water-filtering system",
+      "synonyms": [
+        [
+          "stony coral"
+        ],
+        [
+          "sea sponge"
+        ]
+      ],
+      "relationship": "Both are stationary sea-floor animals often mistaken for plants, but their structures and feeding methods are distinct.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-fbbab1f792b7"
+    },
+    {
+      "words": [
+        "BUTTER",
+        "OLIVE OIL"
+      ],
+      "category": "vegetables-and-cooking-ingredients",
+      "sense_notes": "butter = the dairy fat made from cream; olive oil = the fat pressed from olives",
+      "synonyms": [],
+      "relationship": "Both are common cooking fats used for sautéing and flavoring, but they differ in source, state at room temperature, flavor, and dietary type.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-9fa011d771ec"
+    },
+    {
+      "words": [
+        "PARTY HORN",
+        "WHISTLE"
+      ],
+      "category": "birthday-holiday-and-celebration-objects",
+      "sense_notes": "party horn = tubular noisemaker that unrolls; whistle = small device blown to make a shrill sound",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: noise maker, small, handheld, plastic/metal, party use, produces sound. Distinguishing: party horn is tubular, extends, honks, plastic; whistle is small, has pea, shrill, metal/plastic.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fe1e4aeae8f2"
+    },
+    {
+      "id": "v3-d1f56f637a14",
+      "dataset_version": "2.0.0",
+      "validation_status": "ai_reviewed_not_human_validated",
+      "words": [
+        "ERASER",
+        "RULER"
+      ],
+      "category": "desk-supplies",
+      "split": "evaluation",
+      "sense_notes": "Office stapler, paper scissors, rubber eraser, measuring ruler, handheld calculator, and document clipboard.",
+      "provenance": {
+        "origin": "external_pair_import",
+        "kind": "external",
+        "author": "Undercover Arena authoring assistant",
+        "license": "Apache-2.0",
+        "pair_selection": "AI-curated six-concept semantic group; all 15 unordered combinations retained.",
+        "review": "AI author semantic review against the other five group concepts; no independent human validation or empirical calibration.",
+        "semantic_group": "desk-supplies",
+        "sources": [
+          {
+            "source_id": "ck-arena-hf",
+            "source_name": "CK-Arena official Hugging Face dataset",
+            "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+            "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "source_record": {
+              "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+              "row_index": 0,
+              "json_pointer": "/0",
+              "words": [
+                "eraser",
+                "ruler"
+              ],
+              "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+              "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+              "locator_note": "Zero-based array row after documented comment removal, where applicable."
+            },
+            "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently."
+          }
+        ],
+        "source_id": "ck-arena-hf",
+        "source_name": "CK-Arena official Hugging Face dataset",
+        "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+        "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "source_record": {
+          "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "row_index": 0,
+          "json_pointer": "/0",
+          "words": [
+            "eraser",
+            "ruler"
+          ],
+          "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90",
+          "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+          "locator_note": "Zero-based array row after documented comment removal, where applicable."
+        },
+        "transformations": [
+          "Selected an exact unordered pair from the licensed source.",
+          "Preserved primary source occurrence word order; uppercased display words.",
+          "Added independently authored category and sense notes; no external clues copied."
+        ]
+      },
+      "candidate_origin": "retained_v2_external"
+    },
+    {
+      "words": [
+        "PLATE",
+        "NAPKIN"
+      ],
+      "category": "birthday-holiday-and-celebration-objects",
+      "sense_notes": "plate = flat dish for food; napkin = square cloth or paper for wiping",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: tableware, disposable, paper/plastic, used at cake time, flat, stacked. Distinguishing: plate is rigid, holds food, circular with rim, reusable; napkin is soft, absorbent, folded, used for wiping.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-64a80115e07a"
+    },
+    {
+      "words": [
+        "WRIST GUARD",
+        "ANKLE BRACE"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "wrist guard = support or guard worn on the wrist; ankle brace = support worn around the ankle",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are joint supports worn on a limb, held by straps or sleeves, used in sport, made of fabric or rigid material, removable, and intended to prevent or reduce injury. Shared six: joint support; worn on limb; strap/sleeve retention; sports use; fabric/rigid material; injury prevention/reduction. Wrist-guard-only four: fits wrist and hand; short length; allows hand use; common in skateboard/snowboard sports. Ankle-brace-only four: fits foot and ankle; lace or strap closure; supports body weight; common in basketball/volleyball.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-1301470080ca"
+    },
+    {
+      "words": [
+        "SUITCASE",
+        "BACKPACK"
+      ],
+      "category": "travel-bags-and-storage-cases",
+      "sense_notes": "suitcase = rigid or semi-rigid rectangular travel case with a handle, usually carried by hand; backpack = soft bag worn on the back with shoulder straps",
+      "synonyms": [
+        [
+          "travel case",
+          "valise"
+        ],
+        [
+          "rucksack",
+          "knapsack"
+        ]
+      ],
+      "relationship": "Both are main travel bags for carrying clothing and personal items, but they differ strongly in carrying method, body position, structure, and typical trip style.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-8cfcaadb8683"
+    },
+    {
+      "words": [
+        "GPS",
+        "COMPASS"
+      ],
+      "category": "time-measurement-and-navigation-objects",
+      "sense_notes": "GPS = satellite navigation receiver; compass = magnetic direction instrument",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are navigation devices. Shared (6): used for navigation; portable; hand-held; give direction; common outdoors; human-made. Distinguish GPS (4): electronic; uses satellite signals; has screen; shows routes. Distinguish compass (4): magnetic; no power needed; has needle; gives bearing only.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-69a7e6dd7bc4"
+    },
+    {
+      "words": [
+        "NOTEBOOK",
+        "BINDER"
+      ],
+      "category": "school-and-office-supplies",
+      "sense_notes": "notebook = bound paper writing book; binder = ring binder with removable pages",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: paper organizers, rectangular, portable, used in school and office, have covers, hold pages. Notebook: bound fixed pages, no rings, writing directly, smaller. Binder: removable pages, metal rings, opens, larger.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-906ce70613d2"
+    },
+    {
+      "words": [
+        "BALL",
+        "KITE"
+      ],
+      "category": "toys-puzzles-and-playground-objects",
+      "sense_notes": "ball = general round play ball; kite = tethered wind-flown toy",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: common child playthings; portable; used outdoors; require physical skill; colorful; can be shared. ball-only: spherical; bounced/thrown/rolled; stays near ground; no wind needed. kite-only: flat framed sail; flown on string; airborne with wind; needs open space and wind.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-39adfdd2f8b0"
+    },
+    {
+      "words": [
+        "SWIM CAP",
+        "SWIM GOGGLES"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "swim cap = close-fitting cap worn on the head for swimming; swim goggles = watertight eyewear worn for swimming",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are swimming equipment worn on the head, elastic, used in water, personal-sized, and intended to reduce water interference while improving swimming comfort. Shared six: swimming equipment; worn on head; elastic fit; used in water; personal-sized; reduces water interference. Swim-cap-only four: covers scalp and hair; silicone or latex; reduces drag; keeps hair out of face. Swim-goggle-only four: worn over eyes; lenses; watertight seal; improves underwater vision.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-99eacdad8795"
+    },
+    {
+      "words": [
+        "CAR",
+        "TRUCK"
+      ],
+      "category": "vehicles-for-land-travel",
+      "sense_notes": "car: small passenger road vehicle; truck: larger motor vehicle designed mainly to carry cargo",
+      "synonyms": [
+        [
+          "automobile",
+          "motorcar"
+        ],
+        [
+          "lorry",
+          "pickup truck"
+        ]
+      ],
+      "relationship": "Both are common four-wheeled motor road vehicles, but they contrast in primary purpose, size, cargo area, and typical driving context.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-ab3a313ff7f1"
+    },
+    {
+      "words": [
+        "SAW",
+        "CHISEL"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-4d213df62e55"
+    },
+    {
+      "words": [
+        "KNIFE",
+        "TONGS"
+      ],
+      "category": "food-containers-and-tableware",
+      "sense_notes": "knife = table/serving knife; tongs = two-armed serving tongs",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: hand-held utensil, food contact, metal, serving/eating, washable, table use. A: single blade, cuts, flat handle, one piece. B: two arms, grasps, hinged, no blade.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-71d89aeb5047"
+    },
+    {
+      "words": [
+        "EGG",
+        "MILK"
+      ],
+      "category": "vegetables-and-cooking-ingredients",
+      "sense_notes": "egg = oval shelled reproductive body of a hen used as food; milk = white liquid from cows used as a drink/ingredient",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): animal product, kitchen staple, used in baking, sold refrigerated, perishable, protein-rich. Egg distinguishes (4): oval shell, coagulates when heated, binds ingredients, white and yolk parts. Milk distinguishes (4): liquid form, white color, moistens mixtures, dairy drink.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-ab56a2492049"
+    },
+    {
+      "words": [
+        "CRATE",
+        "HAMPER"
+      ],
+      "category": "travel-bags-and-storage-cases",
+      "sense_notes": "crate = open or slatted rigid container for carrying or storing goods; hamper = large lidded basket or container often used for laundry or gift food items",
+      "synonyms": [
+        [
+          "shipping crate",
+          "storage crate"
+        ],
+        [
+          "gift hamper",
+          "laundry hamper"
+        ]
+      ],
+      "relationship": "Both are rigid or woven containers for holding multiple items, but one is utilitarian and stackable while the other is associated with laundry or bundled gifts.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-ed8cc3483fea"
+    },
+    {
+      "words": [
+        "CARROT",
+        "CELERY"
+      ],
+      "category": "vegetables-and-cooking-ingredients",
+      "sense_notes": "carrot = the orange taproot vegetable; celery = the green stalky vegetable commonly eaten raw or in soups",
+      "synonyms": [],
+      "relationship": "Both are common raw/crunchy vegetables used in soups and salads, but they differ in plant part, color, shape, and typical flavor.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-1bab75b2d999"
+    },
+    {
+      "words": [
+        "BELT",
+        "SCARF"
+      ],
+      "category": "footwear-and-wearable-accessories",
+      "sense_notes": "belt = strap worn around the waist; scarf = fabric strip worn around the neck, head, or shoulders",
+      "synonyms": [
+        [
+          "waist belt",
+          "leather belt"
+        ],
+        [
+          "neck scarf",
+          "wrap",
+          "muffler"
+        ]
+      ],
+      "relationship": "Both are flexible accessories worn around a body part, but they differ in body location, main function, shape, and typical fastening.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-fab10f96fd85"
+    },
+    {
+      "words": [
+        "LIFE JACKET",
+        "CHEST PROTECTOR"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "life jacket = buoyant flotation garment for water safety; chest protector = padded torso guard for impact protection in sport",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are torso-worn protective gear with adjustable straps, padded panels, worn over clothing, used in active outdoor or sport settings, and intended to reduce injury risk. Shared six: torso-worn gear; adjustable straps; padded panels; worn over clothing; active outdoor/sport use; injury-risk reduction. Life-jacket-only four: flotation foam; provides buoyancy; used in water; Coast Guard style approval. Chest-protector-only four: impact plates; used in catcher/lacrosse-style sports; rigid padding; worn on dry land.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-41d9795b9710"
+    },
+    {
+      "words": [
+        "BASEBALL GLOVE",
+        "BOXING GLOVE"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "sense_notes": "baseball glove = leather hand covering with a pocket for catching a baseball; boxing glove = large padded glove for punching",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are hand-worn sports gloves, made of leather or synthetic material, padded, worn during play, and intended to protect the hand. Shared six: hand-worn sports glove; leather/synthetic; padded; worn during play; hand protection; sports equipment. Baseball-glove-only four: one-hand use; webbed catching pocket; separate fingers; used to catch a ball. Boxing-glove-only four: two-glove use; padded fist; no individual fingers; used for punching.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-541cebb92293"
+    },
+    {
+      "words": [
+        "BUCKET",
+        "LAUNDRY BASKET"
+      ],
+      "category": "household-cleaning-and-laundry",
+      "sense_notes": "bucket = deep open container for water or cleaning liquid; laundry basket = open container for carrying clothes.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are portable open-top containers; have handles; household items; hold items; stored; often plastic. Distinguish: bucket is waterproof, holds liquids, used with mop or cleaning, has rigid sides; laundry basket is ventilated, holds dry clothes, carried to laundry, not for water.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-567e666ab965"
+    },
+    {
+      "words": [
+        "SAW",
+        "SCISSORS"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "ck-arena-hf",
+      "id": "v3-6d0f39dc3b39"
+    },
+    {
+      "words": [
+        "SKATEBOARD",
+        "ROLLER SKATES"
+      ],
+      "category": "toys-puzzles-and-playground-objects",
+      "sense_notes": "skateboard = wheeled board ridden standing; roller skates = wheeled boots worn on feet",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: wheeled outdoor toys; balance; pavement use; protective gear; child or teen use; foot-powered. skateboard-only: one board; both feet on deck; four wheels under deck; kick propulsion. roller-skates-only: pair of boots; one per foot; small wheels attached; rolling stride.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-7486edbef954"
+    },
+    {
+      "words": [
+        "ENVELOPE",
+        "PACKET"
+      ],
+      "category": "everyday-containers-and-packaging",
+      "sense_notes": "envelope = flat paper container for letters or documents; packet = small flat or folded container for items such as seeds, tissues, or food portions",
+      "synonyms": [
+        [
+          "mailer"
+        ],
+        [
+          "sachet"
+        ]
+      ],
+      "relationship": "Both are flat paper-based containers, but envelopes are mainly for correspondence while packets are for containing small products or portions.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-7b53574b018b"
+    },
+    {
+      "words": [
+        "CANDLE",
+        "FLASHLIGHT"
+      ],
+      "category": "lighting-and-electrical-household-objects",
+      "sense_notes": "candle = wax light source with a wick and flame; flashlight = battery-powered handheld electric torch",
+      "synonyms": [
+        [],
+        [
+          "torch"
+        ]
+      ],
+      "relationship": "Shared: both are portable light sources; both are common household items; both are used in emergencies; both provide ambient or directed light; both need no wall cord; both are held or placed nearby. Distinguish: candle: uses wax and a wick; has an open flame; burns fuel; gives a soft flicker. Flashlight: uses batteries; has an electric bulb or LED; has a switch; gives a focused beam.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-81cf777a27a4"
+    },
+    {
+      "words": [
+        "YOGURT",
+        "COTTAGE CHEESE"
+      ],
+      "category": "breakfast-and-baked-foods",
+      "sense_notes": "yogurt = fermented dairy; cottage cheese = lumpy curd dairy",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: dairy breakfast; bowl and spoon; protein-rich; often with fruit; creamy; refrigerated. yogurt-only: fermented; smooth; tart; pourable. cottage cheese-only: curds; mild; lumpy; savory.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-8fd316dc04aa"
+    },
+    {
+      "words": [
+        "RULER",
+        "COMPASS"
+      ],
+      "category": "drawing-painting-and-craft-materials",
+      "sense_notes": "ruler = straight measuring and line-drawing tool; compass = hinged instrument for drawing circles or arcs",
+      "synonyms": [
+        [
+          "straightedge",
+          "measuring ruler"
+        ],
+        [
+          "drawing compass",
+          "pair of compasses"
+        ]
+      ],
+      "relationship": "Both are geometry and drawing instruments, but a ruler guides straight lines and measures length while a compass draws curves centered on a point.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-a20002b6b30e"
+    },
+    {
+      "words": [
+        "MOPED",
+        "CAR"
+      ],
+      "category": "vehicles-for-land-travel",
+      "sense_notes": "moped: small lightweight motor vehicle with pedals or pedal-like features and limited speed; car: enclosed passenger motor vehicle with four wheels",
+      "synonyms": [
+        [
+          "motorized bicycle",
+          "mo-ped"
+        ],
+        [
+          "automobile",
+          "motorcar"
+        ]
+      ],
+      "relationship": "Both are personal motor road vehicles, but they differ in size, number of wheels, enclosure, speed, and typical rider protection.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-a4f59865d02e"
+    },
+    {
+      "words": [
+        "DOLPHIN",
+        "SEA LION"
+      ],
+      "category": "licensed-source-candidates",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "candidate_origin": "comet-paper",
+      "id": "v3-b140e1348645"
+    },
+    {
+      "words": [
+        "DOOR",
+        "DOORBELL"
+      ],
+      "category": "doors-windows-walls-and-fittings",
+      "sense_notes": "door = entry panel; doorbell = signaling fitting by a door",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are door-related, common nouns, found at entries, familiar fittings, and used by visitors. Door distinguishes: movable panel, passage barrier, hinged/sliding, large. Doorbell distinguishes: small electrical fitting, push button, makes sound, mounted beside door.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-c060dcb8d1d9"
+    },
+    {
+      "words": [
+        "MAYONNAISE",
+        "BUTTER"
+      ],
+      "category": "drinks-and-table-condiments",
+      "sense_notes": "mayonnaise: egg-oil emulsion spread; butter: dairy spread",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared (6): condiments; spreads; fat-based; used on bread; creamy; common. Distinguish mayonnaise (4): egg-and-oil emulsion; white; served cold; tangy. Distinguish butter (4): dairy; yellow; solid; melts.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-c13de0512b87"
+    },
+    {
+      "words": [
+        "BACKPACK",
+        "BRIEFCASE"
+      ],
+      "category": "school-and-office-supplies",
+      "sense_notes": "backpack = a bag carried on the back with shoulder straps; briefcase = a rectangular handled case for carrying papers and work items",
+      "synonyms": [
+        [
+          "school bag",
+          "rucksack"
+        ],
+        [
+          "document case",
+          "business case"
+        ]
+      ],
+      "relationship": "Both carry school or office materials, but they differ in carrying style, typical contents, shape, and social setting.",
+      "candidate_origin": "hy4_candidate_generation",
+      "id": "v3-c6b8f30175da"
+    },
+    {
+      "words": [
+        "ALMANAC",
+        "CALENDAR"
+      ],
+      "category": "time-measurement-and-navigation-objects",
+      "sense_notes": "almanac = yearly reference with astronomical/tabular data; calendar = date/month/year display",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are time-reference objects. Shared (6): organize time; human-made; printed; yearly use; common reference items; contain date-related information. Distinguish almanac (4): astronomical data; tables; reference book; yearly edition. Distinguish calendar (4): date grid; months/weeks; planning use; pages or display.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-d04a0fcf7bdf"
+    },
+    {
+      "words": [
+        "TONGS",
+        "FORK"
+      ],
+      "category": "kitchen-hand-tools",
+      "sense_notes": "tongs = two hinged arms for grasping; fork = handled utensil with tines",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: handheld grasping/lifting utensils, common, manual, food-contact, serving, and drawer-stored. Tongs have two hinged arms, pinch food, serve salad, and keep hands away; fork has tines, pierces food, lifts pieces, and is used for eating or serving.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-e358fea913b7"
+    },
+    {
+      "words": [
+        "PAINTBRUSH",
+        "ERASER"
+      ],
+      "category": "drawing-painting-and-craft-materials",
+      "sense_notes": "paintbrush = hand-held brush for applying paint; eraser = rubber or plastic tool for removing marks",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Both are hand-held art tools, common in art kits, used in drawing/painting, small, portable, and used with paper or canvas. Distinguishing: paintbrush has bristles, a handle, applies pigment, and is used wet; eraser is rubbery, has no bristles, removes marks, and is used dry.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-e8a0242d14c7"
+    },
+    {
+      "words": [
+        "VACUUM CLEANER",
+        "BROOM"
+      ],
+      "category": "household-cleaning-and-laundry",
+      "sense_notes": "vacuum cleaner = electric suction appliance for floors; broom = manual sweeping brush.",
+      "synonyms": [
+        [],
+        []
+      ],
+      "relationship": "Shared: both are floor-cleaning tools; remove dry debris; long handle; indoor use; stored; household items. Distinguish: vacuum cleaner is electric, uses suction, captures fine dust, is noisy; broom is manual, uses bristles, sweeps larger debris, is quiet.",
+      "candidate_origin": "deepseek_candidate_generation",
+      "id": "v3-fbaf5505162f"
+    }
+  ]
+}

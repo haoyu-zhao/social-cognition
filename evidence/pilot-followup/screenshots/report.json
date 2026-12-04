@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-04T03:14:53.528Z",
+  "base": "http://127.0.0.1:4176",
+  "checks": [
+    {
+      "layout": "desktop",
+      "language": "en",
+      "errors": [],
+      "output_cap_omitted_by_default": true
+    },
+    {
+      "layout": "desktop",
+      "language": "zh",
+      "errors": [],
+      "output_cap_omitted_by_default": true
+    },
+    {
+      "layout": "mobile",
+      "language": "en",
+      "errors": [],
+      "output_cap_omitted_by_default": true
+    },
+    {
+      "layout": "mobile",
+      "language": "zh",
+      "errors": [],
+      "output_cap_omitted_by_default": true
+    }
+  ]
+}

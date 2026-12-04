@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-04T04:23:18.112Z",
+  "base": "http://127.0.0.1:4177",
+  "checks": [
+    {
+      "width": 1440,
+      "language": "en",
+      "js_errors": [],
+      "overflow": false,
+      "source_license_links": "passed",
+      "actual_pilot_visible": true
+    },
+    {
+      "width": 1440,
+      "language": "zh",
+      "js_errors": [],
+      "overflow": false,
+      "source_license_links": "passed",
+      "actual_pilot_visible": true
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "js_errors": [],
+      "overflow": false,
+      "source_license_links": "passed",
+      "actual_pilot_visible": true
+    },
+    {
+      "width": 390,
+      "language": "zh",
+      "js_errors": [],
+      "overflow": false,
+      "source_license_links": "passed",
+      "actual_pilot_visible": true
+    }
+  ]
+}

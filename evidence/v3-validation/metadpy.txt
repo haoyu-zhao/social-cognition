@@ -1,0 +1,1 @@
+Executed metadpy 0.1.1: 13 fixtures -> reference/golden.json

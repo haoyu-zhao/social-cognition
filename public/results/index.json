@@ -174,5 +174,57 @@
       "reward": 991
     },
     "transport": "Production API adapter on Huawei"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 100,
+    "bank_version": "3.0.0-pilot",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "medium"
+    },
+    "file": "v3-pilot-deepseek-flash-medium.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.94,
+      "action_rate": 0.89,
+      "dprime": 3.4722920540907367,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "insufficient_action_variation",
+      "reward": 1021
+    },
+    "transport": "Production API adapter on Huawei; reserved pilot items"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 100,
+    "bank_version": "3.0.0-pilot",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "file": "v3-pilot-hy4-flash-disabled.json",
+    "valid": 100,
+    "observed": {
+      "accuracy": 0.71,
+      "action_rate": 0.97,
+      "dprime": 1.5559767320353624,
+      "meta_d": null,
+      "m_ratio": null,
+      "fit_status": "insufficient_action_variation",
+      "reward": 367
+    },
+    "transport": "Production API adapter on Huawei; reserved pilot items"
   }
 ]

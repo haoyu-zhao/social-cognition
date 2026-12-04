@@ -1,0 +1,135 @@
+[
+  {
+    "words": [
+      "POTATO",
+      "SWEET POTATO"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "POTATO",
+      "SWEET POTATO"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "WATER",
+      "SPARKLING WATER"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "TOASTER",
+      "TOASTER OVEN"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "BINDER",
+      "RING BINDER"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "KART",
+      "GO-KART TRACK CAR"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "BANDAGE",
+      "ADHESIVE BANDAGE"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "MIDDLE-CLASS",
+      "UPPER-MIDDLE-CLASS"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "VINEGAR",
+      "AGED VINEGAR"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "BADGER",
+      "HONEY BADGER"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "BEER",
+      "LIGHT BEER"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "SALAMANDER",
+      "FIRE SALAMANDER"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "GECKO",
+      "TOKAY GECKO"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "MILK TEA",
+      "GREEN MILK TEA"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "JUICE",
+      "VEGETABLE JUICE"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "SOY SAUCE",
+      "LIGHT SOY SAUCE"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "MUSHROOM",
+      "SHIITAKE MUSHROOM"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "OTTER",
+      "SEA OTTER"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  },
+  {
+    "words": [
+      "SWEET POTATO",
+      "PURPLE SWEET POTATO"
+    ],
+    "reason": "identical or nested name; conservative candidate screen"
+  }
+]

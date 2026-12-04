@@ -2,21 +2,21 @@
   {
     "filename": "meta-demo.json",
     "n": 24,
-    "sha256": "630dd47e9b0e1589894a9c565d052c35f6a9802916f1807c9cae9a3a8c92aa8f"
+    "sha256": "8eda592c7dbf0dbe2a6181418c237d30f5ee71e63a35f7b87916c5fb5c434e83"
   },
   {
     "filename": "meta-quick.json",
     "n": 100,
-    "sha256": "c100e12a3ffc9af76cdbe31be32d4cf295c9915bd1bf14d2d689f00cb9a57e76"
+    "sha256": "b3d3511e82e2e2ad98b9a12f0705ed5f93d629074b12a18ab9951ccefc00ee03"
   },
   {
     "filename": "meta-pilot.json",
     "n": 240,
-    "sha256": "d8d4fa9c92d040b85828dbe98a45d152be40417493a69392a0d50101f9e3a068"
+    "sha256": "9b8d4fbca8ade66e6eed4f4fca8605b37295c982d861d74c032e5da6eed6325a"
   },
   {
     "filename": "meta-full.json",
     "n": 600,
-    "sha256": "0cf5fa637b8a3efe2e4c7e5eb008bedfa6b61e04d73dba18f3a97f79c91dc27d"
+    "sha256": "b18fdf2fd169c98e4535f073a5a81c961630c9b51a17e195440a1ea3eab8cd2c"
   }
 ]

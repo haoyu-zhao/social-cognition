@@ -1,0 +1,169 @@
+{
+  "version": "lexical-aliases-1.0.0",
+  "groups": [
+    [
+      "sofa",
+      "couch"
+    ],
+    [
+      "fridge",
+      "refrigerator"
+    ],
+    [
+      "car",
+      "automobile"
+    ],
+    [
+      "truck",
+      "lorry"
+    ],
+    [
+      "eggplant",
+      "aubergine"
+    ],
+    [
+      "zucchini",
+      "courgette"
+    ],
+    [
+      "flashlight",
+      "torch"
+    ],
+    [
+      "sneaker",
+      "trainer",
+      "sneakers",
+      "trainers"
+    ],
+    [
+      "trousers",
+      "pants"
+    ],
+    [
+      "candy",
+      "sweet"
+    ],
+    [
+      "cookie",
+      "biscuit"
+    ],
+    [
+      "pacifier",
+      "dummy"
+    ],
+    [
+      "stroller",
+      "pushchair"
+    ],
+    [
+      "garbage can",
+      "trash can",
+      "rubbish bin"
+    ],
+    [
+      "trash bag",
+      "garbage bag"
+    ],
+    [
+      "elevator",
+      "lift"
+    ],
+    [
+      "faucet",
+      "tap"
+    ],
+    [
+      "wrench",
+      "spanner"
+    ],
+    [
+      "soccer ball",
+      "association football"
+    ],
+    [
+      "popsicle",
+      "ice lolly"
+    ],
+    [
+      "cotton candy",
+      "candy floss"
+    ],
+    [
+      "adhesive bandage",
+      "band aid"
+    ],
+    [
+      "eraser",
+      "rubber eraser"
+    ],
+    [
+      "cell phone",
+      "mobile phone",
+      "cellphone"
+    ],
+    [
+      "soda",
+      "soft drink"
+    ],
+    [
+      "sweater",
+      "jumper"
+    ],
+    [
+      "vest",
+      "waistcoat"
+    ],
+    [
+      "zipper",
+      "zip"
+    ],
+    [
+      "shopping cart",
+      "shopping trolley"
+    ],
+    [
+      "rain boots",
+      "wellington boots"
+    ],
+    [
+      "checkers",
+      "draughts"
+    ],
+    [
+      "jigsaw",
+      "jigsaw puzzle"
+    ]
+  ],
+  "number_variants": {
+    "beads": "bead",
+    "boots": "boot",
+    "cymbals": "cymbal",
+    "dumplings": "dumpling",
+    "earrings": "earring",
+    "flip flops": "flip flop",
+    "globes": "globe",
+    "gloves": "glove",
+    "high heels": "high heel",
+    "hiking boots": "hiking boot",
+    "loppers": "lopper",
+    "mittens": "mitten",
+    "nail clippers": "nail clipper",
+    "noodles": "noodle",
+    "nuts": "nut",
+    "pancakes": "pancake",
+    "peas": "pea",
+    "pills": "pill",
+    "playing cards": "playing card",
+    "pretzels": "pretzel",
+    "sandals": "sandal",
+    "slippers": "slipper",
+    "sneakers": "sneaker",
+    "socks": "sock",
+    "stockings": "stocking",
+    "sunflower seeds": "sunflower seed",
+    "tablets": "tablet",
+    "trekking poles": "trekking pole",
+    "waffles": "waffle"
+  },
+  "scope": "Explicit familiar lexical and number variants only; not a validated ontology. Broader semantic overlap is not collapsed; ambiguous number changes such as marble/marbles are not silently merged."
+}
