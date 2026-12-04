@@ -26,3 +26,11 @@ As documented in the original scoring report, six numerical comparisons use meta
 No additional paid model calls were needed for this interface update. The previously executed real DeepSeek run remains available for replay: 48 successful requests, 36 valid trials across the three modes. These are functional smoke tests, not a model ranking.
 
 The initial new language test incorrectly matched a multiline accessible heading without whitespace. Its selector was corrected; no application failure was concealed. The final checks above passed.
+
+## Published verification
+
+[GitHub Actions run 47235884616](https://github.com/haoyu-zhao/undercover-arena/actions/runs/47235884616) successfully rebuilt, re-executed the Python oracle, validated the bank/manifests, passed all 65 unit and 34 browser tests, and deployed application commit `3b53e7d41aa208736d9e26435891fe02256ebcf0`.
+
+The independent public-origin check at 00:26:59 UTC returned HTTP 200 for the page and all sampled resources. It completed 12 human trials in each mode, checked expected all-withhold rewards (0 / 60 / 72), loaded the published real-model replay, and confirmed mobile layout, light default, Chinese switching and persistence. There were no JavaScript errors. See the [public verification record](../evidence/mindfold/report.json).
+
+Development source on the Mac is now at `/Users/zhaohaoyu/Desktop/Code/workspace/projects/social-intelligence/undercover-arena`; the Huawei development checkout remains `huawei-uk:~/undercover-arena`.
