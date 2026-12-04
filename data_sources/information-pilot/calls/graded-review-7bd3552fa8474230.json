@@ -1,0 +1,155 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "7bd3552fa8474230742609709889510988eab26286ae896a9a2f0ea1928cf3ff",
+  "request": {
+    "model": "tencent/hy4-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Independently review two proposed English clues (A then B). This is a DEVELOPMENT study of truthful graded evidence, not the main high-distinctiveness bank. For each give ten integer ratings [applicability_A,applicability_B,factuality,naturalness,ambiguity,distinguishing_strength,target_leakage,cultural_burden,specialized_knowledge,semantic_redundancy]. Applicability0=false/inappropriate,1=plausible/qualified,2=natural/typical. Factuality/naturalness0=bad,1=questionable,2=good. Ambiguity0=clear,1=moderate,2=serious. Strength0=does not favour intended target,1=mild contextual/typicality cue,2=categorical/near-exclusive giveaway. Other flags0=none,1=mild,2=serious. A good graded clue is true/natural for its target (2), plausible for its alternative (1 or2), has mild but real distinguishing strength1, and no leakage or specialized/cultural knowledge. 'May' inserted before an exclusive feature is not sufficient. Reject false statements, empty shared properties, arbitrary stereotypes and clues that still plainly define a word. Use normal everyday senses. Return JSON {\"items\":[{\"id\":\"id\",\"ratings\":[two rows],\"issues\":{\"0\":\"problem if any\",\"1\":\"problem if any\"}}]}. Do not rewrite the clues. This is LLM semantic review, not human or empirical difficulty validation."
+      },
+      {
+        "role": "user",
+        "content": "{\"items\": [{\"id\": \"v3-b9a5e8d47e12\", \"words\": [\"PHARMACY\", \"SUPERMARKET\"], \"a\": \"A place where you can ask someone behind a counter for advice on a minor ailment.\", \"b\": \"Shoppers often leave with more than they planned after walking past special offers.\"}, {\"id\": \"v3-fc7a091a30e7\", \"words\": [\"CUP\", \"PLATE\"], \"a\": \"You might refill it more than once during a long meal.\", \"b\": \"It may be passed around the table when people are sharing food.\"}, {\"id\": \"v3-08580a814eca\", \"words\": [\"PAINT\", \"WALLPAPER\"], \"a\": \"A washable finish is available for rooms that see a lot of splashes.\", \"b\": \"Its design can tie together the colors already in a room.\"}]}"
+      }
+    ],
+    "reasoning": {
+      "enabled": false
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 367,
+    "total_tokens": 911,
+    "cost": 0.000141207,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000141207,
+      "upstream_inference_prompt_cost": 3.808e-05,
+      "upstream_inference_completions_cost": 0.000103127
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"ratings\":[[2,1,2,2,0,2,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Strongly pharmacy-specific: asking for advice on a minor ailment behind a counter is a near-defining pharmacy scenario, so it plainly defines the target rather than merely mildly favoring it.\",\"1\":\"Natural for supermarket, but also plausible for pharmacies with special offers; mild cue only.\"}},{\"id\":\"v3-fc7a091a30e7\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Refilling during a long meal is natural for a cup, though 'it' could also refer to a plate in some contexts if food is replenished; mild distinguishing cue.\",\"1\":\"Passing around the table when sharing food is natural for a plate, but cups can also be passed; mild distinguishing cue.\"}},{\"id\":\"v3-08580a814eca\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Washable finishes are common for paint and also exist for some wallpapers; mild cue, not categorical.\",\"1\":\"Design tying together room colors is natural for wallpaper and also plausible for paint colors/finishes; mild cue.\"}}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b9a5e8d47e12",
+        "ratings": [
+          [
+            2,
+            1,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "issues": {
+          "0": "Strongly pharmacy-specific: asking for advice on a minor ailment behind a counter is a near-defining pharmacy scenario, so it plainly defines the target rather than merely mildly favoring it.",
+          "1": "Natural for supermarket, but also plausible for pharmacies with special offers; mild cue only."
+        }
+      },
+      {
+        "id": "v3-fc7a091a30e7",
+        "ratings": [
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "issues": {
+          "0": "Refilling during a long meal is natural for a cup, though 'it' could also refer to a plate in some contexts if food is replenished; mild distinguishing cue.",
+          "1": "Passing around the table when sharing food is natural for a plate, but cups can also be passed; mild distinguishing cue."
+        }
+      },
+      {
+        "id": "v3-08580a814eca",
+        "ratings": [
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "issues": {
+          "0": "Washable finishes are common for paint and also exist for some wallpapers; mild cue, not categorical.",
+          "1": "Design tying together room colors is natural for wallpaper and also plausible for paint colors/finishes; mild cue."
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:44Z"
+}

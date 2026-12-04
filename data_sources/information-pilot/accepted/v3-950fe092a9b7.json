@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-950fe092a9b7",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "STADIUM",
+      "SWIMMING POOL"
+    ],
+    "concept_ids": [
+      "stadium",
+      "swimming pool"
+    ],
+    "category": "sports-equipment-and-protective-objects",
+    "original_candidate_category": "sports facilities",
+    "split": "pilot",
+    "sense_notes": "A large spectator sports venue and a water-filled swimming basin.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-950fe092a9b7"
+  },
+  "author": {
+    "id": "v3-950fe092a9b7",
+    "accept": true,
+    "a": "Concessions and loud announcements are common during major events there.",
+    "b": "Many visitors bring a change of clothes and a towel for their visit.",
+    "rationale": "A is a familiar tendency at large sports venues, though major meets at other venues can also have concessions and announcements. B is common for people using a water facility, while visitors to other large venues may also bring changes of clothes or towels, so neither clue is exclusive."
+  },
+  "review": {
+    "id": "v3-950fe092a9b7",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Applies naturally to STADIUM, especially during sports events or concerts. It is only somewhat plausible for a swimming pool, e.g. poolside concessions or announcements at competitions, but less typical. Mild contextual cue rather than a defining clue.",
+      "1": "Applies naturally to SWIMMING POOL. It is plausible for STADIUM only in qualified cases, such as events where visitors may get wet or stay overnight, but not typical. Mild contextual cue; no direct target leakage."
+    }
+  },
+  "revision": 1,
+  "errors": [],
+  "human_validation": false
+}

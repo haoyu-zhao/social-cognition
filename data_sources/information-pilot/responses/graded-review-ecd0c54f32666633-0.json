@@ -1,0 +1,30 @@
+{
+  "request_sha256": "ecd0c54f32666633db7796c161d7280c38df88ed886430f8caa1a2cfca02a618",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 603,
+    "completion_tokens": 552,
+    "total_tokens": 1155,
+    "cost": 0.00018017,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018017,
+      "upstream_inference_prompt_cost": 2.5058e-05,
+      "upstream_inference_completions_cost": 0.000155112
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-025c8e8e447d\",\"ratings\":[[2,2,2,2,1,1,0,0,0,0],[2,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"True of sea otters, especially with kelp, but seals can also rest at the surface near coastal habitats; the kelp detail gives only a mild cue.\",\"1\":\"Natural for seals and also plausible for sea otters, which may haul out on rocks or beaches, sometimes in groups; not strongly distinguishing.\"}},{\"id\":\"v3-9a8ebf0518e1\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Pine wood is commonly used for pulp and construction; maple can also be used for pulp and construction, so this is only a mild typicality cue.\",\"1\":\"Maple is strongly associated with flooring, furniture, and kitchen items; pine can also be used for some furniture or flooring, so the clue is not exclusive.\"}},{\"id\":\"v3-94a540535066\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Cool, crisp feel and soft creases are natural for linen; denim can be crisp when new but is less typically described this way.\",\"1\":\"Heavy and stiff when new, then softening with wear is very natural for denim; some linens can be substantial and soften, but the description is less typical for linen.\"}},{\"id\":\"v3-7597ccbc2a53\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Raccoons are nocturnal/crepuscular and notably use dexterous front paws; skunks can also be active after dark and handle food with paws, so only the paw detail is mildly distinguishing.\",\"1\":\"Bushy tail with bold white markings against dark fur is a near-defining skunk description; raccoons have bushy tails and dark masks but not the same bold white-on-dark markings, so this is a strong giveaway.\"}}]}"
+}

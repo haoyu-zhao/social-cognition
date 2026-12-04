@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-8c1e54133d6c",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "GRATER",
+      "POTATO MASHER"
+    ],
+    "concept_ids": [
+      "grater",
+      "potato masher"
+    ],
+    "category": "kitchen-hand-tools",
+    "original_candidate_category": "food preparation",
+    "split": "pilot",
+    "sense_notes": "A perforated shredding tool and a pressing tool for cooked food.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-8c1e54133d6c"
+  },
+  "author": {
+    "id": "v3-8c1e54133d6c",
+    "accept": true,
+    "a": "It often sits beside a cutting board while vegetables are prepared for a recipe.",
+    "b": "Its handle is gripped while pressing down with some force in the kitchen.",
+    "rationale": "The first is a common kitchen placement for a grater but could also apply to a masher nearby; the second is a typical pressing action for a masher, though a grater is also handled with pressure."
+  },
+  "review": {
+    "id": "v3-8c1e54133d6c",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Natural for a grater near vegetables, but a potato masher can also be nearby; mild cue only.",
+      "1": "Strongly natural for a potato masher, though a grater can also be pressed with a handle; mild cue only."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

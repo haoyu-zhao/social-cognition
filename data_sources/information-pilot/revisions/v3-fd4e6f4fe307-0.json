@@ -1,0 +1,99 @@
+{
+  "pair": {
+    "id": "v3-fd4e6f4fe307",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PLIERS",
+      "TONGS"
+    ],
+    "concept_ids": [
+      "pliers",
+      "tongs"
+    ],
+    "category": "hand-tools-and-common-hardware",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+      "license": "Apache-2.0",
+      "sources": [
+        {
+          "source_id": "ck-arena-hf",
+          "license": "Apache-2.0",
+          "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+          "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+            "row_index": 6,
+            "json_pointer": "/6",
+            "words": [
+              "pliers",
+              "tongs"
+            ],
+            "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+            "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+            "locator_note": "Zero-based array row after documented comment removal, where applicable."
+          }
+        }
+      ],
+      "candidate_origin": "ck-arena-hf",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fd4e6f4fe307"
+  },
+  "author": {
+    "id": "v3-fd4e6f4fe307",
+    "accept": true,
+    "a": "Often has two handles and metal tips for gripping small objects.",
+    "b": "Often used at a grill to turn food without touching it.",
+    "rationale": "Pliers commonly have two handles and metal gripping tips, though tongs can share that shape. Tongs are often used at a grill to turn food, while pliers could be used similarly in a pinch."
+  },
+  "review": {
+    "id": "v3-fd4e6f4fe307",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "True of both pliers and tongs; 'small objects' and two handles/metal tips are generic and not very distinguishing.",
+      "1": "Strongly points to tongs; grilling tongs are a typical subtype, while pliers are not normally used this way."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 1]"
+  ],
+  "human_validation": false
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "fc17e5d6f5156434efd8b3a203262f527c91c778fb7385ca72b8d891f980c03c",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 471,
+    "total_tokens": 1075,
+    "cost": 0.000174631,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000174631,
+      "upstream_inference_prompt_cost": 4.228e-05,
+      "upstream_inference_completions_cost": 0.000132351
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-4ebeccdce310\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Natural for playing cards; dominoes can be dealt face down in some games, but 'fan a private hand' is much more card-specific.\",\"1\":\"Natural for dominoes in many draw games; playing cards can also involve drawing from a central pile, but 'growing layout' fits dominoes better.\"}},{\"id\":\"v3-a907dc06d18a\",\"ratings\":[[2,0,2,2,0,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Strongly sneaker-specific: cushioned athletic sole for walking/gym is not true of loafers.\",\"1\":\"Strongly loafer-specific: slip-on dress shoe with trousers; sneakers can also be slip-on and worn with trousers, but 'without tying anything' and loafer-style dressing make this close to defining loafers.\"}},{\"id\":\"v3-91d466a2da23\",\"ratings\":[[2,0,2,2,1,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"A reflective vest can move along the roadside with a worker; a warning sign normally does not move with the worker.\",\"1\":\"A warning sign can be attached to a fence near roadwork; a reflective vest is worn, not attached to a fence.\"}},{\"id\":\"v3-3f0b464f0fdf\",\"ratings\":[[2,0,2,2,0,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Clearly business-card-specific and close to defining it.\",\"1\":\"Clearly playing-card-specific and close to defining it.\"}}]}"
+}

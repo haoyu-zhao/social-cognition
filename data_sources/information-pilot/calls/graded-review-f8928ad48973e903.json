@@ -1,0 +1,122 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "f8928ad48973e903fdf02c23991b0ccc75a8f1c1de3fb3bca55500f0db7347fd",
+  "request": {
+    "model": "tencent/hy4-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Independently review two proposed English clues (A then B). This is a DEVELOPMENT study of truthful graded evidence, not the main high-distinctiveness bank. For each give ten integer ratings [applicability_A,applicability_B,factuality,naturalness,ambiguity,distinguishing_strength,target_leakage,cultural_burden,specialized_knowledge,semantic_redundancy]. Applicability0=false/inappropriate,1=plausible/qualified,2=natural/typical. Factuality/naturalness0=bad,1=questionable,2=good. Ambiguity0=clear,1=moderate,2=serious. Strength0=does not favour intended target,1=mild contextual/typicality cue,2=categorical/near-exclusive giveaway. Other flags0=none,1=mild,2=serious. A good graded clue is true/natural for its target (2), plausible for its alternative (1 or2), has mild but real distinguishing strength1, and no leakage or specialized/cultural knowledge. 'May' inserted before an exclusive feature is not sufficient. Reject false statements, empty shared properties, arbitrary stereotypes and clues that still plainly define a word. Use normal everyday senses. Return JSON {\"items\":[{\"id\":\"id\",\"ratings\":[two rows],\"issues\":{\"0\":\"problem if any\",\"1\":\"problem if any\"}}]}. Do not rewrite the clues. This is LLM semantic review, not human or empirical difficulty validation."
+      },
+      {
+        "role": "user",
+        "content": "{\"items\": [{\"id\": \"v3-fef503392a08\", \"words\": [\"WATCH\", \"STOPWATCH\"], \"a\": \"Often chosen for its appearance as well as function.\", \"b\": \"Often used to record lap times at a track meet.\"}, {\"id\": \"v3-6e2f52eb1496\", \"words\": [\"FLOUR\", \"SUGAR\"], \"a\": \"Feels soft and powdery when rubbed between the fingers.\", \"b\": \"Feels slightly gritty when rubbed between the fingers.\"}]}"
+      }
+    ],
+    "reasoning": {
+      "enabled": false
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 247,
+    "total_tokens": 711,
+    "cost": 0.000101887,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000101887,
+      "upstream_inference_prompt_cost": 3.248e-05,
+      "upstream_inference_completions_cost": 6.9407e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"ratings\":[[2,1,2,2,1,2,0,0,0,0],[1,2,2,2,0,2,0,0,1,0]],\"issues\":{\"0\":\"Natural for WATCH, but also plausible for STOPWATCH since some stopwatches are chosen for design/appearance; not strongly distinguishing.\",\"1\":\"Strongly specific to STOPWATCH; WATCH only fits in broad 'watch' sense but not typical.\"}},{\"id\":\"v3-6e2f52eb1496\",\"ratings\":[[2,2,2,2,1,1,0,0,0,0],[2,1,1,1,1,1,0,0,0,0]],\"issues\":{\"0\":\"True for both flour and sugar; soft/powdery is natural for flour and plausible for many sugars.\",\"1\":\"Slightly gritty can describe some sugars, but many granulated sugars feel more crystalline than gritty; factuality/naturalness are questionable and it is not a clean categorical distinction.\"}}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fef503392a08",
+        "ratings": [
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "issues": {
+          "0": "Natural for WATCH, but also plausible for STOPWATCH since some stopwatches are chosen for design/appearance; not strongly distinguishing.",
+          "1": "Strongly specific to STOPWATCH; WATCH only fits in broad 'watch' sense but not typical."
+        }
+      },
+      {
+        "id": "v3-6e2f52eb1496",
+        "ratings": [
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "issues": {
+          "0": "True for both flour and sugar; soft/powdery is natural for flour and plausible for many sugars.",
+          "1": "Slightly gritty can describe some sugars, but many granulated sugars feel more crystalline than gritty; factuality/naturalness are questionable and it is not a clean categorical distinction."
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:41:59Z"
+}

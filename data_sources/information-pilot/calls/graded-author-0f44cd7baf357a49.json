@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "0f44cd7baf357a4985126e138ab3381095b5b723a2086bace9f623c222c4e168",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-120ef63cbb43\", \"words\": [\"BOOT\", \"SLIPPER\"], \"sense_notes\": \"Intended senses: boot = sturdy footwear covering ankle/leg; slipper = soft indoor footwear. Shared: footwear; sole; upper; come in pairs; sized; worn on feet. Distinguish boot: covers ankle/leg; sturdy outdoor sole; closed; often laces. Distinguish slipper: indoor use; soft sole; slip-on; less durable.\", \"original_reference_clues\": [\"Covers the ankle and sometimes the lower leg.\", \"Has a thick, treaded sole for rough or wet ground.\", \"Often fastened with laces, buckles, or zippers.\", \"Worn outdoors in rain, mud, or snow.\", \"Designed mainly for wearing around the house.\", \"Has a soft, flexible sole with little tread.\", \"Usually slips on without laces or buckles.\", \"Usually has a low-cut upper that stops below the ankle.\"]}, {\"id\": \"v3-b9a5e8d47e12\", \"words\": [\"PHARMACY\", \"SUPERMARKET\"], \"sense_notes\": \"A medicine-dispensing shop and a broad grocery retail store.\", \"original_reference_clues\": [\"Its main business is filling prescriptions written by doctors.\", \"Customers bring prescriptions to a counter to receive medication.\", \"Stocks prescription medicines behind a counter rather than on open shelves.\", \"A pharmacist is available to answer questions about medications.\", \"Sells fresh produce, meat, dairy, and packaged groceries.\", \"Organizes long aisles by food categories with shopping carts.\", \"Includes bakery, deli, and frozen food sections.\", \"Stocks hundreds of food products for home cooking and pantry staples.\"]}, {\"id\": \"v3-fc7a091a30e7\", \"words\": [\"CUP\", \"PLATE\"], \"sense_notes\": \"A small drinking vessel and a flat dish for food.\", \"original_reference_clues\": [\"Its hollow interior is deep enough to hold a serving of liquid.\", \"It is brought to the mouth so someone can sip from its rim.\", \"It is often filled from a kettle, pitcher, or bottle before drinking.\", \"Its capacity is commonly given in millilitres or fluid ounces.\", \"It provides a broad flat surface on which solid food is served.\", \"It is usually set flat on the table as an individual place setting.\", \"It often has a slightly raised rim around its outer edge.\", \"It can serve as a base for a bowl or another serving dish.\"]}, {\"id\": \"v3-08580a814eca\", \"words\": [\"PAINT\", \"WALLPAPER\"], \"sense_notes\": \"paint = liquid coating for walls; wallpaper = sheet wall covering.\", \"original_reference_clues\": [\"It is a liquid that dries into a thin decorative film.\", \"A brush or roller is commonly used to apply it.\", \"It can be tinted to a custom shade before use.\", \"It can be sprayed onto a surface for an even coat.\", \"It arrives as preprinted sheets that are pasted onto a wall.\", \"It is hung in vertical strips and trimmed at the edges.\", \"Its pattern repeats across adjacent lengths during installation.\", \"Removing it often involves soaking and stripping dried adhesive.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Doubleword",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1018,
+    "completion_tokens": 2027,
+    "total_tokens": 3045,
+    "cost": 0.0013689,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0013689,
+      "upstream_inference_prompt_cost": 0.0001527,
+      "upstream_inference_completions_cost": 0.0012162
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1691,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-120ef63cbb43\",\"accept\":true,\"a\":\"Often gets muddy on a walk through wet grass.\",\"b\":\"Often left beside the bed for easy wearing at night.\",\"rationale\":\"The first is a common outdoor-use tendency that could occasionally fit other footwear; the second is a common bedside habit that could occasionally fit other footwear.\"},{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A counter often handles items kept behind it for health reasons.\",\"b\":\"Shoppers often push a cart past long rows of food and household goods.\",\"rationale\":\"The first describes a common counter service that some large stores also host; the second describes a common shopping pattern that some other retailers can partly share.\"},{\"id\":\"v3-fc7a091a30e7\",\"accept\":true,\"a\":\"Often held by a handle while something warm is sipped.\",\"b\":\"Often has a broad surface that holds a serving of food at a meal.\",\"rationale\":\"The first is a common handling tendency not true of every example; the second is a common table-use property that some other serving items can also share.\"},{\"id\":\"v3-08580a814eca\",\"accept\":true,\"a\":\"Comes in a can and is rolled onto a surface to change its color.\",\"b\":\"Comes in rolls and is pasted in strips to cover a wall.\",\"rationale\":\"The first is a familiar application tendency rather than a strict definition; the second is a familiar installation pattern that other sheet materials can sometimes resemble.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-120ef63cbb43",
+        "accept": true,
+        "a": "Often gets muddy on a walk through wet grass.",
+        "b": "Often left beside the bed for easy wearing at night.",
+        "rationale": "The first is a common outdoor-use tendency that could occasionally fit other footwear; the second is a common bedside habit that could occasionally fit other footwear."
+      },
+      {
+        "id": "v3-b9a5e8d47e12",
+        "accept": true,
+        "a": "A counter often handles items kept behind it for health reasons.",
+        "b": "Shoppers often push a cart past long rows of food and household goods.",
+        "rationale": "The first describes a common counter service that some large stores also host; the second describes a common shopping pattern that some other retailers can partly share."
+      },
+      {
+        "id": "v3-fc7a091a30e7",
+        "accept": true,
+        "a": "Often held by a handle while something warm is sipped.",
+        "b": "Often has a broad surface that holds a serving of food at a meal.",
+        "rationale": "The first is a common handling tendency not true of every example; the second is a common table-use property that some other serving items can also share."
+      },
+      {
+        "id": "v3-08580a814eca",
+        "accept": true,
+        "a": "Comes in a can and is rolled onto a surface to change its color.",
+        "b": "Comes in rolls and is pasted in strips to cover a wall.",
+        "rationale": "The first is a familiar application tendency rather than a strict definition; the second is a familiar installation pattern that other sheet materials can sometimes resemble."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:01Z"
+}

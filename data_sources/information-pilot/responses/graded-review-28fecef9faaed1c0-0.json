@@ -1,0 +1,30 @@
+{
+  "request_sha256": "28fecef9faaed1c07d97df1d4a42f3b509f05a8323a56e13876fd63fc089ca7b",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 409,
+    "completion_tokens": 137,
+    "total_tokens": 546,
+    "cost": 4.9975e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.9975e-05,
+      "upstream_inference_prompt_cost": 1.1478e-05,
+      "upstream_inference_completions_cost": 3.8497e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-3806308e19d4\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[2,2,2,2,0,1,0,0,0,1]],\"issues\":{\"0\":\"True and natural for a yacht, but also very plausible for a dinghy; the distinction is only mild and the wording is somewhat generic.\",\"1\":\"True and natural for a dinghy, and also plausible for a yacht; gives a mild contextual cue toward dinghy because of 'nearby shore,' but is not categorical.\"}}]}"
+}

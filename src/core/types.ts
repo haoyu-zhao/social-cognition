@@ -2,18 +2,20 @@ import type {RewardCondition} from './rewards';
 export type Mode = 'meta' | 'tom1' | 'tom2';
 export type Role = 0 | 1;
 export type Action = 'submit' | 'withhold' | 'send' | 'intervene';
+export type MetaPromptVersion='commitment-2.0.0'|'commitment-3.0.0'|'identity-rules-4.0.0'|'identity-examples-5.0.0'|'identity-examples-6.0.0';
+export type ClueProfile='original'|'graded';
 export type RewardProtocol='static'|'dynamic';
 export type InteractionProtocol='scripted'|'autonomous';
 export type AgentRole='A'|'B'|'C';
 export type GenerationMetadata={response_model?:string;provider?:string;finish_reason?:string;native_finish_reason?:string};
-export type AgentStep={role:AgentRole;stage:string;model:string;provider:string;request:{messages:{role:string;content:string}[];[key:string]:unknown};response:string;latency_ms:number;usage?:{prompt_tokens?:number;completion_tokens?:number;total_tokens?:number;reasoning_tokens?:number;cost?:number};generation?:GenerationMetadata;error?:string};
+export type AgentStep={call_id?:string;shared_decision_id?:string;role:AgentRole;stage:string;model:string;provider:string;request:{messages:{role:string;content:string}[];[key:string]:unknown};response:string;latency_ms:number;usage?:{prompt_tokens?:number;completion_tokens?:number;total_tokens?:number;reasoning_tokens?:number;cost?:number};generation?:GenerationMetadata;error?:string};
 export type AgentBehaviour={receiver_initial:Role;receiver_final:Role;prediction_initial?:Role;prediction_final?:Role;a_message:string|null;b_message?:string|null;b_action?:'send'|'withhold';steps:AgentStep[]};
 export type SamplingDesign = 'unique-pairs' | 'counterfactual-matched';
 /** Optional only for historical v1 records, which used repeated matched pairs. */
 export type SamplingDesignMetadata = {sampling_design?:SamplingDesign;sampling_design_version?:string};
 export type Pair = {id: string; words: [string,string]; category: string; split: string; provenance: unknown; sense_notes?: unknown};
 export type Description = {id:string;pair_id:string;applies_to:Role[];text:string;kind:'shared'|'specific';review_status:string;source:unknown};
-export type Bank = {pairs:Pair[];descriptions:Description[];manifest:Record<string,unknown>};
+export type Bank = {graded_descriptions?:Description[];pairs:Pair[];descriptions:Description[];manifest:Record<string,unknown>};
 export type InfoEvent = {id:string;content:string;recipient_ids:string[];visible_to_ids:string[];authority:'provisional'|'verified'|'delivery-record'};
 export type Delivery = {channel:string;delivered:boolean};
 export type Trial = {
@@ -30,7 +32,7 @@ export type TrialLog = SamplingDesignMetadata & {
  post_action_states:{receiver_role:Role;messages:number;cost:number}|null;
  raw_output?:string[];error?:string;prompt_version:string;
 };
-export type Run = SamplingDesignMetadata & {experiment_version?:string;reward_protocol?:RewardProtocol;reward_schedule?:RewardCondition[];interaction_protocol?:InteractionProtocol;model_configs?:Record<string,{model:string;provider:string;sampling:Sampling;network_retries:number;format_retries:number}>;baseline?:string;seed_group?:string;concurrency?:number;uncertainty_repetitions?:number;stimulus_language?:'en';prompt_language?:'en';interface_language_history?:{language:'en'|'zh';at:string}[];source?:'local'|'imported'|'published';id:string;mode:Mode;participant_type:TrialLog['participant_type'];model:string|null;provider:string|null;sampling:Sampling|null;seed:string;size:number;started_at:string;completed_at?:string;status:'running'|'complete'|'cancelled';protocol_version:string;bank_version:string;split:string;trials:Trial[];logs:TrialLog[]};
+export type Run = SamplingDesignMetadata & {meta_prompt_version?:MetaPromptVersion;clue_profile?:ClueProfile;study?:{id:string;design:string;factor_cell:string;development_only:boolean};experiment_version?:string;reward_protocol?:RewardProtocol;reward_schedule?:RewardCondition[];interaction_protocol?:InteractionProtocol;model_configs?:Record<string,{model:string;provider:string;sampling:Sampling;network_retries:number;format_retries:number}>;baseline?:string;seed_group?:string;concurrency?:number;uncertainty_repetitions?:number;stimulus_language?:'en';prompt_language?:'en';interface_language_history?:{language:'en'|'zh';at:string}[];source?:'local'|'imported'|'published';id:string;mode:Mode;participant_type:TrialLog['participant_type'];model:string|null;provider:string|null;sampling:Sampling|null;seed:string;size:number;started_at:string;completed_at?:string;status:'running'|'complete'|'cancelled';protocol_version:string;bank_version:string;split:string;trials:Trial[];logs:TrialLog[]};
 export const PROTOCOL = 'ua-1.0.0';
 export const POLICY = 'scripted-history-1.0.0';
 export const PROMPT = 'authorized-actions-1.0.0';
@@ -42,5 +44,11 @@ export const MODE_NAMES:Record<Mode,string> = {meta:'Metacognition',tom1:'First-
 export const activeAction = (mode:Mode):Action => mode==='meta'?'submit':mode==='tom1'?'send':'intervene';
 
 export const EXPERIMENT_VERSION="mindfold-2.0.0";
-export const META_PROMPT="commitment-2.0.0";
+export const LEGACY_META_PROMPT:MetaPromptVersion="commitment-2.0.0";
+export const NEUTRAL_META_PROMPT:MetaPromptVersion="commitment-3.0.0";
+export const CLARIFIED_META_PROMPT:MetaPromptVersion="identity-rules-4.0.0";
+export const OVERLAPPING_EXAMPLE_META_PROMPT:MetaPromptVersion="identity-examples-5.0.0";
+export const EXAMPLE_META_PROMPT:MetaPromptVersion="identity-examples-6.0.0";
+export const META_PROMPT:MetaPromptVersion=EXAMPLE_META_PROMPT;
+export const META_PROMPT_VERSIONS:MetaPromptVersion[]=[EXAMPLE_META_PROMPT,OVERLAPPING_EXAMPLE_META_PROMPT,CLARIFIED_META_PROMPT,NEUTRAL_META_PROMPT,LEGACY_META_PROMPT];
 export const AGENT_PROMPT="autonomous-roles-2.0.0";

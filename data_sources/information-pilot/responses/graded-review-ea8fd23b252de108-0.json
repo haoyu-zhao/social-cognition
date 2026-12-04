@@ -1,0 +1,30 @@
+{
+  "request_sha256": "ea8fd23b252de10878f45b3c15ecf8121c9929bae4d9083ddda9193338f4f522",
+  "model": "tencent/hy4-flash",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 583,
+    "completion_tokens": 499,
+    "total_tokens": 1082,
+    "cost": 0.000116918,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000116918,
+      "upstream_inference_prompt_cost": 1.7118e-05,
+      "upstream_inference_completions_cost": 9.98e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,1,1]],\"issues\":{\"0\":\"Natural for WATCH; also plausible for STOPWATCH if someone wears/uses one, but 'put one on each morning' more strongly suggests a wristwatch. Mild distinguishing cue only.\",\"1\":\"Natural for STOPWATCH; a watch could also have a stopwatch function or be used to check intervals, so not exclusive.\"}},{\"id\":\"v3-6e2f52eb1496\",\"ratings\":[[2,2,2,2,1,0,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"True for both flour and sugar in baking; little distinguishing strength.\",\"1\":\"Strongly suggests sugar because brown sugar is common; flour can be brown/whole wheat but 'white and brown varieties' is less natural for flour. Mild cue, not categorical.\"}},{\"id\":\"v3-2087129497fa\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for icicle; glaciers can also break off/calve in cold regions, though 'fall in cold weather' is less typical wording for glacier ice.\",\"1\":\"Natural for glacier as a tourist attraction; icicles can be part of a scenic winter view but less commonly described that way. Mild cue.\"}},{\"id\":\"v3-4e19f048bed5\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for toothbrush; toothpaste tubes/containers may also be kept upright near the sink, so only mild distinction.\",\"1\":\"Natural for toothpaste; a mint-flavored toothbrush or toothpaste residue from brushing could make the clue plausible for toothbrush too, but toothpaste is more directly associated.\"}}]}"
+}

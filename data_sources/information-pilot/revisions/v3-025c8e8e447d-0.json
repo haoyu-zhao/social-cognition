@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-025c8e8e447d",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SEA OTTER",
+      "SEAL"
+    ],
+    "concept_ids": [
+      "sea otter",
+      "seal"
+    ],
+    "category": "fish-and-sea-animals",
+    "original_candidate_category": "fish-and-sea-animals",
+    "split": "pilot",
+    "sense_notes": "sea otter: furred marine mustelid; seal: blubber-insulated true seal",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-025c8e8e447d"
+  },
+  "author": {
+    "id": "v3-025c8e8e447d",
+    "accept": true,
+    "a": "Sometimes rests at the surface in coastal waters, often near kelp beds.",
+    "b": "Often comes ashore on rocks or beaches to rest, sometimes in groups.",
+    "rationale": "Both are marine mammals that rest at the surface in coastal waters; the first is a common tendency for sea otters near kelp, while the second is more typical of seals hauling out, though neither is exclusive."
+  },
+  "review": {
+    "id": "v3-025c8e8e447d",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True of sea otters, especially with kelp, but seals can also rest at the surface near coastal habitats; the kelp detail gives only a mild cue.",
+      "1": "Natural for seals and also plausible for sea otters, which may haul out on rocks or beaches, sometimes in groups; not strongly distinguishing."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

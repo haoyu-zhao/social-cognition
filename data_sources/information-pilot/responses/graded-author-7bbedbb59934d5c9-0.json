@@ -1,0 +1,30 @@
+{
+  "request_sha256": "7bbedbb59934d5c9512802953afacac8ce5ba1e6392e0316e34d73cb3cffd3db",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Crusoe",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 1915,
+    "total_tokens": 2511,
+    "cost": 0.0018037132,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0018037132,
+      "upstream_inference_prompt_cost": 0.0001261732,
+      "upstream_inference_completions_cost": 0.00167754
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1778,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-7597ccbc2a53\",\"accept\":true,\"a\":\"It is often seen tipping over trash cans after dark.\",\"b\":\"A curious pet that gets too close may regret it for days.\",\"rationale\":\"The first clue is truthful for raccoons, which commonly scavenge around household waste, while skunks can also forage near refuse, so it is not exclusive. The second is truthful for skunks because a defensive encounter can leave a lingering odor, while a close encounter with a raccoon can also give a pet a lasting unpleasant experience, so it remains plausible for the alternative without being a definition.\"}]}"
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "ce40b14fdce285365cb0767da5cfedb52418422c924e3b202fc05d0299b96265",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 362,
+    "total_tokens": 895,
+    "cost": 0.000139032,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000139032,
+      "upstream_inference_prompt_cost": 3.731e-05,
+      "upstream_inference_completions_cost": 0.000101722
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-a907dc06d18a\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Natural for sneakers; loafers can also be chosen for walking but are less typical. Mild contextual cue only.\",\"1\":\"Natural for loafers; sneakers can also be worn sockless, so only mildly distinguishing.\"}},{\"id\":\"v3-91d466a2da23\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Reflective vests are plausibly kept in emergency kits; warning signs less typically, though some roadside warning triangles may be. Mild distinction.\",\"1\":\"Natural for warning signs; reflective vests can be used situationally when danger is present, but the clue is not exclusive.\"}},{\"id\":\"v3-3f0b464f0fdf\",\"ratings\":[[2,0,2,2,0,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Strongly points to business cards; playing cards are not normally kept in holders for meetings. This is close to defining the target context.\",\"1\":\"Strongly points to playing cards; business cards are not normally handled by several people during a relaxed evening at home. This is close to defining the target context.\"}}]}"
+}

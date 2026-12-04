@@ -1,0 +1,30 @@
+{
+  "request_sha256": "4279f2b0a17a8611609e4aa22f4cdfbad4ccad32d723fa7b18b27a07087cd11e",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 1033,
+    "total_tokens": 1609,
+    "cost": 0.00036015,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036015,
+      "upstream_inference_prompt_cost": 5.6448e-05,
+      "upstream_inference_completions_cost": 0.000303702
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 926,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-00383e22469b\",\"accept\":true,\"a\":\"People sometimes hang decorations on it to brighten a room.\",\"b\":\"People sometimes attach a light fixture to it to brighten a room.\",\"rationale\":\"Hanging decorations is common on a wall but also possible from a ceiling; attaching a light fixture is common on a ceiling but also possible on a wall. Each clue is truthful and only mildly favors its intended surface without naming or defining it.\"}]}"
+}

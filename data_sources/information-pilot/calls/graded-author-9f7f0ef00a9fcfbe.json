@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "9f7f0ef00a9fcfbe21476bf3b39077a5f11a95e2e33e1269c1aa21f2425143f3",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-c67a37ba77ae\", \"words\": [\"ERASER\", \"CORRECTION TAPE\"], \"sense_notes\": \"eraser = a rubber or vinyl block used to remove pencil marks; correction tape = a dispenser that applies white tape to cover writing errors\", \"original_reference_clues\": [\"It removes pencil marks by friction against the paper.\", \"It gradually wears away and leaves small crumbs.\", \"It is especially useful for graphite writing.\", \"It is held in the hand and rubbed over the mistake.\", \"It lays down a thin white band to hide an error.\", \"It is dispensed from a handheld plastic casing with a spool.\", \"The covered spot can usually be written over immediately.\", \"It leaves no crumbs or dust on the page.\"]}, {\"id\": \"v3-ed8cc3483fea\", \"words\": [\"CRATE\", \"HAMPER\"], \"sense_notes\": \"crate = open or slatted rigid container for carrying or storing goods; hamper = large lidded basket or container often used for laundry or gift food items\", \"original_reference_clues\": [\"It often has slatted sides that allow air to circulate around goods.\", \"It is commonly used for shipping or moving heavy loads.\", \"It can be stacked with identical units in a warehouse.\", \"It may be built from rough wooden boards nailed together.\", \"It often has a lid and is used for collecting dirty clothes.\", \"It is commonly filled with food and drink as a gift.\", \"It may be made of woven wicker or rattan.\", \"It is often kept in a bedroom or bathroom for laundry.\"]}, {\"id\": \"v3-3806308e19d4\", \"words\": [\"YACHT\", \"DINGHY\"], \"sense_notes\": \"yacht = larger recreational boat often used for cruising; dinghy = small boat often used as a tender or for short trips\", \"original_reference_clues\": [\"Often has an enclosed cabin with sleeping quarters and a galley.\", \"Designed for multi-day cruising with onboard water and power systems.\", \"Can be large enough to require a professional crew.\", \"Often has a fixed keel or heavy ballast for offshore stability.\", \"Small enough to be lifted aboard a larger vessel.\", \"Often towed behind or stowed on a bigger boat.\", \"Usually launched from a ramp or beach by hand.\", \"Commonly rowed with oars or driven by a small outboard.\"]}, {\"id\": \"v3-47d7b1341fdb\", \"words\": [\"TROWEL\", \"PRUNING SHEARS\"], \"sense_notes\": \"A small hand digging scoop and plant-stem cutting shears.\", \"original_reference_clues\": [\"Its working end is a curved scoop with a pointed tip.\", \"The tool is held in one hand while scooping soil.\", \"It is used to dig narrow holes for bulbs or young plants.\", \"It is commonly used to transplant seedlings into garden beds.\", \"Has two curved blades that close together to cut stems.\", \"Uses spring-loaded handles that reopen after each squeeze.\", \"Cuts small branches and overgrown shrubs.\", \"Often has blades that slide past one another to cut green stems.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Together",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 976,
+    "completion_tokens": 4403,
+    "total_tokens": 5379,
+    "cost": 0.0055764,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0055764,
+      "upstream_inference_prompt_cost": 0.0002928,
+      "upstream_inference_completions_cost": 0.0052836
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4040,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-c67a37ba77ae\",\"accept\":true,\"a\":\"People often keep one within reach while doing pencil-and-paper homework.\",\"b\":\"People often keep one within reach while writing with a pen.\",\"rationale\":\"Pencil homework commonly brings an eraser to hand, while pen writing commonly brings correction tape to hand; either small stationery aid can sit nearby in other writing contexts.\"},{\"id\":\"v3-ed8cc3483fea\",\"accept\":true,\"a\":\"It is often stacked with similar containers when storing bulky goods in a garage.\",\"b\":\"It often has a lid and sits in a bedroom holding clothes until wash day.\",\"rationale\":\"Stacking bulky goods in a garage is a common crate setting, while a lidded bedroom container for clothes is a common hamper setting; either container can hold stored items.\"},{\"id\":\"v3-3806308e19d4\",\"accept\":true,\"a\":\"It often has room below deck for sleeping and cooking on longer outings.\",\"b\":\"It can often be launched from a beach or ramp without special equipment.\",\"rationale\":\"Below-deck sleeping and cooking suggests a larger recreational boat, while beach or ramp launching suggests a small boat; either can be used for leisure outings.\"},{\"id\":\"v3-47d7b1341fdb\",\"accept\":true,\"a\":\"It is often used while kneeling close to the soil during planting.\",\"b\":\"It is often used while standing and reaching into a shrub to tend stems.\",\"rationale\":\"Kneeling near soil during planting suggests a hand digging tool, while standing and reaching into a shrub suggests cutting tools; both are handheld garden items used close to plants.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-c67a37ba77ae",
+        "accept": true,
+        "a": "People often keep one within reach while doing pencil-and-paper homework.",
+        "b": "People often keep one within reach while writing with a pen.",
+        "rationale": "Pencil homework commonly brings an eraser to hand, while pen writing commonly brings correction tape to hand; either small stationery aid can sit nearby in other writing contexts."
+      },
+      {
+        "id": "v3-ed8cc3483fea",
+        "accept": true,
+        "a": "It is often stacked with similar containers when storing bulky goods in a garage.",
+        "b": "It often has a lid and sits in a bedroom holding clothes until wash day.",
+        "rationale": "Stacking bulky goods in a garage is a common crate setting, while a lidded bedroom container for clothes is a common hamper setting; either container can hold stored items."
+      },
+      {
+        "id": "v3-3806308e19d4",
+        "accept": true,
+        "a": "It often has room below deck for sleeping and cooking on longer outings.",
+        "b": "It can often be launched from a beach or ramp without special equipment.",
+        "rationale": "Below-deck sleeping and cooking suggests a larger recreational boat, while beach or ramp launching suggests a small boat; either can be used for leisure outings."
+      },
+      {
+        "id": "v3-47d7b1341fdb",
+        "accept": true,
+        "a": "It is often used while kneeling close to the soil during planting.",
+        "b": "It is often used while standing and reaching into a shrub to tend stems.",
+        "rationale": "Kneeling near soil during planting suggests a hand digging tool, while standing and reaching into a shrub suggests cutting tools; both are handheld garden items used close to plants."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:37Z"
+}

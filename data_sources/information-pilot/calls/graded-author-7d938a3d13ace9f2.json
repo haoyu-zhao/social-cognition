@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "7d938a3d13ace9f21415d35b04cce73988fc2980e41449adfb58b1c8e99149d0",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-fef503392a08\", \"words\": [\"WATCH\", \"STOPWATCH\"], \"sense_notes\": \"watch = wrist timepiece; stopwatch = elapsed-time counter\", \"original_reference_clues\": [\"Worn around the wrist with a band.\", \"Shows the current time of day.\", \"Often worn as a personal accessory.\", \"Has a strap or bracelet attached to the case.\", \"Measures elapsed time from a chosen start point.\", \"Has buttons to start and stop timing.\", \"Often used by coaches to time races.\", \"Displays minutes, seconds, and fractions of a second.\"]}, {\"id\": \"v3-6e2f52eb1496\", \"words\": [\"FLOUR\", \"SUGAR\"], \"sense_notes\": \"flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking\", \"original_reference_clues\": [\"Has a neutral taste and does not sweeten dishes.\", \"Made by grinding wheat or other grains into powder.\", \"Contains gluten when made from wheat.\", \"Used to thicken sauces, soups, and gravies.\", \"Tastes sweet and is used to sweeten foods.\", \"Forms small crystals that dissolve in liquid.\", \"Turns brown and caramelizes when heated.\", \"Comes in white or brown varieties.\"]}, {\"id\": \"v3-2087129497fa\", \"words\": [\"ICICLE\", \"GLACIER\"], \"sense_notes\": \"icicle = a hanging, pointed spike of ice formed by dripping or freezing water; glacier = a large, slow-moving mass of ice on land.\", \"original_reference_clues\": [\"It often hangs downward from a roof, branch, or ledge.\", \"It forms as dripping water freezes in layers.\", \"It has a narrow pointed tip and may break off easily.\", \"It is often seen along eaves after snow melts during the day.\", \"It covers a broad area of land, often in mountains or polar regions.\", \"It moves slowly downhill under its own weight.\", \"It builds up over many years from compacted snow.\", \"It can carve wide valleys as it moves across the landscape.\"]}, {\"id\": \"v3-4e19f048bed5\", \"words\": [\"TOOTHBRUSH\", \"TOOTHPASTE\"], \"sense_notes\": \"toothbrush = handheld brush with bristles for cleaning teeth; toothpaste = paste/gel applied to a toothbrush for cleaning teeth\", \"original_reference_clues\": [\"It has a handle and bristles for scrubbing.\", \"It is rinsed after use and stored upright.\", \"It should be replaced every few months.\", \"It is held in the hand during use.\", \"It is squeezed from a tube onto a small tool.\", \"It contains fluoride to help prevent decay.\", \"It foams when mixed with saliva during cleaning.\", \"It comes in mint and other flavored varieties.\"]}], \"revision\": 1, \"feedback\": {\"v3-fef503392a08\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 0, 2, 1, 0, 0, 0]\"], \"review\": {\"0\": \"True of both words; wristwatch is especially typical, but a stopwatch can also be worn on the wrist. Mildly favors WATCH.\", \"1\": \"Strongly points to STOPWATCH; clicking at start and finish of a run is not a normal watch use. Some target leakage.\"}}, \"v3-6e2f52eb1496\": {\"errors\": [\"b: review rejected [2, 2, 2, 2, 0, 0, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Sifting is very typical for flour in batter; sugar can be sifted but is less commonly described that way. Mildly favors FLOUR.\", \"1\": \"Both flour and sugar are commonly measured by the cup in baking; little distinguishing strength.\"}}, \"v3-2087129497fa\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 1, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 1, 0, 0, 0]\"], \"review\": {\"0\": \"Clearly describes an icicle; glaciers are not usually a winter sight that drips in this everyday sense. Strong target leakage.\", \"1\": \"Clearly describes a glacier; icicles are not typically polar-region sights. Strong target leakage.\"}}, \"v3-4e19f048bed5\": {\"errors\": [\"b: review rejected [0, 2, 2, 2, 0, 2, 1, 0, 0, 0]\"], \"review\": {\"0\": \"A toothbrush is often left upright by the sink; toothpaste may be nearby but is not usually described as standing upright after use. Mildly favors TOOTHBRUSH.\", \"1\": \"A small amount of toothpaste is enough for one cleaning session; this does not naturally apply to a toothbrush. Strong target leakage.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Wafer",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1399,
+    "completion_tokens": 5831,
+    "total_tokens": 7230,
+    "cost": 0.003007834,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.003007834,
+      "upstream_inference_prompt_cost": 9.2334e-05,
+      "upstream_inference_completions_cost": 0.0029155
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5427,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"accept\":true,\"a\":\"Many people put one on each morning without planning to check anything.\",\"b\":\"A coach might keep one handy during practice to check short intervals.\",\"rationale\":\"A describes a daily wearable habit typical of a wrist timepiece; an elapsed-time counter is less often worn all day. B describes a coach checking short intervals, common with an elapsed-time counter, though an ordinary wrist timepiece can also be checked during practice.\"},{\"id\":\"v3-6e2f52eb1496\",\"accept\":true,\"a\":\"It can leave a fine dusting on the counter after baking.\",\"b\":\"It often comes in both white and brown varieties.\",\"rationale\":\"A describes a fine powdery residue common when baking with ground grain; a sweetener can spill but usually leaves grains rather than fine dust. B describes white and brown product varieties common for a sweetener; ground grain also has white and brown forms, so it is not exclusive.\"},{\"id\":\"v3-2087129497fa\",\"accept\":true,\"a\":\"It can break off and fall in cold weather.\",\"b\":\"It can be part of a view that attracts tourists.\",\"rationale\":\"A describes ice breaking and falling in cold weather, typical of a hanging ice spike; glacier ice can also break off. B describes a tourist-attracting view, common for a large ice mass; striking ice formations can also draw visitors.\"},{\"id\":\"v3-4e19f048bed5\",\"accept\":true,\"a\":\"It is often kept upright near the sink.\",\"b\":\"It can leave a strong minty smell in the bathroom.\",\"rationale\":\"A describes upright storage by a sink, common for a handled cleaning tool; a paste tube can also stand upright. B describes a minty bathroom smell, common from a cleaning paste; a used brush can retain a minty scent.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fef503392a08",
+        "accept": true,
+        "a": "Many people put one on each morning without planning to check anything.",
+        "b": "A coach might keep one handy during practice to check short intervals.",
+        "rationale": "A describes a daily wearable habit typical of a wrist timepiece; an elapsed-time counter is less often worn all day. B describes a coach checking short intervals, common with an elapsed-time counter, though an ordinary wrist timepiece can also be checked during practice."
+      },
+      {
+        "id": "v3-6e2f52eb1496",
+        "accept": true,
+        "a": "It can leave a fine dusting on the counter after baking.",
+        "b": "It often comes in both white and brown varieties.",
+        "rationale": "A describes a fine powdery residue common when baking with ground grain; a sweetener can spill but usually leaves grains rather than fine dust. B describes white and brown product varieties common for a sweetener; ground grain also has white and brown forms, so it is not exclusive."
+      },
+      {
+        "id": "v3-2087129497fa",
+        "accept": true,
+        "a": "It can break off and fall in cold weather.",
+        "b": "It can be part of a view that attracts tourists.",
+        "rationale": "A describes ice breaking and falling in cold weather, typical of a hanging ice spike; glacier ice can also break off. B describes a tourist-attracting view, common for a large ice mass; striking ice formations can also draw visitors."
+      },
+      {
+        "id": "v3-4e19f048bed5",
+        "accept": true,
+        "a": "It is often kept upright near the sink.",
+        "b": "It can leave a strong minty smell in the bathroom.",
+        "rationale": "A describes upright storage by a sink, common for a handled cleaning tool; a paste tube can also stand upright. B describes a minty bathroom smell, common from a cleaning paste; a used brush can retain a minty scent."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:40:36Z"
+}

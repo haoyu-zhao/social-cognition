@@ -1,0 +1,81 @@
+{
+  "pair": {
+    "id": "v3-2087129497fa",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ICICLE",
+      "GLACIER"
+    ],
+    "concept_ids": [
+      "icicle",
+      "glacier"
+    ],
+    "category": "weather-and-frozen-water-forms",
+    "original_candidate_category": "weather-and-frozen-water-forms",
+    "split": "pilot",
+    "sense_notes": "icicle = a hanging, pointed spike of ice formed by dripping or freezing water; glacier = a large, slow-moving mass of ice on land.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "ice spike"
+      ],
+      [
+        "ice sheet",
+        "river of ice"
+      ]
+    ],
+    "review_record": "reviews.json#v3-2087129497fa"
+  },
+  "author": {
+    "id": "v3-2087129497fa",
+    "accept": true,
+    "a": "It can break off and fall in cold weather.",
+    "b": "It can be part of a view that attracts tourists.",
+    "rationale": "A describes ice breaking and falling in cold weather, typical of a hanging ice spike; glacier ice can also break off. B describes a tourist-attracting view, common for a large ice mass; striking ice formations can also draw visitors."
+  },
+  "review": {
+    "id": "v3-2087129497fa",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Natural for icicle; glaciers can also break off/calve in cold regions, though 'fall in cold weather' is less typical wording for glacier ice.",
+      "1": "Natural for glacier as a tourist attraction; icicles can be part of a scenic winter view but less commonly described that way. Mild cue."
+    }
+  },
+  "revision": 1,
+  "errors": [],
+  "human_validation": false
+}

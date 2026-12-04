@@ -1,0 +1,63 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "84a4f9ed317cb710b7dba6ed5c711d3304a43cd04471b43c913a283043763895",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-b9a5e8d47e12\", \"words\": [\"PHARMACY\", \"SUPERMARKET\"], \"sense_notes\": \"A medicine-dispensing shop and a broad grocery retail store.\", \"original_reference_clues\": [\"Its main business is filling prescriptions written by doctors.\", \"Customers bring prescriptions to a counter to receive medication.\", \"Stocks prescription medicines behind a counter rather than on open shelves.\", \"A pharmacist is available to answer questions about medications.\", \"Sells fresh produce, meat, dairy, and packaged groceries.\", \"Organizes long aisles by food categories with shopping carts.\", \"Includes bakery, deli, and frozen food sections.\", \"Stocks hundreds of food products for home cooking and pantry staples.\"]}], \"revision\": 2, \"feedback\": {\"v3-b9a5e8d47e12\": {\"errors\": [\"a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Strongly pharmacy-specific: asking for advice on a minor ailment behind a counter is a near-defining pharmacy scenario, so it plainly defines the target rather than merely mildly favoring it.\", \"1\": \"Natural for supermarket, but also plausible for pharmacies with special offers; mild cue only.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 2421,
+    "total_tokens": 2996,
+    "cost": 0.0008894412,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 384,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0008894412,
+      "upstream_inference_prompt_cost": 1.78812e-05,
+      "upstream_inference_completions_cost": 0.00087156
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2299,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A short visit for a single item is common, especially when someone feels under the weather.\",\"b\":\"Shoppers often carry a basket while choosing among many food and household products.\",\"rationale\":\"A is truthful for a pharmacy because quick stops for remedies are common, yet it also fits a supermarket trip for tissues or soup. B is truthful for a supermarket because baskets and food/household selections are typical, while larger pharmacies may carry some household products.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b9a5e8d47e12",
+        "accept": true,
+        "a": "A short visit for a single item is common, especially when someone feels under the weather.",
+        "b": "Shoppers often carry a basket while choosing among many food and household products.",
+        "rationale": "A is truthful for a pharmacy because quick stops for remedies are common, yet it also fits a supermarket trip for tissues or soup. B is truthful for a supermarket because baskets and food/household selections are typical, while larger pharmacies may carry some household products."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:37:04Z"
+}

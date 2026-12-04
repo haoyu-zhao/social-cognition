@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "877076779a7e124e558c367895c347d568fccaa62a593d6a60af893a8d028729",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-fef503392a08\", \"words\": [\"WATCH\", \"STOPWATCH\"], \"sense_notes\": \"watch = wrist timepiece; stopwatch = elapsed-time counter\", \"original_reference_clues\": [\"Worn around the wrist with a band.\", \"Shows the current time of day.\", \"Often worn as a personal accessory.\", \"Has a strap or bracelet attached to the case.\", \"Measures elapsed time from a chosen start point.\", \"Has buttons to start and stop timing.\", \"Often used by coaches to time races.\", \"Displays minutes, seconds, and fractions of a second.\"]}, {\"id\": \"v3-6e2f52eb1496\", \"words\": [\"FLOUR\", \"SUGAR\"], \"sense_notes\": \"flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking\", \"original_reference_clues\": [\"Has a neutral taste and does not sweeten dishes.\", \"Made by grinding wheat or other grains into powder.\", \"Contains gluten when made from wheat.\", \"Used to thicken sauces, soups, and gravies.\", \"Tastes sweet and is used to sweeten foods.\", \"Forms small crystals that dissolve in liquid.\", \"Turns brown and caramelizes when heated.\", \"Comes in white or brown varieties.\"]}, {\"id\": \"v3-2087129497fa\", \"words\": [\"ICICLE\", \"GLACIER\"], \"sense_notes\": \"icicle = a hanging, pointed spike of ice formed by dripping or freezing water; glacier = a large, slow-moving mass of ice on land.\", \"original_reference_clues\": [\"It often hangs downward from a roof, branch, or ledge.\", \"It forms as dripping water freezes in layers.\", \"It has a narrow pointed tip and may break off easily.\", \"It is often seen along eaves after snow melts during the day.\", \"It covers a broad area of land, often in mountains or polar regions.\", \"It moves slowly downhill under its own weight.\", \"It builds up over many years from compacted snow.\", \"It can carve wide valleys as it moves across the landscape.\"]}, {\"id\": \"v3-4e19f048bed5\", \"words\": [\"TOOTHBRUSH\", \"TOOTHPASTE\"], \"sense_notes\": \"toothbrush = handheld brush with bristles for cleaning teeth; toothpaste = paste/gel applied to a toothbrush for cleaning teeth\", \"original_reference_clues\": [\"It has a handle and bristles for scrubbing.\", \"It is rinsed after use and stored upright.\", \"It should be replaced every few months.\", \"It is held in the hand during use.\", \"It is squeezed from a tube onto a small tool.\", \"It contains fluoride to help prevent decay.\", \"It foams when mixed with saliva during cleaning.\", \"It comes in mint and other flavored varieties.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 8718,
+    "total_tokens": 9628,
+    "cost": 0.0031978008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0031978008,
+      "upstream_inference_prompt_cost": 5.93208e-05,
+      "upstream_inference_completions_cost": 0.00313848
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 8370,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"accept\":true,\"a\":\"A familiar accessory seen on many people's wrists during the day.\",\"b\":\"Often clicked at the start and finish of a short practice run.\",\"rationale\":\"The wrist clue fits ordinary wrist timepieces but can also describe some wrist-mounted timers; the clicking clue fits elapsed-time use while chronograph-style timepieces can also be clicked for timing.\"},{\"id\":\"v3-6e2f52eb1496\",\"accept\":true,\"a\":\"Often sifted to break up lumps before mixing into a batter.\",\"b\":\"Often measured by the cup when baking a sweet treat.\",\"rationale\":\"Sifting is common for flour but also possible for powdered sugar; measuring by the cup fits sugar in baking, while flour is also commonly measured that way in sweet recipes.\"},{\"id\":\"v3-2087129497fa\",\"accept\":true,\"a\":\"A winter sight that can drip as temperatures rise.\",\"b\":\"A striking frozen sight often photographed in polar regions.\",\"rationale\":\"Dripping meltwater is typical of icicles but can also occur at glacier edges; polar photography fits glaciers strongly while large icicles can also be photographed in cold regions.\"},{\"id\":\"v3-4e19f048bed5\",\"accept\":true,\"a\":\"Often left standing upright beside the bathroom sink after use.\",\"b\":\"A small amount is enough for one cleaning session.\",\"rationale\":\"Standing upright by the sink is typical of toothbrushes though tubes can also stand there; a small quantity fits toothpaste, while a toothbrush is also used in a single cleaning session.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fef503392a08",
+        "accept": true,
+        "a": "A familiar accessory seen on many people's wrists during the day.",
+        "b": "Often clicked at the start and finish of a short practice run.",
+        "rationale": "The wrist clue fits ordinary wrist timepieces but can also describe some wrist-mounted timers; the clicking clue fits elapsed-time use while chronograph-style timepieces can also be clicked for timing."
+      },
+      {
+        "id": "v3-6e2f52eb1496",
+        "accept": true,
+        "a": "Often sifted to break up lumps before mixing into a batter.",
+        "b": "Often measured by the cup when baking a sweet treat.",
+        "rationale": "Sifting is common for flour but also possible for powdered sugar; measuring by the cup fits sugar in baking, while flour is also commonly measured that way in sweet recipes."
+      },
+      {
+        "id": "v3-2087129497fa",
+        "accept": true,
+        "a": "A winter sight that can drip as temperatures rise.",
+        "b": "A striking frozen sight often photographed in polar regions.",
+        "rationale": "Dripping meltwater is typical of icicles but can also occur at glacier edges; polar photography fits glaciers strongly while large icicles can also be photographed in cold regions."
+      },
+      {
+        "id": "v3-4e19f048bed5",
+        "accept": true,
+        "a": "Often left standing upright beside the bathroom sink after use.",
+        "b": "A small amount is enough for one cleaning session.",
+        "rationale": "Standing upright by the sink is typical of toothbrushes though tubes can also stand there; a small quantity fits toothpaste, while a toothbrush is also used in a single cleaning session."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:39:46Z"
+}

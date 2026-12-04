@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-fd95c4dc4160",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SMARTPHONE",
+      "LANDLINE"
+    ],
+    "concept_ids": [
+      "smartphone",
+      "landline"
+    ],
+    "category": "computer-phone-and-household-media-objects",
+    "original_candidate_category": "computer-phone-and-household-media-objects",
+    "split": "pilot",
+    "sense_notes": "smartphone = portable mobile phone with computing and internet functions; landline = telephone connected by a physical line to a fixed location",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "mobile phone",
+        "cell phone"
+      ],
+      [
+        "fixed telephone",
+        "house phone"
+      ]
+    ],
+    "review_record": "reviews.json#v3-fd95c4dc4160"
+  },
+  "author": {
+    "id": "v3-fd95c4dc4160",
+    "accept": true,
+    "a": "Often kept nearby and glanced at for incoming messages.",
+    "b": "Often rests in a cradle when not being used.",
+    "rationale": "The first fits a smartphone and can loosely fit a landline with message display or answering features; the second fits a landline handset and can also fit a phone resting in a charging stand."
+  },
+  "review": {
+    "id": "v3-fd95c4dc4160",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Natural for smartphone; landlines can receive messages in limited cases, but not typically glanced at for incoming messages.",
+      "1": "Natural for some landlines, especially corded phones, but many modern landlines are not cradle-based; smartphones can also rest in cradles or stands."
+    }
+  },
+  "revision": 1,
+  "errors": [],
+  "human_validation": false
+}

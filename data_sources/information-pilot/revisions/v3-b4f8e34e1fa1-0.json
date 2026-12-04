@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-b4f8e34e1fa1",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PIZZA",
+      "TACO"
+    ],
+    "concept_ids": [
+      "pizza",
+      "taco"
+    ],
+    "category": "common-fast-foods-and-desserts",
+    "original_candidate_category": "common-fast-foods-and-desserts",
+    "split": "pilot",
+    "sense_notes": "Pizza = baked flat dough with sauce and toppings, cut into wedges; taco = folded tortilla with savory filling.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b4f8e34e1fa1"
+  },
+  "author": {
+    "id": "v3-b4f8e34e1fa1",
+    "accept": true,
+    "a": "Melted cheese often stretches when a piece is lifted from the serving.",
+    "b": "It is often folded around a savory filling and eaten from the hand.",
+    "rationale": "Stretchy melted cheese is common on both a baked flat dish and a folded tortilla dish; folding around filling and eating by hand fits both a taco and a folded slice, while mildly favoring the taco."
+  },
+  "review": {
+    "id": "v3-b4f8e34e1fa1",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Melted cheese stretching is typical for pizza and plausible for some tacos, so it gives only a mild cue.",
+      "1": "Folded around a savory filling and eaten from the hand is a near-defining description of a taco; some pizza slices can be folded and eaten by hand, but the clue strongly favors the intended target and risks plainly defining it."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

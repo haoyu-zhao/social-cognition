@@ -1,0 +1,30 @@
+{
+  "request_sha256": "a95142664691c48ab9a56c5e34c49ceb1d020694c3926165cbcf5c6f6958d3aa",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 407,
+    "completion_tokens": 136,
+    "total_tokens": 543,
+    "cost": 6.6706e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.6706e-05,
+      "upstream_inference_prompt_cost": 2.849e-05,
+      "upstream_inference_completions_cost": 3.8216e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-7597ccbc2a53\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Natural and true for raccoons, but skunks can also raid trash; the after-dark detail is only a mild contextual cue.\",\"1\":\"Natural for skunks because of spraying, but 'may regret it for days' is somewhat indirect and could also fit a raccoon bite/scratch, so ambiguity is mild.\"}}]}"
+}

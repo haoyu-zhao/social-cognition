@@ -1,0 +1,84 @@
+{
+  "pair": {
+    "id": "v3-fd95c4dc4160",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SMARTPHONE",
+      "LANDLINE"
+    ],
+    "concept_ids": [
+      "smartphone",
+      "landline"
+    ],
+    "category": "computer-phone-and-household-media-objects",
+    "original_candidate_category": "computer-phone-and-household-media-objects",
+    "split": "pilot",
+    "sense_notes": "smartphone = portable mobile phone with computing and internet functions; landline = telephone connected by a physical line to a fixed location",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "mobile phone",
+        "cell phone"
+      ],
+      [
+        "fixed telephone",
+        "house phone"
+      ]
+    ],
+    "review_record": "reviews.json#v3-fd95c4dc4160"
+  },
+  "author": {
+    "id": "v3-fd95c4dc4160",
+    "accept": true,
+    "a": "Often has a screen you tap and can receive calls at home.",
+    "b": "Often shared by a household and stays in one place.",
+    "rationale": "Smartphones commonly have touchscreens and receive calls at home, though some landlines also have touchscreens. Landlines are often shared and fixed in place, while a smartphone can be shared or left in one spot but less typically."
+  },
+  "review": {
+    "id": "v3-fd95c4dc4160",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Smartphones have tap screens and can be used at home, but landlines can also receive calls at home; mild cue only.",
+      "1": "Strongly points to a landline as a shared, fixed household phone; smartphones can be in one place but are usually personal and mobile."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 1]"
+  ],
+  "human_validation": false
+}

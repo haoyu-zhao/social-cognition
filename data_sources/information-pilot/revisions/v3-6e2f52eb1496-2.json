@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-6e2f52eb1496",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "FLOUR",
+      "SUGAR"
+    ],
+    "concept_ids": [
+      "flour",
+      "sugar"
+    ],
+    "category": "vegetables-and-cooking-ingredients",
+    "original_candidate_category": "vegetables-and-cooking-ingredients",
+    "split": "pilot",
+    "sense_notes": "flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6e2f52eb1496"
+  },
+  "author": {
+    "id": "v3-6e2f52eb1496",
+    "accept": true,
+    "a": "Can leave a light coating on your hands after handling.",
+    "b": "Can leave a sticky residue on your hands after handling.",
+    "rationale": "The first is truthful for flour, which commonly leaves a powdery coating, though sugar can also leave some residue. The second is truthful for sugar, which can feel sticky on the hands, though flour can also become sticky when damp, so neither clue is categorical."
+  },
+  "review": {
+    "id": "v3-6e2f52eb1496",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Both flour and sugar can leave a light powdery coating on hands; little distinguishing strength.",
+      "1": "Sugar can leave sticky residue, especially if damp; flour can become pasty but is not usually described as sticky. Mildly favors SUGAR, with some ambiguity depending on conditions."
+    }
+  },
+  "revision": 2,
+  "errors": [
+    "a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

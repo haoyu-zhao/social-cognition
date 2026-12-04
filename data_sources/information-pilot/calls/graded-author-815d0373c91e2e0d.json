@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "815d0373c91e2e0d1d4558f5b85b03e4ddbb560bbc6a45a0f74af0fd3b9aaf1b",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-e83531a014fc\", \"words\": [\"BUS\", \"TRAIN\"], \"sense_notes\": \"bus: road vehicle carrying many passengers along streets or highways; train: rail vehicle running on tracks, often in multiple cars\", \"original_reference_clues\": [\"Runs on rubber tires over paved streets and highways.\", \"Stops are often marked by signs at the edge of a road.\", \"Shares the road with cars, bicycles, and delivery vans.\", \"Can detour around blocked streets or construction zones.\", \"Runs on steel rails laid along a dedicated right of way.\", \"Usually consists of connected cars moving as a single unit.\", \"Passengers wait on platforms beside the tracks before boarding.\", \"Long journeys may include dining or sleeping cars.\"]}, {\"id\": \"v3-0ff100f61367\", \"words\": [\"COFFEE TABLE\", \"DINING TABLE\"], \"sense_notes\": \"coffee table = low table in a living room for drinks, books, and decorative items; dining table = table for eating meals\", \"original_reference_clues\": [\"Sits low in front of a sofa or seating area.\", \"Usually placed in a living room or lounge.\", \"Often holds magazines, remote controls, or decorative trays.\", \"Has a height close to the seat of a couch.\", \"People sit around it on chairs to eat meals together.\", \"Usually stands at a height that lets diners eat comfortably.\", \"Often placed in a dining room or kitchen.\", \"Often has enough space for plates, glasses, and serving dishes.\"]}, {\"id\": \"v3-71c2fed7b5cc\", \"words\": [\"PIZZA\", \"SANDWICH\"], \"sense_notes\": \"A baked topped dough base and fillings held between bread slices.\", \"original_reference_clues\": [\"Baked as a wide round base and sliced into triangular wedges.\", \"A layer of tomato sauce is spread over the dough before cheese.\", \"Its crust can be thin and crisp or thick and chewy.\", \"Often delivered in a flat cardboard box to homes.\", \"Two slices of bread enclose a savory filling for a portable meal.\", \"A second piece of bread is placed over the filling.\", \"Often packed in a lunch bag for a midday meal.\", \"Fillings may include sliced meat, lettuce, and tomato between layers.\"]}, {\"id\": \"v3-4d3c869b9dad\", \"words\": [\"DESK LAMP\", \"CHANDELIER\"], \"sense_notes\": \"desk lamp: small movable lamp placed on a desk for task lighting; chandelier: decorative ceiling-hung light fixture with multiple arms or lights\", \"original_reference_clues\": [\"It is small enough to rest on a tabletop.\", \"It can be moved easily from one place to another.\", \"It has a base that sits on a work surface.\", \"It often has an adjustable arm or head.\", \"It is suspended from the ceiling.\", \"It has multiple arms or branches holding lights.\", \"It is usually fixed in place and not moved.\", \"It serves as a decorative centerpiece in a room.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Doubleword",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 2997,
+    "total_tokens": 3978,
+    "cost": 0.001907718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001907718,
+      "upstream_inference_prompt_cost": 0.000109518,
+      "upstream_inference_completions_cost": 0.0017982
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2638,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-e83531a014fc\",\"accept\":true,\"a\":\"Its arrival can be delayed by congestion during rush hour.\",\"b\":\"Passengers often wait on a raised platform before boarding.\",\"rationale\":\"Road congestion commonly delays buses, though rail congestion can delay trains too. Raised platforms are typical for trains, but bus stations can also have platform areas.\"},{\"id\":\"v3-0ff100f61367\",\"accept\":true,\"a\":\"People often put their feet up near it while relaxing.\",\"b\":\"Family members often gather around it to share a meal.\",\"rationale\":\"Relaxing with feet near a low table fits coffee tables, though people can relax near dining tables too. Shared meals commonly center on dining tables, though families can also eat around low tables.\"},{\"id\":\"v3-71c2fed7b5cc\",\"accept\":true,\"a\":\"It often arrives in a flat box for sharing with others.\",\"b\":\"It is often packed in a bag for a midday meal.\",\"rationale\":\"Flat boxes are common for pizza delivery and sharing, though sandwiches can also arrive boxed on platters. Packed lunch bags often hold sandwiches, though pizza can also be packed for lunch.\"},{\"id\":\"v3-4d3c869b9dad\",\"accept\":true,\"a\":\"It is often turned on for close work at a table.\",\"b\":\"It is often turned on to brighten a whole room for guests.\",\"rationale\":\"Close work at a table commonly uses a desk lamp, though a chandelier can also light a table. Brightening a room for guests suits a chandelier, though a desk lamp can add light to a room too.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-e83531a014fc",
+        "accept": true,
+        "a": "Its arrival can be delayed by congestion during rush hour.",
+        "b": "Passengers often wait on a raised platform before boarding.",
+        "rationale": "Road congestion commonly delays buses, though rail congestion can delay trains too. Raised platforms are typical for trains, but bus stations can also have platform areas."
+      },
+      {
+        "id": "v3-0ff100f61367",
+        "accept": true,
+        "a": "People often put their feet up near it while relaxing.",
+        "b": "Family members often gather around it to share a meal.",
+        "rationale": "Relaxing with feet near a low table fits coffee tables, though people can relax near dining tables too. Shared meals commonly center on dining tables, though families can also eat around low tables."
+      },
+      {
+        "id": "v3-71c2fed7b5cc",
+        "accept": true,
+        "a": "It often arrives in a flat box for sharing with others.",
+        "b": "It is often packed in a bag for a midday meal.",
+        "rationale": "Flat boxes are common for pizza delivery and sharing, though sandwiches can also arrive boxed on platters. Packed lunch bags often hold sandwiches, though pizza can also be packed for lunch."
+      },
+      {
+        "id": "v3-4d3c869b9dad",
+        "accept": true,
+        "a": "It is often turned on for close work at a table.",
+        "b": "It is often turned on to brighten a whole room for guests.",
+        "rationale": "Close work at a table commonly uses a desk lamp, though a chandelier can also light a table. Brightening a room for guests suits a chandelier, though a desk lamp can add light to a room too."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:09Z"
+}

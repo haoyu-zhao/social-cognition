@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-ad5305145904",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CHICKEN",
+      "COW"
+    ],
+    "concept_ids": [
+      "chicken",
+      "cow"
+    ],
+    "category": "farm-objects-and-food-production",
+    "original_candidate_category": "farm-objects-and-food-production",
+    "split": "pilot",
+    "sense_notes": "chicken = domesticated poultry bird; cow = mature female bovine livestock animal",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-ad5305145904"
+  },
+  "author": {
+    "id": "v3-ad5305145904",
+    "accept": true,
+    "a": "Often makes a lot of noise when feed is brought out.",
+    "b": "Often eats grass in a field for much of the day.",
+    "rationale": "Chickens often vocalize at feeding time, but cows also make noise when feed arrives. Cows commonly graze for long periods, while chickens may eat grass in a field but not usually for hours."
+  },
+  "review": {
+    "id": "v3-ad5305145904",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Chickens can be noisy at feeding time, but cows may also be vocal; mild contextual cue rather than categorical.",
+      "1": "Cows commonly graze for much of the day; chickens may eat grass or forage, so it is plausible but less typical."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

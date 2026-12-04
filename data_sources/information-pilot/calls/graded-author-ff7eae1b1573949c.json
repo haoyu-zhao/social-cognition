@@ -1,0 +1,70 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "ff7eae1b1573949c9b7d8c26c01ed5a5ad03d12f6cd33b42ea8e7e39a436d187",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-b4f8e34e1fa1\", \"words\": [\"PIZZA\", \"TACO\"], \"sense_notes\": \"Pizza = baked flat dough with sauce and toppings, cut into wedges; taco = folded tortilla with savory filling.\", \"original_reference_clues\": [\"A round dough base is stretched, topped, and baked until crisp.\", \"It is usually cut into triangular wedges before serving.\", \"Melted cheese and tomato sauce often cover its flat surface.\", \"A cardboard box with a flat square shape commonly carries it home.\", \"A folded tortilla wraps around meat, beans, or vegetables.\", \"It is lifted from one end and eaten with the filling inside.\", \"A crisp or soft shell forms a U-shaped edible holder.\", \"Salsa, cilantro, and chopped onion are common garnishes on top.\"]}, {\"id\": \"v3-432a20744a57\", \"words\": [\"TRACTOR\", \"CAR\"], \"sense_notes\": \"tractor = farm/utility engine vehicle; car = common passenger automobile\", \"original_reference_clues\": [\"It often pulls heavy farm implements across fields.\", \"It has very large rear wheels for traction.\", \"It typically moves much slower than highway traffic.\", \"It may have an open operator station with high clearance.\", \"It usually carries several passengers in seats.\", \"It has an enclosed cabin with windows and doors.\", \"It is designed for high-speed travel on public roads.\", \"It is commonly registered for everyday personal transport.\"]}], \"revision\": 2, \"feedback\": {\"v3-b4f8e34e1fa1\": {\"errors\": [\"b: review rejected [1, 1, 2, 1, 1, 1, 0, 0, 0, 1]\"], \"review\": {\"0\": \"True and natural for pizza; tacos can also have melted cheese that stretches, though it is less central/typical. Mild cue only.\", \"1\": \"Plausible for both as casual finger foods, but somewhat generic and context-dependent; not a strong or clean discriminator.\"}}, \"v3-432a20744a57\": {\"errors\": [\"a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 1, 0]\", \"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Strongly favors tractor: hitches for pulling loads are characteristic, while ordinary cars generally do not have sturdy hitches. This is close to a defining feature rather than a mild graded clue.\", \"1\": \"Strongly favors car: driveway parking for short town trips is typical of cars and not typical of tractors in normal everyday use. This is a fairly categorical contextual cue.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Relace",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 6485,
+    "total_tokens": 7412,
+    "cost": 0.00335374,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00335374,
+      "upstream_inference_prompt_cost": 0.00011124,
+      "upstream_inference_completions_cost": 0.0032425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6345,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b4f8e34e1fa1\",\"accept\":true,\"a\":\"A broad, flat serving is often divided into portions for several people.\",\"b\":\"A handheld serving often has a soft or crisp layer holding the rest.\",\"rationale\":\"Pizza is commonly broad, flat, and divided among people, while taco fillings can also be shared from flat tortillas or platters, so the cue is not exclusive. Tacos commonly use a soft or crisp layer to hold filling, while a pizza slice also has crust holding toppings, so it is plausible for both but leans taco.\"},{\"id\":\"v3-432a20744a57\",\"accept\":true,\"a\":\"Its driver often sits high up and has a wide view over low obstacles.\",\"b\":\"It is often used for everyday travel with a few people inside.\",\"rationale\":\"Tractors often place the driver high with a broad view, though tall cars can offer similar visibility. Cars commonly carry a few people on everyday travel, while tractors can also travel on roads with a passenger, so neither clue is exclusive.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b4f8e34e1fa1",
+        "accept": true,
+        "a": "A broad, flat serving is often divided into portions for several people.",
+        "b": "A handheld serving often has a soft or crisp layer holding the rest.",
+        "rationale": "Pizza is commonly broad, flat, and divided among people, while taco fillings can also be shared from flat tortillas or platters, so the cue is not exclusive. Tacos commonly use a soft or crisp layer to hold filling, while a pizza slice also has crust holding toppings, so it is plausible for both but leans taco."
+      },
+      {
+        "id": "v3-432a20744a57",
+        "accept": true,
+        "a": "Its driver often sits high up and has a wide view over low obstacles.",
+        "b": "It is often used for everyday travel with a few people inside.",
+        "rationale": "Tractors often place the driver high with a broad view, though tall cars can offer similar visibility. Cars commonly carry a few people on everyday travel, while tractors can also travel on roads with a passenger, so neither clue is exclusive."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:40:59Z"
+}

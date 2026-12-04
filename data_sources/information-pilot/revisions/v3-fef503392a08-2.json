@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-fef503392a08",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WATCH",
+      "STOPWATCH"
+    ],
+    "concept_ids": [
+      "watch",
+      "stopwatch"
+    ],
+    "category": "time-measurement-and-navigation-objects",
+    "original_candidate_category": "time-measurement-and-navigation-objects",
+    "split": "pilot",
+    "sense_notes": "watch = wrist timepiece; stopwatch = elapsed-time counter",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fef503392a08"
+  },
+  "author": {
+    "id": "v3-fef503392a08",
+    "accept": true,
+    "a": "Usually fastened around the wrist and worn throughout the day.",
+    "b": "Often has buttons pressed at the beginning and end of a race.",
+    "rationale": "The first is truthful for a wrist timepiece and only loosely plausible for a stopwatch, which is usually used briefly rather than worn all day. The second is truthful for a stopwatch used in races, while some wrist timepieces with extra timing functions also have buttons, so it is not exclusive."
+  },
+  "review": {
+    "id": "v3-fef503392a08",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True and natural for WATCH; also plausible for a stopwatch worn on the wrist, though 'throughout the day' is less typical for stopwatch. Mildly favors WATCH.",
+      "1": "Strongly favors STOPWATCH; a regular watch may have buttons, but pressing them at the beginning and end of a race is much more specific to a stopwatch."
+    }
+  },
+  "revision": 2,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "9cdf5f2143312b73d3dc27623673aea69097f606cb49f3aa121c3cdf4de94df2",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 153,
+    "total_tokens": 572,
+    "cost": 7.2323e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.2323e-05,
+      "upstream_inference_prompt_cost": 2.933e-05,
+      "upstream_inference_completions_cost": 4.2993e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"ratings\":[[2,2,2,2,1,1,0,0,0,0],[1,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"True and natural for both: a quick visit for one item can happen at either pharmacy or supermarket, and feeling under the weather makes pharmacy especially plausible. Mild contextual cue toward pharmacy, but not categorical.\",\"1\":\"Strongly points to supermarket: baskets and choosing among many food and household products are typical supermarket features. This is more than a mild cue and risks plainly defining the alternative rather than providing graded evidence.\"}}]}"
+}

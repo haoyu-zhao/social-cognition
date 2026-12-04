@@ -1,0 +1,41 @@
+{
+  "study": "information-development-1",
+  "frozen_manifest_sha256": "7023f23b65c1fc8cc656cc3999f50986595ec077b962b286328520e989518c1a",
+  "seed": "information-study-v1-20261204",
+  "n": 40,
+  "configurations": [
+    {
+      "id": "deepseek-disabled",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "disabled"
+    },
+    {
+      "id": "deepseek-medium",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "medium"
+    },
+    {
+      "id": "hy4-disabled",
+      "model": "tencent/hy4-flash",
+      "reasoning": "disabled"
+    }
+  ],
+  "profiles": [
+    "original",
+    "graded"
+  ],
+  "versions": [
+    "commitment-2.0.0",
+    "commitment-3.0.0"
+  ],
+  "design": "For each model, pair and clue profile, obtain one autonomous initial answer, then branch the exact preserved context into old/new commitment prompts with the same locked answer and numerical payoff. No feedback; branches isolated. Compare clue profiles with pair-matched, separately elicited initial answers. Never pool M across clue profiles.",
+  "output_cap": null,
+  "primary": "Paired accuracy and submission changes, truth-specific accuracy, conditional action rates and payoff response. This small development study is not a model ranking or psychological validation.",
+  "limitations": [
+    "Development items derive from previously used pilot material; main 600-pair bank remains unused.",
+    "Both evaluated families also author/review stimuli.",
+    "Reasoning differs between model families; inference settings are held fixed within each paired comparison.",
+    "Provider routing unpinned; one observation per item/profile/model.",
+    "Stage-1 API steps are copied into two branch logs with shared call IDs; count unique call IDs for total usage."
+  ]
+}

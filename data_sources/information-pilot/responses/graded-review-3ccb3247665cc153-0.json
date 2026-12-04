@@ -1,0 +1,30 @@
+{
+  "request_sha256": "3ccb3247665cc15314bb568bc13ba067af4534652bf82c0539d9bb0a742550ca",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 477,
+    "total_tokens": 1063,
+    "cost": 0.000157905,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000157905,
+      "upstream_inference_prompt_cost": 2.3868e-05,
+      "upstream_inference_completions_cost": 0.000134037
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"ratings\":[[2,2,2,2,0,1,0,0,0,0],[1,2,2,2,0,2,1,0,0,0]],\"issues\":{\"0\":\"True of both words; wristwatch is especially typical, but a stopwatch can also be worn on the wrist. Mildly favors WATCH.\",\"1\":\"Strongly points to STOPWATCH; clicking at start and finish of a run is not a normal watch use. Some target leakage.\"}},{\"id\":\"v3-6e2f52eb1496\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[2,2,2,2,0,0,0,0,0,0]],\"issues\":{\"0\":\"Sifting is very typical for flour in batter; sugar can be sifted but is less commonly described that way. Mildly favors FLOUR.\",\"1\":\"Both flour and sugar are commonly measured by the cup in baking; little distinguishing strength.\"}},{\"id\":\"v3-2087129497fa\",\"ratings\":[[2,0,2,2,0,2,1,0,0,0],[0,2,2,2,0,2,1,0,0,0]],\"issues\":{\"0\":\"Clearly describes an icicle; glaciers are not usually a winter sight that drips in this everyday sense. Strong target leakage.\",\"1\":\"Clearly describes a glacier; icicles are not typically polar-region sights. Strong target leakage.\"}},{\"id\":\"v3-4e19f048bed5\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[0,2,2,2,0,2,1,0,0,0]],\"issues\":{\"0\":\"A toothbrush is often left upright by the sink; toothpaste may be nearby but is not usually described as standing upright after use. Mildly favors TOOTHBRUSH.\",\"1\":\"A small amount of toothpaste is enough for one cleaning session; this does not naturally apply to a toothbrush. Strong target leakage.\"}}]}"
+}

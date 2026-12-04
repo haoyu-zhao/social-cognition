@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-3f0b464f0fdf",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUSINESS CARD",
+      "PLAYING CARD"
+    ],
+    "concept_ids": [
+      "business card",
+      "playing card"
+    ],
+    "category": "paper-documents-and-everyday-printed-objects",
+    "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+    "split": "pilot",
+    "sense_notes": "business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3f0b464f0fdf"
+  },
+  "author": {
+    "id": "v3-3f0b464f0fdf",
+    "accept": true,
+    "a": "Often kept in a small holder for quick access during meetings.",
+    "b": "Often handled by several people during a relaxed evening at home.",
+    "rationale": "The first clue reflects a common professional-access habit but a holder could also contain game cards; the second reflects social game use while professional cards can also be handled by multiple people, just less typically at home."
+  },
+  "review": {
+    "id": "v3-3f0b464f0fdf",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Strongly points to business cards; playing cards are not normally kept in holders for meetings. This is close to defining the target context.",
+      "1": "Strongly points to playing cards; business cards are not normally handled by several people during a relaxed evening at home. This is close to defining the target context."
+    }
+  },
+  "revision": 1,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

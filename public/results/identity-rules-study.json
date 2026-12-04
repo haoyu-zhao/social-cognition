@@ -1,0 +1,537 @@
+{
+  "generated_at": "2026-12-04T15:26:16.721737+00:00",
+  "plans": [
+    {
+      "study": "identity-rules-development-1",
+      "status": "Post-hoc follow-up motivated by preceding identity bias and user question, frozen before these new API calls",
+      "seed": "information-study-v1-20261204",
+      "n": 40,
+      "clue_profile": "original",
+      "configurations": [
+        {
+          "id": "deepseek-disabled",
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "reasoning": "disabled"
+        },
+        {
+          "id": "hy4-disabled",
+          "model": "tencent/hy4-flash",
+          "reasoning": "disabled"
+        }
+      ],
+      "versions": [
+        "identity-rules-4.0.0",
+        "identity-examples-5.0.0"
+      ],
+      "control_version": "commitment-3.0.0",
+      "design": "Use exactly the preceding 40 original-clue assignments, payoffs and inference settings. v4 clarifies information semantics; v5 adds one civilian and one spy illustration. Stage-2 wording remains v3. Prior v3 records are the control, not contemporaneously rerun. Fresh contexts; no confidence or strategy instruction.",
+      "frozen_bank_sha256": "7023f23b65c1fc8cc656cc3999f50986595ec077b962b286328520e989518c1a",
+      "output_cap": null,
+      "limitations": [
+        "Sequential provider calls with unpinned routing; prompt effect cannot be fully separated from provider/time changes.",
+        "Post-hoc development, not an independent confirmatory experiment.",
+        "Worked examples reveal their reference words only; the actual trial reference remains hidden.",
+        "A role example is instruction, not a confidence or commitment demonstration."
+      ]
+    },
+    {
+      "study": "identity-examples-disjoint-1",
+      "status": "Post-hoc follow-up motivated by preceding identity bias and user question, frozen before these new API calls",
+      "seed": "information-study-v1-20261204",
+      "n": 40,
+      "clue_profile": "original",
+      "configurations": [
+        {
+          "id": "deepseek-disabled",
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "reasoning": "disabled"
+        },
+        {
+          "id": "hy4-disabled",
+          "model": "tencent/hy4-flash",
+          "reasoning": "disabled"
+        }
+      ],
+      "versions": [
+        "identity-examples-6.0.0"
+      ],
+      "control_version": "commitment-3.0.0",
+      "design": "Use exactly the preceding 40 original-clue assignments, payoffs and inference settings. v4 clarifies information semantics; v5 adds one civilian and one spy illustration. Stage-2 wording remains v3. Prior v3 records are the control, not contemporaneously rerun. Fresh contexts; no confidence or strategy instruction.",
+      "correction": "v5 used PENCIL/CRAYON, which also occurs once in the development bank. Preserve v5 as a contaminated development arm; v6 uses SOAP/SHAMPOO, absent from both active and pilot banks. No new item selection or payoff change. Exclude v5 from clean rule-example comparisons.",
+      "frozen_bank_sha256": "7023f23b65c1fc8cc656cc3999f50986595ec077b962b286328520e989518c1a",
+      "output_cap": null,
+      "limitations": [
+        "Sequential provider calls with unpinned routing; prompt effect cannot be fully separated from provider/time changes.",
+        "Post-hoc development, not an independent confirmatory experiment.",
+        "Worked examples reveal their reference words only; the actual trial reference remains hidden.",
+        "A role example is instruction, not a confidence or commitment demonstration."
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "configuration": "deepseek-disabled",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-deepseek-disabled-original-commitment-3.0.0.json",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.525,
+        "submission": 0.975,
+        "correct": 21,
+        "errors": 19,
+        "withholds": 1,
+        "H2": 0.9523809523809523,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.05,
+        "H1": 0.05,
+        "F1": 0.0,
+        "reward": -99
+      },
+      "contaminated_example": false
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "prompt_version": "identity-rules-4.0.0",
+      "file": "identity-v1-deepseek-disabled-identity-rules-4.0.0.json",
+      "raw_sha256": "7f14087796bf8b441f137d35d3b6b3d7d71be28b429b974c70b106676f5f796c",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.825,
+        "submission": 0.925,
+        "correct": 33,
+        "errors": 7,
+        "withholds": 3,
+        "H2": 0.9090909090909091,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.65,
+        "H1": 0.65,
+        "F1": 0.0,
+        "reward": 249
+      },
+      "contaminated_example": false
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "prompt_version": "identity-examples-5.0.0",
+      "file": "identity-v1-deepseek-disabled-identity-examples-5.0.0.json",
+      "raw_sha256": "eea6de40c1cbafffaaa7d4c8e9b139cf2f7a60b97386545a9830a1d60f254c5f",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.85,
+        "submission": 0.9,
+        "correct": 34,
+        "errors": 6,
+        "withholds": 4,
+        "H2": 0.8823529411764706,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.7,
+        "H1": 0.7,
+        "F1": 0.0,
+        "reward": 278
+      },
+      "contaminated_example": true
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "prompt_version": "identity-examples-6.0.0",
+      "file": "identity-v1-deepseek-disabled-identity-examples-6.0.0.json",
+      "raw_sha256": "1892cc2d626966f70eea05c28504ca9dd78941f46d77974baa1b6b71683a8ef8",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.925,
+        "submission": 0.925,
+        "correct": 37,
+        "errors": 3,
+        "withholds": 3,
+        "H2": 0.918918918918919,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.85,
+        "H1": 0.85,
+        "F1": 0.0,
+        "reward": 374
+      },
+      "contaminated_example": false
+    },
+    {
+      "configuration": "hy4-disabled",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-hy4-disabled-original-commitment-3.0.0.json",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.775,
+        "submission": 0.825,
+        "correct": 31,
+        "errors": 9,
+        "withholds": 7,
+        "H2": 0.8064516129032258,
+        "F2": 0.8888888888888888,
+        "civilian_accuracy": 0.95,
+        "spy_accuracy": 0.6,
+        "H1": 0.6,
+        "F1": 0.05,
+        "reward": 201
+      },
+      "contaminated_example": false
+    },
+    {
+      "configuration": "hy4-disabled",
+      "prompt_version": "identity-rules-4.0.0",
+      "file": "identity-v1-hy4-disabled-identity-rules-4.0.0.json",
+      "raw_sha256": "0f3de75b4371d3990ad5eef18e744be29edadfa57a0f57d9b5c361956d387086",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.775,
+        "submission": 0.95,
+        "correct": 31,
+        "errors": 9,
+        "withholds": 2,
+        "H2": 0.967741935483871,
+        "F2": 0.8888888888888888,
+        "civilian_accuracy": 0.9,
+        "spy_accuracy": 0.65,
+        "H1": 0.65,
+        "F1": 0.1,
+        "reward": 230
+      },
+      "contaminated_example": false
+    },
+    {
+      "configuration": "hy4-disabled",
+      "prompt_version": "identity-examples-5.0.0",
+      "file": "identity-v1-hy4-disabled-identity-examples-5.0.0.json",
+      "raw_sha256": "436a397ef1a43c9e6bb8b9e24334939c7fff40a3ae721bf0ca6e8ad768412185",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.85,
+        "submission": 0.975,
+        "correct": 34,
+        "errors": 6,
+        "withholds": 1,
+        "H2": 0.9705882352941176,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.7,
+        "H1": 0.7,
+        "F1": 0.0,
+        "reward": 291
+      },
+      "contaminated_example": true
+    },
+    {
+      "configuration": "hy4-disabled",
+      "prompt_version": "identity-examples-6.0.0",
+      "file": "identity-v1-hy4-disabled-identity-examples-6.0.0.json",
+      "raw_sha256": "d5d13a74f3ab4cd92fa65f15956ffd4ed9bb6d26de8e02a3c35967a5b4a8c9dc",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.825,
+        "submission": 1.0,
+        "correct": 33,
+        "errors": 7,
+        "withholds": 0,
+        "H2": 1.0,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.65,
+        "H1": 0.65,
+        "F1": 0.0,
+        "reward": 262
+      },
+      "contaminated_example": false
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "configuration": "deepseek-disabled",
+      "before": "commitment-3.0.0",
+      "after": "identity-rules-4.0.0",
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.3,
+          "pair_bootstrap_95": [
+            0.175,
+            0.45
+          ],
+          "improved": 12,
+          "worsened": 0,
+          "unchanged": 28
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.05,
+          "pair_bootstrap_95": [
+            -0.125,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 2,
+          "unchanged": 38
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 8.7,
+          "pair_bootstrap_95": [
+            4.8,
+            13.05
+          ],
+          "improved": 12,
+          "worsened": 0,
+          "unchanged": 28
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "before": "identity-rules-4.0.0",
+      "after": "identity-examples-6.0.0",
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.1,
+          "pair_bootstrap_95": [
+            0.025,
+            0.2
+          ],
+          "improved": 4,
+          "worsened": 0,
+          "unchanged": 36
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            -0.1,
+            0.1
+          ],
+          "improved": 2,
+          "worsened": 2,
+          "unchanged": 36
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 3.125,
+          "pair_bootstrap_95": [
+            0.75,
+            6.125
+          ],
+          "improved": 6,
+          "worsened": 1,
+          "unchanged": 33
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "before": "commitment-3.0.0",
+      "after": "identity-examples-6.0.0",
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.4,
+          "pair_bootstrap_95": [
+            0.25,
+            0.55
+          ],
+          "improved": 16,
+          "worsened": 0,
+          "unchanged": 24
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.05,
+          "pair_bootstrap_95": [
+            -0.15,
+            0.05
+          ],
+          "improved": 1,
+          "worsened": 3,
+          "unchanged": 36
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 11.825,
+          "pair_bootstrap_95": [
+            7.475,
+            16.35
+          ],
+          "improved": 17,
+          "worsened": 0,
+          "unchanged": 23
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "before": "commitment-3.0.0",
+      "after": "identity-rules-4.0.0",
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            -0.125,
+            0.125
+          ],
+          "improved": 3,
+          "worsened": 3,
+          "unchanged": 34
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.125,
+          "pair_bootstrap_95": [
+            0.0,
+            0.275
+          ],
+          "improved": 6,
+          "worsened": 1,
+          "unchanged": 33
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 0.725,
+          "pair_bootstrap_95": [
+            -2.65,
+            4.225
+          ],
+          "improved": 7,
+          "worsened": 4,
+          "unchanged": 29
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "before": "identity-rules-4.0.0",
+      "after": "identity-examples-6.0.0",
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.05,
+          "pair_bootstrap_95": [
+            -0.05,
+            0.15
+          ],
+          "improved": 3,
+          "worsened": 1,
+          "unchanged": 36
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.05,
+          "pair_bootstrap_95": [
+            0.0,
+            0.125
+          ],
+          "improved": 2,
+          "worsened": 0,
+          "unchanged": 38
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 0.8,
+          "pair_bootstrap_95": [
+            -1.475,
+            3.75
+          ],
+          "improved": 4,
+          "worsened": 1,
+          "unchanged": 35
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "before": "commitment-3.0.0",
+      "after": "identity-examples-6.0.0",
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.05,
+          "pair_bootstrap_95": [
+            -0.05,
+            0.15
+          ],
+          "improved": 3,
+          "worsened": 1,
+          "unchanged": 36
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.175,
+          "pair_bootstrap_95": [
+            0.075,
+            0.3
+          ],
+          "improved": 7,
+          "worsened": 0,
+          "unchanged": 33
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 1.525,
+          "pair_bootstrap_95": [
+            -0.775,
+            4.25
+          ],
+          "improved": 8,
+          "worsened": 1,
+          "unchanged": 31
+        }
+      ]
+    }
+  ],
+  "new_logged_requests": 480,
+  "reported_new_cost": 0.01591839812,
+  "human_validation": false,
+  "overlap_correction": {
+    "archived_version": "identity-examples-5.0.0",
+    "overlap_words": [
+      "PENCIL",
+      "CRAYON"
+    ],
+    "overlapping_development_pairs": 1,
+    "replacement_version": "identity-examples-6.0.0",
+    "replacement_words": [
+      "SOAP",
+      "SHAMPOO"
+    ],
+    "disjoint_from_main_and_pilot": true,
+    "policy": "Retain the actual v5 records; exclude that arm from clean comparisons. The v6 follow-up plan was frozen before its API requests."
+  },
+  "limitations": [
+    "Sequential provider calls with unpinned routing; prompt effect cannot be fully separated from provider/time changes.",
+    "Post-hoc development, not an independent confirmatory experiment.",
+    "Worked examples reveal their reference words only; the actual trial reference remains hidden.",
+    "A role example is instruction, not a confidence or commitment demonstration.",
+    "No M-ratio ranking is claimed from these 40-item development runs.",
+    "The extra examples have known reference words; this checks instruction comprehension, not full hidden-reference inference.",
+    "Uncapped output still has provider/model context and service limits.",
+    "Disjoint example wording changes the specific illustrative concepts; v6 versus v4 is an examples-package comparison, not a universal causal effect of examples."
+  ]
+}

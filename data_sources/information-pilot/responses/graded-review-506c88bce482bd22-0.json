@@ -1,0 +1,30 @@
+{
+  "request_sha256": "506c88bce482bd22ced74bdbb21b99fbde167f7471fb82ae9f1d797ca1b3b05d",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 470,
+    "total_tokens": 1068,
+    "cost": 0.00017393,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00017393,
+      "upstream_inference_prompt_cost": 4.186e-05,
+      "upstream_inference_completions_cost": 0.00013207
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[1,2,2,2,0,2,0,0,0,1]],\"issues\":{\"0\":\"True of both pliers and tongs; 'small objects' and two handles/metal tips are generic and not very distinguishing.\",\"1\":\"Strongly points to tongs; grilling tongs are a typical subtype, while pliers are not normally used this way.\"}},{\"id\":\"v3-ad5305145904\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Chickens can be noisy at feeding time, but cows may also be vocal; mild contextual cue rather than categorical.\",\"1\":\"Cows commonly graze for much of the day; chickens may eat grass or forage, so it is plausible but less typical.\"}},{\"id\":\"v3-1c4874c11c85\",\"ratings\":[[2,1,2,2,0,2,0,0,0,1],[1,2,2,2,0,2,0,0,0,1]],\"issues\":{\"0\":\"Very directly describes a laundry basket; washing machines can hold waiting clothes only incidentally, not typically.\",\"1\":\"Clearly describes a washing machine; a laundry basket may be found in a utility room but does not clean clothes.\"}},{\"id\":\"v3-fd95c4dc4160\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,0,2,0,0,0,1]],\"issues\":{\"0\":\"Smartphones have tap screens and can be used at home, but landlines can also receive calls at home; mild cue only.\",\"1\":\"Strongly points to a landline as a shared, fixed household phone; smartphones can be in one place but are usually personal and mobile.\"}}]}"
+}

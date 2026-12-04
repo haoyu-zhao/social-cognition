@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-91d466a2da23",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "REFLECTIVE VEST",
+      "WARNING SIGN"
+    ],
+    "concept_ids": [
+      "reflective vest",
+      "warning sign"
+    ],
+    "category": "safety-rescue-and-warning-objects",
+    "original_candidate_category": "safety-rescue-and-warning-objects",
+    "split": "pilot",
+    "sense_notes": "Shared: high-visibility warning objects; common in safety zones; draw attention; use bright/reflective materials; placed or worn before hazards; require no power. Reflective vest: worn on torso; fabric with retroreflective strips; moves with person; sized as clothing. Warning sign: posted flat panel; printed symbol/text; fixed or temporary; marks a location.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-91d466a2da23"
+  },
+  "author": {
+    "id": "v3-91d466a2da23",
+    "accept": true,
+    "a": "Sometimes kept in a car's emergency kit for breakdowns after dark.",
+    "b": "Sometimes put up only while a particular danger is present.",
+    "rationale": "A high-visibility vest is commonly kept for roadside emergencies, while a warning sign or triangle may also be; the second clue describes temporary warning use that fits posted signs but can also describe a vest worn only during a hazard."
+  },
+  "review": {
+    "id": "v3-91d466a2da23",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Reflective vests are plausibly kept in emergency kits; warning signs less typically, though some roadside warning triangles may be. Mild distinction.",
+      "1": "Natural for warning signs; reflective vests can be used situationally when danger is present, but the clue is not exclusive."
+    }
+  },
+  "revision": 1,
+  "errors": [],
+  "human_validation": false
+}

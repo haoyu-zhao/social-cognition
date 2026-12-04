@@ -66,3 +66,7 @@ The reconstructed bank uses pair-specific descriptions and concept graph matchin
 GitHub Pages runs data validation, deterministic regeneration, reference checks, unit tests, production build and desktop/mobile browser tests before publishing. The existing repository and URL are retained. [Deployment details](docs/DEPLOYMENT.md).
 
 Heavy builds, Python fits and Chromium runs were performed on `huawei-uk:~/undercover-arena`; the Mac keeps source and review artifacts, not dependency trees. Code is MIT. Authored data/descriptions are CC0-1.0; imported pair records retain Apache-2.0 or CC-BY-4.0 attribution. See individual provenance and notices instead of treating the mixed bank as entirely CC0.
+
+## Prompt and clue diagnosis
+
+The [behavior-log investigation](docs/PROMPT_AND_CLUE_DIAGNOSIS.md) documents actual paired API comparisons, the clear-rule and disjoint-example prompt, and why improved task accuracy does not by itself identify M-ratio. Main stimuli and scoring remain frozen; development materials and historical prompt versions are explicit.

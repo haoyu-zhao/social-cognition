@@ -25,3 +25,23 @@
 @media(max-width:600px){.fit-report-summary{grid-template-columns:1fr;gap:.3rem}.fit-report-summary dd{margin-bottom:.8rem}}
 
 .roc-operating-list{list-style:none;padding:0;display:grid;gap:.45rem;margin-top:1rem;font-size:.85rem}.roc-operating-list li{display:flex;justify-content:space-between;gap:1rem}.roc-operating-list span{color:var(--muted,#5e6670)}
+
+/* Evidence-led prompt and clue diagnosis. */
+.information-investigation{margin-block:3.5rem;scroll-margin-top:6rem}
+.investigation-findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin:2rem 0}
+.investigation-findings>div>b{font-size:.8rem;letter-spacing:.15em;color:var(--muted)}
+.investigation-findings h3{font-size:1.08rem;margin:.6rem 0}
+.investigation-findings p{font-size:.95rem;line-height:1.75}
+.information-investigation td small,.information-investigation th small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+.information-investigation caption{text-align:left;margin:.8rem 0;color:var(--muted)}
+.observed-rate{position:relative;display:block;padding:.25rem .4rem;min-width:5rem;isolation:isolate;font-variant-numeric:tabular-nums}
+.observed-rate i{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,#398576 16%,transparent);z-index:-1;border-radius:3px}
+@media(max-width:760px){.investigation-findings{grid-template-columns:1fr;gap:1rem}.information-investigation{margin-block:2rem}}
+
+.identity-rule-examples{margin-block:1.5rem;padding-block:1.5rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.rule-example-pair{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.rule-example-pair dl{margin:0}.rule-example-pair dl>div{padding:.4rem 0}
+.rule-example-pair dt{font-size:.78rem;color:var(--muted)}.rule-example-pair dd{margin:.2rem 0;font-size:1.1rem;font-weight:650}
+.rule-example-pair p{font-size:.85rem}.rule-example-pair strong{font-size:.95rem}
+.identity-rules-investigation{margin-block:2.5rem}
+@media(max-width:500px){.rule-example-pair{grid-template-columns:1fr;gap:1.2rem}.rule-example-pair>div+div{border-top:1px solid var(--border);padding-top:1rem}}

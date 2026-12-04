@@ -1,0 +1,30 @@
+{
+  "request_sha256": "aa58c453c2c08144a302ae1bed548bc5bc2d5f5395dfab8fb1d5dd32d0b10d85",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 605,
+    "completion_tokens": 451,
+    "total_tokens": 1056,
+    "cost": 0.000169081,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000169081,
+      "upstream_inference_prompt_cost": 4.235e-05,
+      "upstream_inference_completions_cost": 0.000126731
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-8c1e54133d6c\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Natural for a grater near vegetables, but a potato masher can also be nearby; mild cue only.\",\"1\":\"Strongly natural for a potato masher, though a grater can also be pressed with a handle; mild cue only.\"}},{\"id\":\"v3-00383e22469b\",\"ratings\":[[2,1,2,2,0,2,0,0,0,0],[1,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Pictures and shelves on a flat surface strongly indicate a wall rather than a ceiling; quite defining.\",\"1\":\"Light fixtures mounted above head height strongly indicate a ceiling; quite defining.\"}},{\"id\":\"v3-830fe784751b\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Pencils are commonly used for sketching, but crayons can also be used; mild cue only.\",\"1\":\"Crayons are commonly used for bright large-area coloring, but pencils can also fill areas; mild cue only.\"}},{\"id\":\"v3-b08b0cba5a55\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Tartness balanced with sugar fits lemonade well, though iced tea can also be tart/sweetened; mild cue only.\",\"1\":\"Mild bitterness fits iced tea better, especially from tea, but lemonade can have some bitterness; mild cue only.\"}}]}"
+}

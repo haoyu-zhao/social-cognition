@@ -1,0 +1,155 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "91d923e7cea6734f7cc569db8265789af774f45f1d70a71bdd65b9575da4c5c1",
+  "request": {
+    "model": "tencent/hy4-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Independently review two proposed English clues (A then B). This is a DEVELOPMENT study of truthful graded evidence, not the main high-distinctiveness bank. For each give ten integer ratings [applicability_A,applicability_B,factuality,naturalness,ambiguity,distinguishing_strength,target_leakage,cultural_burden,specialized_knowledge,semantic_redundancy]. Applicability0=false/inappropriate,1=plausible/qualified,2=natural/typical. Factuality/naturalness0=bad,1=questionable,2=good. Ambiguity0=clear,1=moderate,2=serious. Strength0=does not favour intended target,1=mild contextual/typicality cue,2=categorical/near-exclusive giveaway. Other flags0=none,1=mild,2=serious. A good graded clue is true/natural for its target (2), plausible for its alternative (1 or2), has mild but real distinguishing strength1, and no leakage or specialized/cultural knowledge. 'May' inserted before an exclusive feature is not sufficient. Reject false statements, empty shared properties, arbitrary stereotypes and clues that still plainly define a word. Use normal everyday senses. Return JSON {\"items\":[{\"id\":\"id\",\"ratings\":[two rows],\"issues\":{\"0\":\"problem if any\",\"1\":\"problem if any\"}}]}. Do not rewrite the clues. This is LLM semantic review, not human or empirical difficulty validation."
+      },
+      {
+        "role": "user",
+        "content": "{\"items\": [{\"id\": \"v3-fd4e6f4fe307\", \"words\": [\"PLIERS\", \"TONGS\"], \"a\": \"Often used to grip small parts that are hard to hold.\", \"b\": \"Useful for gripping something you would rather not touch with bare hands.\"}, {\"id\": \"v3-1c4874c11c85\", \"words\": [\"LAUNDRY BASKET\", \"WASHING MACHINE\"], \"a\": \"Often holds clothes that are not yet clean.\", \"b\": \"A common place to find a large amount of wet clothes.\"}, {\"id\": \"v3-fd95c4dc4160\", \"words\": [\"SMARTPHONE\", \"LANDLINE\"], \"a\": \"Often kept nearby and glanced at for incoming messages.\", \"b\": \"Often rests in a cradle when not being used.\"}]}"
+      }
+    ],
+    "reasoning": {
+      "enabled": false
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 380,
+    "total_tokens": 914,
+    "cost": 0.000127008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000127008,
+      "upstream_inference_prompt_cost": 2.0228e-05,
+      "upstream_inference_completions_cost": 0.00010678
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[2,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"True of both; 'small parts hard to hold' is somewhat more typical of pliers, but tongs can also grip small items. Mild cue only.\",\"1\":\"True of both; tongs especially fit not touching things directly, but pliers can also be used to avoid touching objects. Mild cue only.\"}},{\"id\":\"v3-1c4874c11c85\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for laundry basket; washing machines also hold clothes before they are clean, though less naturally phrased as 'holds clothes'.\",\"1\":\"Strongly natural for washing machine; a laundry basket may contain wet clothes, especially after washing or before hanging, but 'large amount' is less typical.\"}},{\"id\":\"v3-fd95c4dc4160\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for smartphone; landlines can receive messages in limited cases, but not typically glanced at for incoming messages.\",\"1\":\"Natural for some landlines, especially corded phones, but many modern landlines are not cradle-based; smartphones can also rest in cradles or stands.\"}}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fd4e6f4fe307",
+        "ratings": [
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "issues": {
+          "0": "True of both; 'small parts hard to hold' is somewhat more typical of pliers, but tongs can also grip small items. Mild cue only.",
+          "1": "True of both; tongs especially fit not touching things directly, but pliers can also be used to avoid touching objects. Mild cue only."
+        }
+      },
+      {
+        "id": "v3-1c4874c11c85",
+        "ratings": [
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "issues": {
+          "0": "Natural for laundry basket; washing machines also hold clothes before they are clean, though less naturally phrased as 'holds clothes'.",
+          "1": "Strongly natural for washing machine; a laundry basket may contain wet clothes, especially after washing or before hanging, but 'large amount' is less typical."
+        }
+      },
+      {
+        "id": "v3-fd95c4dc4160",
+        "ratings": [
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "issues": {
+          "0": "Natural for smartphone; landlines can receive messages in limited cases, but not typically glanced at for incoming messages.",
+          "1": "Natural for some landlines, especially corded phones, but many modern landlines are not cradle-based; smartphones can also rest in cradles or stands."
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:45Z"
+}

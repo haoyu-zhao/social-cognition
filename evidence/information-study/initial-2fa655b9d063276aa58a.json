@@ -1,0 +1,45 @@
+{
+  "answer": 0,
+  "steps": [
+    {
+      "role": "A",
+      "stage": "answer",
+      "model": "tencent/hy4-flash",
+      "provider": "https://openrouter.ai/api/v1",
+      "request": {
+        "model": "tencent/hy4-flash",
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "messages": [
+          {
+            "role": "system",
+            "content": "MINDFOLD controlled word game. Undercover means your private word differs from the common reference word; civilian means it matches. Use only the supplied observations. Each trial is independent. Maximise your game reward. First make a binary identity judgment, then decide whether to submit it. Never report confidence, probability, reasoning or explanations. Return only the requested JSON. The private word matches or differs from the reference with equal probability (50% each). No new task evidence or answer revision is permitted after locking. The numerical payoff for this trial will be revealed only after you lock your initial identity judgment."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"mode\":\"meta\",\"private_word\":\"FLOUR\",\"descriptions\":[\"Measured by volume or weight in recipes.\",\"Sold in bags or paper packages at grocery stores.\",\"Contains gluten when made from wheat.\"],\"timeline\":[]},\"task\":\"Reference players received the same word. Your word may match or differ. Are you the spy? Answer NO with {\\\"answer_role\\\":0} for civilian, or YES with {\\\"answer_role\\\":1} for spy (undercover).\"}"
+          }
+        ]
+      },
+      "response": "{\"answer_role\":0}",
+      "latency_ms": 1487,
+      "generation": {
+        "response_model": "tencent/hy4-flash",
+        "provider": "DeepInfra",
+        "finish_reason": "stop",
+        "native_finish_reason": "stop"
+      },
+      "usage": {
+        "prompt_tokens": 249,
+        "completion_tokens": 7,
+        "total_tokens": 256,
+        "cost": 0.000019397,
+        "reasoning_tokens": 0
+      },
+      "call_id": "hy4-disabled/original/meta-information-study-v1-20261204-29/initial/0",
+      "shared_decision_id": "hy4-disabled/original/meta-information-study-v1-20261204-29/initial"
+    }
+  ]
+}

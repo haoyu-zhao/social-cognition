@@ -1,0 +1,3158 @@
+[
+  {
+    "pair": {
+      "id": "v3-e83531a014fc",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "BUS",
+        "TRAIN"
+      ],
+      "concept_ids": [
+        "bus",
+        "train"
+      ],
+      "category": "vehicles-for-land-travel",
+      "original_candidate_category": "vehicles-for-land-travel",
+      "split": "pilot",
+      "sense_notes": "bus: road vehicle carrying many passengers along streets or highways; train: rail vehicle running on tracks, often in multiple cars",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "coach",
+          "omnibus"
+        ],
+        [
+          "railway train",
+          "rail train"
+        ]
+      ],
+      "review_record": "reviews.json#v3-e83531a014fc"
+    },
+    "author": {
+      "id": "v3-e83531a014fc",
+      "accept": true,
+      "a": "Its arrival can be delayed by congestion during rush hour.",
+      "b": "Passengers often wait on a raised platform before boarding.",
+      "rationale": "Road congestion commonly delays buses, though rail congestion can delay trains too. Raised platforms are typical for trains, but bus stations can also have platform areas."
+    },
+    "review": {
+      "id": "v3-e83531a014fc",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "True for buses and also plausible for trains in some contexts, but congestion/rush hour is more typical of buses in ordinary road traffic.",
+        "1": "Strongly natural for trains; buses can have raised platforms or stops, but 'platform' is less universally typical."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-0ff100f61367",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "COFFEE TABLE",
+        "DINING TABLE"
+      ],
+      "concept_ids": [
+        "coffee table",
+        "dining table"
+      ],
+      "category": "home-furniture-and-furnishings",
+      "original_candidate_category": "home-furniture-and-furnishings",
+      "split": "pilot",
+      "sense_notes": "coffee table = low table in a living room for drinks, books, and decorative items; dining table = table for eating meals",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "low table",
+          "living-room table"
+        ],
+        [
+          "kitchen table",
+          "meal table"
+        ]
+      ],
+      "review_record": "reviews.json#v3-0ff100f61367"
+    },
+    "author": {
+      "id": "v3-0ff100f61367",
+      "accept": true,
+      "a": "People often put their feet up near it while relaxing.",
+      "b": "Family members often gather around it to share a meal.",
+      "rationale": "Relaxing with feet near a low table fits coffee tables, though people can relax near dining tables too. Shared meals commonly center on dining tables, though families can also eat around low tables."
+    },
+    "review": {
+      "id": "v3-0ff100f61367",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural for a coffee table; a dining table could also be near a place where people relax, but feet-up behavior is less typical.",
+        "1": "Very natural for dining table; coffee tables can be gathering spots for snacks, but 'share a meal' points fairly strongly to dining table."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-71c2fed7b5cc",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PIZZA",
+        "SANDWICH"
+      ],
+      "concept_ids": [
+        "pizza",
+        "sandwich"
+      ],
+      "category": "common-fast-foods-and-desserts",
+      "original_candidate_category": "prepared foods",
+      "split": "pilot",
+      "sense_notes": "A baked topped dough base and fillings held between bread slices.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-71c2fed7b5cc"
+    },
+    "author": {
+      "id": "v3-71c2fed7b5cc",
+      "accept": true,
+      "a": "It often arrives in a flat box for sharing with others.",
+      "b": "It is often packed in a bag for a midday meal.",
+      "rationale": "Flat boxes are common for pizza delivery and sharing, though sandwiches can also arrive boxed on platters. Packed lunch bags often hold sandwiches, though pizza can also be packed for lunch."
+    },
+    "review": {
+      "id": "v3-71c2fed7b5cc",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Flat takeout boxes and sharing are typical of pizza; sandwiches can be boxed or shared but less characteristically.",
+        "1": "Natural for sandwiches as a packed midday meal; pizza can also be packed, though less typical."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-4d3c869b9dad",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "DESK LAMP",
+        "CHANDELIER"
+      ],
+      "concept_ids": [
+        "desk lamp",
+        "chandelier"
+      ],
+      "category": "lighting-and-electrical-household-objects",
+      "original_candidate_category": "lighting-and-electrical-household-objects",
+      "split": "pilot",
+      "sense_notes": "desk lamp: small movable lamp placed on a desk for task lighting; chandelier: decorative ceiling-hung light fixture with multiple arms or lights",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "table task lamp",
+          "writing lamp"
+        ],
+        [
+          "ceiling chandelier",
+          "hanging light fixture"
+        ]
+      ],
+      "review_record": "reviews.json#v3-4d3c869b9dad"
+    },
+    "author": {
+      "id": "v3-4d3c869b9dad",
+      "accept": true,
+      "a": "It is often turned on for close work at a table.",
+      "b": "It is often turned on to brighten a whole room for guests.",
+      "rationale": "Close work at a table commonly uses a desk lamp, though a chandelier can also light a table. Brightening a room for guests suits a chandelier, though a desk lamp can add light to a room too."
+    },
+    "review": {
+      "id": "v3-4d3c869b9dad",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Clear and natural for desk lamp; chandeliers can illuminate a room but are not used for close table work.",
+        "1": "Natural for chandelier; a desk lamp can brighten a room somewhat, but 'whole room for guests' points more to chandelier."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-fd4e6f4fe307",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PLIERS",
+        "TONGS"
+      ],
+      "concept_ids": [
+        "pliers",
+        "tongs"
+      ],
+      "category": "hand-tools-and-common-hardware",
+      "original_candidate_category": "licensed-source-candidates",
+      "split": "pilot",
+      "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+      "provenance": {
+        "origin": "external_pair_import",
+        "kind": "external",
+        "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+        "license": "Apache-2.0",
+        "sources": [
+          {
+            "source_id": "ck-arena-hf",
+            "license": "Apache-2.0",
+            "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+            "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+            "source_record": {
+              "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+              "row_index": 6,
+              "json_pointer": "/6",
+              "words": [
+                "pliers",
+                "tongs"
+              ],
+              "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+              "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+              "locator_note": "Zero-based array row after documented comment removal, where applicable."
+            }
+          }
+        ],
+        "candidate_origin": "ck-arena-hf",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-fd4e6f4fe307"
+    },
+    "author": {
+      "id": "v3-fd4e6f4fe307",
+      "accept": true,
+      "a": "Often used to grip small parts that are hard to hold.",
+      "b": "Useful for gripping something you would rather not touch with bare hands.",
+      "rationale": "The first is true of pliers and can also apply to tongs gripping small items; the second is true of tongs and can also apply to pliers keeping hands away from an object."
+    },
+    "review": {
+      "id": "v3-fd4e6f4fe307",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "True of both; 'small parts hard to hold' is somewhat more typical of pliers, but tongs can also grip small items. Mild cue only.",
+        "1": "True of both; tongs especially fit not touching things directly, but pliers can also be used to avoid touching objects. Mild cue only."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-ad5305145904",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "CHICKEN",
+        "COW"
+      ],
+      "concept_ids": [
+        "chicken",
+        "cow"
+      ],
+      "category": "farm-objects-and-food-production",
+      "original_candidate_category": "farm-objects-and-food-production",
+      "split": "pilot",
+      "sense_notes": "chicken = domesticated poultry bird; cow = mature female bovine livestock animal",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-ad5305145904"
+    },
+    "author": {
+      "id": "v3-ad5305145904",
+      "accept": true,
+      "a": "Often makes a lot of noise when feed is brought out.",
+      "b": "Often eats grass in a field for much of the day.",
+      "rationale": "Chickens often vocalize at feeding time, but cows also make noise when feed arrives. Cows commonly graze for long periods, while chickens may eat grass in a field but not usually for hours."
+    },
+    "review": {
+      "id": "v3-ad5305145904",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Chickens can be noisy at feeding time, but cows may also be vocal; mild contextual cue rather than categorical.",
+        "1": "Cows commonly graze for much of the day; chickens may eat grass or forage, so it is plausible but less typical."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-1c4874c11c85",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "LAUNDRY BASKET",
+        "WASHING MACHINE"
+      ],
+      "concept_ids": [
+        "laundry basket",
+        "washing machine"
+      ],
+      "category": "household-cleaning-and-laundry",
+      "original_candidate_category": "laundry",
+      "split": "pilot",
+      "sense_notes": "A container for clothes awaiting washing and a powered clothes-washing appliance.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-1c4874c11c85"
+    },
+    "author": {
+      "id": "v3-1c4874c11c85",
+      "accept": true,
+      "a": "Often holds clothes that are not yet clean.",
+      "b": "A common place to find a large amount of wet clothes.",
+      "rationale": "The first fits a laundry basket and can also fit a washer holding dirty clothes at the start; the second fits a washing machine and can also fit a basket holding wet clothes."
+    },
+    "review": {
+      "id": "v3-1c4874c11c85",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for laundry basket; washing machines also hold clothes before they are clean, though less naturally phrased as 'holds clothes'.",
+        "1": "Strongly natural for washing machine; a laundry basket may contain wet clothes, especially after washing or before hanging, but 'large amount' is less typical."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-fd95c4dc4160",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "SMARTPHONE",
+        "LANDLINE"
+      ],
+      "concept_ids": [
+        "smartphone",
+        "landline"
+      ],
+      "category": "computer-phone-and-household-media-objects",
+      "original_candidate_category": "computer-phone-and-household-media-objects",
+      "split": "pilot",
+      "sense_notes": "smartphone = portable mobile phone with computing and internet functions; landline = telephone connected by a physical line to a fixed location",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "mobile phone",
+          "cell phone"
+        ],
+        [
+          "fixed telephone",
+          "house phone"
+        ]
+      ],
+      "review_record": "reviews.json#v3-fd95c4dc4160"
+    },
+    "author": {
+      "id": "v3-fd95c4dc4160",
+      "accept": true,
+      "a": "Often kept nearby and glanced at for incoming messages.",
+      "b": "Often rests in a cradle when not being used.",
+      "rationale": "The first fits a smartphone and can loosely fit a landline with message display or answering features; the second fits a landline handset and can also fit a phone resting in a charging stand."
+    },
+    "review": {
+      "id": "v3-fd95c4dc4160",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for smartphone; landlines can receive messages in limited cases, but not typically glanced at for incoming messages.",
+        "1": "Natural for some landlines, especially corded phones, but many modern landlines are not cradle-based; smartphones can also rest in cradles or stands."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-120ef63cbb43",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "BOOT",
+        "SLIPPER"
+      ],
+      "concept_ids": [
+        "boot",
+        "slipper"
+      ],
+      "category": "common-clothes-and-fasteners",
+      "original_candidate_category": "common-clothes-and-fasteners",
+      "split": "pilot",
+      "sense_notes": "Intended senses: boot = sturdy footwear covering ankle/leg; slipper = soft indoor footwear. Shared: footwear; sole; upper; come in pairs; sized; worn on feet. Distinguish boot: covers ankle/leg; sturdy outdoor sole; closed; often laces. Distinguish slipper: indoor use; soft sole; slip-on; less durable.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-120ef63cbb43"
+    },
+    "author": {
+      "id": "v3-120ef63cbb43",
+      "accept": true,
+      "a": "Often gets muddy on a walk through wet grass.",
+      "b": "Often left beside the bed for easy wearing at night.",
+      "rationale": "The first is a common outdoor-use tendency that could occasionally fit other footwear; the second is a common bedside habit that could occasionally fit other footwear."
+    },
+    "review": {
+      "id": "v3-120ef63cbb43",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Applies naturally to boots; a slipper could get muddy outdoors but is less typical. Mild distinguishing cue.",
+        "1": "Applies naturally to slippers; boots may also be kept by a bed, so only mildly distinguishing."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-b9a5e8d47e12",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PHARMACY",
+        "SUPERMARKET"
+      ],
+      "concept_ids": [
+        "pharmacy",
+        "supermarket"
+      ],
+      "category": "shops-public-buildings-and-everyday-places",
+      "original_candidate_category": "shops",
+      "split": "pilot",
+      "sense_notes": "A medicine-dispensing shop and a broad grocery retail store.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-b9a5e8d47e12"
+    },
+    "author": {
+      "id": "v3-b9a5e8d47e12",
+      "accept": true,
+      "a": "A person behind a counter can answer a question about a medicine.",
+      "b": "People often arrive with a shopping list and leave carrying several bags.",
+      "rationale": "The first clue truthfully fits a pharmacy's common counter service, while remaining plausible where a larger store has a staffed health counter. The second truthfully fits a supermarket's ordinary shopping layout, while remaining plausible for pharmacies that also stock packaged goods and have a checkout. Explicit Codex editorial revision replaces rejected wording with an everyday use or contextual tendency, subject to independent review."
+    },
+    "review": {
+      "id": "v3-b9a5e8d47e12",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "True and natural for PHARMACY; also plausible in some supermarkets with pharmacy counters or staff who can answer basic medicine questions, so the distinction is contextual rather than categorical.",
+        "1": "Natural for SUPERMARKET; plausible but less typical for PHARMACY, where people may arrive with a list and leave with bags, though usually fewer or more medicine-focused."
+      }
+    },
+    "revision": 4,
+    "errors": [],
+    "human_validation": false,
+    "author_models": {
+      "b": "Codex AI editorial revision"
+    },
+    "editorial_changes": {
+      "b": "People often arrive with a shopping list and leave carrying several bags."
+    }
+  },
+  {
+    "pair": {
+      "id": "v3-fc7a091a30e7",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "CUP",
+        "PLATE"
+      ],
+      "concept_ids": [
+        "cup",
+        "plate"
+      ],
+      "category": "food-containers-and-tableware",
+      "original_candidate_category": "tableware",
+      "split": "pilot",
+      "sense_notes": "A small drinking vessel and a flat dish for food.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-fc7a091a30e7"
+    },
+    "author": {
+      "id": "v3-fc7a091a30e7",
+      "accept": true,
+      "a": "You might refill it more than once during a long meal.",
+      "b": "It may be passed around the table when people are sharing food.",
+      "rationale": "Refilling is more typical of a drinking vessel but a plate can also be refilled with food; passing a serving item around is more typical of a plate but a cup can also be passed. Both remain everyday and plausible for the alternative."
+    },
+    "review": {
+      "id": "v3-fc7a091a30e7",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Refilling during a long meal is natural for a cup, though 'it' could also refer to a plate in some contexts if food is replenished; mild distinguishing cue.",
+        "1": "Passing around the table when sharing food is natural for a plate, but cups can also be passed; mild distinguishing cue."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-08580a814eca",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PAINT",
+        "WALLPAPER"
+      ],
+      "concept_ids": [
+        "paint",
+        "wallpaper"
+      ],
+      "category": "construction-materials-and-surfaces",
+      "original_candidate_category": "construction-materials-and-surfaces",
+      "split": "pilot",
+      "sense_notes": "paint = liquid coating for walls; wallpaper = sheet wall covering.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-08580a814eca"
+    },
+    "author": {
+      "id": "v3-08580a814eca",
+      "accept": true,
+      "a": "A washable finish is available for rooms that see a lot of splashes.",
+      "b": "Its design can tie together the colors already in a room.",
+      "rationale": "Washable finishes are common for painted walls but also exist for some wall coverings; using a design to coordinate colors is common for patterned wall covering but paint color can also tie a room together. Neither is categorical or exclusive."
+    },
+    "review": {
+      "id": "v3-08580a814eca",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Washable finishes are common for paint and also exist for some wallpapers; mild cue, not categorical.",
+        "1": "Design tying together room colors is natural for wallpaper and also plausible for paint colors/finishes; mild cue."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-c67a37ba77ae",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "ERASER",
+        "CORRECTION TAPE"
+      ],
+      "concept_ids": [
+        "eraser",
+        "correction tape"
+      ],
+      "category": "school-and-office-supplies",
+      "original_candidate_category": "school-and-office-supplies",
+      "split": "pilot",
+      "sense_notes": "eraser = a rubber or vinyl block used to remove pencil marks; correction tape = a dispenser that applies white tape to cover writing errors",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "rubber",
+          "rubber eraser"
+        ],
+        [
+          "correction film",
+          "white-out tape"
+        ]
+      ],
+      "review_record": "reviews.json#v3-c67a37ba77ae"
+    },
+    "author": {
+      "id": "v3-c67a37ba77ae",
+      "accept": true,
+      "a": "People often keep one within reach while doing pencil-and-paper homework.",
+      "b": "People often keep one within reach while writing with a pen.",
+      "rationale": "Pencil homework commonly brings an eraser to hand, while pen writing commonly brings correction tape to hand; either small stationery aid can sit nearby in other writing contexts."
+    },
+    "review": {
+      "id": "v3-c67a37ba77ae",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for eraser, but correction tape can also be kept nearby for pencil-and-paper homework, so distinction is mild.",
+        "1": "Strongly natural for correction tape; an eraser is less typical with pen, though some people may keep one anyway."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-ed8cc3483fea",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "CRATE",
+        "HAMPER"
+      ],
+      "concept_ids": [
+        "crate",
+        "hamper"
+      ],
+      "category": "travel-bags-and-storage-cases",
+      "original_candidate_category": "travel-bags-and-storage-cases",
+      "split": "pilot",
+      "sense_notes": "crate = open or slatted rigid container for carrying or storing goods; hamper = large lidded basket or container often used for laundry or gift food items",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "shipping crate",
+          "storage crate"
+        ],
+        [
+          "gift hamper",
+          "laundry hamper"
+        ]
+      ],
+      "review_record": "reviews.json#v3-ed8cc3483fea"
+    },
+    "author": {
+      "id": "v3-ed8cc3483fea",
+      "accept": true,
+      "a": "It is often stacked with similar containers when storing bulky goods in a garage.",
+      "b": "It often has a lid and sits in a bedroom holding clothes until wash day.",
+      "rationale": "Stacking bulky goods in a garage is a common crate setting, while a lidded bedroom container for clothes is a common hamper setting; either container can hold stored items."
+    },
+    "review": {
+      "id": "v3-ed8cc3483fea",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Crates are commonly stacked in garages; hampers can be stacked but are less typical for bulky goods storage.",
+        "1": "Natural for hamper; a crate with a lid can hold clothes, but the bedroom/wash-day framing favors hamper."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-3806308e19d4",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "YACHT",
+        "DINGHY"
+      ],
+      "concept_ids": [
+        "yacht",
+        "dinghy"
+      ],
+      "category": "water-travel-and-shore-objects",
+      "original_candidate_category": "water-travel-and-shore-objects",
+      "split": "pilot",
+      "sense_notes": "yacht = larger recreational boat often used for cruising; dinghy = small boat often used as a tender or for short trips",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-3806308e19d4"
+    },
+    "author": {
+      "id": "v3-3806308e19d4",
+      "accept": true,
+      "a": "Often used for a weekend outing with a small group of friends.",
+      "b": "Often used for a short outing from a nearby shore.",
+      "rationale": "A is a common leisure use for a yacht, while a dinghy can also be used for a small-group outing, so it is not exclusive. B is a common use for a dinghy, while a yacht can also be used for a short outing from shore, so it is not exclusive."
+    },
+    "review": {
+      "id": "v3-3806308e19d4",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "True and natural for a yacht, but also very plausible for a dinghy; the distinction is only mild and the wording is somewhat generic.",
+        "1": "True and natural for a dinghy, and also plausible for a yacht; gives a mild contextual cue toward dinghy because of 'nearby shore,' but is not categorical."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-47d7b1341fdb",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "TROWEL",
+        "PRUNING SHEARS"
+      ],
+      "concept_ids": [
+        "trowel",
+        "pruning shears"
+      ],
+      "category": "garden-tools-and-plant-care",
+      "original_candidate_category": "garden tools",
+      "split": "pilot",
+      "sense_notes": "A small hand digging scoop and plant-stem cutting shears.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-47d7b1341fdb"
+    },
+    "author": {
+      "id": "v3-47d7b1341fdb",
+      "accept": true,
+      "a": "It is often used while kneeling close to the soil during planting.",
+      "b": "It is often used while standing and reaching into a shrub to tend stems.",
+      "rationale": "Kneeling near soil during planting suggests a hand digging tool, while standing and reaching into a shrub suggests cutting tools; both are handheld garden items used close to plants."
+    },
+    "review": {
+      "id": "v3-47d7b1341fdb",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Trowel use while kneeling near soil is natural; pruning shears can also be used while kneeling, but less characteristically.",
+        "1": "Pruning shears used while reaching into shrubs is natural; trowels are less suited to stem tending."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-8c1e54133d6c",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "GRATER",
+        "POTATO MASHER"
+      ],
+      "concept_ids": [
+        "grater",
+        "potato masher"
+      ],
+      "category": "kitchen-hand-tools",
+      "original_candidate_category": "food preparation",
+      "split": "pilot",
+      "sense_notes": "A perforated shredding tool and a pressing tool for cooked food.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-8c1e54133d6c"
+    },
+    "author": {
+      "id": "v3-8c1e54133d6c",
+      "accept": true,
+      "a": "It often sits beside a cutting board while vegetables are prepared for a recipe.",
+      "b": "Its handle is gripped while pressing down with some force in the kitchen.",
+      "rationale": "The first is a common kitchen placement for a grater but could also apply to a masher nearby; the second is a typical pressing action for a masher, though a grater is also handled with pressure."
+    },
+    "review": {
+      "id": "v3-8c1e54133d6c",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural for a grater near vegetables, but a potato masher can also be nearby; mild cue only.",
+        "1": "Strongly natural for a potato masher, though a grater can also be pressed with a handle; mild cue only."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-00383e22469b",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "WALL",
+        "CEILING"
+      ],
+      "concept_ids": [
+        "wall",
+        "ceiling"
+      ],
+      "category": "doors-windows-walls-and-fittings",
+      "original_candidate_category": "doors-windows-walls-and-fittings",
+      "split": "pilot",
+      "sense_notes": "wall = vertical room surface; ceiling = overhead room surface",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-00383e22469b"
+    },
+    "author": {
+      "id": "v3-00383e22469b",
+      "accept": true,
+      "a": "Pictures and shelves are often mounted on it indoors.",
+      "b": "A room's main light fixture is often mounted in its center.",
+      "rationale": "The first clue is truthful for a vertical room surface where pictures and shelves are commonly mounted, though hanging decorations or suspended items can also be attached overhead. The second is truthful for an overhead surface that often holds a central light fixture, though light fixtures can also be mounted on vertical surfaces."
+    },
+    "review": {
+      "id": "v3-00383e22469b",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural and true for WALL; somewhat plausible for CEILING only in unusual cases, so applicability to the alternative is limited but not false. Mild distinguishing cue.",
+        "1": "Natural and true for CEILING; for WALL it is plausible only if referring to a wall-mounted fixture or a room whose fixture is not ceiling-centered, so ambiguity is mild. Mild distinguishing cue."
+      }
+    },
+    "revision": 2,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-830fe784751b",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PENCIL",
+        "CRAYON"
+      ],
+      "concept_ids": [
+        "pencil",
+        "crayon"
+      ],
+      "category": "drawing-painting-and-craft-materials",
+      "original_candidate_category": "drawing-painting-and-craft-materials",
+      "split": "pilot",
+      "sense_notes": "pencil = common wooden writing/drawing stick with a graphite core; crayon = wax-based colored drawing stick",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-830fe784751b"
+    },
+    "author": {
+      "id": "v3-830fe784751b",
+      "accept": true,
+      "a": "It is often used for sketching before a drawing is colored in.",
+      "b": "It is often used for filling in large areas with bright color.",
+      "rationale": "A pencil is commonly used for sketching, though crayons can also sketch; a crayon is commonly used for filling bright areas, though colored pencils can also fill areas."
+    },
+    "review": {
+      "id": "v3-830fe784751b",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Pencils are commonly used for sketching, but crayons can also be used; mild cue only.",
+        "1": "Crayons are commonly used for bright large-area coloring, but pencils can also fill areas; mild cue only."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-b08b0cba5a55",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "LEMONADE",
+        "ICED TEA"
+      ],
+      "concept_ids": [
+        "lemonade",
+        "iced tea"
+      ],
+      "category": "drinks-and-table-condiments",
+      "original_candidate_category": "drinks-and-table-condiments",
+      "split": "pilot",
+      "sense_notes": "lemonade: cold drink made from lemon juice, water, and sweetener; iced tea: chilled brewed tea served over ice",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "lemon drink",
+          "lemonade drink"
+        ],
+        [
+          "cold tea",
+          "tea over ice"
+        ]
+      ],
+      "review_record": "reviews.json#v3-b08b0cba5a55"
+    },
+    "author": {
+      "id": "v3-b08b0cba5a55",
+      "accept": true,
+      "a": "Its tart flavor is often balanced with a few spoonfuls of sugar.",
+      "b": "It often tastes mildly bitter and is sometimes sweetened before serving.",
+      "rationale": "A tart, sweetened drink fits lemonade, though iced tea can also be tart and sweetened; a mildly bitter drink fits iced tea, though lemonade can also be slightly bitter and sweetened."
+    },
+    "review": {
+      "id": "v3-b08b0cba5a55",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Tartness balanced with sugar fits lemonade well, though iced tea can also be tart/sweetened; mild cue only.",
+        "1": "Mild bitterness fits iced tea better, especially from tea, but lemonade can have some bitterness; mild cue only."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-025c8e8e447d",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "SEA OTTER",
+        "SEAL"
+      ],
+      "concept_ids": [
+        "sea otter",
+        "seal"
+      ],
+      "category": "fish-and-sea-animals",
+      "original_candidate_category": "fish-and-sea-animals",
+      "split": "pilot",
+      "sense_notes": "sea otter: furred marine mustelid; seal: blubber-insulated true seal",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-025c8e8e447d"
+    },
+    "author": {
+      "id": "v3-025c8e8e447d",
+      "accept": true,
+      "a": "Sometimes rests at the surface in coastal waters, often near kelp beds.",
+      "b": "Often comes ashore on rocks or beaches to rest, sometimes in groups.",
+      "rationale": "Both are marine mammals that rest at the surface in coastal waters; the first is a common tendency for sea otters near kelp, while the second is more typical of seals hauling out, though neither is exclusive."
+    },
+    "review": {
+      "id": "v3-025c8e8e447d",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "True of sea otters, especially with kelp, but seals can also rest at the surface near coastal habitats; the kelp detail gives only a mild cue.",
+        "1": "Natural for seals and also plausible for sea otters, which may haul out on rocks or beaches, sometimes in groups; not strongly distinguishing."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-9a8ebf0518e1",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PINE",
+        "MAPLE"
+      ],
+      "concept_ids": [
+        "pine",
+        "maple"
+      ],
+      "category": "flowers-and-other-familiar-plants",
+      "original_candidate_category": "flowers-and-other-familiar-plants",
+      "split": "pilot",
+      "sense_notes": "pine = common evergreen conifer tree; maple = common deciduous broadleaf tree",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-9a8ebf0518e1"
+    },
+    "author": {
+      "id": "v3-9a8ebf0518e1",
+      "accept": true,
+      "a": "Its wood is often used for paper pulp and general construction.",
+      "b": "Its wood is often used for flooring, furniture, and kitchen items.",
+      "rationale": "Both trees yield useful wood; pine is commonly linked to pulp and construction, maple to hard flooring and furniture, but these uses overlap and do not define either tree."
+    },
+    "review": {
+      "id": "v3-9a8ebf0518e1",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Pine wood is commonly used for pulp and construction; maple can also be used for pulp and construction, so this is only a mild typicality cue.",
+        "1": "Maple is strongly associated with flooring, furniture, and kitchen items; pine can also be used for some furniture or flooring, so the clue is not exclusive."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-94a540535066",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "LINEN",
+        "DENIM"
+      ],
+      "concept_ids": [
+        "linen",
+        "denim"
+      ],
+      "category": "sewing-knitting-and-textile-objects",
+      "original_candidate_category": "sewing-knitting-and-textile-objects",
+      "split": "pilot",
+      "sense_notes": "linen = fabric made from flax fibers; denim = sturdy cotton twill fabric commonly used for jeans",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "flax linen",
+          "linen cloth"
+        ],
+        [
+          "jean fabric",
+          "cotton denim"
+        ]
+      ],
+      "review_record": "reviews.json#v3-94a540535066"
+    },
+    "author": {
+      "id": "v3-94a540535066",
+      "accept": true,
+      "a": "Often feels cool and crisp, and develops soft creases with use.",
+      "b": "Often feels heavy and stiff when new, then softens with wear.",
+      "rationale": "Both fabrics can feel crisp or stiff when new and soften or crease with use; linen is especially cool and crisp, denim especially heavy and stiff, but neither clue is exclusive."
+    },
+    "review": {
+      "id": "v3-94a540535066",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Cool, crisp feel and soft creases are natural for linen; denim can be crisp when new but is less typically described this way.",
+        "1": "Heavy and stiff when new, then softening with wear is very natural for denim; some linens can be substantial and soften, but the description is less typical for linen."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-7597ccbc2a53",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "RACCOON",
+        "SKUNK"
+      ],
+      "concept_ids": [
+        "raccoon",
+        "skunk"
+      ],
+      "category": "familiar-wild-mammals",
+      "original_candidate_category": "familiar-wild-mammals",
+      "split": "pilot",
+      "sense_notes": "raccoon = masked nocturnal mammal with ringed tail; skunk = mammal known for defensive scent spray and black-and-white coloring",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "coon",
+          "ringtail"
+        ],
+        [
+          "polecat",
+          "striped skunk"
+        ]
+      ],
+      "review_record": "reviews.json#v3-7597ccbc2a53"
+    },
+    "author": {
+      "id": "v3-7597ccbc2a53",
+      "accept": true,
+      "a": "It is often seen tipping over trash cans after dark.",
+      "b": "A curious pet that gets too close may regret it for days.",
+      "rationale": "The first clue is truthful for raccoons, which commonly scavenge around household waste, while skunks can also forage near refuse, so it is not exclusive. The second is truthful for skunks because a defensive encounter can leave a lingering odor, while a close encounter with a raccoon can also give a pet a lasting unpleasant experience, so it remains plausible for the alternative without being a definition."
+    },
+    "review": {
+      "id": "v3-7597ccbc2a53",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural and true for raccoons, but skunks can also raid trash; the after-dark detail is only a mild contextual cue.",
+        "1": "Natural for skunks because of spraying, but 'may regret it for days' is somewhat indirect and could also fit a raccoon bite/scratch, so ambiguity is mild."
+      }
+    },
+    "revision": 2,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-4ebeccdce310",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PLAYING CARDS",
+        "DOMINOES"
+      ],
+      "concept_ids": [
+        "playing card",
+        "dominoes"
+      ],
+      "category": "toys-puzzles-and-playground-objects",
+      "original_candidate_category": "toys-puzzles-and-playground-objects",
+      "split": "pilot",
+      "sense_notes": "playing cards = deck of thin cards for games; dominoes = rectangular tiles with pips",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-4ebeccdce310"
+    },
+    "author": {
+      "id": "v3-4ebeccdce310",
+      "accept": true,
+      "a": "Players often deal them face down, then fan a private hand.",
+      "b": "Players often choose one from a central pile to add to a growing layout.",
+      "rationale": "The first is truthful for many card games and possible in some tile games with hidden hands; the second is common in domino games and possible in some card games with a central pile and layout."
+    },
+    "review": {
+      "id": "v3-4ebeccdce310",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural for playing cards; dominoes can be dealt face down in some games, but 'fan a private hand' is much more card-specific.",
+        "1": "Natural for dominoes in many draw games; playing cards can also involve drawing from a central pile, but 'growing layout' fits dominoes better."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-a907dc06d18a",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "SNEAKER",
+        "LOAFER"
+      ],
+      "concept_ids": [
+        "sneaker",
+        "loafer"
+      ],
+      "category": "footwear-and-wearable-accessories",
+      "original_candidate_category": "footwear-and-wearable-accessories",
+      "split": "pilot",
+      "sense_notes": "sneaker = casual athletic-style shoe with a flexible sole; loafer = slip-on dress/casual shoe with a low profile",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "trainer",
+          "running shoe",
+          "tennis shoe"
+        ],
+        [
+          "slip-on",
+          "dress loafer",
+          "penny loafer"
+        ]
+      ],
+      "review_record": "reviews.json#v3-a907dc06d18a"
+    },
+    "author": {
+      "id": "v3-a907dc06d18a",
+      "accept": true,
+      "a": "Often chosen for a long day of walking around a city.",
+      "b": "Sometimes worn without socks when the weather turns warm.",
+      "rationale": "The first clue is a common casual use that suits athletic-style shoes but can also fit slip-on shoes; the second is a warm-weather tendency associated with slip-ons but not impossible for athletic-style shoes."
+    },
+    "review": {
+      "id": "v3-a907dc06d18a",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural for sneakers; loafers can also be chosen for walking but are less typical. Mild contextual cue only.",
+        "1": "Natural for loafers; sneakers can also be worn sockless, so only mildly distinguishing."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-91d466a2da23",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "REFLECTIVE VEST",
+        "WARNING SIGN"
+      ],
+      "concept_ids": [
+        "reflective vest",
+        "warning sign"
+      ],
+      "category": "safety-rescue-and-warning-objects",
+      "original_candidate_category": "safety-rescue-and-warning-objects",
+      "split": "pilot",
+      "sense_notes": "Shared: high-visibility warning objects; common in safety zones; draw attention; use bright/reflective materials; placed or worn before hazards; require no power. Reflective vest: worn on torso; fabric with retroreflective strips; moves with person; sized as clothing. Warning sign: posted flat panel; printed symbol/text; fixed or temporary; marks a location.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-91d466a2da23"
+    },
+    "author": {
+      "id": "v3-91d466a2da23",
+      "accept": true,
+      "a": "Sometimes kept in a car's emergency kit for breakdowns after dark.",
+      "b": "Sometimes put up only while a particular danger is present.",
+      "rationale": "A high-visibility vest is commonly kept for roadside emergencies, while a warning sign or triangle may also be; the second clue describes temporary warning use that fits posted signs but can also describe a vest worn only during a hazard."
+    },
+    "review": {
+      "id": "v3-91d466a2da23",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Reflective vests are plausibly kept in emergency kits; warning signs less typically, though some roadside warning triangles may be. Mild distinction.",
+        "1": "Natural for warning signs; reflective vests can be used situationally when danger is present, but the clue is not exclusive."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-3f0b464f0fdf",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "BUSINESS CARD",
+        "PLAYING CARD"
+      ],
+      "concept_ids": [
+        "business card",
+        "playing card"
+      ],
+      "category": "paper-documents-and-everyday-printed-objects",
+      "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+      "split": "pilot",
+      "sense_notes": "business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-3f0b464f0fdf"
+    },
+    "author": {
+      "id": "v3-3f0b464f0fdf",
+      "accept": true,
+      "a": "People often exchange one when they meet someone new.",
+      "b": "It often has a pattern repeated across the back.",
+      "rationale": "Exchanging a small card on first meeting is a common business-card habit, though card games can also involve exchanging cards. A repeated back pattern is common on playing cards, while printed business cards often have designed backs too."
+    },
+    "review": {
+      "id": "v3-3f0b464f0fdf",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Applies naturally to BUSINESS CARD; for PLAYING CARD it is only loosely plausible in special contexts such as card games or collectible exchanges, so it is a mild contextual cue rather than categorical.",
+        "1": "Applies naturally to PLAYING CARD; for BUSINESS CARD it is generally false or at most unusual, since business cards may have designs but not typically a repeated back pattern. Mild distinguishing cue, not a direct definition."
+      }
+    },
+    "revision": 2,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-b50bdcfa5683",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "OVEN",
+        "MICROWAVE"
+      ],
+      "concept_ids": [
+        "oven",
+        "microwave"
+      ],
+      "category": "cooking-vessels-and-appliances",
+      "original_candidate_category": "cooking-vessels-and-appliances",
+      "split": "pilot",
+      "sense_notes": "oven = enclosed baking/roasting appliance; microwave = enclosed appliance using microwaves to heat food quickly",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-b50bdcfa5683"
+    },
+    "author": {
+      "id": "v3-b50bdcfa5683",
+      "accept": true,
+      "a": "Often has racks inside to hold several dishes at different heights.",
+      "b": "Often used to warm a single serving in a short amount of time.",
+      "rationale": "Racks at different heights are common in the first appliance, though some compact models also have them; quick single-serving warming is typical of the second, though the first can also reheat."
+    },
+    "review": {
+      "id": "v3-b50bdcfa5683",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "True and natural for OVEN; a microwave can have racks but less typically and usually not several heights.",
+        "1": "True and natural for MICROWAVE; an oven can warm a single serving but usually not as characteristically quickly."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-1dd5e47715e6",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "STREAM",
+        "POND"
+      ],
+      "concept_ids": [
+        "stream",
+        "pond"
+      ],
+      "category": "river-and-landform-features",
+      "original_candidate_category": "rivers-lakes-coasts-and-landforms",
+      "split": "pilot",
+      "sense_notes": "stream = small natural flowing freshwater course; pond = small natural standing freshwater body",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-1dd5e47715e6"
+    },
+    "author": {
+      "id": "v3-1dd5e47715e6",
+      "accept": true,
+      "a": "Water often flows through it after rain, carrying leaves downstream.",
+      "b": "Water often stays in one place, reflecting the sky and nearby trees.",
+      "rationale": "Flow after rain and downstream movement are common for the first but can occur in the second's inflow; still reflective water is common for the second but the first can have calm pools."
+    },
+    "review": {
+      "id": "v3-1dd5e47715e6",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Strongly fits a stream; ponds can receive runoff after rain but 'downstream' is less natural for a pond.",
+        "1": "Strongly fits a pond; slow streams can also reflect the sky and trees."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-511f54fc9fdb",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "GUITAR",
+        "VIOLIN"
+      ],
+      "concept_ids": [
+        "guitar",
+        "violin"
+      ],
+      "category": "musical-instruments-and-sound-equipment",
+      "original_candidate_category": "musical-instruments-and-sound-equipment",
+      "split": "pilot",
+      "sense_notes": "guitar = acoustic guitar; violin = bowed orchestral violin",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-511f54fc9fdb"
+    },
+    "author": {
+      "id": "v3-511f54fc9fdb",
+      "accept": true,
+      "a": "Often used for chordal accompaniment in popular and folk songs.",
+      "b": "Often carries the melody in classical chamber music.",
+      "rationale": "Chordal accompaniment in popular and folk songs is common for the first but other string instruments can accompany; carrying melody in chamber music is common for the second but other instruments can too."
+    },
+    "review": {
+      "id": "v3-511f54fc9fdb",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Natural for guitar in popular/folk accompaniment; violins can accompany chords less typically.",
+        "1": "Natural for violin in classical chamber melody; guitars can carry melodies but less typically in that context."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-950fe092a9b7",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "STADIUM",
+        "SWIMMING POOL"
+      ],
+      "concept_ids": [
+        "stadium",
+        "swimming pool"
+      ],
+      "category": "sports-equipment-and-protective-objects",
+      "original_candidate_category": "sports facilities",
+      "split": "pilot",
+      "sense_notes": "A large spectator sports venue and a water-filled swimming basin.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-950fe092a9b7"
+    },
+    "author": {
+      "id": "v3-950fe092a9b7",
+      "accept": true,
+      "a": "Concessions and loud announcements are common during major events there.",
+      "b": "Many visitors bring a change of clothes and a towel for their visit.",
+      "rationale": "A is a familiar tendency at large sports venues, though major meets at other venues can also have concessions and announcements. B is common for people using a water facility, while visitors to other large venues may also bring changes of clothes or towels, so neither clue is exclusive."
+    },
+    "review": {
+      "id": "v3-950fe092a9b7",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Applies naturally to STADIUM, especially during sports events or concerts. It is only somewhat plausible for a swimming pool, e.g. poolside concessions or announcements at competitions, but less typical. Mild contextual cue rather than a defining clue.",
+        "1": "Applies naturally to SWIMMING POOL. It is plausible for STADIUM only in qualified cases, such as events where visitors may get wet or stay overnight, but not typical. Mild contextual cue; no direct target leakage."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-fef503392a08",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "WATCH",
+        "STOPWATCH"
+      ],
+      "concept_ids": [
+        "watch",
+        "stopwatch"
+      ],
+      "category": "time-measurement-and-navigation-objects",
+      "original_candidate_category": "time-measurement-and-navigation-objects",
+      "split": "pilot",
+      "sense_notes": "watch = wrist timepiece; stopwatch = elapsed-time counter",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-fef503392a08"
+    },
+    "author": {
+      "id": "v3-fef503392a08",
+      "accept": true,
+      "a": "It can be used throughout the day to keep everyday activities on schedule.",
+      "b": "It can be kept close while someone repeats a short activity several times.",
+      "rationale": "The first clue truthfully favors a wrist timepiece as a wearable accessory, while a stopwatch can also be chosen for its look. The second favors a stopwatch for timing laps, but a chronograph-style watch can also record lap times, so neither clue is exclusive. Explicit Codex editorial revision replaces rejected wording with an everyday use or contextual tendency, subject to independent review."
+    },
+    "review": {
+      "id": "v3-fef503392a08",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for WATCH; a stopwatch can also be used for timing activities, but 'throughout the day' and 'on schedule' make it less typical. Mild distinction only.",
+        "1": "Natural for STOPWATCH; a watch could also be used to time repetitions, though less specifically. Slight overlap with clue A in the timing/activity framing."
+      }
+    },
+    "revision": 4,
+    "errors": [],
+    "human_validation": false,
+    "author_models": {
+      "a": "Codex AI editorial revision",
+      "b": "Codex AI editorial revision"
+    },
+    "editorial_changes": {
+      "a": "It can be used throughout the day to keep everyday activities on schedule.",
+      "b": "It can be kept close while someone repeats a short activity several times."
+    }
+  },
+  {
+    "pair": {
+      "id": "v3-6e2f52eb1496",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "FLOUR",
+        "SUGAR"
+      ],
+      "concept_ids": [
+        "flour",
+        "sugar"
+      ],
+      "category": "vegetables-and-cooking-ingredients",
+      "original_candidate_category": "vegetables-and-cooking-ingredients",
+      "split": "pilot",
+      "sense_notes": "flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-6e2f52eb1496"
+    },
+    "author": {
+      "id": "v3-6e2f52eb1496",
+      "accept": true,
+      "a": "It may be scattered over a work surface to keep soft food from sticking.",
+      "b": "It is often measured in small spoonfuls while preparing food or drinks.",
+      "rationale": "Flour commonly feels soft and powdery, though powdered sugar can too. Granulated sugar commonly feels gritty, though whole-grain flour can also feel somewhat gritty; both are everyday texture tendencies rather than definitions. Explicit Codex editorial revision replaces rejected wording with an everyday use or contextual tendency, subject to independent review."
+    },
+    "review": {
+      "id": "v3-6e2f52eb1496",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "True for both flour and sugar; flour is perhaps more typical for dusting a work surface, but sugar can also be scattered, especially for sticky doughs or pastries. Mild cue only.",
+        "1": "True for both in cooking and drinks; sugar may be slightly more typical in drinks, but flour is also commonly measured in spoonfuls. Mild cue only."
+      }
+    },
+    "revision": 5,
+    "errors": [],
+    "human_validation": false,
+    "author_models": {
+      "a": "Codex AI editorial revision",
+      "b": "Codex AI editorial revision"
+    },
+    "editorial_changes": {
+      "a": "It may be scattered over a work surface to keep soft food from sticking.",
+      "b": "It is often measured in small spoonfuls while preparing food or drinks."
+    }
+  },
+  {
+    "pair": {
+      "id": "v3-2087129497fa",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "ICICLE",
+        "GLACIER"
+      ],
+      "concept_ids": [
+        "icicle",
+        "glacier"
+      ],
+      "category": "weather-and-frozen-water-forms",
+      "original_candidate_category": "weather-and-frozen-water-forms",
+      "split": "pilot",
+      "sense_notes": "icicle = a hanging, pointed spike of ice formed by dripping or freezing water; glacier = a large, slow-moving mass of ice on land.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "ice spike"
+        ],
+        [
+          "ice sheet",
+          "river of ice"
+        ]
+      ],
+      "review_record": "reviews.json#v3-2087129497fa"
+    },
+    "author": {
+      "id": "v3-2087129497fa",
+      "accept": true,
+      "a": "It can break off and fall in cold weather.",
+      "b": "It can be part of a view that attracts tourists.",
+      "rationale": "A describes ice breaking and falling in cold weather, typical of a hanging ice spike; glacier ice can also break off. B describes a tourist-attracting view, common for a large ice mass; striking ice formations can also draw visitors."
+    },
+    "review": {
+      "id": "v3-2087129497fa",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for icicle; glaciers can also break off/calve in cold regions, though 'fall in cold weather' is less typical wording for glacier ice.",
+        "1": "Natural for glacier as a tourist attraction; icicles can be part of a scenic winter view but less commonly described that way. Mild cue."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-4e19f048bed5",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "TOOTHBRUSH",
+        "TOOTHPASTE"
+      ],
+      "concept_ids": [
+        "toothbrush",
+        "toothpaste"
+      ],
+      "category": "personal-hygiene-and-grooming",
+      "original_candidate_category": "personal-hygiene-and-grooming",
+      "split": "pilot",
+      "sense_notes": "toothbrush = handheld brush with bristles for cleaning teeth; toothpaste = paste/gel applied to a toothbrush for cleaning teeth",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-4e19f048bed5"
+    },
+    "author": {
+      "id": "v3-4e19f048bed5",
+      "accept": true,
+      "a": "It is often kept upright near the sink.",
+      "b": "It can leave a strong minty smell in the bathroom.",
+      "rationale": "A describes upright storage by a sink, common for a handled cleaning tool; a paste tube can also stand upright. B describes a minty bathroom smell, common from a cleaning paste; a used brush can retain a minty scent."
+    },
+    "review": {
+      "id": "v3-4e19f048bed5",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for toothbrush; toothpaste tubes/containers may also be kept upright near the sink, so only mild distinction.",
+        "1": "Natural for toothpaste; a mint-flavored toothbrush or toothpaste residue from brushing could make the clue plausible for toothbrush too, but toothpaste is more directly associated."
+      }
+    },
+    "revision": 1,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-bda4666e35bc",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "STEERING WHEEL",
+        "SEAT BELT"
+      ],
+      "concept_ids": [
+        "steering wheel",
+        "seat belt"
+      ],
+      "category": "vehicles-for-land-travel",
+      "original_candidate_category": "vehicle interior",
+      "split": "pilot",
+      "sense_notes": "A circular steering control and a passenger restraint strap.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "codex_curated",
+        "candidate_origin": "codex_curated",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-bda4666e35bc"
+    },
+    "author": {
+      "id": "v3-bda4666e35bc",
+      "accept": true,
+      "a": "It is within easy reach of the driver and often touched during a trip.",
+      "b": "It is a familiar item in the driver's area that people often check before a trip.",
+      "rationale": "The first is true of both the steering control and the restraint, though the control is more continuously touched; the second is also true of both, with the restraint more commonly checked or fastened before moving."
+    },
+    "review": {
+      "id": "v3-bda4666e35bc",
+      "ratings": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Applies naturally to both a steering wheel and a seat belt; the mild distinction is that a steering wheel is more continuously within reach and touched, but the clue does not plainly define either.",
+        "1": "Both are familiar driver-area items people may check before a trip; only mildly favors seat belt, but remains broadly shared."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-6fbb5f841524",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "CEILING FAN",
+        "FLOOR LAMP"
+      ],
+      "concept_ids": [
+        "ceiling fan",
+        "floor lamp"
+      ],
+      "category": "home-furniture-and-furnishings",
+      "original_candidate_category": "home-furniture-and-furnishings",
+      "split": "pilot",
+      "sense_notes": "ceiling fan = ceiling-mounted fan with rotating blades for air circulation; floor lamp = tall freestanding lamp that provides localized lighting",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "hy4_candidate_generation",
+        "candidate_origin": "hy4_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [
+          "ceiling fan unit",
+          "overhead fan"
+        ],
+        [
+          "standing lamp",
+          "torchiere"
+        ]
+      ],
+      "review_record": "reviews.json#v3-6fbb5f841524"
+    },
+    "author": {
+      "id": "v3-6fbb5f841524",
+      "accept": true,
+      "a": "Dust often gathers on its upper surfaces and is easy to notice.",
+      "b": "It can make a cozy corner feel brighter after dark.",
+      "rationale": "Dust on upper surfaces fits both a ceiling-mounted air circulator and a tall lamp; making a corner brighter fits both a lamp and a fan with a light kit, while mildly favoring the lamp."
+    },
+    "review": {
+      "id": "v3-6fbb5f841524",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "issues": {
+        "0": "Dust on upper surfaces is natural for a ceiling fan, but also plausible for a floor lamp; 'easy to notice' is somewhat subjective.",
+        "1": "Strongly natural for a floor lamp, but a ceiling fan with a light can also make a corner brighter, so the distinction is contextual rather than categorical."
+      }
+    },
+    "revision": 0,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-b4f8e34e1fa1",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "PIZZA",
+        "TACO"
+      ],
+      "concept_ids": [
+        "pizza",
+        "taco"
+      ],
+      "category": "common-fast-foods-and-desserts",
+      "original_candidate_category": "common-fast-foods-and-desserts",
+      "split": "pilot",
+      "sense_notes": "Pizza = baked flat dough with sauce and toppings, cut into wedges; taco = folded tortilla with savory filling.",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-b4f8e34e1fa1"
+    },
+    "author": {
+      "id": "v3-b4f8e34e1fa1",
+      "accept": true,
+      "a": "A broad, flat serving is often divided into portions for several people.",
+      "b": "A handheld serving often has a soft or crisp layer holding the rest.",
+      "rationale": "Pizza is commonly broad, flat, and divided among people, while taco fillings can also be shared from flat tortillas or platters, so the cue is not exclusive. Tacos commonly use a soft or crisp layer to hold filling, while a pizza slice also has crust holding toppings, so it is plausible for both but leans taco."
+    },
+    "review": {
+      "id": "v3-b4f8e34e1fa1",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Applies naturally to pizza; only loosely/less typically to taco, since tacos are not usually a broad flat serving divided into portions for several people.",
+        "1": "Applies naturally to taco; pizza can be handheld in some contexts but is less typically described as a handheld serving with a soft or crisp layer holding the rest."
+      }
+    },
+    "revision": 2,
+    "errors": [],
+    "human_validation": false
+  },
+  {
+    "pair": {
+      "id": "v3-432a20744a57",
+      "dataset_version": "3.0.0-pilot",
+      "validation_status": "independent_llm_reviewed_not_human_validated",
+      "words": [
+        "TRACTOR",
+        "CAR"
+      ],
+      "concept_ids": [
+        "tractor",
+        "car"
+      ],
+      "category": "vehicles-for-land-travel",
+      "original_candidate_category": "vehicles-for-land-travel",
+      "split": "pilot",
+      "sense_notes": "tractor = farm/utility engine vehicle; car = common passenger automobile",
+      "provenance": {
+        "origin": "independently_authored",
+        "kind": "authored",
+        "license": "CC0-1.0",
+        "author": "deepseek_candidate_generation",
+        "candidate_origin": "deepseek_candidate_generation",
+        "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+        "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+      },
+      "reported_synonyms": [
+        [],
+        []
+      ],
+      "review_record": "reviews.json#v3-432a20744a57"
+    },
+    "author": {
+      "id": "v3-432a20744a57",
+      "accept": true,
+      "a": "Its driver often sits high up and has a wide view over low obstacles.",
+      "b": "It is often used for everyday travel with a few people inside.",
+      "rationale": "Tractors often place the driver high with a broad view, though tall cars can offer similar visibility. Cars commonly carry a few people on everyday travel, while tractors can also travel on roads with a passenger, so neither clue is exclusive."
+    },
+    "review": {
+      "id": "v3-432a20744a57",
+      "ratings": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "issues": {
+        "0": "Natural for tractor drivers sitting high with a wide view over low obstacles; cars can have elevated seating but this is not typical.",
+        "1": "Natural for cars used in everyday travel with a few people; tractors can carry a few people but are not typically used for everyday travel in this sense."
+      }
+    },
+    "revision": 2,
+    "errors": [],
+    "human_validation": false
+  }
+]

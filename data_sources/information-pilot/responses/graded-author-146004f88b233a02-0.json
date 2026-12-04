@@ -1,0 +1,30 @@
+{
+  "request_sha256": "146004f88b233a02c3af1f32f5c5588298e4c671f225112596cfdb1b559a9ab3",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Wafer",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 1185,
+    "total_tokens": 1753,
+    "cost": 0.000629988,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000629988,
+      "upstream_inference_prompt_cost": 3.7488e-05,
+      "upstream_inference_completions_cost": 0.0005925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1072,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-00383e22469b\",\"accept\":true,\"a\":\"Pictures and shelves are often mounted on it indoors.\",\"b\":\"A room's main light fixture is often mounted in its center.\",\"rationale\":\"The first clue is truthful for a vertical room surface where pictures and shelves are commonly mounted, though hanging decorations or suspended items can also be attached overhead. The second is truthful for an overhead surface that often holds a central light fixture, though light fixtures can also be mounted on vertical surfaces.\"}]}"
+}

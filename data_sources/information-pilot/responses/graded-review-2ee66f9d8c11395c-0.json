@@ -1,0 +1,30 @@
+{
+  "request_sha256": "2ee66f9d8c11395c6444d2b03367fb9615ea7234ec618e3df0f51b6df888070e",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 413,
+    "completion_tokens": 169,
+    "total_tokens": 582,
+    "cost": 7.6399e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.6399e-05,
+      "upstream_inference_prompt_cost": 2.891e-05,
+      "upstream_inference_completions_cost": 4.7489e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-950fe092a9b7\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Applies naturally to STADIUM, especially during sports events or concerts. It is only somewhat plausible for a swimming pool, e.g. poolside concessions or announcements at competitions, but less typical. Mild contextual cue rather than a defining clue.\",\"1\":\"Applies naturally to SWIMMING POOL. It is plausible for STADIUM only in qualified cases, such as events where visitors may get wet or stay overnight, but not typical. Mild contextual cue; no direct target leakage.\"}}]}"
+}

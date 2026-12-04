@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-1dd5e47715e6",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "STREAM",
+      "POND"
+    ],
+    "concept_ids": [
+      "stream",
+      "pond"
+    ],
+    "category": "river-and-landform-features",
+    "original_candidate_category": "rivers-lakes-coasts-and-landforms",
+    "split": "pilot",
+    "sense_notes": "stream = small natural flowing freshwater course; pond = small natural standing freshwater body",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-1dd5e47715e6"
+  },
+  "author": {
+    "id": "v3-1dd5e47715e6",
+    "accept": true,
+    "a": "Water often flows through it after rain, carrying leaves downstream.",
+    "b": "Water often stays in one place, reflecting the sky and nearby trees.",
+    "rationale": "Flow after rain and downstream movement are common for the first but can occur in the second's inflow; still reflective water is common for the second but the first can have calm pools."
+  },
+  "review": {
+    "id": "v3-1dd5e47715e6",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Strongly fits a stream; ponds can receive runoff after rain but 'downstream' is less natural for a pond.",
+      "1": "Strongly fits a pond; slow streams can also reflect the sky and trees."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

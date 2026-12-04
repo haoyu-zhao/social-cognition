@@ -1,0 +1,77 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "1f23c8b6bad0b2c2a2269fa6b2a942513a078fbdb51de58b5c4262510acf1e44",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-fd4e6f4fe307\", \"words\": [\"PLIERS\", \"TONGS\"], \"sense_notes\": \"Common everyday senses; author must reject ambiguous pairs.\", \"original_reference_clues\": [\"Often have textured jaws that bite into wire or metal.\", \"Can cut wire when the jaws include sharp edges.\", \"Commonly found in a toolbox for repairs.\", \"Used to bend or twist stiff metal by hand.\", \"Often used to flip meat on a hot grill.\", \"Can lift a block of ice into a glass.\", \"Commonly found beside a stove for serving food.\", \"Keep fingers away from hot food while turning it.\"]}, {\"id\": \"v3-1c4874c11c85\", \"words\": [\"LAUNDRY BASKET\", \"WASHING MACHINE\"], \"sense_notes\": \"A container for clothes awaiting washing and a powered clothes-washing appliance.\", \"original_reference_clues\": [\"Often has two handles for carrying a load through the house.\", \"Usually light enough to lift when filled with clothes.\", \"Frequently made of woven plastic, fabric mesh, or similar flexible material.\", \"Keeps dirty clothes collected until wash day.\", \"Uses water and detergent to clean a load of clothes.\", \"Connects to plumbing for water supply and drainage.\", \"Has a drum that spins during a wash cycle.\", \"Offers settings for different fabrics and soil levels.\"]}, {\"id\": \"v3-fd95c4dc4160\", \"words\": [\"SMARTPHONE\", \"LANDLINE\"], \"sense_notes\": \"smartphone = portable mobile phone with computing and internet functions; landline = telephone connected by a physical line to a fixed location\", \"original_reference_clues\": [\"A handheld device with a camera, apps, and internet access.\", \"Fits in a pocket and connects to cellular towers while moving.\", \"Runs downloadable applications and has a touchscreen interface.\", \"Can navigate with maps and receive email while away from home.\", \"A device tethered by a cord to a wall jack or base.\", \"Works through physical wires and stays at a fixed address.\", \"Often shared by a household and listed in a phone directory.\", \"Has a handset connected to a base unit in a home or office.\"]}], \"revision\": 1, \"feedback\": {\"v3-fd4e6f4fe307\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 1]\"], \"review\": {\"0\": \"True of both pliers and tongs; 'small objects' and two handles/metal tips are generic and not very distinguishing.\", \"1\": \"Strongly points to tongs; grilling tongs are a typical subtype, while pliers are not normally used this way.\"}}, \"v3-1c4874c11c85\": {\"errors\": [\"a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 0, 1]\", \"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 1]\"], \"review\": {\"0\": \"Very directly describes a laundry basket; washing machines can hold waiting clothes only incidentally, not typically.\", \"1\": \"Clearly describes a washing machine; a laundry basket may be found in a utility room but does not clean clothes.\"}}, \"v3-fd95c4dc4160\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 1]\"], \"review\": {\"0\": \"Smartphones have tap screens and can be used at home, but landlines can also receive calls at home; mild cue only.\", \"1\": \"Strongly points to a landline as a shared, fixed household phone; smartphones can be in one place but are usually personal and mobile.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Cloudflare",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1150,
+    "completion_tokens": 3025,
+    "total_tokens": 4175,
+    "cost": 0.00099375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00099375,
+      "upstream_inference_prompt_cost": 8.625e-05,
+      "upstream_inference_completions_cost": 0.0009075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3052,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"accept\":true,\"a\":\"Often used to grip small parts that are hard to hold.\",\"b\":\"Useful for gripping something you would rather not touch with bare hands.\",\"rationale\":\"The first is true of pliers and can also apply to tongs gripping small items; the second is true of tongs and can also apply to pliers keeping hands away from an object.\"},{\"id\":\"v3-1c4874c11c85\",\"accept\":true,\"a\":\"Often holds clothes that are not yet clean.\",\"b\":\"A common place to find a large amount of wet clothes.\",\"rationale\":\"The first fits a laundry basket and can also fit a washer holding dirty clothes at the start; the second fits a washing machine and can also fit a basket holding wet clothes.\"},{\"id\":\"v3-fd95c4dc4160\",\"accept\":true,\"a\":\"Often kept nearby and glanced at for incoming messages.\",\"b\":\"Often rests in a cradle when not being used.\",\"rationale\":\"The first fits a smartphone and can loosely fit a landline with message display or answering features; the second fits a landline handset and can also fit a phone resting in a charging stand.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fd4e6f4fe307",
+        "accept": true,
+        "a": "Often used to grip small parts that are hard to hold.",
+        "b": "Useful for gripping something you would rather not touch with bare hands.",
+        "rationale": "The first is true of pliers and can also apply to tongs gripping small items; the second is true of tongs and can also apply to pliers keeping hands away from an object."
+      },
+      {
+        "id": "v3-1c4874c11c85",
+        "accept": true,
+        "a": "Often holds clothes that are not yet clean.",
+        "b": "A common place to find a large amount of wet clothes.",
+        "rationale": "The first fits a laundry basket and can also fit a washer holding dirty clothes at the start; the second fits a washing machine and can also fit a basket holding wet clothes."
+      },
+      {
+        "id": "v3-fd95c4dc4160",
+        "accept": true,
+        "a": "Often kept nearby and glanced at for incoming messages.",
+        "b": "Often rests in a cradle when not being used.",
+        "rationale": "The first fits a smartphone and can loosely fit a landline with message display or answering features; the second fits a landline handset and can also fit a phone resting in a charging stand."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:39Z"
+}

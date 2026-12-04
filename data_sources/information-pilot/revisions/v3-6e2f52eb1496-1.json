@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-6e2f52eb1496",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "FLOUR",
+      "SUGAR"
+    ],
+    "concept_ids": [
+      "flour",
+      "sugar"
+    ],
+    "category": "vegetables-and-cooking-ingredients",
+    "original_candidate_category": "vegetables-and-cooking-ingredients",
+    "split": "pilot",
+    "sense_notes": "flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6e2f52eb1496"
+  },
+  "author": {
+    "id": "v3-6e2f52eb1496",
+    "accept": true,
+    "a": "It can leave a fine dusting on the counter after baking.",
+    "b": "It often comes in both white and brown varieties.",
+    "rationale": "A describes a fine powdery residue common when baking with ground grain; a sweetener can spill but usually leaves grains rather than fine dust. B describes white and brown product varieties common for a sweetener; ground grain also has white and brown forms, so it is not exclusive."
+  },
+  "review": {
+    "id": "v3-6e2f52eb1496",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "True for both flour and sugar in baking; little distinguishing strength.",
+      "1": "Strongly suggests sugar because brown sugar is common; flour can be brown/whole wheat but 'white and brown varieties' is less natural for flour. Mild cue, not categorical."
+    }
+  },
+  "revision": 1,
+  "errors": [
+    "a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 1]"
+  ],
+  "human_validation": false
+}

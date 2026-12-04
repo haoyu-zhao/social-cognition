@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-830fe784751b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PENCIL",
+      "CRAYON"
+    ],
+    "concept_ids": [
+      "pencil",
+      "crayon"
+    ],
+    "category": "drawing-painting-and-craft-materials",
+    "original_candidate_category": "drawing-painting-and-craft-materials",
+    "split": "pilot",
+    "sense_notes": "pencil = common wooden writing/drawing stick with a graphite core; crayon = wax-based colored drawing stick",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-830fe784751b"
+  },
+  "author": {
+    "id": "v3-830fe784751b",
+    "accept": true,
+    "a": "It is often used for sketching before a drawing is colored in.",
+    "b": "It is often used for filling in large areas with bright color.",
+    "rationale": "A pencil is commonly used for sketching, though crayons can also sketch; a crayon is commonly used for filling bright areas, though colored pencils can also fill areas."
+  },
+  "review": {
+    "id": "v3-830fe784751b",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Pencils are commonly used for sketching, but crayons can also be used; mild cue only.",
+      "1": "Crayons are commonly used for bright large-area coloring, but pencils can also fill areas; mild cue only."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

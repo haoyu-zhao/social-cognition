@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-00383e22469b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WALL",
+      "CEILING"
+    ],
+    "concept_ids": [
+      "wall",
+      "ceiling"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "doors-windows-walls-and-fittings",
+    "split": "pilot",
+    "sense_notes": "wall = vertical room surface; ceiling = overhead room surface",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-00383e22469b"
+  },
+  "author": {
+    "id": "v3-00383e22469b",
+    "accept": true,
+    "a": "Pictures and shelves are commonly hung on its flat surface.",
+    "b": "Light fixtures are commonly mounted on its flat surface above head height.",
+    "rationale": "Walls commonly hold pictures and shelves, though ceilings can also have hanging items; ceilings commonly hold overhead lights, though walls can also carry fixtures above head height."
+  },
+  "review": {
+    "id": "v3-00383e22469b",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Pictures and shelves on a flat surface strongly indicate a wall rather than a ceiling; quite defining.",
+      "1": "Light fixtures mounted above head height strongly indicate a ceiling; quite defining."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 0, 0]",
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

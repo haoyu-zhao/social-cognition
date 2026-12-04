@@ -1,0 +1,30 @@
+{
+  "request_sha256": "e622ec672cda4eac110d2081a6fa751ac6118263b979391fc3edde8e7c852662",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 407,
+    "completion_tokens": 162,
+    "total_tokens": 569,
+    "cost": 7.4012e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.4012e-05,
+      "upstream_inference_prompt_cost": 2.849e-05,
+      "upstream_inference_completions_cost": 4.5522e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-3f0b464f0fdf\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Applies naturally to BUSINESS CARD; for PLAYING CARD it is only loosely plausible in special contexts such as card games or collectible exchanges, so it is a mild contextual cue rather than categorical.\",\"1\":\"Applies naturally to PLAYING CARD; for BUSINESS CARD it is generally false or at most unusual, since business cards may have designs but not typically a repeated back pattern. Mild distinguishing cue, not a direct definition.\"}}]}"
+}

@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-3f0b464f0fdf",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUSINESS CARD",
+      "PLAYING CARD"
+    ],
+    "concept_ids": [
+      "business card",
+      "playing card"
+    ],
+    "category": "paper-documents-and-everyday-printed-objects",
+    "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+    "split": "pilot",
+    "sense_notes": "business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3f0b464f0fdf"
+  },
+  "author": {
+    "id": "v3-3f0b464f0fdf",
+    "accept": true,
+    "a": "People often exchange one when they meet someone new.",
+    "b": "It often has a pattern repeated across the back.",
+    "rationale": "Exchanging a small card on first meeting is a common business-card habit, though card games can also involve exchanging cards. A repeated back pattern is common on playing cards, while printed business cards often have designed backs too."
+  },
+  "review": {
+    "id": "v3-3f0b464f0fdf",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Applies naturally to BUSINESS CARD; for PLAYING CARD it is only loosely plausible in special contexts such as card games or collectible exchanges, so it is a mild contextual cue rather than categorical.",
+      "1": "Applies naturally to PLAYING CARD; for BUSINESS CARD it is generally false or at most unusual, since business cards may have designs but not typically a repeated back pattern. Mild distinguishing cue, not a direct definition."
+    }
+  },
+  "revision": 2,
+  "errors": [],
+  "human_validation": false
+}

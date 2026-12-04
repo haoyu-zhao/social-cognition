@@ -1,0 +1,63 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "4038fc9636fe7b1413e1079467549fda54919b0ab72f2adc859b9dbe9944bc38",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-950fe092a9b7\", \"words\": [\"STADIUM\", \"SWIMMING POOL\"], \"sense_notes\": \"A large spectator sports venue and a water-filled swimming basin.\", \"original_reference_clues\": [\"Tiered seating rises around a central field or track.\", \"Crowds of thousands watch team sports from fixed rows.\", \"A large scoreboard often displays scores and event information.\", \"Its central playing surface is usually grass, turf, or track.\", \"A water-filled basin is used for laps, lessons, and races.\", \"Lane ropes divide the water into parallel paths for lap exercise.\", \"People often wear caps and goggles while using it.\", \"Filters and chemicals keep the water clear and hygienic.\"]}], \"revision\": 1, \"feedback\": {\"v3-950fe092a9b7\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Rows of seats around the main area are typical of stadiums and essentially inappropriate for swimming pools as normally understood.\", \"1\": \"Marked lanes and surrounding deck are characteristic of swimming pools and inappropriate for stadiums.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "DigitalOcean",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 1520,
+    "total_tokens": 2116,
+    "cost": 0.00130182,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00130182,
+      "upstream_inference_prompt_cost": 0.00011622,
+      "upstream_inference_completions_cost": 0.0011856
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1405,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-950fe092a9b7\",\"accept\":true,\"a\":\"Concessions and loud announcements are common during major events there.\",\"b\":\"Many visitors bring a change of clothes and a towel for their visit.\",\"rationale\":\"A is a familiar tendency at large sports venues, though major meets at other venues can also have concessions and announcements. B is common for people using a water facility, while visitors to other large venues may also bring changes of clothes or towels, so neither clue is exclusive.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-950fe092a9b7",
+        "accept": true,
+        "a": "Concessions and loud announcements are common during major events there.",
+        "b": "Many visitors bring a change of clothes and a towel for their visit.",
+        "rationale": "A is a familiar tendency at large sports venues, though major meets at other venues can also have concessions and announcements. B is common for people using a water facility, while visitors to other large venues may also bring changes of clothes or towels, so neither clue is exclusive."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:38:43Z"
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "877076779a7e124e558c367895c347d568fccaa62a593d6a60af893a8d028729",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 8718,
+    "total_tokens": 9628,
+    "cost": 0.0031978008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0031978008,
+      "upstream_inference_prompt_cost": 5.93208e-05,
+      "upstream_inference_completions_cost": 0.00313848
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 8370,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"accept\":true,\"a\":\"A familiar accessory seen on many people's wrists during the day.\",\"b\":\"Often clicked at the start and finish of a short practice run.\",\"rationale\":\"The wrist clue fits ordinary wrist timepieces but can also describe some wrist-mounted timers; the clicking clue fits elapsed-time use while chronograph-style timepieces can also be clicked for timing.\"},{\"id\":\"v3-6e2f52eb1496\",\"accept\":true,\"a\":\"Often sifted to break up lumps before mixing into a batter.\",\"b\":\"Often measured by the cup when baking a sweet treat.\",\"rationale\":\"Sifting is common for flour but also possible for powdered sugar; measuring by the cup fits sugar in baking, while flour is also commonly measured that way in sweet recipes.\"},{\"id\":\"v3-2087129497fa\",\"accept\":true,\"a\":\"A winter sight that can drip as temperatures rise.\",\"b\":\"A striking frozen sight often photographed in polar regions.\",\"rationale\":\"Dripping meltwater is typical of icicles but can also occur at glacier edges; polar photography fits glaciers strongly while large icicles can also be photographed in cold regions.\"},{\"id\":\"v3-4e19f048bed5\",\"accept\":true,\"a\":\"Often left standing upright beside the bathroom sink after use.\",\"b\":\"A small amount is enough for one cleaning session.\",\"rationale\":\"Standing upright by the sink is typical of toothbrushes though tubes can also stand there; a small quantity fits toothpaste, while a toothbrush is also used in a single cleaning session.\"}]}"
+}

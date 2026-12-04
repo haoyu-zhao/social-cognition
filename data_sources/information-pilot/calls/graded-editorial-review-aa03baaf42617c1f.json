@@ -1,0 +1,89 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "aa03baaf42617c1fd85bc27a65570b0bd5af35564ba56f4fd572d305620e5302",
+  "request": {
+    "model": "tencent/hy4-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Independently review two proposed English clues (A then B). This is a DEVELOPMENT study of truthful graded evidence, not the main high-distinctiveness bank. For each give ten integer ratings [applicability_A,applicability_B,factuality,naturalness,ambiguity,distinguishing_strength,target_leakage,cultural_burden,specialized_knowledge,semantic_redundancy]. Applicability0=false/inappropriate,1=plausible/qualified,2=natural/typical. Factuality/naturalness0=bad,1=questionable,2=good. Ambiguity0=clear,1=moderate,2=serious. Strength0=does not favour intended target,1=mild contextual/typicality cue,2=categorical/near-exclusive giveaway. Other flags0=none,1=mild,2=serious. A good graded clue is true/natural for its target (2), plausible for its alternative (1 or2), has mild but real distinguishing strength1, and no leakage or specialized/cultural knowledge. 'May' inserted before an exclusive feature is not sufficient. Reject false statements, empty shared properties, arbitrary stereotypes and clues that still plainly define a word. Use normal everyday senses. Return JSON {\"items\":[{\"id\":\"id\",\"ratings\":[two rows],\"issues\":{\"0\":\"problem if any\",\"1\":\"problem if any\"}}]}. Do not rewrite the clues. This is LLM semantic review, not human or empirical difficulty validation."
+      },
+      {
+        "role": "user",
+        "content": "{\"items\": [{\"id\": \"v3-b9a5e8d47e12\", \"words\": [\"PHARMACY\", \"SUPERMARKET\"], \"a\": \"A person behind a counter can answer a question about a medicine.\", \"b\": \"People often arrive with a shopping list and leave carrying several bags.\"}]}"
+      }
+    ],
+    "reasoning": {
+      "enabled": false
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 412,
+    "completion_tokens": 144,
+    "total_tokens": 556,
+    "cost": 6.9304e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.9304e-05,
+      "upstream_inference_prompt_cost": 2.884e-05,
+      "upstream_inference_completions_cost": 4.0464e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"True and natural for PHARMACY; also plausible in some supermarkets with pharmacy counters or staff who can answer basic medicine questions, so the distinction is contextual rather than categorical.\",\"1\":\"Natural for SUPERMARKET; plausible but less typical for PHARMACY, where people may arrive with a list and leave with bags, though usually fewer or more medicine-focused.\"}}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b9a5e8d47e12",
+        "ratings": [
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "issues": {
+          "0": "True and natural for PHARMACY; also plausible in some supermarkets with pharmacy counters or staff who can answer basic medicine questions, so the distinction is contextual rather than categorical.",
+          "1": "Natural for SUPERMARKET; plausible but less typical for PHARMACY, where people may arrive with a list and leave with bags, though usually fewer or more medicine-focused."
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:44:14Z"
+}

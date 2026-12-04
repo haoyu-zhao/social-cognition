@@ -1,3 +1,4 @@
+import {DevelopmentExperiment} from './components/DevelopmentExperiment';
 import {MethodPage} from './components/MethodPage';
 import {LocalizedView} from './i18n/Locale';
 import {FoldMark} from './components/Brand';
@@ -29,6 +30,7 @@ export default function App(){
  let page;
  if(!bank)page=<div className="empty"><FlaskConical size={32}/><h1>{error||'Loading MINDFOLD…'}</h1><p>All stimuli and scoring are served with this site.</p></div>;
  else if(segments[0]==='play'||segments[0]==='llm')page=<Experiment key={route} bank={bank} mode={mode} llm={segments[0]==='llm'} settings={settings} onComplete={finish}/>;
+ else if(segments[0]==='development')page=<DevelopmentExperiment key={route} llm={segments[1]==='llm'} settings={settings} onComplete={finish}/>;
  else if(segments[0]==='retry'&&segments[1]){const previous=runs.find(r=>r.id===segments[1]);page=previous?<Experiment key={route} bank={bank} mode={previous.mode} llm settings={settings} onComplete={finish} retryRun={previous}/>:<div className="empty"><h1>Run not found</h1><a href="#/results">Open results</a></div>;}
  else if(segments[0]==='published'&&segments[1])page=<PublishedResult key={segments[1]} file={segments[1]}/>;
  else if(segments[0]==='dataset')page=<DatasetPage bank={bank}/>;

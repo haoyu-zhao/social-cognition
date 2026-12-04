@@ -1,0 +1,77 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "774be3a36850a4172a80dfc345512090f98d2a15cdb1af87979eed72a2934a8c",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-b9a5e8d47e12\", \"words\": [\"PHARMACY\", \"SUPERMARKET\"], \"sense_notes\": \"A medicine-dispensing shop and a broad grocery retail store.\", \"original_reference_clues\": [\"Its main business is filling prescriptions written by doctors.\", \"Customers bring prescriptions to a counter to receive medication.\", \"Stocks prescription medicines behind a counter rather than on open shelves.\", \"A pharmacist is available to answer questions about medications.\", \"Sells fresh produce, meat, dairy, and packaged groceries.\", \"Organizes long aisles by food categories with shopping carts.\", \"Includes bakery, deli, and frozen food sections.\", \"Stocks hundreds of food products for home cooking and pantry staples.\"]}, {\"id\": \"v3-fc7a091a30e7\", \"words\": [\"CUP\", \"PLATE\"], \"sense_notes\": \"A small drinking vessel and a flat dish for food.\", \"original_reference_clues\": [\"Its hollow interior is deep enough to hold a serving of liquid.\", \"It is brought to the mouth so someone can sip from its rim.\", \"It is often filled from a kettle, pitcher, or bottle before drinking.\", \"Its capacity is commonly given in millilitres or fluid ounces.\", \"It provides a broad flat surface on which solid food is served.\", \"It is usually set flat on the table as an individual place setting.\", \"It often has a slightly raised rim around its outer edge.\", \"It can serve as a base for a bowl or another serving dish.\"]}, {\"id\": \"v3-08580a814eca\", \"words\": [\"PAINT\", \"WALLPAPER\"], \"sense_notes\": \"paint = liquid coating for walls; wallpaper = sheet wall covering.\", \"original_reference_clues\": [\"It is a liquid that dries into a thin decorative film.\", \"A brush or roller is commonly used to apply it.\", \"It can be tinted to a custom shade before use.\", \"It can be sprayed onto a surface for an even coat.\", \"It arrives as preprinted sheets that are pasted onto a wall.\", \"It is hung in vertical strips and trimmed at the edges.\", \"Its pattern repeats across adjacent lengths during installation.\", \"Removing it often involves soaking and stripping dried adhesive.\"]}], \"revision\": 1, \"feedback\": {\"v3-b9a5e8d47e12\": {\"errors\": [\"a: review rejected [2, 1, 2, 2, 1, 1, 0, 0, 1, 0]\"], \"review\": {\"0\": \"True for pharmacies, where medicines or restricted health items may be kept behind the counter; some supermarkets also have behind-counter items, so mild only. Slight specialized framing with 'health reasons.'\", \"1\": \"Natural for supermarkets; pharmacies may sell some food/household goods but usually not in the same long-row layout, so mild distinguishing cue.\"}}, \"v3-fc7a091a30e7\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"This essentially defines a cup by handle and sipping; plate is not plausible in the normal sense. Strong rather than mild distinguishing cue.\", \"1\": \"This essentially defines a plate by broad food-holding surface; cup is not plausible in the normal sense. Strong rather than mild distinguishing cue.\"}}, \"v3-08580a814eca\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Directly describes paint in a fairly categorical way; wallpaper is not plausible. Strong/definitional rather than mild.\", \"1\": \"Directly describes wallpaper in a fairly categorical way; paint is not plausible. Strong/definitional rather than mild.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1211,
+    "completion_tokens": 4880,
+    "total_tokens": 6091,
+    "cost": 0.00186579,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00186579,
+      "upstream_inference_prompt_cost": 0.00010899,
+      "upstream_inference_completions_cost": 0.0017568
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4565,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A place where you can ask someone behind a counter for advice on a minor ailment.\",\"b\":\"Shoppers often leave with more than they planned after walking past special offers.\",\"rationale\":\"The first is a common pharmacy situation but can also fit an in-store pharmacy or advice counter; the second is typical of a supermarket but can also happen in a pharmacy with promotions. Neither names or defines the target exclusively.\"},{\"id\":\"v3-fc7a091a30e7\",\"accept\":true,\"a\":\"You might refill it more than once during a long meal.\",\"b\":\"It may be passed around the table when people are sharing food.\",\"rationale\":\"Refilling is more typical of a drinking vessel but a plate can also be refilled with food; passing a serving item around is more typical of a plate but a cup can also be passed. Both remain everyday and plausible for the alternative.\"},{\"id\":\"v3-08580a814eca\",\"accept\":true,\"a\":\"A washable finish is available for rooms that see a lot of splashes.\",\"b\":\"Its design can tie together the colors already in a room.\",\"rationale\":\"Washable finishes are common for painted walls but also exist for some wall coverings; using a design to coordinate colors is common for patterned wall covering but paint color can also tie a room together. Neither is categorical or exclusive.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b9a5e8d47e12",
+        "accept": true,
+        "a": "A place where you can ask someone behind a counter for advice on a minor ailment.",
+        "b": "Shoppers often leave with more than they planned after walking past special offers.",
+        "rationale": "The first is a common pharmacy situation but can also fit an in-store pharmacy or advice counter; the second is typical of a supermarket but can also happen in a pharmacy with promotions. Neither names or defines the target exclusively."
+      },
+      {
+        "id": "v3-fc7a091a30e7",
+        "accept": true,
+        "a": "You might refill it more than once during a long meal.",
+        "b": "It may be passed around the table when people are sharing food.",
+        "rationale": "Refilling is more typical of a drinking vessel but a plate can also be refilled with food; passing a serving item around is more typical of a plate but a cup can also be passed. Both remain everyday and plausible for the alternative."
+      },
+      {
+        "id": "v3-08580a814eca",
+        "accept": true,
+        "a": "A washable finish is available for rooms that see a lot of splashes.",
+        "b": "Its design can tie together the colors already in a room.",
+        "rationale": "Washable finishes are common for painted walls but also exist for some wall coverings; using a design to coordinate colors is common for patterned wall covering but paint color can also tie a room together. Neither is categorical or exclusive."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:40Z"
+}

@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-1c4874c11c85",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LAUNDRY BASKET",
+      "WASHING MACHINE"
+    ],
+    "concept_ids": [
+      "laundry basket",
+      "washing machine"
+    ],
+    "category": "household-cleaning-and-laundry",
+    "original_candidate_category": "laundry",
+    "split": "pilot",
+    "sense_notes": "A container for clothes awaiting washing and a powered clothes-washing appliance.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-1c4874c11c85"
+  },
+  "author": {
+    "id": "v3-1c4874c11c85",
+    "accept": true,
+    "a": "Often holds a pile of clothes that are waiting to be cleaned.",
+    "b": "Often found in a utility room and holds clothes while they get cleaned.",
+    "rationale": "A laundry basket often holds clothes awaiting cleaning, though a washing machine also holds clothes before and during a wash. A washing machine commonly sits in a utility room and holds clothes during cleaning, while a basket can be there holding clothes too."
+  },
+  "review": {
+    "id": "v3-1c4874c11c85",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Very directly describes a laundry basket; washing machines can hold waiting clothes only incidentally, not typically.",
+      "1": "Clearly describes a washing machine; a laundry basket may be found in a utility room but does not clean clothes."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 0, 1]",
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 1]"
+  ],
+  "human_validation": false
+}

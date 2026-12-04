@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-0ff100f61367",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "COFFEE TABLE",
+      "DINING TABLE"
+    ],
+    "concept_ids": [
+      "coffee table",
+      "dining table"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "coffee table = low table in a living room for drinks, books, and decorative items; dining table = table for eating meals",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "low table",
+        "living-room table"
+      ],
+      [
+        "kitchen table",
+        "meal table"
+      ]
+    ],
+    "review_record": "reviews.json#v3-0ff100f61367"
+  },
+  "author": {
+    "id": "v3-0ff100f61367",
+    "accept": true,
+    "a": "People often put their feet up near it while relaxing.",
+    "b": "Family members often gather around it to share a meal.",
+    "rationale": "Relaxing with feet near a low table fits coffee tables, though people can relax near dining tables too. Shared meals commonly center on dining tables, though families can also eat around low tables."
+  },
+  "review": {
+    "id": "v3-0ff100f61367",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Natural for a coffee table; a dining table could also be near a place where people relax, but feet-up behavior is less typical.",
+      "1": "Very natural for dining table; coffee tables can be gathering spots for snacks, but 'share a meal' points fairly strongly to dining table."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

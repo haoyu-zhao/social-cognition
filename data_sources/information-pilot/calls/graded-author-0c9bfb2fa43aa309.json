@@ -1,0 +1,70 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "0c9bfb2fa43aa309da514434887b14fb9d45e5a03e2b6dce181e241141a9269d",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-fef503392a08\", \"words\": [\"WATCH\", \"STOPWATCH\"], \"sense_notes\": \"watch = wrist timepiece; stopwatch = elapsed-time counter\", \"original_reference_clues\": [\"Worn around the wrist with a band.\", \"Shows the current time of day.\", \"Often worn as a personal accessory.\", \"Has a strap or bracelet attached to the case.\", \"Measures elapsed time from a chosen start point.\", \"Has buttons to start and stop timing.\", \"Often used by coaches to time races.\", \"Displays minutes, seconds, and fractions of a second.\"]}, {\"id\": \"v3-6e2f52eb1496\", \"words\": [\"FLOUR\", \"SUGAR\"], \"sense_notes\": \"flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking\", \"original_reference_clues\": [\"Has a neutral taste and does not sweeten dishes.\", \"Made by grinding wheat or other grains into powder.\", \"Contains gluten when made from wheat.\", \"Used to thicken sauces, soups, and gravies.\", \"Tastes sweet and is used to sweeten foods.\", \"Forms small crystals that dissolve in liquid.\", \"Turns brown and caramelizes when heated.\", \"Comes in white or brown varieties.\"]}], \"revision\": 2, \"feedback\": {\"v3-fef503392a08\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 1, 1, 0, 0, 1, 1]\"], \"review\": {\"0\": \"Natural for WATCH; also plausible for STOPWATCH if someone wears/uses one, but 'put one on each morning' more strongly suggests a wristwatch. Mild distinguishing cue only.\", \"1\": \"Natural for STOPWATCH; a watch could also have a stopwatch function or be used to check intervals, so not exclusive.\"}}, \"v3-6e2f52eb1496\": {\"errors\": [\"a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 1]\"], \"review\": {\"0\": \"True for both flour and sugar in baking; little distinguishing strength.\", \"1\": \"Strongly suggests sugar because brown sugar is common; flour can be brown/whole wheat but 'white and brown varieties' is less natural for flour. Mild cue, not categorical.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Wafer",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 817,
+    "completion_tokens": 2513,
+    "total_tokens": 3330,
+    "cost": 0.0012726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0012726,
+      "upstream_inference_prompt_cost": 1.61e-05,
+      "upstream_inference_completions_cost": 0.0012565
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2295,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"accept\":true,\"a\":\"Usually fastened around the wrist and worn throughout the day.\",\"b\":\"Often has buttons pressed at the beginning and end of a race.\",\"rationale\":\"The first is truthful for a wrist timepiece and only loosely plausible for a stopwatch, which is usually used briefly rather than worn all day. The second is truthful for a stopwatch used in races, while some wrist timepieces with extra timing functions also have buttons, so it is not exclusive.\"},{\"id\":\"v3-6e2f52eb1496\",\"accept\":true,\"a\":\"Can leave a light coating on your hands after handling.\",\"b\":\"Can leave a sticky residue on your hands after handling.\",\"rationale\":\"The first is truthful for flour, which commonly leaves a powdery coating, though sugar can also leave some residue. The second is truthful for sugar, which can feel sticky on the hands, though flour can also become sticky when damp, so neither clue is categorical.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fef503392a08",
+        "accept": true,
+        "a": "Usually fastened around the wrist and worn throughout the day.",
+        "b": "Often has buttons pressed at the beginning and end of a race.",
+        "rationale": "The first is truthful for a wrist timepiece and only loosely plausible for a stopwatch, which is usually used briefly rather than worn all day. The second is truthful for a stopwatch used in races, while some wrist timepieces with extra timing functions also have buttons, so it is not exclusive."
+      },
+      {
+        "id": "v3-6e2f52eb1496",
+        "accept": true,
+        "a": "Can leave a light coating on your hands after handling.",
+        "b": "Can leave a sticky residue on your hands after handling.",
+        "rationale": "The first is truthful for flour, which commonly leaves a powdery coating, though sugar can also leave some residue. The second is truthful for sugar, which can feel sticky on the hands, though flour can also become sticky when damp, so neither clue is categorical."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:41:18Z"
+}

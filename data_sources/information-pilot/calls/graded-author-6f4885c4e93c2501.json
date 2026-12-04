@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "6f4885c4e93c2501cb945947d7ce332b477c063d17011a2072e7f78540740395",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-fd4e6f4fe307\", \"words\": [\"PLIERS\", \"TONGS\"], \"sense_notes\": \"Common everyday senses; author must reject ambiguous pairs.\", \"original_reference_clues\": [\"Often have textured jaws that bite into wire or metal.\", \"Can cut wire when the jaws include sharp edges.\", \"Commonly found in a toolbox for repairs.\", \"Used to bend or twist stiff metal by hand.\", \"Often used to flip meat on a hot grill.\", \"Can lift a block of ice into a glass.\", \"Commonly found beside a stove for serving food.\", \"Keep fingers away from hot food while turning it.\"]}, {\"id\": \"v3-ad5305145904\", \"words\": [\"CHICKEN\", \"COW\"], \"sense_notes\": \"chicken = domesticated poultry bird; cow = mature female bovine livestock animal\", \"original_reference_clues\": [\"It has feathers, wings, and a beak.\", \"It usually stands on two legs and scratches the ground for food.\", \"It lays eggs that people often collect.\", \"It is a bird commonly housed in a coop.\", \"It is a large four-legged mammal with hooves.\", \"It grazes on grass in pastures and fields.\", \"It produces milk used to make dairy foods.\", \"It chews cud and has a four-chambered stomach.\"]}, {\"id\": \"v3-1c4874c11c85\", \"words\": [\"LAUNDRY BASKET\", \"WASHING MACHINE\"], \"sense_notes\": \"A container for clothes awaiting washing and a powered clothes-washing appliance.\", \"original_reference_clues\": [\"Often has two handles for carrying a load through the house.\", \"Usually light enough to lift when filled with clothes.\", \"Frequently made of woven plastic, fabric mesh, or similar flexible material.\", \"Keeps dirty clothes collected until wash day.\", \"Uses water and detergent to clean a load of clothes.\", \"Connects to plumbing for water supply and drainage.\", \"Has a drum that spins during a wash cycle.\", \"Offers settings for different fabrics and soil levels.\"]}, {\"id\": \"v3-fd95c4dc4160\", \"words\": [\"SMARTPHONE\", \"LANDLINE\"], \"sense_notes\": \"smartphone = portable mobile phone with computing and internet functions; landline = telephone connected by a physical line to a fixed location\", \"original_reference_clues\": [\"A handheld device with a camera, apps, and internet access.\", \"Fits in a pocket and connects to cellular towers while moving.\", \"Runs downloadable applications and has a touchscreen interface.\", \"Can navigate with maps and receive email while away from home.\", \"A device tethered by a cord to a wall jack or base.\", \"Works through physical wires and stays at a fixed address.\", \"Often shared by a household and listed in a phone directory.\", \"Has a handset connected to a base unit in a home or office.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 5731,
+    "total_tokens": 6657,
+    "cost": 0.00177486,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00177486,
+      "upstream_inference_prompt_cost": 5.556e-05,
+      "upstream_inference_completions_cost": 0.0017193
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5339,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"accept\":true,\"a\":\"Often has two handles and metal tips for gripping small objects.\",\"b\":\"Often used at a grill to turn food without touching it.\",\"rationale\":\"Pliers commonly have two handles and metal gripping tips, though tongs can share that shape. Tongs are often used at a grill to turn food, while pliers could be used similarly in a pinch.\"},{\"id\":\"v3-ad5305145904\",\"accept\":true,\"a\":\"Often makes a lot of noise when feed is brought out.\",\"b\":\"Often eats grass in a field for much of the day.\",\"rationale\":\"Chickens often vocalize at feeding time, but cows also make noise when feed arrives. Cows commonly graze for long periods, while chickens may eat grass in a field but not usually for hours.\"},{\"id\":\"v3-1c4874c11c85\",\"accept\":true,\"a\":\"Often holds a pile of clothes that are waiting to be cleaned.\",\"b\":\"Often found in a utility room and holds clothes while they get cleaned.\",\"rationale\":\"A laundry basket often holds clothes awaiting cleaning, though a washing machine also holds clothes before and during a wash. A washing machine commonly sits in a utility room and holds clothes during cleaning, while a basket can be there holding clothes too.\"},{\"id\":\"v3-fd95c4dc4160\",\"accept\":true,\"a\":\"Often has a screen you tap and can receive calls at home.\",\"b\":\"Often shared by a household and stays in one place.\",\"rationale\":\"Smartphones commonly have touchscreens and receive calls at home, though some landlines also have touchscreens. Landlines are often shared and fixed in place, while a smartphone can be shared or left in one spot but less typically.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fd4e6f4fe307",
+        "accept": true,
+        "a": "Often has two handles and metal tips for gripping small objects.",
+        "b": "Often used at a grill to turn food without touching it.",
+        "rationale": "Pliers commonly have two handles and metal gripping tips, though tongs can share that shape. Tongs are often used at a grill to turn food, while pliers could be used similarly in a pinch."
+      },
+      {
+        "id": "v3-ad5305145904",
+        "accept": true,
+        "a": "Often makes a lot of noise when feed is brought out.",
+        "b": "Often eats grass in a field for much of the day.",
+        "rationale": "Chickens often vocalize at feeding time, but cows also make noise when feed arrives. Cows commonly graze for long periods, while chickens may eat grass in a field but not usually for hours."
+      },
+      {
+        "id": "v3-1c4874c11c85",
+        "accept": true,
+        "a": "Often holds a pile of clothes that are waiting to be cleaned.",
+        "b": "Often found in a utility room and holds clothes while they get cleaned.",
+        "rationale": "A laundry basket often holds clothes awaiting cleaning, though a washing machine also holds clothes before and during a wash. A washing machine commonly sits in a utility room and holds clothes during cleaning, while a basket can be there holding clothes too."
+      },
+      {
+        "id": "v3-fd95c4dc4160",
+        "accept": true,
+        "a": "Often has a screen you tap and can receive calls at home.",
+        "b": "Often shared by a household and stays in one place.",
+        "rationale": "Smartphones commonly have touchscreens and receive calls at home, though some landlines also have touchscreens. Landlines are often shared and fixed in place, while a smartphone can be shared or left in one spot but less typically."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:36:08Z"
+}

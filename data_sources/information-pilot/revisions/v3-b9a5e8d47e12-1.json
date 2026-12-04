@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-b9a5e8d47e12",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PHARMACY",
+      "SUPERMARKET"
+    ],
+    "concept_ids": [
+      "pharmacy",
+      "supermarket"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops",
+    "split": "pilot",
+    "sense_notes": "A medicine-dispensing shop and a broad grocery retail store.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b9a5e8d47e12"
+  },
+  "author": {
+    "id": "v3-b9a5e8d47e12",
+    "accept": true,
+    "a": "A place where you can ask someone behind a counter for advice on a minor ailment.",
+    "b": "Shoppers often leave with more than they planned after walking past special offers.",
+    "rationale": "The first is a common pharmacy situation but can also fit an in-store pharmacy or advice counter; the second is typical of a supermarket but can also happen in a pharmacy with promotions. Neither names or defines the target exclusively."
+  },
+  "review": {
+    "id": "v3-b9a5e8d47e12",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Strongly pharmacy-specific: asking for advice on a minor ailment behind a counter is a near-defining pharmacy scenario, so it plainly defines the target rather than merely mildly favoring it.",
+      "1": "Natural for supermarket, but also plausible for pharmacies with special offers; mild cue only."
+    }
+  },
+  "revision": 1,
+  "errors": [
+    "a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

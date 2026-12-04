@@ -1,0 +1,63 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "146004f88b233a02c3af1f32f5c5588298e4c671f225112596cfdb1b559a9ab3",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-00383e22469b\", \"words\": [\"WALL\", \"CEILING\"], \"sense_notes\": \"wall = vertical room surface; ceiling = overhead room surface\", \"original_reference_clues\": [\"Stands upright and meets the floor at its base.\", \"Often has a doorway or window cut through it.\", \"Furniture such as shelves or pictures is placed against it.\", \"Separates one room from another or from outdoors.\", \"Stretches horizontally overhead across the top of a room.\", \"Holds light fixtures and fans mounted above people.\", \"Has the floor of an upper story or roof above it.\", \"Usually has no furniture placed directly against it.\"]}], \"revision\": 2, \"feedback\": {\"v3-00383e22469b\": {\"errors\": [\"a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 0]\"], \"review\": {\"0\": \"True and natural for WALL, but also plausible for CEILING if decorations such as banners or hanging ornaments are attached; little or no distinguishing strength.\", \"1\": \"Natural for CEILING and plausible for WALL, since light fixtures can be attached to either; only a mild contextual tendency toward CEILING.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Wafer",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 1185,
+    "total_tokens": 1753,
+    "cost": 0.000629988,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000629988,
+      "upstream_inference_prompt_cost": 3.7488e-05,
+      "upstream_inference_completions_cost": 0.0005925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1072,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-00383e22469b\",\"accept\":true,\"a\":\"Pictures and shelves are often mounted on it indoors.\",\"b\":\"A room's main light fixture is often mounted in its center.\",\"rationale\":\"The first clue is truthful for a vertical room surface where pictures and shelves are commonly mounted, though hanging decorations or suspended items can also be attached overhead. The second is truthful for an overhead surface that often holds a central light fixture, though light fixtures can also be mounted on vertical surfaces.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-00383e22469b",
+        "accept": true,
+        "a": "Pictures and shelves are often mounted on it indoors.",
+        "b": "A room's main light fixture is often mounted in its center.",
+        "rationale": "The first clue is truthful for a vertical room surface where pictures and shelves are commonly mounted, though hanging decorations or suspended items can also be attached overhead. The second is truthful for an overhead surface that often holds a central light fixture, though light fixtures can also be mounted on vertical surfaces."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:37:37Z"
+}

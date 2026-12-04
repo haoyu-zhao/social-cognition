@@ -1,0 +1,30 @@
+{
+  "request_sha256": "10b533e3422d198e1e4e8fc296dc9f1035cd39e08962df123df450102a8c2f77",
+  "model": "tencent/hy4-flash",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 413,
+    "completion_tokens": 160,
+    "total_tokens": 573,
+    "cost": 4.0618e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.0618e-05,
+      "upstream_inference_prompt_cost": 8.618e-06,
+      "upstream_inference_completions_cost": 3.2e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"True and natural for PHARMACY; some supermarkets with pharmacy counters or knowledgeable staff could also fit, so applicability to SUPERMARKET is plausible but less typical. Mild distinguishing cue rather than categorical.\",\"1\":\"Strongly natural for SUPERMARKET; a pharmacy may sell packaged goods and have a checkout, but 'many rows' and browsing groceries are much less typical, so this is a fairly strong distinguishing cue rather than mild.\"}}] }"
+}

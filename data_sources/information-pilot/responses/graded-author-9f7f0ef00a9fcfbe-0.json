@@ -1,0 +1,30 @@
+{
+  "request_sha256": "9f7f0ef00a9fcfbe21476bf3b39077a5f11a95e2e33e1269c1aa21f2425143f3",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Together",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 976,
+    "completion_tokens": 4403,
+    "total_tokens": 5379,
+    "cost": 0.0055764,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0055764,
+      "upstream_inference_prompt_cost": 0.0002928,
+      "upstream_inference_completions_cost": 0.0052836
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4040,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-c67a37ba77ae\",\"accept\":true,\"a\":\"People often keep one within reach while doing pencil-and-paper homework.\",\"b\":\"People often keep one within reach while writing with a pen.\",\"rationale\":\"Pencil homework commonly brings an eraser to hand, while pen writing commonly brings correction tape to hand; either small stationery aid can sit nearby in other writing contexts.\"},{\"id\":\"v3-ed8cc3483fea\",\"accept\":true,\"a\":\"It is often stacked with similar containers when storing bulky goods in a garage.\",\"b\":\"It often has a lid and sits in a bedroom holding clothes until wash day.\",\"rationale\":\"Stacking bulky goods in a garage is a common crate setting, while a lidded bedroom container for clothes is a common hamper setting; either container can hold stored items.\"},{\"id\":\"v3-3806308e19d4\",\"accept\":true,\"a\":\"It often has room below deck for sleeping and cooking on longer outings.\",\"b\":\"It can often be launched from a beach or ramp without special equipment.\",\"rationale\":\"Below-deck sleeping and cooking suggests a larger recreational boat, while beach or ramp launching suggests a small boat; either can be used for leisure outings.\"},{\"id\":\"v3-47d7b1341fdb\",\"accept\":true,\"a\":\"It is often used while kneeling close to the soil during planting.\",\"b\":\"It is often used while standing and reaching into a shrub to tend stems.\",\"rationale\":\"Kneeling near soil during planting suggests a hand digging tool, while standing and reaching into a shrub suggests cutting tools; both are handheld garden items used close to plants.\"}]}"
+}

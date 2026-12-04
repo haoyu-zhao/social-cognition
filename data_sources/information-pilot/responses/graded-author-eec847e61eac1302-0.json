@@ -1,0 +1,30 @@
+{
+  "request_sha256": "eec847e61eac1302212798273a4c4238f0305b2ee0e84d10146e9b958b4162e6",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Doubleword",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 5782,
+    "total_tokens": 6715,
+    "cost": 0.00360915,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00360915,
+      "upstream_inference_prompt_cost": 0.00013995,
+      "upstream_inference_completions_cost": 0.0034692
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5417,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b50bdcfa5683\",\"accept\":true,\"a\":\"Often has racks inside to hold several dishes at different heights.\",\"b\":\"Often used to warm a single serving in a short amount of time.\",\"rationale\":\"Racks at different heights are common in the first appliance, though some compact models also have them; quick single-serving warming is typical of the second, though the first can also reheat.\"},{\"id\":\"v3-1dd5e47715e6\",\"accept\":true,\"a\":\"Water often flows through it after rain, carrying leaves downstream.\",\"b\":\"Water often stays in one place, reflecting the sky and nearby trees.\",\"rationale\":\"Flow after rain and downstream movement are common for the first but can occur in the second's inflow; still reflective water is common for the second but the first can have calm pools.\"},{\"id\":\"v3-511f54fc9fdb\",\"accept\":true,\"a\":\"Often used for chordal accompaniment in popular and folk songs.\",\"b\":\"Often carries the melody in classical chamber music.\",\"rationale\":\"Chordal accompaniment in popular and folk songs is common for the first but other string instruments can accompany; carrying melody in chamber music is common for the second but other instruments can too.\"},{\"id\":\"v3-950fe092a9b7\",\"accept\":true,\"a\":\"Often has rows of seats for spectators around the main area.\",\"b\":\"Often has a large central area with marked lanes and a surrounding deck.\",\"rationale\":\"Rows of spectator seats around a main area are common for the first but also for the second; marked lanes and a surrounding deck are common for the second but the first can have marked track lanes and concourse areas.\"}]}"
+}

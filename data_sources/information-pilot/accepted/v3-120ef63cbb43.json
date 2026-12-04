@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-120ef63cbb43",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BOOT",
+      "SLIPPER"
+    ],
+    "concept_ids": [
+      "boot",
+      "slipper"
+    ],
+    "category": "common-clothes-and-fasteners",
+    "original_candidate_category": "common-clothes-and-fasteners",
+    "split": "pilot",
+    "sense_notes": "Intended senses: boot = sturdy footwear covering ankle/leg; slipper = soft indoor footwear. Shared: footwear; sole; upper; come in pairs; sized; worn on feet. Distinguish boot: covers ankle/leg; sturdy outdoor sole; closed; often laces. Distinguish slipper: indoor use; soft sole; slip-on; less durable.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-120ef63cbb43"
+  },
+  "author": {
+    "id": "v3-120ef63cbb43",
+    "accept": true,
+    "a": "Often gets muddy on a walk through wet grass.",
+    "b": "Often left beside the bed for easy wearing at night.",
+    "rationale": "The first is a common outdoor-use tendency that could occasionally fit other footwear; the second is a common bedside habit that could occasionally fit other footwear."
+  },
+  "review": {
+    "id": "v3-120ef63cbb43",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Applies naturally to boots; a slipper could get muddy outdoors but is less typical. Mild distinguishing cue.",
+      "1": "Applies naturally to slippers; boots may also be kept by a bed, so only mildly distinguishing."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

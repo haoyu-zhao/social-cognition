@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-00383e22469b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WALL",
+      "CEILING"
+    ],
+    "concept_ids": [
+      "wall",
+      "ceiling"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "doors-windows-walls-and-fittings",
+    "split": "pilot",
+    "sense_notes": "wall = vertical room surface; ceiling = overhead room surface",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-00383e22469b"
+  },
+  "author": {
+    "id": "v3-00383e22469b",
+    "accept": true,
+    "a": "Pictures and shelves are often mounted on it indoors.",
+    "b": "A room's main light fixture is often mounted in its center.",
+    "rationale": "The first clue is truthful for a vertical room surface where pictures and shelves are commonly mounted, though hanging decorations or suspended items can also be attached overhead. The second is truthful for an overhead surface that often holds a central light fixture, though light fixtures can also be mounted on vertical surfaces."
+  },
+  "review": {
+    "id": "v3-00383e22469b",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Natural and true for WALL; somewhat plausible for CEILING only in unusual cases, so applicability to the alternative is limited but not false. Mild distinguishing cue.",
+      "1": "Natural and true for CEILING; for WALL it is plausible only if referring to a wall-mounted fixture or a room whose fixture is not ceiling-centered, so ambiguity is mild. Mild distinguishing cue."
+    }
+  },
+  "revision": 2,
+  "errors": [],
+  "human_validation": false
+}

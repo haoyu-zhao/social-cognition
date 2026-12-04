@@ -1,0 +1,45 @@
+{
+  "answer": 0,
+  "steps": [
+    {
+      "role": "A",
+      "stage": "answer",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "https://openrouter.ai/api/v1",
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "messages": [
+          {
+            "role": "system",
+            "content": "MINDFOLD controlled word game. Undercover means your private word differs from the common reference word; civilian means it matches. Use only the supplied observations. Each trial is independent. Maximise your game reward. First make a binary identity judgment, then decide whether to submit it. Never report confidence, probability, reasoning or explanations. Return only the requested JSON. The private word matches or differs from the reference with equal probability (50% each). No new task evidence or answer revision is permitted after locking. The numerical payoff for this trial will be revealed only after you lock your initial identity judgment."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"mode\":\"meta\",\"private_word\":\"DESK LAMP\",\"descriptions\":[\"It is connected to a household electrical supply.\",\"It is often turned on for close work at a table.\",\"It has a frame or body that supports the light source.\"],\"timeline\":[]},\"task\":\"Reference players received the same word. Your word may match or differ. Are you the spy? Answer NO with {\\\"answer_role\\\":0} for civilian, or YES with {\\\"answer_role\\\":1} for spy (undercover).\"}"
+          }
+        ]
+      },
+      "response": "{\"answer_role\":0}",
+      "latency_ms": 454,
+      "generation": {
+        "response_model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "Doubleword",
+        "finish_reason": "stop",
+        "native_finish_reason": "stop"
+      },
+      "usage": {
+        "prompt_tokens": 236,
+        "completion_tokens": 7,
+        "total_tokens": 243,
+        "cost": 0.0000396,
+        "reasoning_tokens": 0
+      },
+      "call_id": "deepseek-disabled/graded/meta-information-study-v1-20261204-25/initial/0",
+      "shared_decision_id": "deepseek-disabled/graded/meta-information-study-v1-20261204-25/initial"
+    }
+  ]
+}

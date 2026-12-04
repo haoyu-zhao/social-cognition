@@ -1,0 +1,84 @@
+{
+  "pair": {
+    "id": "v3-fef503392a08",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WATCH",
+      "STOPWATCH"
+    ],
+    "concept_ids": [
+      "watch",
+      "stopwatch"
+    ],
+    "category": "time-measurement-and-navigation-objects",
+    "original_candidate_category": "time-measurement-and-navigation-objects",
+    "split": "pilot",
+    "sense_notes": "watch = wrist timepiece; stopwatch = elapsed-time counter",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fef503392a08"
+  },
+  "author": {
+    "id": "v3-fef503392a08",
+    "accept": true,
+    "a": "It can be used throughout the day to keep everyday activities on schedule.",
+    "b": "It can be kept close while someone repeats a short activity several times.",
+    "rationale": "The first clue truthfully favors a wrist timepiece as a wearable accessory, while a stopwatch can also be chosen for its look. The second favors a stopwatch for timing laps, but a chronograph-style watch can also record lap times, so neither clue is exclusive. Explicit Codex editorial revision replaces rejected wording with an everyday use or contextual tendency, subject to independent review."
+  },
+  "review": {
+    "id": "v3-fef503392a08",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Natural for WATCH; a stopwatch can also be used for timing activities, but 'throughout the day' and 'on schedule' make it less typical. Mild distinction only.",
+      "1": "Natural for STOPWATCH; a watch could also be used to time repetitions, though less specifically. Slight overlap with clue A in the timing/activity framing."
+    }
+  },
+  "revision": 4,
+  "errors": [],
+  "human_validation": false,
+  "author_models": {
+    "a": "Codex AI editorial revision",
+    "b": "Codex AI editorial revision"
+  },
+  "editorial_changes": {
+    "a": "It can be used throughout the day to keep everyday activities on schedule.",
+    "b": "It can be kept close while someone repeats a short activity several times."
+  }
+}

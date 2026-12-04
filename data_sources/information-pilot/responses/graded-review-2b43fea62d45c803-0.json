@@ -1,0 +1,30 @@
+{
+  "request_sha256": "2b43fea62d45c8035d10617975f3ea6ad17db8bf6fd99bc329011b6f330b23f6",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 264,
+    "total_tokens": 732,
+    "cost": 0.000106944,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000106944,
+      "upstream_inference_prompt_cost": 3.276e-05,
+      "upstream_inference_completions_cost": 7.4184e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b4f8e34e1fa1\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[1,1,2,1,1,1,0,0,0,1]],\"issues\":{\"0\":\"True and natural for pizza; tacos can also have melted cheese that stretches, though it is less central/typical. Mild cue only.\",\"1\":\"Plausible for both as casual finger foods, but somewhat generic and context-dependent; not a strong or clean discriminator.\"}},{\"id\":\"v3-432a20744a57\",\"ratings\":[[2,1,2,2,0,2,0,0,1,0],[1,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Strongly favors tractor: hitches for pulling loads are characteristic, while ordinary cars generally do not have sturdy hitches. This is close to a defining feature rather than a mild graded clue.\",\"1\":\"Strongly favors car: driveway parking for short town trips is typical of cars and not typical of tractors in normal everyday use. This is a fairly categorical contextual cue.\"}}]}"
+}

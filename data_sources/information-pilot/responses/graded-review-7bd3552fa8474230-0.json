@@ -1,0 +1,30 @@
+{
+  "request_sha256": "7bd3552fa8474230742609709889510988eab26286ae896a9a2f0ea1928cf3ff",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 367,
+    "total_tokens": 911,
+    "cost": 0.000141207,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000141207,
+      "upstream_inference_prompt_cost": 3.808e-05,
+      "upstream_inference_completions_cost": 0.000103127
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"ratings\":[[2,1,2,2,0,2,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Strongly pharmacy-specific: asking for advice on a minor ailment behind a counter is a near-defining pharmacy scenario, so it plainly defines the target rather than merely mildly favoring it.\",\"1\":\"Natural for supermarket, but also plausible for pharmacies with special offers; mild cue only.\"}},{\"id\":\"v3-fc7a091a30e7\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Refilling during a long meal is natural for a cup, though 'it' could also refer to a plate in some contexts if food is replenished; mild distinguishing cue.\",\"1\":\"Passing around the table when sharing food is natural for a plate, but cups can also be passed; mild distinguishing cue.\"}},{\"id\":\"v3-08580a814eca\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Washable finishes are common for paint and also exist for some wallpapers; mild cue, not categorical.\",\"1\":\"Design tying together room colors is natural for wallpaper and also plausible for paint colors/finishes; mild cue.\"}}]}"
+}

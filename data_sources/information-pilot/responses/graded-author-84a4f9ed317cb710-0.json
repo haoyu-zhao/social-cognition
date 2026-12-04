@@ -1,0 +1,30 @@
+{
+  "request_sha256": "84a4f9ed317cb710b7dba6ed5c711d3304a43cd04471b43c913a283043763895",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 2421,
+    "total_tokens": 2996,
+    "cost": 0.0008894412,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 384,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0008894412,
+      "upstream_inference_prompt_cost": 1.78812e-05,
+      "upstream_inference_completions_cost": 0.00087156
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2299,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A short visit for a single item is common, especially when someone feels under the weather.\",\"b\":\"Shoppers often carry a basket while choosing among many food and household products.\",\"rationale\":\"A is truthful for a pharmacy because quick stops for remedies are common, yet it also fits a supermarket trip for tissues or soup. B is truthful for a supermarket because baskets and food/household selections are typical, while larger pharmacies may carry some household products.\"}]}"
+}

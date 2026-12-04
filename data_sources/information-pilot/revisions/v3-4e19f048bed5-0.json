@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-4e19f048bed5",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TOOTHBRUSH",
+      "TOOTHPASTE"
+    ],
+    "concept_ids": [
+      "toothbrush",
+      "toothpaste"
+    ],
+    "category": "personal-hygiene-and-grooming",
+    "original_candidate_category": "personal-hygiene-and-grooming",
+    "split": "pilot",
+    "sense_notes": "toothbrush = handheld brush with bristles for cleaning teeth; toothpaste = paste/gel applied to a toothbrush for cleaning teeth",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-4e19f048bed5"
+  },
+  "author": {
+    "id": "v3-4e19f048bed5",
+    "accept": true,
+    "a": "Often left standing upright beside the bathroom sink after use.",
+    "b": "A small amount is enough for one cleaning session.",
+    "rationale": "Standing upright by the sink is typical of toothbrushes though tubes can also stand there; a small quantity fits toothpaste, while a toothbrush is also used in a single cleaning session."
+  },
+  "review": {
+    "id": "v3-4e19f048bed5",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "A toothbrush is often left upright by the sink; toothpaste may be nearby but is not usually described as standing upright after use. Mildly favors TOOTHBRUSH.",
+      "1": "A small amount of toothpaste is enough for one cleaning session; this does not naturally apply to a toothbrush. Strong target leakage."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "b: review rejected [0, 2, 2, 2, 0, 2, 1, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

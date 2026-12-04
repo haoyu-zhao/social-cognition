@@ -1,0 +1,30 @@
+{
+  "request_sha256": "fc7bba57868395d5d47011fffde2b266e83caba6f466ae02c2a5e95ba5068a7c",
+  "model": "tencent/hy4-flash",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 611,
+    "completion_tokens": 463,
+    "total_tokens": 1074,
+    "cost": 0.00012315,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00012315,
+      "upstream_inference_prompt_cost": 3.055e-05,
+      "upstream_inference_completions_cost": 9.26e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-c67a37ba77ae\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for eraser, but correction tape can also be kept nearby for pencil-and-paper homework, so distinction is mild.\",\"1\":\"Strongly natural for correction tape; an eraser is less typical with pen, though some people may keep one anyway.\"}},{\"id\":\"v3-ed8cc3483fea\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Crates are commonly stacked in garages; hampers can be stacked but are less typical for bulky goods storage.\",\"1\":\"Natural for hamper; a crate with a lid can hold clothes, but the bedroom/wash-day framing favors hamper.\"}},{\"id\":\"v3-3806308e19d4\",\"ratings\":[[2,0,2,2,0,2,0,0,1,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Below-deck sleeping and cooking is a strong yacht feature and largely excludes a dinghy.\",\"1\":\"Beach/ramp launching without special equipment is strongly typical of dinghies and much less so of yachts.\"}},{\"id\":\"v3-47d7b1341fdb\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Trowel use while kneeling near soil is natural; pruning shears can also be used while kneeling, but less characteristically.\",\"1\":\"Pruning shears used while reaching into shrubs is natural; trowels are less suited to stem tending.\"}}]}"
+}

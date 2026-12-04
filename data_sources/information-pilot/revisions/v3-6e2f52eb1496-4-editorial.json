@@ -1,0 +1,84 @@
+{
+  "pair": {
+    "id": "v3-6e2f52eb1496",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "FLOUR",
+      "SUGAR"
+    ],
+    "concept_ids": [
+      "flour",
+      "sugar"
+    ],
+    "category": "vegetables-and-cooking-ingredients",
+    "original_candidate_category": "vegetables-and-cooking-ingredients",
+    "split": "pilot",
+    "sense_notes": "flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-6e2f52eb1496"
+  },
+  "author": {
+    "id": "v3-6e2f52eb1496",
+    "accept": true,
+    "a": "Feels soft and powdery when rubbed between the fingers.",
+    "b": "It is often measured in small spoonfuls while preparing food or drinks.",
+    "rationale": "Flour commonly feels soft and powdery, though powdered sugar can too. Granulated sugar commonly feels gritty, though whole-grain flour can also feel somewhat gritty; both are everyday texture tendencies rather than definitions. Explicit Codex editorial revision replaces rejected wording with an everyday use or contextual tendency, subject to independent review."
+  },
+  "review": {
+    "id": "v3-6e2f52eb1496",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "True and natural for both flour and sugar, but essentially a shared physical property; it does not meaningfully favour either target.",
+      "1": "Plausible for both, especially sugar in drinks and flour in recipes, but also fairly generic food-preparation language; only a mild contextual cue at best."
+    }
+  },
+  "revision": 4,
+  "errors": [
+    "a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 1]"
+  ],
+  "human_validation": false,
+  "author_models": {
+    "b": "Codex AI editorial revision"
+  },
+  "editorial_changes": {
+    "b": "It is often measured in small spoonfuls while preparing food or drinks."
+  }
+}

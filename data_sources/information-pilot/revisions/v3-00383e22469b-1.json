@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-00383e22469b",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WALL",
+      "CEILING"
+    ],
+    "concept_ids": [
+      "wall",
+      "ceiling"
+    ],
+    "category": "doors-windows-walls-and-fittings",
+    "original_candidate_category": "doors-windows-walls-and-fittings",
+    "split": "pilot",
+    "sense_notes": "wall = vertical room surface; ceiling = overhead room surface",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-00383e22469b"
+  },
+  "author": {
+    "id": "v3-00383e22469b",
+    "accept": true,
+    "a": "People sometimes hang decorations on it to brighten a room.",
+    "b": "People sometimes attach a light fixture to it to brighten a room.",
+    "rationale": "Hanging decorations is common on a wall but also possible from a ceiling; attaching a light fixture is common on a ceiling but also possible on a wall. Each clue is truthful and only mildly favors its intended surface without naming or defining it."
+  },
+  "review": {
+    "id": "v3-00383e22469b",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True and natural for WALL, but also plausible for CEILING if decorations such as banners or hanging ornaments are attached; little or no distinguishing strength.",
+      "1": "Natural for CEILING and plausible for WALL, since light fixtures can be attached to either; only a mild contextual tendency toward CEILING."
+    }
+  },
+  "revision": 1,
+  "errors": [
+    "a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "9785678aadcf259a60aa788f3469cf11291c08b47a751579db73285324902a3c",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 434,
+    "total_tokens": 1029,
+    "cost": 0.000163604,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000163604,
+      "upstream_inference_prompt_cost": 4.165e-05,
+      "upstream_inference_completions_cost": 0.000121954
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b50bdcfa5683\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"True and natural for OVEN; a microwave can have racks but less typically and usually not several heights.\",\"1\":\"True and natural for MICROWAVE; an oven can warm a single serving but usually not as characteristically quickly.\"}},{\"id\":\"v3-1dd5e47715e6\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Strongly fits a stream; ponds can receive runoff after rain but 'downstream' is less natural for a pond.\",\"1\":\"Strongly fits a pond; slow streams can also reflect the sky and trees.\"}},{\"id\":\"v3-511f54fc9fdb\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Natural for guitar in popular/folk accompaniment; violins can accompany chords less typically.\",\"1\":\"Natural for violin in classical chamber melody; guitars can carry melodies but less typically in that context.\"}},{\"id\":\"v3-950fe092a9b7\",\"ratings\":[[2,0,2,2,0,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Rows of seats around the main area are typical of stadiums and essentially inappropriate for swimming pools as normally understood.\",\"1\":\"Marked lanes and surrounding deck are characteristic of swimming pools and inappropriate for stadiums.\"}}]}"
+}

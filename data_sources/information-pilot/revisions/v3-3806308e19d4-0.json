@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-3806308e19d4",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "YACHT",
+      "DINGHY"
+    ],
+    "concept_ids": [
+      "yacht",
+      "dinghy"
+    ],
+    "category": "water-travel-and-shore-objects",
+    "original_candidate_category": "water-travel-and-shore-objects",
+    "split": "pilot",
+    "sense_notes": "yacht = larger recreational boat often used for cruising; dinghy = small boat often used as a tender or for short trips",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3806308e19d4"
+  },
+  "author": {
+    "id": "v3-3806308e19d4",
+    "accept": true,
+    "a": "It often has room below deck for sleeping and cooking on longer outings.",
+    "b": "It can often be launched from a beach or ramp without special equipment.",
+    "rationale": "Below-deck sleeping and cooking suggests a larger recreational boat, while beach or ramp launching suggests a small boat; either can be used for leisure outings."
+  },
+  "review": {
+    "id": "v3-3806308e19d4",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Below-deck sleeping and cooking is a strong yacht feature and largely excludes a dinghy.",
+      "1": "Beach/ramp launching without special equipment is strongly typical of dinghies and much less so of yachts."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 1, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-b08b0cba5a55",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LEMONADE",
+      "ICED TEA"
+    ],
+    "concept_ids": [
+      "lemonade",
+      "iced tea"
+    ],
+    "category": "drinks-and-table-condiments",
+    "original_candidate_category": "drinks-and-table-condiments",
+    "split": "pilot",
+    "sense_notes": "lemonade: cold drink made from lemon juice, water, and sweetener; iced tea: chilled brewed tea served over ice",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "lemon drink",
+        "lemonade drink"
+      ],
+      [
+        "cold tea",
+        "tea over ice"
+      ]
+    ],
+    "review_record": "reviews.json#v3-b08b0cba5a55"
+  },
+  "author": {
+    "id": "v3-b08b0cba5a55",
+    "accept": true,
+    "a": "Its tart flavor is often balanced with a few spoonfuls of sugar.",
+    "b": "It often tastes mildly bitter and is sometimes sweetened before serving.",
+    "rationale": "A tart, sweetened drink fits lemonade, though iced tea can also be tart and sweetened; a mildly bitter drink fits iced tea, though lemonade can also be slightly bitter and sweetened."
+  },
+  "review": {
+    "id": "v3-b08b0cba5a55",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Tartness balanced with sugar fits lemonade well, though iced tea can also be tart/sweetened; mild cue only.",
+      "1": "Mild bitterness fits iced tea better, especially from tea, but lemonade can have some bitterness; mild cue only."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

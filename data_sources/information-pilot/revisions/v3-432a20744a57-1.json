@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-432a20744a57",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TRACTOR",
+      "CAR"
+    ],
+    "concept_ids": [
+      "tractor",
+      "car"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicles-for-land-travel",
+    "split": "pilot",
+    "sense_notes": "tractor = farm/utility engine vehicle; car = common passenger automobile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-432a20744a57"
+  },
+  "author": {
+    "id": "v3-432a20744a57",
+    "accept": true,
+    "a": "It often has a sturdy hitch at the back for pulling loads.",
+    "b": "It is commonly parked in a driveway between short trips around town.",
+    "rationale": "A rear hitch for pulling loads is common on tractors and available on many cars; parking in a driveway between short local trips is typical for cars and possible for tractors."
+  },
+  "review": {
+    "id": "v3-432a20744a57",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Strongly favors tractor: hitches for pulling loads are characteristic, while ordinary cars generally do not have sturdy hitches. This is close to a defining feature rather than a mild graded clue.",
+      "1": "Strongly favors car: driveway parking for short town trips is typical of cars and not typical of tractors in normal everyday use. This is a fairly categorical contextual cue."
+    }
+  },
+  "revision": 1,
+  "errors": [
+    "a: review rejected [2, 1, 2, 2, 0, 2, 0, 0, 1, 0]",
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

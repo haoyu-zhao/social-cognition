@@ -1,0 +1,30 @@
+{
+  "request_sha256": "4038fc9636fe7b1413e1079467549fda54919b0ab72f2adc859b9dbe9944bc38",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "DigitalOcean",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 1520,
+    "total_tokens": 2116,
+    "cost": 0.00130182,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00130182,
+      "upstream_inference_prompt_cost": 0.00011622,
+      "upstream_inference_completions_cost": 0.0011856
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1405,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-950fe092a9b7\",\"accept\":true,\"a\":\"Concessions and loud announcements are common during major events there.\",\"b\":\"Many visitors bring a change of clothes and a towel for their visit.\",\"rationale\":\"A is a familiar tendency at large sports venues, though major meets at other venues can also have concessions and announcements. B is common for people using a water facility, while visitors to other large venues may also bring changes of clothes or towels, so neither clue is exclusive.\"}]}"
+}

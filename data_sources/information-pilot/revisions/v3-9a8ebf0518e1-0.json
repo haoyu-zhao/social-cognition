@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-9a8ebf0518e1",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PINE",
+      "MAPLE"
+    ],
+    "concept_ids": [
+      "pine",
+      "maple"
+    ],
+    "category": "flowers-and-other-familiar-plants",
+    "original_candidate_category": "flowers-and-other-familiar-plants",
+    "split": "pilot",
+    "sense_notes": "pine = common evergreen conifer tree; maple = common deciduous broadleaf tree",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-9a8ebf0518e1"
+  },
+  "author": {
+    "id": "v3-9a8ebf0518e1",
+    "accept": true,
+    "a": "Its wood is often used for paper pulp and general construction.",
+    "b": "Its wood is often used for flooring, furniture, and kitchen items.",
+    "rationale": "Both trees yield useful wood; pine is commonly linked to pulp and construction, maple to hard flooring and furniture, but these uses overlap and do not define either tree."
+  },
+  "review": {
+    "id": "v3-9a8ebf0518e1",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Pine wood is commonly used for pulp and construction; maple can also be used for pulp and construction, so this is only a mild typicality cue.",
+      "1": "Maple is strongly associated with flooring, furniture, and kitchen items; pine can also be used for some furniture or flooring, so the clue is not exclusive."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

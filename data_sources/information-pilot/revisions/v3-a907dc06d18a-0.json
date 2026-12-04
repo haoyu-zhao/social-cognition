@@ -1,0 +1,87 @@
+{
+  "pair": {
+    "id": "v3-a907dc06d18a",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "SNEAKER",
+      "LOAFER"
+    ],
+    "concept_ids": [
+      "sneaker",
+      "loafer"
+    ],
+    "category": "footwear-and-wearable-accessories",
+    "original_candidate_category": "footwear-and-wearable-accessories",
+    "split": "pilot",
+    "sense_notes": "sneaker = casual athletic-style shoe with a flexible sole; loafer = slip-on dress/casual shoe with a low profile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "trainer",
+        "running shoe",
+        "tennis shoe"
+      ],
+      [
+        "slip-on",
+        "dress loafer",
+        "penny loafer"
+      ]
+    ],
+    "review_record": "reviews.json#v3-a907dc06d18a"
+  },
+  "author": {
+    "id": "v3-a907dc06d18a",
+    "accept": true,
+    "a": "Its cushioned bottom is built for long walks and trips to the gym.",
+    "b": "It can be worn with trousers and slid on without tying anything.",
+    "rationale": "The first fits casual athletic footwear but could describe a cushioned casual shoe; the second fits slip-on dress-casual footwear but could describe a laceless casual shoe."
+  },
+  "review": {
+    "id": "v3-a907dc06d18a",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Strongly sneaker-specific: cushioned athletic sole for walking/gym is not true of loafers.",
+      "1": "Strongly loafer-specific: slip-on dress shoe with trousers; sneakers can also be slip-on and worn with trousers, but 'without tying anything' and loafer-style dressing make this close to defining loafers."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

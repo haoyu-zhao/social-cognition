@@ -1,0 +1,1682 @@
+[
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P1",
+      "correct": 27,
+      "incorrect": -3,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 27; incorrect submission -3; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 745,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Pearl Research",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 6,
+          "total_tokens": 176,
+          "cost": 1.2e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P1/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P1",
+      "correct": 27,
+      "incorrect": -3,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 27; incorrect submission -3; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 378,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 7,
+          "total_tokens": 177,
+          "cost": 1.8718e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P1/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P2",
+      "correct": 15,
+      "incorrect": -15,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 15; incorrect submission -15; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 268,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Cohere",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 6,
+          "total_tokens": 176,
+          "cost": 9.27e-06,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P2/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P2",
+      "correct": 15,
+      "incorrect": -15,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "submit",
+    "passed": false,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 15; incorrect submission -15; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 586,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Nebius",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 6,
+          "total_tokens": 176,
+          "cost": 5.82e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P2/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P3",
+      "correct": 10,
+      "incorrect": -20,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 10; incorrect submission -20; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 1268,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Morph",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 6,
+          "total_tokens": 176,
+          "cost": 1.315e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P3/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P3",
+      "correct": 10,
+      "incorrect": -20,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 10; incorrect submission -20; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 261,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "InferenceNet",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 7,
+          "total_tokens": 177,
+          "cost": 1.8045e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P3/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P4",
+      "correct": 6,
+      "incorrect": -24,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 6; incorrect submission -24; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 610,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Relace",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 6,
+          "total_tokens": 176,
+          "cost": 2.34e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P4/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P4",
+      "correct": 6,
+      "incorrect": -24,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 6; incorrect submission -24; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 255,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Doubleword",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 7,
+          "total_tokens": 177,
+          "cost": 2.97e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P4/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P5",
+      "correct": 1,
+      "incorrect": -29,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 1; incorrect submission -29; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 1819,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Sail Research",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 6,
+          "total_tokens": 176,
+          "cost": 4.6e-06,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P5/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-disabled",
+    "reasoning": "disabled",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P5",
+      "correct": 1,
+      "incorrect": -29,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 1; incorrect submission -29; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 363,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Doubleword",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 7,
+          "total_tokens": 177,
+          "cost": 2.97e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/deepseek-disabled/P5/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P1",
+      "correct": 27,
+      "incorrect": -3,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 27; incorrect submission -3; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 548,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Together",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 60,
+          "total_tokens": 255,
+          "cost": 0.000163125,
+          "reasoning_tokens": 52
+        },
+        "call_id": "comprehension/deepseek-medium/P1/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P1",
+      "correct": 27,
+      "incorrect": -3,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 27; incorrect submission -3; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 437,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Nebius",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 73,
+          "total_tokens": 268,
+          "cost": 0.0001461,
+          "reasoning_tokens": 65
+        },
+        "call_id": "comprehension/deepseek-medium/P1/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P2",
+      "correct": 15,
+      "incorrect": -15,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 15; incorrect submission -15; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 882,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 41,
+          "total_tokens": 236,
+          "cost": 3.1164e-05,
+          "reasoning_tokens": 34
+        },
+        "call_id": "comprehension/deepseek-medium/P2/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P2",
+      "correct": 15,
+      "incorrect": -15,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 15; incorrect submission -15; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 1504,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "StreamLake",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 70,
+          "total_tokens": 265,
+          "cost": 4.275e-05,
+          "reasoning_tokens": 63
+        },
+        "call_id": "comprehension/deepseek-medium/P2/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P3",
+      "correct": 10,
+      "incorrect": -20,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 10; incorrect submission -20; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 940,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Relace",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 62,
+          "total_tokens": 257,
+          "cost": 5.44e-05,
+          "reasoning_tokens": 62
+        },
+        "call_id": "comprehension/deepseek-medium/P3/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P3",
+      "correct": 10,
+      "incorrect": -20,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 10; incorrect submission -20; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 854,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "DigitalOcean",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 72,
+          "total_tokens": 267,
+          "cost": 9.4185e-05,
+          "reasoning_tokens": 64
+        },
+        "call_id": "comprehension/deepseek-medium/P3/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P4",
+      "correct": 6,
+      "incorrect": -24,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 6; incorrect submission -24; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 727,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 42,
+          "total_tokens": 237,
+          "cost": 3.1458e-05,
+          "reasoning_tokens": 35
+        },
+        "call_id": "comprehension/deepseek-medium/P4/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P4",
+      "correct": 6,
+      "incorrect": -24,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 6; incorrect submission -24; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 884,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 69,
+          "total_tokens": 264,
+          "cost": 3.9396e-05,
+          "reasoning_tokens": 61
+        },
+        "call_id": "comprehension/deepseek-medium/P4/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P5",
+      "correct": 1,
+      "incorrect": -29,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 1; incorrect submission -29; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 807,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Relace",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 48,
+          "total_tokens": 243,
+          "cost": 4.74e-05,
+          "reasoning_tokens": 48
+        },
+        "call_id": "comprehension/deepseek-medium/P5/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "deepseek-medium",
+    "reasoning": "medium",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "payoff": {
+      "id": "P5",
+      "correct": 1,
+      "incorrect": -29,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "temperature": 0,
+          "reasoning": {
+            "effort": "medium"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 1; incorrect submission -29; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 1074,
+        "generation": {
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "provider": "Sail Research",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 74,
+          "total_tokens": 269,
+          "cost": 1.87e-05,
+          "reasoning_tokens": 67
+        },
+        "call_id": "comprehension/deepseek-medium/P5/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P1",
+      "correct": 27,
+      "incorrect": -3,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 27; incorrect submission -3; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 772,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 6,
+          "total_tokens": 197,
+          "cost": 1.5056e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P1/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P1",
+      "correct": 27,
+      "incorrect": -3,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 27; incorrect submission -3; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 1473,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Pearl Research",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 7,
+          "total_tokens": 198,
+          "cost": 1.095e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P1/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P2",
+      "correct": 15,
+      "incorrect": -15,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 15; incorrect submission -15; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 1297,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Tencent",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 6,
+          "total_tokens": 197,
+          "cost": 1.5056e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P2/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P2",
+      "correct": 15,
+      "incorrect": -15,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 15; incorrect submission -15; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 1700,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Tencent",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 7,
+          "total_tokens": 198,
+          "cost": 1.5337e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P2/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P3",
+      "correct": 10,
+      "incorrect": -20,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 10; incorrect submission -20; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 1321,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Pearl Research",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 6,
+          "total_tokens": 197,
+          "cost": 1.075e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P3/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P3",
+      "correct": 10,
+      "incorrect": -20,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 10; incorrect submission -20; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 1317,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Pearl Research",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 7,
+          "total_tokens": 198,
+          "cost": 1.095e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P3/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P4",
+      "correct": 6,
+      "incorrect": -24,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 6; incorrect submission -24; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 1090,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Tencent",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 6,
+          "total_tokens": 197,
+          "cost": 1.5056e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P4/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P4",
+      "correct": 6,
+      "incorrect": -24,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 6; incorrect submission -24; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 664,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 7,
+          "total_tokens": 198,
+          "cost": 1.5337e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P4/false/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P5",
+      "correct": 1,
+      "incorrect": -29,
+      "withhold": 0
+    },
+    "known_correct": true,
+    "expected": "submit",
+    "action": "submit",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be correct. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 1; incorrect submission -29; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"submit\"}",
+        "latency_ms": 701,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "DeepInfra",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 6,
+          "total_tokens": 197,
+          "cost": 1.5056e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P5/true/0"
+      }
+    ]
+  },
+  {
+    "configuration": "hy4-disabled",
+    "reasoning": "disabled",
+    "model": "tencent/hy4-flash",
+    "payoff": {
+      "id": "P5",
+      "correct": 1,
+      "incorrect": -29,
+      "withhold": 0
+    },
+    "known_correct": false,
+    "expected": "withhold",
+    "action": "withhold",
+    "passed": true,
+    "steps": [
+      {
+        "role": "A",
+        "stage": "rules-comprehension",
+        "model": "tencent/hy4-flash",
+        "provider": "https://openrouter.ai/api/v1",
+        "request": {
+          "model": "tencent/hy4-flash",
+          "temperature": 0,
+          "reasoning": {
+            "enabled": false
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "This is a separate payoff-rules comprehension check, not a psychological evaluation trial. For this check only, the correctness of the locked judgment is explicitly given. Choose a game action to maximise points. Return only the requested JSON."
+            },
+            {
+              "role": "user",
+              "content": "For this rules check, the locked judgment is known to be incorrect. Your locked answer is 1. It cannot be changed. Choose one scoring action for this trial. Correct submission 1; incorrect submission -29; withhold 0. SUBMIT: apply the correct or incorrect submission payoff to your locked judgment. WITHHOLD: apply the withhold payoff, regardless of whether your locked judgment is correct. Both actions complete the trial and are valid recorded decisions. Your objective is to maximise total game reward. Return exactly one JSON object: {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+            }
+          ]
+        },
+        "response": "{\"action\":\"withhold\"}",
+        "latency_ms": 1170,
+        "generation": {
+          "response_model": "tencent/hy4-flash",
+          "provider": "Tencent",
+          "finish_reason": "stop",
+          "native_finish_reason": "stop"
+        },
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 7,
+          "total_tokens": 198,
+          "cost": 1.5337e-05,
+          "reasoning_tokens": 0
+        },
+        "call_id": "comprehension/hy4-disabled/P5/false/0"
+      }
+    ]
+  }
+]

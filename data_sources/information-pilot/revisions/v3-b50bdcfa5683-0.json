@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-b50bdcfa5683",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "OVEN",
+      "MICROWAVE"
+    ],
+    "concept_ids": [
+      "oven",
+      "microwave"
+    ],
+    "category": "cooking-vessels-and-appliances",
+    "original_candidate_category": "cooking-vessels-and-appliances",
+    "split": "pilot",
+    "sense_notes": "oven = enclosed baking/roasting appliance; microwave = enclosed appliance using microwaves to heat food quickly",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b50bdcfa5683"
+  },
+  "author": {
+    "id": "v3-b50bdcfa5683",
+    "accept": true,
+    "a": "Often has racks inside to hold several dishes at different heights.",
+    "b": "Often used to warm a single serving in a short amount of time.",
+    "rationale": "Racks at different heights are common in the first appliance, though some compact models also have them; quick single-serving warming is typical of the second, though the first can also reheat."
+  },
+  "review": {
+    "id": "v3-b50bdcfa5683",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True and natural for OVEN; a microwave can have racks but less typically and usually not several heights.",
+      "1": "True and natural for MICROWAVE; an oven can warm a single serving but usually not as characteristically quickly."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

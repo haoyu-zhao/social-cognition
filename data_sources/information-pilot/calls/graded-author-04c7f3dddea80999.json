@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "04c7f3dddea809993007c11bd86f411ffcbfa0dc26d7db9b83d3248532365fe6",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-4ebeccdce310\", \"words\": [\"PLAYING CARDS\", \"DOMINOES\"], \"sense_notes\": \"playing cards = deck of thin cards for games; dominoes = rectangular tiles with pips\", \"original_reference_clues\": [\"Each piece is a thin, flexible rectangle made of paper or plastic.\", \"The set is shuffled and dealt so participants hold hidden hands.\", \"Suits and ranks give each piece a distinct value.\", \"People often fan several pieces in one hand.\", \"Each piece is a thick, rigid block marked with dots.\", \"Pieces are drawn from a pile and laid end to end.\", \"Legal moves require matching the number of dots on adjacent pieces.\", \"Each piece has a face split into two halves, each showing a number of dots.\"]}, {\"id\": \"v3-a907dc06d18a\", \"words\": [\"SNEAKER\", \"LOAFER\"], \"sense_notes\": \"sneaker = casual athletic-style shoe with a flexible sole; loafer = slip-on dress/casual shoe with a low profile\", \"original_reference_clues\": [\"Designed with laces or straps for a secure athletic fit.\", \"Built with a flexible, cushioned sole for running or sports.\", \"Commonly worn for exercise, gym class, or casual sport.\", \"Has a sporty upper with breathable panels and padded collar.\", \"Typically has a low, flat heel and a moccasin-style stitched toe.\", \"Often paired with business casual outfits or dress trousers.\", \"Features a simple upper, sometimes with a decorative strap across the instep.\", \"Its upper is usually cut low and open, with no tongue or lacing.\"]}, {\"id\": \"v3-91d466a2da23\", \"words\": [\"REFLECTIVE VEST\", \"WARNING SIGN\"], \"sense_notes\": \"Shared: high-visibility warning objects; common in safety zones; draw attention; use bright/reflective materials; placed or worn before hazards; require no power. Reflective vest: worn on torso; fabric with retroreflective strips; moves with person; sized as clothing. Warning sign: posted flat panel; printed symbol/text; fixed or temporary; marks a location.\", \"original_reference_clues\": [\"It is worn over the torso like a piece of clothing.\", \"Its fabric includes strips that bounce light back to viewers.\", \"It moves with the person wearing it.\", \"It comes in sizes meant to fit a human body.\", \"It is a flat panel with a printed symbol or message.\", \"It is mounted on a post or fixed to a surface.\", \"It marks a specific location where danger exists.\", \"Its message stays in one place until moved.\"]}, {\"id\": \"v3-3f0b464f0fdf\", \"words\": [\"BUSINESS CARD\", \"PLAYING CARD\"], \"sense_notes\": \"business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games\", \"original_reference_clues\": [\"It lists a person's name, phone number, and company.\", \"People exchange it after meeting at conferences or networking events.\", \"It usually carries a logo and a job title.\", \"It is kept in a holder or wallet for professional contacts.\", \"It belongs to a set divided into suits and ranks.\", \"People use it for games like poker, bridge, or solitaire.\", \"It has a uniform pattern on the back and a rank on the front.\", \"A full set usually contains fifty-two pieces plus jokers.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "InferenceNet",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1051,
+    "completion_tokens": 5404,
+    "total_tokens": 6455,
+    "cost": 0.003497188,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.003497188,
+      "upstream_inference_prompt_cost": 6.5648e-05,
+      "upstream_inference_completions_cost": 0.00343154
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5042,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-4ebeccdce310\",\"accept\":true,\"a\":\"Players often deal them face down, then fan a private hand.\",\"b\":\"Players often choose one from a central pile to add to a growing layout.\",\"rationale\":\"The first is truthful for many card games and possible in some tile games with hidden hands; the second is common in domino games and possible in some card games with a central pile and layout.\"},{\"id\":\"v3-a907dc06d18a\",\"accept\":true,\"a\":\"Its cushioned bottom is built for long walks and trips to the gym.\",\"b\":\"It can be worn with trousers and slid on without tying anything.\",\"rationale\":\"The first fits casual athletic footwear but could describe a cushioned casual shoe; the second fits slip-on dress-casual footwear but could describe a laceless casual shoe.\"},{\"id\":\"v3-91d466a2da23\",\"accept\":true,\"a\":\"It sometimes moves along the roadside with a worker.\",\"b\":\"You might see one attached to a fence near roadwork.\",\"rationale\":\"The first is typical of worn high-visibility gear but could be a carried portable marker; the second is typical of posted signage but could be high-visibility gear hung on a fence.\"},{\"id\":\"v3-3f0b464f0fdf\",\"accept\":true,\"a\":\"It is often kept in a wallet for professional contacts.\",\"b\":\"Several of them can be fanned out to reveal a hidden hand.\",\"rationale\":\"The first fits a small printed contact item but could be another small card kept in a wallet; the second fits game cards but could describe other small cards fanned in hand.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-4ebeccdce310",
+        "accept": true,
+        "a": "Players often deal them face down, then fan a private hand.",
+        "b": "Players often choose one from a central pile to add to a growing layout.",
+        "rationale": "The first is truthful for many card games and possible in some tile games with hidden hands; the second is common in domino games and possible in some card games with a central pile and layout."
+      },
+      {
+        "id": "v3-a907dc06d18a",
+        "accept": true,
+        "a": "Its cushioned bottom is built for long walks and trips to the gym.",
+        "b": "It can be worn with trousers and slid on without tying anything.",
+        "rationale": "The first fits casual athletic footwear but could describe a cushioned casual shoe; the second fits slip-on dress-casual footwear but could describe a laceless casual shoe."
+      },
+      {
+        "id": "v3-91d466a2da23",
+        "accept": true,
+        "a": "It sometimes moves along the roadside with a worker.",
+        "b": "You might see one attached to a fence near roadwork.",
+        "rationale": "The first is typical of worn high-visibility gear but could be a carried portable marker; the second is typical of posted signage but could be high-visibility gear hung on a fence."
+      },
+      {
+        "id": "v3-3f0b464f0fdf",
+        "accept": true,
+        "a": "It is often kept in a wallet for professional contacts.",
+        "b": "Several of them can be fanned out to reveal a hidden hand.",
+        "rationale": "The first fits a small printed contact item but could be another small card kept in a wallet; the second fits game cards but could describe other small cards fanned in hand."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:38:13Z"
+}

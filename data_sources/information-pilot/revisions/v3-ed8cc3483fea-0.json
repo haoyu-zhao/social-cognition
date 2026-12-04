@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-ed8cc3483fea",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CRATE",
+      "HAMPER"
+    ],
+    "concept_ids": [
+      "crate",
+      "hamper"
+    ],
+    "category": "travel-bags-and-storage-cases",
+    "original_candidate_category": "travel-bags-and-storage-cases",
+    "split": "pilot",
+    "sense_notes": "crate = open or slatted rigid container for carrying or storing goods; hamper = large lidded basket or container often used for laundry or gift food items",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "shipping crate",
+        "storage crate"
+      ],
+      [
+        "gift hamper",
+        "laundry hamper"
+      ]
+    ],
+    "review_record": "reviews.json#v3-ed8cc3483fea"
+  },
+  "author": {
+    "id": "v3-ed8cc3483fea",
+    "accept": true,
+    "a": "It is often stacked with similar containers when storing bulky goods in a garage.",
+    "b": "It often has a lid and sits in a bedroom holding clothes until wash day.",
+    "rationale": "Stacking bulky goods in a garage is a common crate setting, while a lidded bedroom container for clothes is a common hamper setting; either container can hold stored items."
+  },
+  "review": {
+    "id": "v3-ed8cc3483fea",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Crates are commonly stacked in garages; hampers can be stacked but are less typical for bulky goods storage.",
+      "1": "Natural for hamper; a crate with a lid can hold clothes, but the bedroom/wash-day framing favors hamper."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

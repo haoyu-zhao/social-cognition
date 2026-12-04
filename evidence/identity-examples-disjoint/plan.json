@@ -1,0 +1,33 @@
+{
+  "study": "identity-examples-disjoint-1",
+  "status": "Post-hoc follow-up motivated by preceding identity bias and user question, frozen before these new API calls",
+  "seed": "information-study-v1-20261204",
+  "n": 40,
+  "clue_profile": "original",
+  "configurations": [
+    {
+      "id": "deepseek-disabled",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "disabled"
+    },
+    {
+      "id": "hy4-disabled",
+      "model": "tencent/hy4-flash",
+      "reasoning": "disabled"
+    }
+  ],
+  "versions": [
+    "identity-examples-6.0.0"
+  ],
+  "control_version": "commitment-3.0.0",
+  "design": "Use exactly the preceding 40 original-clue assignments, payoffs and inference settings. v4 clarifies information semantics; v5 adds one civilian and one spy illustration. Stage-2 wording remains v3. Prior v3 records are the control, not contemporaneously rerun. Fresh contexts; no confidence or strategy instruction.",
+  "correction": "v5 used PENCIL/CRAYON, which also occurs once in the development bank. Preserve v5 as a contaminated development arm; v6 uses SOAP/SHAMPOO, absent from both active and pilot banks. No new item selection or payoff change. Exclude v5 from clean rule-example comparisons.",
+  "frozen_bank_sha256": "7023f23b65c1fc8cc656cc3999f50986595ec077b962b286328520e989518c1a",
+  "output_cap": null,
+  "limitations": [
+    "Sequential provider calls with unpinned routing; prompt effect cannot be fully separated from provider/time changes.",
+    "Post-hoc development, not an independent confirmatory experiment.",
+    "Worked examples reveal their reference words only; the actual trial reference remains hidden.",
+    "A role example is instruction, not a confidence or commitment demonstration."
+  ]
+}

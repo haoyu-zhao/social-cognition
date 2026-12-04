@@ -1,0 +1,30 @@
+{
+  "request_sha256": "8e89f999e2adb1a1f016f3fd01a33377082114130bbf9949b39383161106bb81",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Fireworks",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 1725,
+    "total_tokens": 2381,
+    "cost": 0.0011334,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0011334,
+      "upstream_inference_prompt_cost": 9.84e-05,
+      "upstream_inference_completions_cost": 0.001035
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1624,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-3f0b464f0fdf\",\"accept\":true,\"a\":\"People often exchange one when they meet someone new.\",\"b\":\"It often has a pattern repeated across the back.\",\"rationale\":\"Exchanging a small card on first meeting is a common business-card habit, though card games can also involve exchanging cards. A repeated back pattern is common on playing cards, while printed business cards often have designed backs too.\"}]}"
+}

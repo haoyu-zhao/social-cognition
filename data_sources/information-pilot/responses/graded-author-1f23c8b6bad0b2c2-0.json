@@ -1,0 +1,30 @@
+{
+  "request_sha256": "1f23c8b6bad0b2c2a2269fa6b2a942513a078fbdb51de58b5c4262510acf1e44",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Cloudflare",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1150,
+    "completion_tokens": 3025,
+    "total_tokens": 4175,
+    "cost": 0.00099375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00099375,
+      "upstream_inference_prompt_cost": 8.625e-05,
+      "upstream_inference_completions_cost": 0.0009075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3052,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"accept\":true,\"a\":\"Often used to grip small parts that are hard to hold.\",\"b\":\"Useful for gripping something you would rather not touch with bare hands.\",\"rationale\":\"The first is true of pliers and can also apply to tongs gripping small items; the second is true of tongs and can also apply to pliers keeping hands away from an object.\"},{\"id\":\"v3-1c4874c11c85\",\"accept\":true,\"a\":\"Often holds clothes that are not yet clean.\",\"b\":\"A common place to find a large amount of wet clothes.\",\"rationale\":\"The first fits a laundry basket and can also fit a washer holding dirty clothes at the start; the second fits a washing machine and can also fit a basket holding wet clothes.\"},{\"id\":\"v3-fd95c4dc4160\",\"accept\":true,\"a\":\"Often kept nearby and glanced at for incoming messages.\",\"b\":\"Often rests in a cradle when not being used.\",\"rationale\":\"The first fits a smartphone and can loosely fit a landline with message display or answering features; the second fits a landline handset and can also fit a phone resting in a charging stand.\"}]}"
+}

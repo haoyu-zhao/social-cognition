@@ -1,0 +1,30 @@
+{
+  "request_sha256": "3006f90529347c81bc032eda887136f39ee7d08893fe6df38209a75c5af361d1",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 261,
+    "total_tokens": 735,
+    "cost": 0.000106521,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000106521,
+      "upstream_inference_prompt_cost": 3.318e-05,
+      "upstream_inference_completions_cost": 7.3341e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b4f8e34e1fa1\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Applies naturally to pizza; only loosely/less typically to taco, since tacos are not usually a broad flat serving divided into portions for several people.\",\"1\":\"Applies naturally to taco; pizza can be handheld in some contexts but is less typically described as a handheld serving with a soft or crisp layer holding the rest.\"}},{\"id\":\"v3-432a20744a57\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,0,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for tractor drivers sitting high with a wide view over low obstacles; cars can have elevated seating but this is not typical.\",\"1\":\"Natural for cars used in everyday travel with a few people; tractors can carry a few people but are not typically used for everyday travel in this sense.\"}}]}"
+}

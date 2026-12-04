@@ -1,0 +1,30 @@
+{
+  "request_sha256": "a9865c2b4dc3d07b895f8dde3f85b2e7ebf807773b20d28bab446595c667e93a",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Cohere",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 883,
+    "completion_tokens": 7401,
+    "total_tokens": 8284,
+    "cost": 0.002038005,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.002038005,
+      "upstream_inference_prompt_cost": 3.9735e-05,
+      "upstream_inference_completions_cost": 0.00199827
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7215,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b4f8e34e1fa1\",\"accept\":true,\"a\":\"Melted cheese often stretches when a portion is lifted.\",\"b\":\"It is often eaten in a few quick bites while standing.\",\"rationale\":\"Melted cheese stretching is common for pizza and possible in cheese-filled tacos; eating in a few quick bites while standing is common for tacos and also plausible for pizza by the slice.\"},{\"id\":\"v3-432a20744a57\",\"accept\":true,\"a\":\"It often has a sturdy hitch at the back for pulling loads.\",\"b\":\"It is commonly parked in a driveway between short trips around town.\",\"rationale\":\"A rear hitch for pulling loads is common on tractors and available on many cars; parking in a driveway between short local trips is typical for cars and possible for tractors.\"}]}"
+}

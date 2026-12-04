@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-91d466a2da23",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "REFLECTIVE VEST",
+      "WARNING SIGN"
+    ],
+    "concept_ids": [
+      "reflective vest",
+      "warning sign"
+    ],
+    "category": "safety-rescue-and-warning-objects",
+    "original_candidate_category": "safety-rescue-and-warning-objects",
+    "split": "pilot",
+    "sense_notes": "Shared: high-visibility warning objects; common in safety zones; draw attention; use bright/reflective materials; placed or worn before hazards; require no power. Reflective vest: worn on torso; fabric with retroreflective strips; moves with person; sized as clothing. Warning sign: posted flat panel; printed symbol/text; fixed or temporary; marks a location.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-91d466a2da23"
+  },
+  "author": {
+    "id": "v3-91d466a2da23",
+    "accept": true,
+    "a": "It sometimes moves along the roadside with a worker.",
+    "b": "You might see one attached to a fence near roadwork.",
+    "rationale": "The first is typical of worn high-visibility gear but could be a carried portable marker; the second is typical of posted signage but could be high-visibility gear hung on a fence."
+  },
+  "review": {
+    "id": "v3-91d466a2da23",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "A reflective vest can move along the roadside with a worker; a warning sign normally does not move with the worker.",
+      "1": "A warning sign can be attached to a fence near roadwork; a reflective vest is worn, not attached to a fence."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 1, 2, 0, 0, 0, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

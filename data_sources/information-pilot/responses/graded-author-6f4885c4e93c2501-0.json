@@ -1,0 +1,30 @@
+{
+  "request_sha256": "6f4885c4e93c2501cb945947d7ce332b477c063d17011a2072e7f78540740395",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 5731,
+    "total_tokens": 6657,
+    "cost": 0.00177486,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00177486,
+      "upstream_inference_prompt_cost": 5.556e-05,
+      "upstream_inference_completions_cost": 0.0017193
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5339,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"accept\":true,\"a\":\"Often has two handles and metal tips for gripping small objects.\",\"b\":\"Often used at a grill to turn food without touching it.\",\"rationale\":\"Pliers commonly have two handles and metal gripping tips, though tongs can share that shape. Tongs are often used at a grill to turn food, while pliers could be used similarly in a pinch.\"},{\"id\":\"v3-ad5305145904\",\"accept\":true,\"a\":\"Often makes a lot of noise when feed is brought out.\",\"b\":\"Often eats grass in a field for much of the day.\",\"rationale\":\"Chickens often vocalize at feeding time, but cows also make noise when feed arrives. Cows commonly graze for long periods, while chickens may eat grass in a field but not usually for hours.\"},{\"id\":\"v3-1c4874c11c85\",\"accept\":true,\"a\":\"Often holds a pile of clothes that are waiting to be cleaned.\",\"b\":\"Often found in a utility room and holds clothes while they get cleaned.\",\"rationale\":\"A laundry basket often holds clothes awaiting cleaning, though a washing machine also holds clothes before and during a wash. A washing machine commonly sits in a utility room and holds clothes during cleaning, while a basket can be there holding clothes too.\"},{\"id\":\"v3-fd95c4dc4160\",\"accept\":true,\"a\":\"Often has a screen you tap and can receive calls at home.\",\"b\":\"Often shared by a household and stays in one place.\",\"rationale\":\"Smartphones commonly have touchscreens and receive calls at home, though some landlines also have touchscreens. Landlines are often shared and fixed in place, while a smartphone can be shared or left in one spot but less typically.\"}]}"
+}

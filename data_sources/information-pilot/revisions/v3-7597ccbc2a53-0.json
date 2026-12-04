@@ -1,0 +1,84 @@
+{
+  "pair": {
+    "id": "v3-7597ccbc2a53",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "RACCOON",
+      "SKUNK"
+    ],
+    "concept_ids": [
+      "raccoon",
+      "skunk"
+    ],
+    "category": "familiar-wild-mammals",
+    "original_candidate_category": "familiar-wild-mammals",
+    "split": "pilot",
+    "sense_notes": "raccoon = masked nocturnal mammal with ringed tail; skunk = mammal known for defensive scent spray and black-and-white coloring",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "coon",
+        "ringtail"
+      ],
+      [
+        "polecat",
+        "striped skunk"
+      ]
+    ],
+    "review_record": "reviews.json#v3-7597ccbc2a53"
+  },
+  "author": {
+    "id": "v3-7597ccbc2a53",
+    "accept": true,
+    "a": "Often active after dark and uses its front paws to handle food.",
+    "b": "Often has a bushy tail and bold white markings against dark fur.",
+    "rationale": "Both are nocturnal mammals with bushy tails and contrasting fur; raccoons are notably paw-oriented, skunks notably bold-marked, but the traits are tendencies rather than exclusive definitions."
+  },
+  "review": {
+    "id": "v3-7597ccbc2a53",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Raccoons are nocturnal/crepuscular and notably use dexterous front paws; skunks can also be active after dark and handle food with paws, so only the paw detail is mildly distinguishing.",
+      "1": "Bushy tail with bold white markings against dark fur is a near-defining skunk description; raccoons have bushy tails and dark masks but not the same bold white-on-dark markings, so this is a strong giveaway."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

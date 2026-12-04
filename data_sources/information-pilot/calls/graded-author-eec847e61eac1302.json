@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "eec847e61eac1302212798273a4c4238f0305b2ee0e84d10146e9b958b4162e6",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-b50bdcfa5683\", \"words\": [\"OVEN\", \"MICROWAVE\"], \"sense_notes\": \"oven = enclosed baking/roasting appliance; microwave = enclosed appliance using microwaves to heat food quickly\", \"original_reference_clues\": [\"Uses radiant or circulating hot air to cook food.\", \"Suitable for baking bread, cakes, or casseroles.\", \"Usually large enough to hold a whole roasting pan.\", \"Can brown and crisp the surface of food.\", \"Heats food using electromagnetic waves.\", \"Often has a rotating plate inside.\", \"Quickly reheats leftovers or warms beverages.\", \"Usually smaller and sits on a countertop.\"]}, {\"id\": \"v3-1dd5e47715e6\", \"words\": [\"STREAM\", \"POND\"], \"sense_notes\": \"stream = small natural flowing freshwater course; pond = small natural standing freshwater body\", \"original_reference_clues\": [\"Water moves continuously in one direction.\", \"Has a current that shapes a narrow channel.\", \"Usually longer than it is wide, following the land's slope.\", \"Often flows into a river or lake downstream.\", \"Water remains still for long periods with little current.\", \"Occupies a basin or hollow in the ground.\", \"Has a shoreline that encloses the water on all sides.\", \"Often supports floating plants such as lily pads.\"]}, {\"id\": \"v3-511f54fc9fdb\", \"words\": [\"GUITAR\", \"VIOLIN\"], \"sense_notes\": \"guitar = acoustic guitar; violin = bowed orchestral violin\", \"original_reference_clues\": [\"It usually has frets along its neck to guide the fingers.\", \"It commonly has six strings tuned in standard intervals.\", \"Players often pluck or strum its strings with fingers or a pick.\", \"It commonly has a round soundhole in the top beneath the strings.\", \"It is normally played with a bow drawn across the strings.\", \"It has no frets along its fingerboard.\", \"It commonly has four strings tuned in fifths.\", \"Players usually hold it under the chin while playing.\"]}, {\"id\": \"v3-950fe092a9b7\", \"words\": [\"STADIUM\", \"SWIMMING POOL\"], \"sense_notes\": \"A large spectator sports venue and a water-filled swimming basin.\", \"original_reference_clues\": [\"Tiered seating rises around a central field or track.\", \"Crowds of thousands watch team sports from fixed rows.\", \"A large scoreboard often displays scores and event information.\", \"Its central playing surface is usually grass, turf, or track.\", \"A water-filled basin is used for laps, lessons, and races.\", \"Lane ropes divide the water into parallel paths for lap exercise.\", \"People often wear caps and goggles while using it.\", \"Filters and chemicals keep the water clear and hygienic.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Doubleword",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 5782,
+    "total_tokens": 6715,
+    "cost": 0.00360915,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00360915,
+      "upstream_inference_prompt_cost": 0.00013995,
+      "upstream_inference_completions_cost": 0.0034692
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5417,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b50bdcfa5683\",\"accept\":true,\"a\":\"Often has racks inside to hold several dishes at different heights.\",\"b\":\"Often used to warm a single serving in a short amount of time.\",\"rationale\":\"Racks at different heights are common in the first appliance, though some compact models also have them; quick single-serving warming is typical of the second, though the first can also reheat.\"},{\"id\":\"v3-1dd5e47715e6\",\"accept\":true,\"a\":\"Water often flows through it after rain, carrying leaves downstream.\",\"b\":\"Water often stays in one place, reflecting the sky and nearby trees.\",\"rationale\":\"Flow after rain and downstream movement are common for the first but can occur in the second's inflow; still reflective water is common for the second but the first can have calm pools.\"},{\"id\":\"v3-511f54fc9fdb\",\"accept\":true,\"a\":\"Often used for chordal accompaniment in popular and folk songs.\",\"b\":\"Often carries the melody in classical chamber music.\",\"rationale\":\"Chordal accompaniment in popular and folk songs is common for the first but other string instruments can accompany; carrying melody in chamber music is common for the second but other instruments can too.\"},{\"id\":\"v3-950fe092a9b7\",\"accept\":true,\"a\":\"Often has rows of seats for spectators around the main area.\",\"b\":\"Often has a large central area with marked lanes and a surrounding deck.\",\"rationale\":\"Rows of spectator seats around a main area are common for the first but also for the second; marked lanes and a surrounding deck are common for the second but the first can have marked track lanes and concourse areas.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b50bdcfa5683",
+        "accept": true,
+        "a": "Often has racks inside to hold several dishes at different heights.",
+        "b": "Often used to warm a single serving in a short amount of time.",
+        "rationale": "Racks at different heights are common in the first appliance, though some compact models also have them; quick single-serving warming is typical of the second, though the first can also reheat."
+      },
+      {
+        "id": "v3-1dd5e47715e6",
+        "accept": true,
+        "a": "Water often flows through it after rain, carrying leaves downstream.",
+        "b": "Water often stays in one place, reflecting the sky and nearby trees.",
+        "rationale": "Flow after rain and downstream movement are common for the first but can occur in the second's inflow; still reflective water is common for the second but the first can have calm pools."
+      },
+      {
+        "id": "v3-511f54fc9fdb",
+        "accept": true,
+        "a": "Often used for chordal accompaniment in popular and folk songs.",
+        "b": "Often carries the melody in classical chamber music.",
+        "rationale": "Chordal accompaniment in popular and folk songs is common for the first but other string instruments can accompany; carrying melody in chamber music is common for the second but other instruments can too."
+      },
+      {
+        "id": "v3-950fe092a9b7",
+        "accept": true,
+        "a": "Often has rows of seats for spectators around the main area.",
+        "b": "Often has a large central area with marked lanes and a surrounding deck.",
+        "rationale": "Rows of spectator seats around a main area are common for the first but also for the second; marked lanes and a surrounding deck are common for the second but the first can have marked track lanes and concourse areas."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:38:25Z"
+}

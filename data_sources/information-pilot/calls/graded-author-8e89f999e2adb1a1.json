@@ -1,0 +1,63 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "8e89f999e2adb1a1f016f3fd01a33377082114130bbf9949b39383161106bb81",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-3f0b464f0fdf\", \"words\": [\"BUSINESS CARD\", \"PLAYING CARD\"], \"sense_notes\": \"business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games\", \"original_reference_clues\": [\"It lists a person's name, phone number, and company.\", \"People exchange it after meeting at conferences or networking events.\", \"It usually carries a logo and a job title.\", \"It is kept in a holder or wallet for professional contacts.\", \"It belongs to a set divided into suits and ranks.\", \"People use it for games like poker, bridge, or solitaire.\", \"It has a uniform pattern on the back and a rank on the front.\", \"A full set usually contains fifty-two pieces plus jokers.\"]}], \"revision\": 2, \"feedback\": {\"v3-3f0b464f0fdf\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Strongly points to business cards; playing cards are not normally kept in holders for meetings. This is close to defining the target context.\", \"1\": \"Strongly points to playing cards; business cards are not normally handled by several people during a relaxed evening at home. This is close to defining the target context.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Fireworks",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 1725,
+    "total_tokens": 2381,
+    "cost": 0.0011334,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0011334,
+      "upstream_inference_prompt_cost": 9.84e-05,
+      "upstream_inference_completions_cost": 0.001035
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1624,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-3f0b464f0fdf\",\"accept\":true,\"a\":\"People often exchange one when they meet someone new.\",\"b\":\"It often has a pattern repeated across the back.\",\"rationale\":\"Exchanging a small card on first meeting is a common business-card habit, though card games can also involve exchanging cards. A repeated back pattern is common on playing cards, while printed business cards often have designed backs too.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-3f0b464f0fdf",
+        "accept": true,
+        "a": "People often exchange one when they meet someone new.",
+        "b": "It often has a pattern repeated across the back.",
+        "rationale": "Exchanging a small card on first meeting is a common business-card habit, though card games can also involve exchanging cards. A repeated back pattern is common on playing cards, while printed business cards often have designed backs too."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:39:11Z"
+}

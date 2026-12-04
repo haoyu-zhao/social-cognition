@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-94a540535066",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "LINEN",
+      "DENIM"
+    ],
+    "concept_ids": [
+      "linen",
+      "denim"
+    ],
+    "category": "sewing-knitting-and-textile-objects",
+    "original_candidate_category": "sewing-knitting-and-textile-objects",
+    "split": "pilot",
+    "sense_notes": "linen = fabric made from flax fibers; denim = sturdy cotton twill fabric commonly used for jeans",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "flax linen",
+        "linen cloth"
+      ],
+      [
+        "jean fabric",
+        "cotton denim"
+      ]
+    ],
+    "review_record": "reviews.json#v3-94a540535066"
+  },
+  "author": {
+    "id": "v3-94a540535066",
+    "accept": true,
+    "a": "Often feels cool and crisp, and develops soft creases with use.",
+    "b": "Often feels heavy and stiff when new, then softens with wear.",
+    "rationale": "Both fabrics can feel crisp or stiff when new and soften or crease with use; linen is especially cool and crisp, denim especially heavy and stiff, but neither clue is exclusive."
+  },
+  "review": {
+    "id": "v3-94a540535066",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Cool, crisp feel and soft creases are natural for linen; denim can be crisp when new but is less typically described this way.",
+      "1": "Heavy and stiff when new, then softening with wear is very natural for denim; some linens can be substantial and soften, but the description is less typical for linen."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

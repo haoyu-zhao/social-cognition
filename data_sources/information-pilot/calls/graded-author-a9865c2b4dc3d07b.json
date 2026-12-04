@@ -1,0 +1,70 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "a9865c2b4dc3d07b895f8dde3f85b2e7ebf807773b20d28bab446595c667e93a",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-b4f8e34e1fa1\", \"words\": [\"PIZZA\", \"TACO\"], \"sense_notes\": \"Pizza = baked flat dough with sauce and toppings, cut into wedges; taco = folded tortilla with savory filling.\", \"original_reference_clues\": [\"A round dough base is stretched, topped, and baked until crisp.\", \"It is usually cut into triangular wedges before serving.\", \"Melted cheese and tomato sauce often cover its flat surface.\", \"A cardboard box with a flat square shape commonly carries it home.\", \"A folded tortilla wraps around meat, beans, or vegetables.\", \"It is lifted from one end and eaten with the filling inside.\", \"A crisp or soft shell forms a U-shaped edible holder.\", \"Salsa, cilantro, and chopped onion are common garnishes on top.\"]}, {\"id\": \"v3-432a20744a57\", \"words\": [\"TRACTOR\", \"CAR\"], \"sense_notes\": \"tractor = farm/utility engine vehicle; car = common passenger automobile\", \"original_reference_clues\": [\"It often pulls heavy farm implements across fields.\", \"It has very large rear wheels for traction.\", \"It typically moves much slower than highway traffic.\", \"It may have an open operator station with high clearance.\", \"It usually carries several passengers in seats.\", \"It has an enclosed cabin with windows and doors.\", \"It is designed for high-speed travel on public roads.\", \"It is commonly registered for everyday personal transport.\"]}], \"revision\": 1, \"feedback\": {\"v3-b4f8e34e1fa1\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Melted cheese stretching is typical for pizza and plausible for some tacos, so it gives only a mild cue.\", \"1\": \"Folded around a savory filling and eaten from the hand is a near-defining description of a taco; some pizza slices can be folded and eaten by hand, but the clue strongly favors the intended target and risks plainly defining it.\"}}, \"v3-432a20744a57\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Pulling heavy equipment slowly across a field or yard is highly characteristic of a tractor and largely inappropriate for a car in normal everyday senses; this is close to a defining feature.\", \"1\": \"Cars are commonly parked in garages or driveways between errands; tractors can also be parked there, but the errand context mildly favors car.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Cohere",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 883,
+    "completion_tokens": 7401,
+    "total_tokens": 8284,
+    "cost": 0.002038005,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.002038005,
+      "upstream_inference_prompt_cost": 3.9735e-05,
+      "upstream_inference_completions_cost": 0.00199827
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7215,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-b4f8e34e1fa1\",\"accept\":true,\"a\":\"Melted cheese often stretches when a portion is lifted.\",\"b\":\"It is often eaten in a few quick bites while standing.\",\"rationale\":\"Melted cheese stretching is common for pizza and possible in cheese-filled tacos; eating in a few quick bites while standing is common for tacos and also plausible for pizza by the slice.\"},{\"id\":\"v3-432a20744a57\",\"accept\":true,\"a\":\"It often has a sturdy hitch at the back for pulling loads.\",\"b\":\"It is commonly parked in a driveway between short trips around town.\",\"rationale\":\"A rear hitch for pulling loads is common on tractors and available on many cars; parking in a driveway between short local trips is typical for cars and possible for tractors.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-b4f8e34e1fa1",
+        "accept": true,
+        "a": "Melted cheese often stretches when a portion is lifted.",
+        "b": "It is often eaten in a few quick bites while standing.",
+        "rationale": "Melted cheese stretching is common for pizza and possible in cheese-filled tacos; eating in a few quick bites while standing is common for tacos and also plausible for pizza by the slice."
+      },
+      {
+        "id": "v3-432a20744a57",
+        "accept": true,
+        "a": "It often has a sturdy hitch at the back for pulling loads.",
+        "b": "It is commonly parked in a driveway between short trips around town.",
+        "rationale": "A rear hitch for pulling loads is common on tractors and available on many cars; parking in a driveway between short local trips is typical for cars and possible for tractors."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:40:16Z"
+}

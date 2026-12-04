@@ -1,0 +1,97 @@
+{
+  "pair": {
+    "id": "v3-fd4e6f4fe307",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PLIERS",
+      "TONGS"
+    ],
+    "concept_ids": [
+      "pliers",
+      "tongs"
+    ],
+    "category": "hand-tools-and-common-hardware",
+    "original_candidate_category": "licensed-source-candidates",
+    "split": "pilot",
+    "sense_notes": "Common everyday senses; author must reject ambiguous pairs.",
+    "provenance": {
+      "origin": "external_pair_import",
+      "kind": "external",
+      "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+      "license": "Apache-2.0",
+      "sources": [
+        {
+          "source_id": "ck-arena-hf",
+          "license": "Apache-2.0",
+          "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "source_url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena",
+          "attribution": "Shuhang Xu, Weijian Deng, Yixuan Zhou, and Fangwei Zhong. Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark. arXiv:2505.17512. Word pairs from Xushuhaha/CK-Arena, revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0. Changes: selected and normalized word pairs; new descriptions authored independently.",
+          "source_record": {
+            "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+            "row_index": 6,
+            "json_pointer": "/6",
+            "words": [
+              "pliers",
+              "tongs"
+            ],
+            "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48",
+            "url": "https://huggingface.co/datasets/Xushuhaha/CK-Arena/resolve/e5d86a966c0a74890641ebce699e53ec217fe4f8/word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+            "locator_note": "Zero-based array row after documented comment removal, where applicable."
+          }
+        }
+      ],
+      "candidate_origin": "ck-arena-hf",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fd4e6f4fe307"
+  },
+  "author": {
+    "id": "v3-fd4e6f4fe307",
+    "accept": true,
+    "a": "Often used to grip small parts that are hard to hold.",
+    "b": "Useful for gripping something you would rather not touch with bare hands.",
+    "rationale": "The first is true of pliers and can also apply to tongs gripping small items; the second is true of tongs and can also apply to pliers keeping hands away from an object."
+  },
+  "review": {
+    "id": "v3-fd4e6f4fe307",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "True of both; 'small parts hard to hold' is somewhat more typical of pliers, but tongs can also grip small items. Mild cue only.",
+      "1": "True of both; tongs especially fit not touching things directly, but pliers can also be used to avoid touching objects. Mild cue only."
+    }
+  },
+  "revision": 1,
+  "errors": [],
+  "human_validation": false
+}

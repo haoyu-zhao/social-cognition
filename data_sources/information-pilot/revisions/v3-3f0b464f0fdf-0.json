@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-3f0b464f0fdf",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUSINESS CARD",
+      "PLAYING CARD"
+    ],
+    "concept_ids": [
+      "business card",
+      "playing card"
+    ],
+    "category": "paper-documents-and-everyday-printed-objects",
+    "original_candidate_category": "paper-documents-and-everyday-printed-objects",
+    "split": "pilot",
+    "sense_notes": "business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3f0b464f0fdf"
+  },
+  "author": {
+    "id": "v3-3f0b464f0fdf",
+    "accept": true,
+    "a": "It is often kept in a wallet for professional contacts.",
+    "b": "Several of them can be fanned out to reveal a hidden hand.",
+    "rationale": "The first fits a small printed contact item but could be another small card kept in a wallet; the second fits game cards but could describe other small cards fanned in hand."
+  },
+  "review": {
+    "id": "v3-3f0b464f0fdf",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Clearly business-card-specific and close to defining it.",
+      "1": "Clearly playing-card-specific and close to defining it."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

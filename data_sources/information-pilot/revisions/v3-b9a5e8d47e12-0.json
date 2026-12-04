@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-b9a5e8d47e12",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PHARMACY",
+      "SUPERMARKET"
+    ],
+    "concept_ids": [
+      "pharmacy",
+      "supermarket"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops",
+    "split": "pilot",
+    "sense_notes": "A medicine-dispensing shop and a broad grocery retail store.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b9a5e8d47e12"
+  },
+  "author": {
+    "id": "v3-b9a5e8d47e12",
+    "accept": true,
+    "a": "A counter often handles items kept behind it for health reasons.",
+    "b": "Shoppers often push a cart past long rows of food and household goods.",
+    "rationale": "The first describes a common counter service that some large stores also host; the second describes a common shopping pattern that some other retailers can partly share."
+  },
+  "review": {
+    "id": "v3-b9a5e8d47e12",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True for pharmacies, where medicines or restricted health items may be kept behind the counter; some supermarkets also have behind-counter items, so mild only. Slight specialized framing with 'health reasons.'",
+      "1": "Natural for supermarkets; pharmacies may sell some food/household goods but usually not in the same long-row layout, so mild distinguishing cue."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 1, 2, 2, 1, 1, 0, 0, 1, 0]"
+  ],
+  "human_validation": false
+}

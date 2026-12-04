@@ -1,0 +1,63 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "a23b49e9cd8c2ed50d496be425bb0fcb50cb5176dc9dcd05bea73e7acb69ae41",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-7597ccbc2a53\", \"words\": [\"RACCOON\", \"SKUNK\"], \"sense_notes\": \"raccoon = masked nocturnal mammal with ringed tail; skunk = mammal known for defensive scent spray and black-and-white coloring\", \"original_reference_clues\": [\"Dark fur around the eyes resembles a mask.\", \"Its tail shows alternating light and dark bands.\", \"It often uses nimble front paws to handle food.\", \"It is a strong climber and may shelter in trees.\", \"It can release a powerful unpleasant odor when alarmed.\", \"Its coat commonly has bold white stripes.\", \"It may raise its tail as a warning before spraying.\", \"Its spray can remain noticeable on fur or clothing.\"]}], \"revision\": 1, \"feedback\": {\"v3-7597ccbc2a53\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Raccoons are nocturnal/crepuscular and notably use dexterous front paws; skunks can also be active after dark and handle food with paws, so only the paw detail is mildly distinguishing.\", \"1\": \"Bushy tail with bold white markings against dark fur is a near-defining skunk description; raccoons have bushy tails and dark masks but not the same bold white-on-dark markings, so this is a strong giveaway.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Cloudflare",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 1998,
+    "total_tokens": 2604,
+    "cost": 0.000631026,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000631026,
+      "upstream_inference_prompt_cost": 3.1626e-05,
+      "upstream_inference_completions_cost": 0.0005994
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1934,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-7597ccbc2a53\",\"accept\":true,\"a\":\"It can use its front paws to turn over small objects.\",\"b\":\"It tends to move slowly and deliberately on the ground.\",\"rationale\":\"The first clue is truthful for raccoons, which often manipulate food and objects with dexterous front paws, but skunks also use their front paws while foraging and digging. The second clue is truthful for skunks, which are commonly observed moving slowly and deliberately, but raccoons can also amble or move cautiously on the ground.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-7597ccbc2a53",
+        "accept": true,
+        "a": "It can use its front paws to turn over small objects.",
+        "b": "It tends to move slowly and deliberately on the ground.",
+        "rationale": "The first clue is truthful for raccoons, which often manipulate food and objects with dexterous front paws, but skunks also use their front paws while foraging and digging. The second clue is truthful for skunks, which are commonly observed moving slowly and deliberately, but raccoons can also amble or move cautiously on the ground."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:38:06Z"
+}

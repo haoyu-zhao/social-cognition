@@ -1,0 +1,30 @@
+{
+  "request_sha256": "a502744ac8999893dffba2ca07561aa7d78f1fb6cd7647d3b6114a2d21e752da",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 414,
+    "completion_tokens": 144,
+    "total_tokens": 558,
+    "cost": 6.9444e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.9444e-05,
+      "upstream_inference_prompt_cost": 2.898e-05,
+      "upstream_inference_completions_cost": 4.0464e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-6e2f52eb1496\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[2,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"True for both flour and sugar; flour is perhaps more typical for dusting a work surface, but sugar can also be scattered, especially for sticky doughs or pastries. Mild cue only.\",\"1\":\"True for both in cooking and drinks; sugar may be slightly more typical in drinks, but flour is also commonly measured in spoonfuls. Mild cue only.\"}}]}"
+}

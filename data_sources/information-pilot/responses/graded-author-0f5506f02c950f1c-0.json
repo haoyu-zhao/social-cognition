@@ -1,0 +1,30 @@
+{
+  "request_sha256": "0f5506f02c950f1c5c736f4eadccc27b3ea95968dfac6b695aa445ae748e6247",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "InferenceNet",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 2660,
+    "total_tokens": 3260,
+    "cost": 0.0017371,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0017371,
+      "upstream_inference_prompt_cost": 4.8e-05,
+      "upstream_inference_completions_cost": 0.0016891
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2543,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A person behind a counter can answer a question about a medicine.\",\"b\":\"Customers often browse many rows of packaged goods before heading to the checkout.\",\"rationale\":\"The first clue truthfully fits a pharmacy's common counter service, while remaining plausible where a larger store has a staffed health counter. The second truthfully fits a supermarket's ordinary shopping layout, while remaining plausible for pharmacies that also stock packaged goods and have a checkout.\"}]}"
+}

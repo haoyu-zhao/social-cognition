@@ -1,0 +1,30 @@
+{
+  "request_sha256": "0f44cd7baf357a4985126e138ab3381095b5b723a2086bace9f623c222c4e168",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Doubleword",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1018,
+    "completion_tokens": 2027,
+    "total_tokens": 3045,
+    "cost": 0.0013689,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0013689,
+      "upstream_inference_prompt_cost": 0.0001527,
+      "upstream_inference_completions_cost": 0.0012162
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1691,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-120ef63cbb43\",\"accept\":true,\"a\":\"Often gets muddy on a walk through wet grass.\",\"b\":\"Often left beside the bed for easy wearing at night.\",\"rationale\":\"The first is a common outdoor-use tendency that could occasionally fit other footwear; the second is a common bedside habit that could occasionally fit other footwear.\"},{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A counter often handles items kept behind it for health reasons.\",\"b\":\"Shoppers often push a cart past long rows of food and household goods.\",\"rationale\":\"The first describes a common counter service that some large stores also host; the second describes a common shopping pattern that some other retailers can partly share.\"},{\"id\":\"v3-fc7a091a30e7\",\"accept\":true,\"a\":\"Often held by a handle while something warm is sipped.\",\"b\":\"Often has a broad surface that holds a serving of food at a meal.\",\"rationale\":\"The first is a common handling tendency not true of every example; the second is a common table-use property that some other serving items can also share.\"},{\"id\":\"v3-08580a814eca\",\"accept\":true,\"a\":\"Comes in a can and is rolled onto a surface to change its color.\",\"b\":\"Comes in rolls and is pasted in strips to cover a wall.\",\"rationale\":\"The first is a familiar application tendency rather than a strict definition; the second is a familiar installation pattern that other sheet materials can sometimes resemble.\"}]}"
+}

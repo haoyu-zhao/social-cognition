@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-fef503392a08",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "WATCH",
+      "STOPWATCH"
+    ],
+    "concept_ids": [
+      "watch",
+      "stopwatch"
+    ],
+    "category": "time-measurement-and-navigation-objects",
+    "original_candidate_category": "time-measurement-and-navigation-objects",
+    "split": "pilot",
+    "sense_notes": "watch = wrist timepiece; stopwatch = elapsed-time counter",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-fef503392a08"
+  },
+  "author": {
+    "id": "v3-fef503392a08",
+    "accept": true,
+    "a": "Many people put one on each morning without planning to check anything.",
+    "b": "A coach might keep one handy during practice to check short intervals.",
+    "rationale": "A describes a daily wearable habit typical of a wrist timepiece; an elapsed-time counter is less often worn all day. B describes a coach checking short intervals, common with an elapsed-time counter, though an ordinary wrist timepiece can also be checked during practice."
+  },
+  "review": {
+    "id": "v3-fef503392a08",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Natural for WATCH; also plausible for STOPWATCH if someone wears/uses one, but 'put one on each morning' more strongly suggests a wristwatch. Mild distinguishing cue only.",
+      "1": "Natural for STOPWATCH; a watch could also have a stopwatch function or be used to check intervals, so not exclusive."
+    }
+  },
+  "revision": 1,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 1, 1, 0, 0, 1, 1]"
+  ],
+  "human_validation": false
+}

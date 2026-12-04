@@ -1,0 +1,30 @@
+{
+  "request_sha256": "f8928ad48973e903fdf02c23991b0ccc75a8f1c1de3fb3bca55500f0db7347fd",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 247,
+    "total_tokens": 711,
+    "cost": 0.000101887,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000101887,
+      "upstream_inference_prompt_cost": 3.248e-05,
+      "upstream_inference_completions_cost": 6.9407e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"ratings\":[[2,1,2,2,1,2,0,0,0,0],[1,2,2,2,0,2,0,0,1,0]],\"issues\":{\"0\":\"Natural for WATCH, but also plausible for STOPWATCH since some stopwatches are chosen for design/appearance; not strongly distinguishing.\",\"1\":\"Strongly specific to STOPWATCH; WATCH only fits in broad 'watch' sense but not typical.\"}},{\"id\":\"v3-6e2f52eb1496\",\"ratings\":[[2,2,2,2,1,1,0,0,0,0],[2,1,1,1,1,1,0,0,0,0]],\"issues\":{\"0\":\"True for both flour and sugar; soft/powdery is natural for flour and plausible for many sugars.\",\"1\":\"Slightly gritty can describe some sugars, but many granulated sugars feel more crystalline than gritty; factuality/naturalness are questionable and it is not a clean categorical distinction.\"}}]}"
+}

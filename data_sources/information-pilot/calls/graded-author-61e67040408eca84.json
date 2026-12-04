@@ -1,0 +1,77 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "61e67040408eca84332480343854dd24d72012475ed3dd95164c29953d352ee5",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-a907dc06d18a\", \"words\": [\"SNEAKER\", \"LOAFER\"], \"sense_notes\": \"sneaker = casual athletic-style shoe with a flexible sole; loafer = slip-on dress/casual shoe with a low profile\", \"original_reference_clues\": [\"Designed with laces or straps for a secure athletic fit.\", \"Built with a flexible, cushioned sole for running or sports.\", \"Commonly worn for exercise, gym class, or casual sport.\", \"Has a sporty upper with breathable panels and padded collar.\", \"Typically has a low, flat heel and a moccasin-style stitched toe.\", \"Often paired with business casual outfits or dress trousers.\", \"Features a simple upper, sometimes with a decorative strap across the instep.\", \"Its upper is usually cut low and open, with no tongue or lacing.\"]}, {\"id\": \"v3-91d466a2da23\", \"words\": [\"REFLECTIVE VEST\", \"WARNING SIGN\"], \"sense_notes\": \"Shared: high-visibility warning objects; common in safety zones; draw attention; use bright/reflective materials; placed or worn before hazards; require no power. Reflective vest: worn on torso; fabric with retroreflective strips; moves with person; sized as clothing. Warning sign: posted flat panel; printed symbol/text; fixed or temporary; marks a location.\", \"original_reference_clues\": [\"It is worn over the torso like a piece of clothing.\", \"Its fabric includes strips that bounce light back to viewers.\", \"It moves with the person wearing it.\", \"It comes in sizes meant to fit a human body.\", \"It is a flat panel with a printed symbol or message.\", \"It is mounted on a post or fixed to a surface.\", \"It marks a specific location where danger exists.\", \"Its message stays in one place until moved.\"]}, {\"id\": \"v3-3f0b464f0fdf\", \"words\": [\"BUSINESS CARD\", \"PLAYING CARD\"], \"sense_notes\": \"business card = small card with contact/business information; playing card = one of a deck marked with suit/rank for games\", \"original_reference_clues\": [\"It lists a person's name, phone number, and company.\", \"People exchange it after meeting at conferences or networking events.\", \"It usually carries a logo and a job title.\", \"It is kept in a holder or wallet for professional contacts.\", \"It belongs to a set divided into suits and ranks.\", \"People use it for games like poker, bridge, or solitaire.\", \"It has a uniform pattern on the back and a rank on the front.\", \"A full set usually contains fifty-two pieces plus jokers.\"]}], \"revision\": 1, \"feedback\": {\"v3-a907dc06d18a\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Strongly sneaker-specific: cushioned athletic sole for walking/gym is not true of loafers.\", \"1\": \"Strongly loafer-specific: slip-on dress shoe with trousers; sneakers can also be slip-on and worn with trousers, but 'without tying anything' and loafer-style dressing make this close to defining loafers.\"}}, \"v3-91d466a2da23\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 1, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"A reflective vest can move along the roadside with a worker; a warning sign normally does not move with the worker.\", \"1\": \"A warning sign can be attached to a fence near roadwork; a reflective vest is worn, not attached to a fence.\"}}, \"v3-3f0b464f0fdf\": {\"errors\": [\"a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]\", \"b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Clearly business-card-specific and close to defining it.\", \"1\": \"Clearly playing-card-specific and close to defining it.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "StreamLake",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1331,
+    "completion_tokens": 6857,
+    "total_tokens": 8188,
+    "cost": 0.0025657308,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0025657308,
+      "upstream_inference_prompt_cost": 9.72108e-05,
+      "upstream_inference_completions_cost": 0.00246852
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6570,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-a907dc06d18a\",\"accept\":true,\"a\":\"Often chosen for a long day of walking around a city.\",\"b\":\"Sometimes worn without socks when the weather turns warm.\",\"rationale\":\"The first clue is a common casual use that suits athletic-style shoes but can also fit slip-on shoes; the second is a warm-weather tendency associated with slip-ons but not impossible for athletic-style shoes.\"},{\"id\":\"v3-91d466a2da23\",\"accept\":true,\"a\":\"Sometimes kept in a car's emergency kit for breakdowns after dark.\",\"b\":\"Sometimes put up only while a particular danger is present.\",\"rationale\":\"A high-visibility vest is commonly kept for roadside emergencies, while a warning sign or triangle may also be; the second clue describes temporary warning use that fits posted signs but can also describe a vest worn only during a hazard.\"},{\"id\":\"v3-3f0b464f0fdf\",\"accept\":true,\"a\":\"Often kept in a small holder for quick access during meetings.\",\"b\":\"Often handled by several people during a relaxed evening at home.\",\"rationale\":\"The first clue reflects a common professional-access habit but a holder could also contain game cards; the second reflects social game use while professional cards can also be handled by multiple people, just less typically at home.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-a907dc06d18a",
+        "accept": true,
+        "a": "Often chosen for a long day of walking around a city.",
+        "b": "Sometimes worn without socks when the weather turns warm.",
+        "rationale": "The first clue is a common casual use that suits athletic-style shoes but can also fit slip-on shoes; the second is a warm-weather tendency associated with slip-ons but not impossible for athletic-style shoes."
+      },
+      {
+        "id": "v3-91d466a2da23",
+        "accept": true,
+        "a": "Sometimes kept in a car's emergency kit for breakdowns after dark.",
+        "b": "Sometimes put up only while a particular danger is present.",
+        "rationale": "A high-visibility vest is commonly kept for roadside emergencies, while a warning sign or triangle may also be; the second clue describes temporary warning use that fits posted signs but can also describe a vest worn only during a hazard."
+      },
+      {
+        "id": "v3-3f0b464f0fdf",
+        "accept": true,
+        "a": "Often kept in a small holder for quick access during meetings.",
+        "b": "Often handled by several people during a relaxed evening at home.",
+        "rationale": "The first clue reflects a common professional-access habit but a holder could also contain game cards; the second reflects social game use while professional cards can also be handled by multiple people, just less typically at home."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:38:58Z"
+}

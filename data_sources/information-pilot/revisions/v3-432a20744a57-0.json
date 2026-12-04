@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-432a20744a57",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TRACTOR",
+      "CAR"
+    ],
+    "concept_ids": [
+      "tractor",
+      "car"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicles-for-land-travel",
+    "split": "pilot",
+    "sense_notes": "tractor = farm/utility engine vehicle; car = common passenger automobile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-432a20744a57"
+  },
+  "author": {
+    "id": "v3-432a20744a57",
+    "accept": true,
+    "a": "It can pull heavy equipment slowly across a field or yard.",
+    "b": "It is commonly parked in a garage or driveway between errands.",
+    "rationale": "Pulling heavy equipment slowly is typical of a farm/utility vehicle but not impossible for a passenger vehicle; parking in a garage or driveway between errands fits both, while mildly favoring the passenger automobile."
+  },
+  "review": {
+    "id": "v3-432a20744a57",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Pulling heavy equipment slowly across a field or yard is highly characteristic of a tractor and largely inappropriate for a car in normal everyday senses; this is close to a defining feature.",
+      "1": "Cars are commonly parked in garages or driveways between errands; tractors can also be parked there, but the errand context mildly favors car."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

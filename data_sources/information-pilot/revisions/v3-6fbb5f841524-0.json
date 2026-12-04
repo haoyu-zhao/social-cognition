@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-6fbb5f841524",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "CEILING FAN",
+      "FLOOR LAMP"
+    ],
+    "concept_ids": [
+      "ceiling fan",
+      "floor lamp"
+    ],
+    "category": "home-furniture-and-furnishings",
+    "original_candidate_category": "home-furniture-and-furnishings",
+    "split": "pilot",
+    "sense_notes": "ceiling fan = ceiling-mounted fan with rotating blades for air circulation; floor lamp = tall freestanding lamp that provides localized lighting",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "ceiling fan unit",
+        "overhead fan"
+      ],
+      [
+        "standing lamp",
+        "torchiere"
+      ]
+    ],
+    "review_record": "reviews.json#v3-6fbb5f841524"
+  },
+  "author": {
+    "id": "v3-6fbb5f841524",
+    "accept": true,
+    "a": "Dust often gathers on its upper surfaces and is easy to notice.",
+    "b": "It can make a cozy corner feel brighter after dark.",
+    "rationale": "Dust on upper surfaces fits both a ceiling-mounted air circulator and a tall lamp; making a corner brighter fits both a lamp and a fan with a light kit, while mildly favoring the lamp."
+  },
+  "review": {
+    "id": "v3-6fbb5f841524",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Dust on upper surfaces is natural for a ceiling fan, but also plausible for a floor lamp; 'easy to notice' is somewhat subjective.",
+      "1": "Strongly natural for a floor lamp, but a ceiling fan with a light can also make a corner brighter, so the distinction is contextual rather than categorical."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

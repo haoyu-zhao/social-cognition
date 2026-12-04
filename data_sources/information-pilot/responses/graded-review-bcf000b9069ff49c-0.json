@@ -1,0 +1,30 @@
+{
+  "request_sha256": "bcf000b9069ff49c5a014780982994e92602c65424b34f9a49ddbf74942934ae",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 407,
+    "completion_tokens": 133,
+    "total_tokens": 540,
+    "cost": 6.5863e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.5863e-05,
+      "upstream_inference_prompt_cost": 2.849e-05,
+      "upstream_inference_completions_cost": 3.7373e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-00383e22469b\",\"ratings\":[[2,2,2,2,1,0,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"True and natural for WALL, but also plausible for CEILING if decorations such as banners or hanging ornaments are attached; little or no distinguishing strength.\",\"1\":\"Natural for CEILING and plausible for WALL, since light fixtures can be attached to either; only a mild contextual tendency toward CEILING.\"}}]}"
+}

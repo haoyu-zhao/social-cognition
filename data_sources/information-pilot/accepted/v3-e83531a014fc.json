@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-e83531a014fc",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "BUS",
+      "TRAIN"
+    ],
+    "concept_ids": [
+      "bus",
+      "train"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicles-for-land-travel",
+    "split": "pilot",
+    "sense_notes": "bus: road vehicle carrying many passengers along streets or highways; train: rail vehicle running on tracks, often in multiple cars",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "coach",
+        "omnibus"
+      ],
+      [
+        "railway train",
+        "rail train"
+      ]
+    ],
+    "review_record": "reviews.json#v3-e83531a014fc"
+  },
+  "author": {
+    "id": "v3-e83531a014fc",
+    "accept": true,
+    "a": "Its arrival can be delayed by congestion during rush hour.",
+    "b": "Passengers often wait on a raised platform before boarding.",
+    "rationale": "Road congestion commonly delays buses, though rail congestion can delay trains too. Raised platforms are typical for trains, but bus stations can also have platform areas."
+  },
+  "review": {
+    "id": "v3-e83531a014fc",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True for buses and also plausible for trains in some contexts, but congestion/rush hour is more typical of buses in ordinary road traffic.",
+      "1": "Strongly natural for trains; buses can have raised platforms or stops, but 'platform' is less universally typical."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

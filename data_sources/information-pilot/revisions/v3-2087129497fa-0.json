@@ -1,0 +1,84 @@
+{
+  "pair": {
+    "id": "v3-2087129497fa",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "ICICLE",
+      "GLACIER"
+    ],
+    "concept_ids": [
+      "icicle",
+      "glacier"
+    ],
+    "category": "weather-and-frozen-water-forms",
+    "original_candidate_category": "weather-and-frozen-water-forms",
+    "split": "pilot",
+    "sense_notes": "icicle = a hanging, pointed spike of ice formed by dripping or freezing water; glacier = a large, slow-moving mass of ice on land.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "ice spike"
+      ],
+      [
+        "ice sheet",
+        "river of ice"
+      ]
+    ],
+    "review_record": "reviews.json#v3-2087129497fa"
+  },
+  "author": {
+    "id": "v3-2087129497fa",
+    "accept": true,
+    "a": "A winter sight that can drip as temperatures rise.",
+    "b": "A striking frozen sight often photographed in polar regions.",
+    "rationale": "Dripping meltwater is typical of icicles but can also occur at glacier edges; polar photography fits glaciers strongly while large icicles can also be photographed in cold regions."
+  },
+  "review": {
+    "id": "v3-2087129497fa",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Clearly describes an icicle; glaciers are not usually a winter sight that drips in this everyday sense. Strong target leakage.",
+      "1": "Clearly describes a glacier; icicles are not typically polar-region sights. Strong target leakage."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 1, 0, 0, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 1, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

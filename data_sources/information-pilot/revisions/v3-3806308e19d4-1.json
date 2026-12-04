@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-3806308e19d4",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "YACHT",
+      "DINGHY"
+    ],
+    "concept_ids": [
+      "yacht",
+      "dinghy"
+    ],
+    "category": "water-travel-and-shore-objects",
+    "original_candidate_category": "water-travel-and-shore-objects",
+    "split": "pilot",
+    "sense_notes": "yacht = larger recreational boat often used for cruising; dinghy = small boat often used as a tender or for short trips",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-3806308e19d4"
+  },
+  "author": {
+    "id": "v3-3806308e19d4",
+    "accept": true,
+    "a": "Often used for a weekend outing with a small group of friends.",
+    "b": "Often used for a short outing from a nearby shore.",
+    "rationale": "A is a common leisure use for a yacht, while a dinghy can also be used for a small-group outing, so it is not exclusive. B is a common use for a dinghy, while a yacht can also be used for a short outing from shore, so it is not exclusive."
+  },
+  "review": {
+    "id": "v3-3806308e19d4",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "True and natural for a yacht, but also very plausible for a dinghy; the distinction is only mild and the wording is somewhat generic.",
+      "1": "True and natural for a dinghy, and also plausible for a yacht; gives a mild contextual cue toward dinghy because of 'nearby shore,' but is not categorical."
+    }
+  },
+  "revision": 1,
+  "errors": [],
+  "human_validation": false
+}

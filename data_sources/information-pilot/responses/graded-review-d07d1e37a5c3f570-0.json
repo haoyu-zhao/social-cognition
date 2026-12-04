@@ -1,0 +1,30 @@
+{
+  "request_sha256": "d07d1e37a5c3f570d6e503d341268386cdadeced01c75125923c1ef92ade4b04",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 473,
+    "total_tokens": 1063,
+    "cost": 0.000157061,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000157061,
+      "upstream_inference_prompt_cost": 2.4148e-05,
+      "upstream_inference_completions_cost": 0.000132913
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-e83531a014fc\",\"ratings\":[[2,2,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"True for buses and also plausible for trains in some contexts, but congestion/rush hour is more typical of buses in ordinary road traffic.\",\"1\":\"Strongly natural for trains; buses can have raised platforms or stops, but 'platform' is less universally typical.\"}},{\"id\":\"v3-0ff100f61367\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Natural for a coffee table; a dining table could also be near a place where people relax, but feet-up behavior is less typical.\",\"1\":\"Very natural for dining table; coffee tables can be gathering spots for snacks, but 'share a meal' points fairly strongly to dining table.\"}},{\"id\":\"v3-71c2fed7b5cc\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Flat takeout boxes and sharing are typical of pizza; sandwiches can be boxed or shared but less characteristically.\",\"1\":\"Natural for sandwiches as a packed midday meal; pizza can also be packed, though less typical.\"}},{\"id\":\"v3-4d3c869b9dad\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Clear and natural for desk lamp; chandeliers can illuminate a room but are not used for close table work.\",\"1\":\"Natural for chandelier; a desk lamp can brighten a room somewhat, but 'whole room for guests' points more to chandelier.\"}}]}"
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "01f03e0476274321128b98bfa90190b96a02b26516661aa5e0f5040591119358",
+  "model": "tencent/hy4-flash",
+  "provider": "Tencent",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 487,
+    "total_tokens": 1085,
+    "cost": 0.000178707,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000178707,
+      "upstream_inference_prompt_cost": 4.186e-05,
+      "upstream_inference_completions_cost": 0.000136847
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-120ef63cbb43\",\"ratings\":[[2,1,2,2,1,1,0,0,0,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"Applies naturally to boots; a slipper could get muddy outdoors but is less typical. Mild distinguishing cue.\",\"1\":\"Applies naturally to slippers; boots may also be kept by a bed, so only mildly distinguishing.\"}},{\"id\":\"v3-b9a5e8d47e12\",\"ratings\":[[2,1,2,2,1,1,0,0,1,0],[1,2,2,2,0,1,0,0,0,0]],\"issues\":{\"0\":\"True for pharmacies, where medicines or restricted health items may be kept behind the counter; some supermarkets also have behind-counter items, so mild only. Slight specialized framing with 'health reasons.'\",\"1\":\"Natural for supermarkets; pharmacies may sell some food/household goods but usually not in the same long-row layout, so mild distinguishing cue.\"}},{\"id\":\"v3-fc7a091a30e7\",\"ratings\":[[2,0,2,2,0,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"This essentially defines a cup by handle and sipping; plate is not plausible in the normal sense. Strong rather than mild distinguishing cue.\",\"1\":\"This essentially defines a plate by broad food-holding surface; cup is not plausible in the normal sense. Strong rather than mild distinguishing cue.\"}},{\"id\":\"v3-08580a814eca\",\"ratings\":[[2,0,2,2,0,2,0,0,0,0],[0,2,2,2,0,2,0,0,0,0]],\"issues\":{\"0\":\"Directly describes paint in a fairly categorical way; wallpaper is not plausible. Strong/definitional rather than mild.\",\"1\":\"Directly describes wallpaper in a fairly categorical way; paint is not plausible. Strong/definitional rather than mild.\"}}]}"
+}

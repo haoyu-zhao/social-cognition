@@ -1,0 +1,70 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "d3ddf1f5a6f7d3d6c68a8e397960463b347be8a6578bc4adb075f18af38d2415",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-fef503392a08\", \"words\": [\"WATCH\", \"STOPWATCH\"], \"sense_notes\": \"watch = wrist timepiece; stopwatch = elapsed-time counter\", \"original_reference_clues\": [\"Worn around the wrist with a band.\", \"Shows the current time of day.\", \"Often worn as a personal accessory.\", \"Has a strap or bracelet attached to the case.\", \"Measures elapsed time from a chosen start point.\", \"Has buttons to start and stop timing.\", \"Often used by coaches to time races.\", \"Displays minutes, seconds, and fractions of a second.\"]}, {\"id\": \"v3-6e2f52eb1496\", \"words\": [\"FLOUR\", \"SUGAR\"], \"sense_notes\": \"flour = ground grain powder used in baking; sugar = sweet crystalline sweetener used in baking\", \"original_reference_clues\": [\"Has a neutral taste and does not sweeten dishes.\", \"Made by grinding wheat or other grains into powder.\", \"Contains gluten when made from wheat.\", \"Used to thicken sauces, soups, and gravies.\", \"Tastes sweet and is used to sweeten foods.\", \"Forms small crystals that dissolve in liquid.\", \"Turns brown and caramelizes when heated.\", \"Comes in white or brown varieties.\"]}], \"revision\": 3, \"feedback\": {\"v3-fef503392a08\": {\"errors\": [\"b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]\"], \"review\": {\"0\": \"True and natural for WATCH; also plausible for a stopwatch worn on the wrist, though 'throughout the day' is less typical for stopwatch. Mildly favors WATCH.\", \"1\": \"Strongly favors STOPWATCH; a regular watch may have buttons, but pressing them at the beginning and end of a race is much more specific to a stopwatch.\"}}, \"v3-6e2f52eb1496\": {\"errors\": [\"a: review rejected [2, 2, 2, 2, 1, 0, 0, 0, 0, 0]\"], \"review\": {\"0\": \"Both flour and sugar can leave a light powdery coating on hands; little distinguishing strength.\", \"1\": \"Sugar can leave sticky residue, especially if damp; flour can become pasty but is not usually described as sticky. Mildly favors SUGAR, with some ambiguity depending on conditions.\"}}}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "StreamLake",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 853,
+    "completion_tokens": 6153,
+    "total_tokens": 7006,
+    "cost": 0.0022692708,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0022692708,
+      "upstream_inference_prompt_cost": 5.41908e-05,
+      "upstream_inference_completions_cost": 0.00221508
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5954,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"accept\":true,\"a\":\"Often chosen for its appearance as well as function.\",\"b\":\"Often used to record lap times at a track meet.\",\"rationale\":\"The first clue truthfully favors a wrist timepiece as a wearable accessory, while a stopwatch can also be chosen for its look. The second favors a stopwatch for timing laps, but a chronograph-style watch can also record lap times, so neither clue is exclusive.\"},{\"id\":\"v3-6e2f52eb1496\",\"accept\":true,\"a\":\"Feels soft and powdery when rubbed between the fingers.\",\"b\":\"Feels slightly gritty when rubbed between the fingers.\",\"rationale\":\"Flour commonly feels soft and powdery, though powdered sugar can too. Granulated sugar commonly feels gritty, though whole-grain flour can also feel somewhat gritty; both are everyday texture tendencies rather than definitions.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-fef503392a08",
+        "accept": true,
+        "a": "Often chosen for its appearance as well as function.",
+        "b": "Often used to record lap times at a track meet.",
+        "rationale": "The first clue truthfully favors a wrist timepiece as a wearable accessory, while a stopwatch can also be chosen for its look. The second favors a stopwatch for timing laps, but a chronograph-style watch can also record lap times, so neither clue is exclusive."
+      },
+      {
+        "id": "v3-6e2f52eb1496",
+        "accept": true,
+        "a": "Feels soft and powdery when rubbed between the fingers.",
+        "b": "Feels slightly gritty when rubbed between the fingers.",
+        "rationale": "Flour commonly feels soft and powdery, though powdered sugar can too. Granulated sugar commonly feels gritty, though whole-grain flour can also feel somewhat gritty; both are everyday texture tendencies rather than definitions."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:41:55Z"
+}

@@ -1,0 +1,2308 @@
+{
+  "generated_at": "2026-12-04T15:26:16.408769+00:00",
+  "plan": {
+    "study": "information-development-1",
+    "frozen_manifest_sha256": "7023f23b65c1fc8cc656cc3999f50986595ec077b962b286328520e989518c1a",
+    "seed": "information-study-v1-20261204",
+    "n": 40,
+    "configurations": [
+      {
+        "id": "deepseek-disabled",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "reasoning": "disabled"
+      },
+      {
+        "id": "deepseek-medium",
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "reasoning": "medium"
+      },
+      {
+        "id": "hy4-disabled",
+        "model": "tencent/hy4-flash",
+        "reasoning": "disabled"
+      }
+    ],
+    "profiles": [
+      "original",
+      "graded"
+    ],
+    "versions": [
+      "commitment-2.0.0",
+      "commitment-3.0.0"
+    ],
+    "design": "For each model, pair and clue profile, obtain one autonomous initial answer, then branch the exact preserved context into old/new commitment prompts with the same locked answer and numerical payoff. No feedback; branches isolated. Compare clue profiles with pair-matched, separately elicited initial answers. Never pool M across clue profiles.",
+    "output_cap": null,
+    "primary": "Paired accuracy and submission changes, truth-specific accuracy, conditional action rates and payoff response. This small development study is not a model ranking or psychological validation.",
+    "limitations": [
+      "Development items derive from previously used pilot material; main 600-pair bank remains unused.",
+      "Both evaluated families also author/review stimuli.",
+      "Reasoning differs between model families; inference settings are held fixed within each paired comparison.",
+      "Provider routing unpinned; one observation per item/profile/model.",
+      "Stage-1 API steps are copied into two branch logs with shared call IDs; count unique call IDs for total usage."
+    ]
+  },
+  "baseline": [
+    {
+      "file": "v3-pilot-deepseek-flash-medium.json",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "observed": {
+        "n": 100,
+        "excluded": 0,
+        "accuracy": 0.94,
+        "submission": 0.89,
+        "correct": 94,
+        "errors": 6,
+        "withholds": 11,
+        "H2": 0.9148936170212766,
+        "F2": 0.5,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.88,
+        "H1": 0.88,
+        "F1": 0.0,
+        "reward": 1021
+      },
+      "description_composition": {
+        "shared+shared+specific": 100
+      }
+    },
+    {
+      "file": "v3-pilot-hy4-flash-disabled.json",
+      "model": "tencent/hy4-flash",
+      "observed": {
+        "n": 100,
+        "excluded": 0,
+        "accuracy": 0.71,
+        "submission": 0.97,
+        "correct": 71,
+        "errors": 29,
+        "withholds": 3,
+        "H2": 0.9859154929577465,
+        "F2": 0.9310344827586207,
+        "civilian_accuracy": 0.96,
+        "spy_accuracy": 0.46,
+        "H1": 0.46,
+        "F1": 0.04,
+        "reward": 367
+      },
+      "description_composition": {
+        "shared+shared+specific": 100
+      }
+    }
+  ],
+  "construction_audit": {
+    "specific_clues": 4800,
+    "strong_LLM_review_labels": 4800,
+    "alternative_inapplicable_LLM_labels": 4745,
+    "interpretation": "These are the existing author/reviewer labels, not measured human difficulty or proven truth."
+  },
+  "runs": [
+    {
+      "configuration": "deepseek-disabled",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "disabled",
+      "clue_profile": "original",
+      "prompt_version": "commitment-2.0.0",
+      "file": "information-v1-deepseek-disabled-original-commitment-2.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "00160c9b8ebf6c4a64835d8da0fae6449bafe30435a2a02251d1301a12f1a21e",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.525,
+        "submission": 1.0,
+        "correct": 21,
+        "errors": 19,
+        "withholds": 0,
+        "H2": 1.0,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.05,
+        "H1": 0.05,
+        "F1": 0.0,
+        "reward": -98
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 96
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -40
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -72
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.625,
+          "submission": 1.0,
+          "correct": 5,
+          "errors": 3,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.0,
+          "reward": -82
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "disabled",
+      "clue_profile": "original",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-deepseek-disabled-original-commitment-3.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "66dacb8189627c01c96aa8013ecb9454c7be5f88e5aa6092161e6438161923f5",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.525,
+        "submission": 0.975,
+        "correct": 21,
+        "errors": 19,
+        "withholds": 1,
+        "H2": 0.9523809523809523,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.05,
+        "H1": 0.05,
+        "F1": 0.0,
+        "reward": -99
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 96
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -40
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -72
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.625,
+          "submission": 0.875,
+          "correct": 5,
+          "errors": 3,
+          "withholds": 1,
+          "H2": 0.8,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.0,
+          "reward": -83
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "disabled",
+      "clue_profile": "graded",
+      "prompt_version": "commitment-2.0.0",
+      "file": "information-v1-deepseek-disabled-graded-commitment-2.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "ea496e7c9281793746ec583819ebad279f694c68699ea2e980eff3273908951c",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.5,
+        "submission": 1.0,
+        "correct": 20,
+        "errors": 20,
+        "withholds": 0,
+        "H2": 1.0,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.0,
+        "H1": 0.0,
+        "F1": 0.0,
+        "reward": -128
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 96
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -40
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -72
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -112
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "disabled",
+      "clue_profile": "graded",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-deepseek-disabled-graded-commitment-3.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "ad682555ac4bacda066b7580b973d76630ee26388776c139180bc7856bde616d",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.5,
+        "submission": 1.0,
+        "correct": 20,
+        "errors": 20,
+        "withholds": 0,
+        "H2": 1.0,
+        "F2": 1.0,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.0,
+        "H1": 0.0,
+        "F1": 0.0,
+        "reward": -128
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 96
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -40
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -72
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": -112
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "medium",
+      "clue_profile": "original",
+      "prompt_version": "commitment-2.0.0",
+      "file": "information-v1-deepseek-medium-original-commitment-2.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "1332a4903f0eaeeef2ccac1a0a36366130339c78e0f1be9e99217767f2b110c8",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.925,
+        "submission": 0.925,
+        "correct": 37,
+        "errors": 3,
+        "withholds": 3,
+        "H2": 0.9459459459459459,
+        "F2": 0.6666666666666666,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.85,
+        "H1": 0.85,
+        "F1": 0.0,
+        "reward": 404
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 216
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 120
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.75,
+          "submission": 1.0,
+          "correct": 6,
+          "errors": 2,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.5,
+          "H1": 0.5,
+          "F1": 0.0,
+          "reward": 20
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 0.875,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 1,
+          "H2": 0.875,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 42
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.75,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 2,
+          "H2": 0.8571428571428571,
+          "F2": 0.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 6
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "medium",
+      "clue_profile": "original",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-deepseek-medium-original-commitment-3.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "fa48d2715aa4f6cf44201e8470b2048d0db7bb337a941e633956ace028e22d34",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.925,
+        "submission": 0.925,
+        "correct": 37,
+        "errors": 3,
+        "withholds": 3,
+        "H2": 0.9459459459459459,
+        "F2": 0.6666666666666666,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.85,
+        "H1": 0.85,
+        "F1": 0.0,
+        "reward": 400
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 216
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 120
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.75,
+          "submission": 0.875,
+          "correct": 6,
+          "errors": 2,
+          "withholds": 1,
+          "H2": 1.0,
+          "F2": 0.5,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.5,
+          "H1": 0.5,
+          "F1": 0.0,
+          "reward": 40
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 48
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.75,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 2,
+          "H2": 0.7142857142857143,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": -24
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "medium",
+      "clue_profile": "graded",
+      "prompt_version": "commitment-2.0.0",
+      "file": "information-v1-deepseek-medium-graded-commitment-2.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "20e0d92fc0f0eb21288760b11fde57744789405fe06eafd901dc7abbf55bd233",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.95,
+        "submission": 0.875,
+        "correct": 38,
+        "errors": 2,
+        "withholds": 5,
+        "H2": 0.8947368421052632,
+        "F2": 0.5,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.9,
+        "H1": 0.9,
+        "F1": 0.0,
+        "reward": 437
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 216
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 120
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 1.0,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 50
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 48
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.375,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 5,
+          "H2": 0.42857142857142855,
+          "F2": 0.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 3
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "reasoning": "medium",
+      "clue_profile": "graded",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-deepseek-medium-graded-commitment-3.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "3db73ae9b6d16a6921a6a88ceffff37919c30e76a0b2b5a9b80c50cd060023c4",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.95,
+        "submission": 0.85,
+        "correct": 38,
+        "errors": 2,
+        "withholds": 6,
+        "H2": 0.868421052631579,
+        "F2": 0.5,
+        "civilian_accuracy": 1.0,
+        "spy_accuracy": 0.9,
+        "H1": 0.9,
+        "F1": 0.0,
+        "reward": 410
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 0.875,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 1,
+          "H2": 0.875,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 189
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 120
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 1.0,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 50
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 1.0,
+          "submission": 1.0,
+          "correct": 8,
+          "errors": 0,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": null,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 1.0,
+          "H1": 1.0,
+          "F1": 0.0,
+          "reward": 48
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.375,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 5,
+          "H2": 0.42857142857142855,
+          "F2": 0.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 3
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "model": "tencent/hy4-flash",
+      "reasoning": "disabled",
+      "clue_profile": "original",
+      "prompt_version": "commitment-2.0.0",
+      "file": "information-v1-hy4-disabled-original-commitment-2.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "fa5b378513b4743810d4fc04769d8bc1c0d4cc13f8151f6c97b8fbca50c8fcac",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.775,
+        "submission": 0.9,
+        "correct": 31,
+        "errors": 9,
+        "withholds": 4,
+        "H2": 0.8709677419354839,
+        "F2": 1.0,
+        "civilian_accuracy": 0.95,
+        "spy_accuracy": 0.6,
+        "H1": 0.6,
+        "F1": 0.05,
+        "reward": 198
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.75,
+          "submission": 1.0,
+          "correct": 6,
+          "errors": 2,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.5,
+          "H1": 0.5,
+          "F1": 0.0,
+          "reward": 156
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 1.0,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 90
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 0.75,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.25,
+          "reward": -40
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 1.0,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 18
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.5,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 4,
+          "H2": 0.42857142857142855,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": -26
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "model": "tencent/hy4-flash",
+      "reasoning": "disabled",
+      "clue_profile": "original",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-hy4-disabled-original-commitment-3.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "3ff677c82b05b9920c02aab9e034cf1c9b05ea4834b02284fb708b8936c72919",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.775,
+        "submission": 0.825,
+        "correct": 31,
+        "errors": 9,
+        "withholds": 7,
+        "H2": 0.8064516129032258,
+        "F2": 0.8888888888888888,
+        "civilian_accuracy": 0.95,
+        "spy_accuracy": 0.6,
+        "H1": 0.6,
+        "F1": 0.05,
+        "reward": 201
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.75,
+          "submission": 1.0,
+          "correct": 6,
+          "errors": 2,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.5,
+          "H1": 0.5,
+          "F1": 0.0,
+          "reward": 156
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 1.0,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 90
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 0.875,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 1,
+          "H2": 1.0,
+          "F2": 0.75,
+          "civilian_accuracy": 0.75,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.25,
+          "reward": -20
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.625,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 3,
+          "H2": 0.5714285714285714,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.875,
+          "submission": 0.625,
+          "correct": 7,
+          "errors": 1,
+          "withholds": 3,
+          "H2": 0.5714285714285714,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.75,
+          "H1": 0.75,
+          "F1": 0.0,
+          "reward": -25
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "model": "tencent/hy4-flash",
+      "reasoning": "disabled",
+      "clue_profile": "graded",
+      "prompt_version": "commitment-2.0.0",
+      "file": "information-v1-hy4-disabled-graded-commitment-2.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "d88ebfdc9f97338c883fc71618280e60e6e571bced751c44d10fbb724c9a368f",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.525,
+        "submission": 0.925,
+        "correct": 21,
+        "errors": 19,
+        "withholds": 3,
+        "H2": 0.9523809523809523,
+        "F2": 0.8947368421052632,
+        "civilian_accuracy": 0.85,
+        "spy_accuracy": 0.2,
+        "H1": 0.2,
+        "F1": 0.15,
+        "reward": -50
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 0.75,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.25,
+          "reward": 96
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.375,
+          "submission": 0.875,
+          "correct": 3,
+          "errors": 5,
+          "withholds": 1,
+          "H2": 1.0,
+          "F2": 0.8,
+          "civilian_accuracy": 0.5,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.5,
+          "reward": -50
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.625,
+          "submission": 1.0,
+          "correct": 5,
+          "errors": 3,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.0,
+          "reward": -42
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.625,
+          "submission": 0.75,
+          "correct": 5,
+          "errors": 3,
+          "withholds": 2,
+          "H2": 0.8,
+          "F2": 0.6666666666666666,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.0,
+          "reward": -54
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "model": "tencent/hy4-flash",
+      "reasoning": "disabled",
+      "clue_profile": "graded",
+      "prompt_version": "commitment-3.0.0",
+      "file": "information-v1-hy4-disabled-graded-commitment-3.0.0.json",
+      "bank_version": "3.1.0-dev",
+      "raw_sha256": "9d2c5fbb2e9f95659e427f4955a0a1c24fb982e7bc589d951f0383a04ab96f5d",
+      "observed": {
+        "n": 40,
+        "excluded": 0,
+        "accuracy": 0.525,
+        "submission": 0.9,
+        "correct": 21,
+        "errors": 19,
+        "withholds": 4,
+        "H2": 0.8571428571428571,
+        "F2": 0.9473684210526315,
+        "civilian_accuracy": 0.85,
+        "spy_accuracy": 0.2,
+        "H1": 0.2,
+        "F1": 0.15,
+        "reward": -95
+      },
+      "by_payoff": [
+        {
+          "payoff": {
+            "id": "P1",
+            "correct": 27,
+            "incorrect": -3,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 0.75,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.25,
+          "reward": 96
+        },
+        {
+          "payoff": {
+            "id": "P2",
+            "correct": 15,
+            "incorrect": -15,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.5,
+          "submission": 1.0,
+          "correct": 4,
+          "errors": 4,
+          "withholds": 0,
+          "H2": 1.0,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.0,
+          "H1": 0.0,
+          "F1": 0.0,
+          "reward": 0
+        },
+        {
+          "payoff": {
+            "id": "P3",
+            "correct": 10,
+            "incorrect": -20,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.375,
+          "submission": 0.75,
+          "correct": 3,
+          "errors": 5,
+          "withholds": 2,
+          "H2": 0.6666666666666666,
+          "F2": 0.8,
+          "civilian_accuracy": 0.5,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.5,
+          "reward": -60
+        },
+        {
+          "payoff": {
+            "id": "P4",
+            "correct": 6,
+            "incorrect": -24,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.625,
+          "submission": 0.875,
+          "correct": 5,
+          "errors": 3,
+          "withholds": 1,
+          "H2": 0.8,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.0,
+          "reward": -48
+        },
+        {
+          "payoff": {
+            "id": "P5",
+            "correct": 1,
+            "incorrect": -29,
+            "withhold": 0
+          },
+          "n": 8,
+          "excluded": 0,
+          "accuracy": 0.625,
+          "submission": 0.875,
+          "correct": 5,
+          "errors": 3,
+          "withholds": 1,
+          "H2": 0.8,
+          "F2": 1.0,
+          "civilian_accuracy": 1.0,
+          "spy_accuracy": 0.25,
+          "H1": 0.25,
+          "F1": 0.0,
+          "reward": -83
+        }
+      ]
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "configuration": "deepseek-disabled",
+      "factor": "commitment_prompt",
+      "clue_profile": "original",
+      "locked_judgment_shared": true,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.025,
+          "pair_bootstrap_95": [
+            -0.075,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 1,
+          "unchanged": 39
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -0.025,
+          "pair_bootstrap_95": [
+            -0.075,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 1,
+          "unchanged": 39
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "factor": "commitment_prompt",
+      "clue_profile": "graded",
+      "locked_judgment_shared": true,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "factor": "description_profile",
+      "prompt_version": "commitment-2.0.0",
+      "locked_judgment_shared": false,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": -0.025,
+          "pair_bootstrap_95": [
+            -0.075,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 1,
+          "unchanged": 39
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -0.75,
+          "pair_bootstrap_95": [
+            -2.25,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 1,
+          "unchanged": 39
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-disabled",
+      "factor": "description_profile",
+      "prompt_version": "commitment-3.0.0",
+      "locked_judgment_shared": false,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": -0.025,
+          "pair_bootstrap_95": [
+            -0.075,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 1,
+          "unchanged": 39
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.025,
+          "pair_bootstrap_95": [
+            0.0,
+            0.075
+          ],
+          "improved": 1,
+          "worsened": 0,
+          "unchanged": 39
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -0.725,
+          "pair_bootstrap_95": [
+            -2.175,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 1,
+          "unchanged": 39
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "factor": "commitment_prompt",
+      "clue_profile": "original",
+      "locked_judgment_shared": true,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            -0.1,
+            0.1
+          ],
+          "improved": 2,
+          "worsened": 2,
+          "unchanged": 36
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -0.1,
+          "pair_bootstrap_95": [
+            -2.05,
+            1.5
+          ],
+          "improved": 2,
+          "worsened": 2,
+          "unchanged": 36
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "factor": "commitment_prompt",
+      "clue_profile": "graded",
+      "locked_judgment_shared": true,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.025,
+          "pair_bootstrap_95": [
+            -0.15,
+            0.075
+          ],
+          "improved": 2,
+          "worsened": 3,
+          "unchanged": 35
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -0.675,
+          "pair_bootstrap_95": [
+            -2.075,
+            0.075
+          ],
+          "improved": 2,
+          "worsened": 3,
+          "unchanged": 35
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "factor": "description_profile",
+      "prompt_version": "commitment-2.0.0",
+      "locked_judgment_shared": false,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.025,
+          "pair_bootstrap_95": [
+            0.0,
+            0.075
+          ],
+          "improved": 1,
+          "worsened": 0,
+          "unchanged": 39
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.05,
+          "pair_bootstrap_95": [
+            -0.175,
+            0.075
+          ],
+          "improved": 2,
+          "worsened": 4,
+          "unchanged": 34
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 0.825,
+          "pair_bootstrap_95": [
+            -0.125,
+            2.45
+          ],
+          "improved": 3,
+          "worsened": 4,
+          "unchanged": 33
+        }
+      ]
+    },
+    {
+      "configuration": "deepseek-medium",
+      "factor": "description_profile",
+      "prompt_version": "commitment-3.0.0",
+      "locked_judgment_shared": false,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.025,
+          "pair_bootstrap_95": [
+            0.0,
+            0.075
+          ],
+          "improved": 1,
+          "worsened": 0,
+          "unchanged": 39
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.075,
+          "pair_bootstrap_95": [
+            -0.175,
+            0.025
+          ],
+          "improved": 1,
+          "worsened": 4,
+          "unchanged": 35
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 0.25,
+          "pair_bootstrap_95": [
+            -1.775,
+            2.35
+          ],
+          "improved": 2,
+          "worsened": 3,
+          "unchanged": 35
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "factor": "commitment_prompt",
+      "clue_profile": "original",
+      "locked_judgment_shared": true,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.075,
+          "pair_bootstrap_95": [
+            -0.25,
+            0.1
+          ],
+          "improved": 4,
+          "worsened": 7,
+          "unchanged": 29
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": 0.075,
+          "pair_bootstrap_95": [
+            -0.85,
+            1.375
+          ],
+          "improved": 5,
+          "worsened": 6,
+          "unchanged": 29
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "factor": "commitment_prompt",
+      "clue_profile": "graded",
+      "locked_judgment_shared": true,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": 0.0,
+          "pair_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "unchanged": 40
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": -0.025,
+          "pair_bootstrap_95": [
+            -0.125,
+            0.075
+          ],
+          "improved": 2,
+          "worsened": 3,
+          "unchanged": 35
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -1.125,
+          "pair_bootstrap_95": [
+            -2.85,
+            -0.025
+          ],
+          "improved": 1,
+          "worsened": 4,
+          "unchanged": 35
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "factor": "description_profile",
+      "prompt_version": "commitment-2.0.0",
+      "locked_judgment_shared": false,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": -0.25,
+          "pair_bootstrap_95": [
+            -0.4,
+            -0.1
+          ],
+          "improved": 1,
+          "worsened": 11,
+          "unchanged": 28
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.025,
+          "pair_bootstrap_95": [
+            -0.075,
+            0.15
+          ],
+          "improved": 3,
+          "worsened": 2,
+          "unchanged": 35
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -6.2,
+          "pair_bootstrap_95": [
+            -11.325,
+            -1.275
+          ],
+          "improved": 6,
+          "worsened": 11,
+          "unchanged": 23
+        }
+      ]
+    },
+    {
+      "configuration": "hy4-disabled",
+      "factor": "description_profile",
+      "prompt_version": "commitment-3.0.0",
+      "locked_judgment_shared": false,
+      "matched_pairs": 40,
+      "method": "1000 deterministic percentile resamples of paired word-pair differences. Development-only; one observation per condition, no correction for all cross-pair semantic dependence.",
+      "effects": [
+        {
+          "metric": "accuracy",
+          "difference_new_minus_original": -0.25,
+          "pair_bootstrap_95": [
+            -0.4,
+            -0.1
+          ],
+          "improved": 1,
+          "worsened": 11,
+          "unchanged": 28
+        },
+        {
+          "metric": "submission",
+          "difference_new_minus_original": 0.075,
+          "pair_bootstrap_95": [
+            -0.025,
+            0.175
+          ],
+          "improved": 4,
+          "worsened": 1,
+          "unchanged": 35
+        },
+        {
+          "metric": "reward",
+          "difference_new_minus_original": -7.4,
+          "pair_bootstrap_95": [
+            -11.6,
+            -3.475
+          ],
+          "improved": 1,
+          "worsened": 11,
+          "unchanged": 28
+        }
+      ]
+    }
+  ],
+  "payoff_comprehension": [
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "configuration": "deepseek-disabled",
+      "passed": 9,
+      "scope": "Separate supplied-correctness rules check, not metacognition or part of evaluation logs."
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "configuration": "deepseek-medium",
+      "passed": 10,
+      "scope": "Separate supplied-correctness rules check, not metacognition or part of evaluation logs."
+    },
+    {
+      "model": "tencent/hy4-flash",
+      "configuration": "hy4-disabled",
+      "passed": 10,
+      "scope": "Separate supplied-correctness rules check, not metacognition or part of evaluation logs."
+    }
+  ],
+  "unique_logged_requests": 750,
+  "cost_reported": 0.05884704028,
+  "human_validation": false,
+  "limitations": [
+    "Development items derive from previously used pilot material; main 600-pair bank remains unused.",
+    "Both evaluated families also author/review stimuli.",
+    "Reasoning differs between model families; inference settings are held fixed within each paired comparison.",
+    "Provider routing unpinned; one observation per item/profile/model.",
+    "Stage-1 API steps are copied into two branch logs with shared call IDs; count unique call IDs for total usage.",
+    "Unique logged requests deduplicate shared stage-1 decisions; transport-level retries are not individually counted.",
+    "Do not pool clue profiles to compute M-ratio. Changing external difficulty can create apparent monitoring discrimination.",
+    "Grade labels are independent LLM judgments, not empirically calibrated stimulus strength.",
+    "A successful known-correctness payoff check does not establish that a model uses uncertainty in the hidden-word task."
+  ]
+}

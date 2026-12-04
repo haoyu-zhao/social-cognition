@@ -1,0 +1,30 @@
+{
+  "request_sha256": "cd750cbc8261f80b93c89439841e68a13bdb379a0520747f7cb6915c0d818158",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 412,
+    "completion_tokens": 130,
+    "total_tokens": 542,
+    "cost": 4.8218e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.8218e-05,
+      "upstream_inference_prompt_cost": 1.1688e-05,
+      "upstream_inference_completions_cost": 3.653e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-6e2f52eb1496\",\"ratings\":[[2,2,2,2,1,0,0,0,0,1],[2,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"True and natural for both flour and sugar, but essentially a shared physical property; it does not meaningfully favour either target.\",\"1\":\"Plausible for both, especially sugar in drinks and flour in recipes, but also fairly generic food-preparation language; only a mild contextual cue at best.\"}}]}"
+}

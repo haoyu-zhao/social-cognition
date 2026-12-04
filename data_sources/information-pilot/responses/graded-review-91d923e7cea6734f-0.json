@@ -1,0 +1,30 @@
+{
+  "request_sha256": "91d923e7cea6734f7cc569db8265789af774f45f1d70a71bdd65b9575da4c5c1",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 380,
+    "total_tokens": 914,
+    "cost": 0.000127008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000127008,
+      "upstream_inference_prompt_cost": 2.0228e-05,
+      "upstream_inference_completions_cost": 0.00010678
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fd4e6f4fe307\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[2,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"True of both; 'small parts hard to hold' is somewhat more typical of pliers, but tongs can also grip small items. Mild cue only.\",\"1\":\"True of both; tongs especially fit not touching things directly, but pliers can also be used to avoid touching objects. Mild cue only.\"}},{\"id\":\"v3-1c4874c11c85\",\"ratings\":[[2,2,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for laundry basket; washing machines also hold clothes before they are clean, though less naturally phrased as 'holds clothes'.\",\"1\":\"Strongly natural for washing machine; a laundry basket may contain wet clothes, especially after washing or before hanging, but 'large amount' is less typical.\"}},{\"id\":\"v3-fd95c4dc4160\",\"ratings\":[[2,1,2,2,1,1,0,0,0,1],[1,2,2,2,1,1,0,0,0,1]],\"issues\":{\"0\":\"Natural for smartphone; landlines can receive messages in limited cases, but not typically glanced at for incoming messages.\",\"1\":\"Natural for some landlines, especially corded phones, but many modern landlines are not cradle-based; smartphones can also rest in cradles or stands.\"}}]}"
+}

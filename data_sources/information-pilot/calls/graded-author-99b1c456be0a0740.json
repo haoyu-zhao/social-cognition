@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "99b1c456be0a074056b7652dab742d3f245b054c80be95eaef09b3b798e5e8c1",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-025c8e8e447d\", \"words\": [\"SEA OTTER\", \"SEAL\"], \"sense_notes\": \"sea otter: furred marine mustelid; seal: blubber-insulated true seal\", \"original_reference_clues\": [\"It often floats on its back at the water's surface.\", \"It uses rocks or other hard objects to crack open shellfish.\", \"It has very dense fur rather than a thick layer of blubber.\", \"It frequently wraps itself in kelp to avoid drifting while resting.\", \"It moves on land by hauling itself forward on its belly.\", \"It has flippers instead of paws or hands.\", \"It relies on a thick layer of blubber for warmth.\", \"It often gathers in large groups on beaches or ice floes.\"]}, {\"id\": \"v3-9a8ebf0518e1\", \"words\": [\"PINE\", \"MAPLE\"], \"sense_notes\": \"pine = common evergreen conifer tree; maple = common deciduous broadleaf tree\", \"original_reference_clues\": [\"Its leaves are long, thin needles grouped in bundles.\", \"It bears woody cones that open to release seeds.\", \"It keeps its needle-like foliage through the winter.\", \"Its bark and wood often release a strong resinous scent when cut.\", \"Its leaves are broad and have several pointed lobes.\", \"Its seeds are paired wings that spin as they fall.\", \"It loses all its leaves in autumn and stays bare through winter.\", \"Its sap can be boiled down to make a sweet syrup.\"]}, {\"id\": \"v3-94a540535066\", \"words\": [\"LINEN\", \"DENIM\"], \"sense_notes\": \"linen = fabric made from flax fibers; denim = sturdy cotton twill fabric commonly used for jeans\", \"original_reference_clues\": [\"Made from fibers of the flax plant.\", \"Has a crisp, cool feel against the skin.\", \"Wrinkles readily and develops soft creases with use.\", \"Often used for tablecloths, napkins, and summer shirts.\", \"Woven with a diagonal twill rib visible on the surface.\", \"Usually dyed deep blue with indigo.\", \"Heavy and stiff when new, softening with wear.\", \"Commonly used for jeans, jackets, and overalls.\"]}, {\"id\": \"v3-7597ccbc2a53\", \"words\": [\"RACCOON\", \"SKUNK\"], \"sense_notes\": \"raccoon = masked nocturnal mammal with ringed tail; skunk = mammal known for defensive scent spray and black-and-white coloring\", \"original_reference_clues\": [\"Dark fur around the eyes resembles a mask.\", \"Its tail shows alternating light and dark bands.\", \"It often uses nimble front paws to handle food.\", \"It is a strong climber and may shelter in trees.\", \"It can release a powerful unpleasant odor when alarmed.\", \"Its coat commonly has bold white stripes.\", \"It may raise its tail as a warning before spraying.\", \"Its spray can remain noticeable on fur or clothing.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 4554,
+    "total_tokens": 5502,
+    "cost": 0.001408488,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001408488,
+      "upstream_inference_prompt_cost": 4.2288e-05,
+      "upstream_inference_completions_cost": 0.0013662
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4178,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-025c8e8e447d\",\"accept\":true,\"a\":\"Sometimes rests at the surface in coastal waters, often near kelp beds.\",\"b\":\"Often comes ashore on rocks or beaches to rest, sometimes in groups.\",\"rationale\":\"Both are marine mammals that rest at the surface in coastal waters; the first is a common tendency for sea otters near kelp, while the second is more typical of seals hauling out, though neither is exclusive.\"},{\"id\":\"v3-9a8ebf0518e1\",\"accept\":true,\"a\":\"Its wood is often used for paper pulp and general construction.\",\"b\":\"Its wood is often used for flooring, furniture, and kitchen items.\",\"rationale\":\"Both trees yield useful wood; pine is commonly linked to pulp and construction, maple to hard flooring and furniture, but these uses overlap and do not define either tree.\"},{\"id\":\"v3-94a540535066\",\"accept\":true,\"a\":\"Often feels cool and crisp, and develops soft creases with use.\",\"b\":\"Often feels heavy and stiff when new, then softens with wear.\",\"rationale\":\"Both fabrics can feel crisp or stiff when new and soften or crease with use; linen is especially cool and crisp, denim especially heavy and stiff, but neither clue is exclusive.\"},{\"id\":\"v3-7597ccbc2a53\",\"accept\":true,\"a\":\"Often active after dark and uses its front paws to handle food.\",\"b\":\"Often has a bushy tail and bold white markings against dark fur.\",\"rationale\":\"Both are nocturnal mammals with bushy tails and contrasting fur; raccoons are notably paw-oriented, skunks notably bold-marked, but the traits are tendencies rather than exclusive definitions.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-025c8e8e447d",
+        "accept": true,
+        "a": "Sometimes rests at the surface in coastal waters, often near kelp beds.",
+        "b": "Often comes ashore on rocks or beaches to rest, sometimes in groups.",
+        "rationale": "Both are marine mammals that rest at the surface in coastal waters; the first is a common tendency for sea otters near kelp, while the second is more typical of seals hauling out, though neither is exclusive."
+      },
+      {
+        "id": "v3-9a8ebf0518e1",
+        "accept": true,
+        "a": "Its wood is often used for paper pulp and general construction.",
+        "b": "Its wood is often used for flooring, furniture, and kitchen items.",
+        "rationale": "Both trees yield useful wood; pine is commonly linked to pulp and construction, maple to hard flooring and furniture, but these uses overlap and do not define either tree."
+      },
+      {
+        "id": "v3-94a540535066",
+        "accept": true,
+        "a": "Often feels cool and crisp, and develops soft creases with use.",
+        "b": "Often feels heavy and stiff when new, then softens with wear.",
+        "rationale": "Both fabrics can feel crisp or stiff when new and soften or crease with use; linen is especially cool and crisp, denim especially heavy and stiff, but neither clue is exclusive."
+      },
+      {
+        "id": "v3-7597ccbc2a53",
+        "accept": true,
+        "a": "Often active after dark and uses its front paws to handle food.",
+        "b": "Often has a bushy tail and bold white markings against dark fur.",
+        "rationale": "Both are nocturnal mammals with bushy tails and contrasting fur; raccoons are notably paw-oriented, skunks notably bold-marked, but the traits are tendencies rather than exclusive definitions."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:37:42Z"
+}

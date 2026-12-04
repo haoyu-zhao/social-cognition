@@ -1,0 +1,76 @@
+{
+  "pair": {
+    "id": "v3-432a20744a57",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "TRACTOR",
+      "CAR"
+    ],
+    "concept_ids": [
+      "tractor",
+      "car"
+    ],
+    "category": "vehicles-for-land-travel",
+    "original_candidate_category": "vehicles-for-land-travel",
+    "split": "pilot",
+    "sense_notes": "tractor = farm/utility engine vehicle; car = common passenger automobile",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-432a20744a57"
+  },
+  "author": {
+    "id": "v3-432a20744a57",
+    "accept": true,
+    "a": "Its driver often sits high up and has a wide view over low obstacles.",
+    "b": "It is often used for everyday travel with a few people inside.",
+    "rationale": "Tractors often place the driver high with a broad view, though tall cars can offer similar visibility. Cars commonly carry a few people on everyday travel, while tractors can also travel on roads with a passenger, so neither clue is exclusive."
+  },
+  "review": {
+    "id": "v3-432a20744a57",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "issues": {
+      "0": "Natural for tractor drivers sitting high with a wide view over low obstacles; cars can have elevated seating but this is not typical.",
+      "1": "Natural for cars used in everyday travel with a few people; tractors can carry a few people but are not typically used for everyday travel in this sense."
+    }
+  },
+  "revision": 2,
+  "errors": [],
+  "human_validation": false
+}

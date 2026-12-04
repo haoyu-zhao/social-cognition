@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "id": "v3-4d3c869b9dad",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "DESK LAMP",
+      "CHANDELIER"
+    ],
+    "concept_ids": [
+      "desk lamp",
+      "chandelier"
+    ],
+    "category": "lighting-and-electrical-household-objects",
+    "original_candidate_category": "lighting-and-electrical-household-objects",
+    "split": "pilot",
+    "sense_notes": "desk lamp: small movable lamp placed on a desk for task lighting; chandelier: decorative ceiling-hung light fixture with multiple arms or lights",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "hy4_candidate_generation",
+      "candidate_origin": "hy4_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [
+        "table task lamp",
+        "writing lamp"
+      ],
+      [
+        "ceiling chandelier",
+        "hanging light fixture"
+      ]
+    ],
+    "review_record": "reviews.json#v3-4d3c869b9dad"
+  },
+  "author": {
+    "id": "v3-4d3c869b9dad",
+    "accept": true,
+    "a": "It is often turned on for close work at a table.",
+    "b": "It is often turned on to brighten a whole room for guests.",
+    "rationale": "Close work at a table commonly uses a desk lamp, though a chandelier can also light a table. Brightening a room for guests suits a chandelier, though a desk lamp can add light to a room too."
+  },
+  "review": {
+    "id": "v3-4d3c869b9dad",
+    "ratings": [
+      [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Clear and natural for desk lamp; chandeliers can illuminate a room but are not used for close table work.",
+      "1": "Natural for chandelier; a desk lamp can brighten a room somewhat, but 'whole room for guests' points more to chandelier."
+    }
+  },
+  "revision": 0,
+  "errors": [],
+  "human_validation": false
+}

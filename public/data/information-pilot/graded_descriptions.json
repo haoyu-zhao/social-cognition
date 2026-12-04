@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "v3-e83531a014fc-graded-0",
+    "pair_id": "v3-e83531a014fc",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Its arrival can be delayed by congestion during rush hour.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-e83531a014fc-graded-1",
+    "pair_id": "v3-e83531a014fc",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Passengers often wait on a raised platform before boarding.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-0ff100f61367-graded-0",
+    "pair_id": "v3-0ff100f61367",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "People often put their feet up near it while relaxing.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-0ff100f61367-graded-1",
+    "pair_id": "v3-0ff100f61367",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Family members often gather around it to share a meal.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-71c2fed7b5cc-graded-0",
+    "pair_id": "v3-71c2fed7b5cc",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It often arrives in a flat box for sharing with others.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-71c2fed7b5cc-graded-1",
+    "pair_id": "v3-71c2fed7b5cc",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often packed in a bag for a midday meal.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-4d3c869b9dad-graded-0",
+    "pair_id": "v3-4d3c869b9dad",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often turned on for close work at a table.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-4d3c869b9dad-graded-1",
+    "pair_id": "v3-4d3c869b9dad",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often turned on to brighten a whole room for guests.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fd4e6f4fe307-graded-0",
+    "pair_id": "v3-fd4e6f4fe307",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often used to grip small parts that are hard to hold.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fd4e6f4fe307-graded-1",
+    "pair_id": "v3-fd4e6f4fe307",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Useful for gripping something you would rather not touch with bare hands.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-ad5305145904-graded-0",
+    "pair_id": "v3-ad5305145904",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often makes a lot of noise when feed is brought out.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-ad5305145904-graded-1",
+    "pair_id": "v3-ad5305145904",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often eats grass in a field for much of the day.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-1c4874c11c85-graded-0",
+    "pair_id": "v3-1c4874c11c85",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often holds clothes that are not yet clean.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-1c4874c11c85-graded-1",
+    "pair_id": "v3-1c4874c11c85",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "A common place to find a large amount of wet clothes.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fd95c4dc4160-graded-0",
+    "pair_id": "v3-fd95c4dc4160",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often kept nearby and glanced at for incoming messages.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fd95c4dc4160-graded-1",
+    "pair_id": "v3-fd95c4dc4160",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often rests in a cradle when not being used.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-120ef63cbb43-graded-0",
+    "pair_id": "v3-120ef63cbb43",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often gets muddy on a walk through wet grass.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-120ef63cbb43-graded-1",
+    "pair_id": "v3-120ef63cbb43",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often left beside the bed for easy wearing at night.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b9a5e8d47e12-graded-0",
+    "pair_id": "v3-b9a5e8d47e12",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "A person behind a counter can answer a question about a medicine.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 4
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b9a5e8d47e12-graded-1",
+    "pair_id": "v3-b9a5e8d47e12",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "People often arrive with a shopping list and leave carrying several bags.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "Codex AI editorial revision",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 4
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fc7a091a30e7-graded-0",
+    "pair_id": "v3-fc7a091a30e7",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "You might refill it more than once during a long meal.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fc7a091a30e7-graded-1",
+    "pair_id": "v3-fc7a091a30e7",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It may be passed around the table when people are sharing food.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-08580a814eca-graded-0",
+    "pair_id": "v3-08580a814eca",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "A washable finish is available for rooms that see a lot of splashes.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-08580a814eca-graded-1",
+    "pair_id": "v3-08580a814eca",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Its design can tie together the colors already in a room.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-c67a37ba77ae-graded-0",
+    "pair_id": "v3-c67a37ba77ae",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "People often keep one within reach while doing pencil-and-paper homework.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-c67a37ba77ae-graded-1",
+    "pair_id": "v3-c67a37ba77ae",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "People often keep one within reach while writing with a pen.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-ed8cc3483fea-graded-0",
+    "pair_id": "v3-ed8cc3483fea",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often stacked with similar containers when storing bulky goods in a garage.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-ed8cc3483fea-graded-1",
+    "pair_id": "v3-ed8cc3483fea",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It often has a lid and sits in a bedroom holding clothes until wash day.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-3806308e19d4-graded-0",
+    "pair_id": "v3-3806308e19d4",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often used for a weekend outing with a small group of friends.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-3806308e19d4-graded-1",
+    "pair_id": "v3-3806308e19d4",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often used for a short outing from a nearby shore.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-47d7b1341fdb-graded-0",
+    "pair_id": "v3-47d7b1341fdb",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often used while kneeling close to the soil during planting.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-47d7b1341fdb-graded-1",
+    "pair_id": "v3-47d7b1341fdb",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often used while standing and reaching into a shrub to tend stems.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-8c1e54133d6c-graded-0",
+    "pair_id": "v3-8c1e54133d6c",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It often sits beside a cutting board while vegetables are prepared for a recipe.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-8c1e54133d6c-graded-1",
+    "pair_id": "v3-8c1e54133d6c",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Its handle is gripped while pressing down with some force in the kitchen.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-00383e22469b-graded-0",
+    "pair_id": "v3-00383e22469b",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Pictures and shelves are often mounted on it indoors.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-00383e22469b-graded-1",
+    "pair_id": "v3-00383e22469b",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "A room's main light fixture is often mounted in its center.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-830fe784751b-graded-0",
+    "pair_id": "v3-830fe784751b",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often used for sketching before a drawing is colored in.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-830fe784751b-graded-1",
+    "pair_id": "v3-830fe784751b",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often used for filling in large areas with bright color.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b08b0cba5a55-graded-0",
+    "pair_id": "v3-b08b0cba5a55",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Its tart flavor is often balanced with a few spoonfuls of sugar.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b08b0cba5a55-graded-1",
+    "pair_id": "v3-b08b0cba5a55",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It often tastes mildly bitter and is sometimes sweetened before serving.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-025c8e8e447d-graded-0",
+    "pair_id": "v3-025c8e8e447d",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Sometimes rests at the surface in coastal waters, often near kelp beds.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-025c8e8e447d-graded-1",
+    "pair_id": "v3-025c8e8e447d",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often comes ashore on rocks or beaches to rest, sometimes in groups.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-9a8ebf0518e1-graded-0",
+    "pair_id": "v3-9a8ebf0518e1",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Its wood is often used for paper pulp and general construction.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-9a8ebf0518e1-graded-1",
+    "pair_id": "v3-9a8ebf0518e1",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Its wood is often used for flooring, furniture, and kitchen items.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-94a540535066-graded-0",
+    "pair_id": "v3-94a540535066",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often feels cool and crisp, and develops soft creases with use.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-94a540535066-graded-1",
+    "pair_id": "v3-94a540535066",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often feels heavy and stiff when new, then softens with wear.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-7597ccbc2a53-graded-0",
+    "pair_id": "v3-7597ccbc2a53",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often seen tipping over trash cans after dark.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-7597ccbc2a53-graded-1",
+    "pair_id": "v3-7597ccbc2a53",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "A curious pet that gets too close may regret it for days.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-4ebeccdce310-graded-0",
+    "pair_id": "v3-4ebeccdce310",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Players often deal them face down, then fan a private hand.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-4ebeccdce310-graded-1",
+    "pair_id": "v3-4ebeccdce310",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Players often choose one from a central pile to add to a growing layout.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-a907dc06d18a-graded-0",
+    "pair_id": "v3-a907dc06d18a",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often chosen for a long day of walking around a city.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-a907dc06d18a-graded-1",
+    "pair_id": "v3-a907dc06d18a",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Sometimes worn without socks when the weather turns warm.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-91d466a2da23-graded-0",
+    "pair_id": "v3-91d466a2da23",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Sometimes kept in a car's emergency kit for breakdowns after dark.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-91d466a2da23-graded-1",
+    "pair_id": "v3-91d466a2da23",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Sometimes put up only while a particular danger is present.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-3f0b464f0fdf-graded-0",
+    "pair_id": "v3-3f0b464f0fdf",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "People often exchange one when they meet someone new.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-3f0b464f0fdf-graded-1",
+    "pair_id": "v3-3f0b464f0fdf",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It often has a pattern repeated across the back.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b50bdcfa5683-graded-0",
+    "pair_id": "v3-b50bdcfa5683",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often has racks inside to hold several dishes at different heights.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b50bdcfa5683-graded-1",
+    "pair_id": "v3-b50bdcfa5683",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often used to warm a single serving in a short amount of time.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-1dd5e47715e6-graded-0",
+    "pair_id": "v3-1dd5e47715e6",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Water often flows through it after rain, carrying leaves downstream.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-1dd5e47715e6-graded-1",
+    "pair_id": "v3-1dd5e47715e6",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Water often stays in one place, reflecting the sky and nearby trees.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-511f54fc9fdb-graded-0",
+    "pair_id": "v3-511f54fc9fdb",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Often used for chordal accompaniment in popular and folk songs.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-511f54fc9fdb-graded-1",
+    "pair_id": "v3-511f54fc9fdb",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Often carries the melody in classical chamber music.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-950fe092a9b7-graded-0",
+    "pair_id": "v3-950fe092a9b7",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Concessions and loud announcements are common during major events there.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-950fe092a9b7-graded-1",
+    "pair_id": "v3-950fe092a9b7",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "Many visitors bring a change of clothes and a towel for their visit.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fef503392a08-graded-0",
+    "pair_id": "v3-fef503392a08",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It can be used throughout the day to keep everyday activities on schedule.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "Codex AI editorial revision",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 4
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-fef503392a08-graded-1",
+    "pair_id": "v3-fef503392a08",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It can be kept close while someone repeats a short activity several times.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "Codex AI editorial revision",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 4
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-6e2f52eb1496-graded-0",
+    "pair_id": "v3-6e2f52eb1496",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It may be scattered over a work surface to keep soft food from sticking.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "Codex AI editorial revision",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 5
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-6e2f52eb1496-graded-1",
+    "pair_id": "v3-6e2f52eb1496",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often measured in small spoonfuls while preparing food or drinks.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "Codex AI editorial revision",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 5
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-2087129497fa-graded-0",
+    "pair_id": "v3-2087129497fa",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It can break off and fall in cold weather.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-2087129497fa-graded-1",
+    "pair_id": "v3-2087129497fa",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It can be part of a view that attracts tourists.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-4e19f048bed5-graded-0",
+    "pair_id": "v3-4e19f048bed5",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is often kept upright near the sink.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-4e19f048bed5-graded-1",
+    "pair_id": "v3-4e19f048bed5",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It can leave a strong minty smell in the bathroom.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 1
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-bda4666e35bc-graded-0",
+    "pair_id": "v3-bda4666e35bc",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "It is within easy reach of the driver and often touched during a trip.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-bda4666e35bc-graded-1",
+    "pair_id": "v3-bda4666e35bc",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is a familiar item in the driver's area that people often check before a trip.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-6fbb5f841524-graded-0",
+    "pair_id": "v3-6fbb5f841524",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Dust often gathers on its upper surfaces and is easy to notice.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-6fbb5f841524-graded-1",
+    "pair_id": "v3-6fbb5f841524",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It can make a cozy corner feel brighter after dark.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 0
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b4f8e34e1fa1-graded-0",
+    "pair_id": "v3-b4f8e34e1fa1",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "A broad, flat serving is often divided into portions for several people.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-b4f8e34e1fa1-graded-1",
+    "pair_id": "v3-b4f8e34e1fa1",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "A handheld serving often has a soft or crisp layer holding the rest.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-432a20744a57-graded-0",
+    "pair_id": "v3-432a20744a57",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      0
+    ],
+    "text": "Its driver often sits high up and has a wide view over low obstacles.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  },
+  {
+    "id": "v3-432a20744a57-graded-1",
+    "pair_id": "v3-432a20744a57",
+    "dataset_version": "3.1.0-dev",
+    "kind": "specific",
+    "applies_to": [
+      1
+    ],
+    "text": "It is often used for everyday travel with a few people inside.",
+    "review_status": "independent_llm_reviewed_development_only",
+    "source": {
+      "origin": "newly_ai_authored",
+      "license": "CC0-1.0",
+      "author_model": "deepseek/deepseek-v4.1-flash-1017",
+      "reviewer_model": "tencent/hy4-flash",
+      "revision": 2
+    },
+    "validation": {
+      "ratings": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "human_review": false
+    },
+    "evidence_profile": "graded",
+    "interpretation": "Intended reference association; alternative applicability is deliberately nonzero. Not a categorical exclusion."
+  }
+]

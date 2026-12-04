@@ -1,0 +1,30 @@
+{
+  "request_sha256": "61e67040408eca84332480343854dd24d72012475ed3dd95164c29953d352ee5",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "StreamLake",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1331,
+    "completion_tokens": 6857,
+    "total_tokens": 8188,
+    "cost": 0.0025657308,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0025657308,
+      "upstream_inference_prompt_cost": 9.72108e-05,
+      "upstream_inference_completions_cost": 0.00246852
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6570,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-a907dc06d18a\",\"accept\":true,\"a\":\"Often chosen for a long day of walking around a city.\",\"b\":\"Sometimes worn without socks when the weather turns warm.\",\"rationale\":\"The first clue is a common casual use that suits athletic-style shoes but can also fit slip-on shoes; the second is a warm-weather tendency associated with slip-ons but not impossible for athletic-style shoes.\"},{\"id\":\"v3-91d466a2da23\",\"accept\":true,\"a\":\"Sometimes kept in a car's emergency kit for breakdowns after dark.\",\"b\":\"Sometimes put up only while a particular danger is present.\",\"rationale\":\"A high-visibility vest is commonly kept for roadside emergencies, while a warning sign or triangle may also be; the second clue describes temporary warning use that fits posted signs but can also describe a vest worn only during a hazard.\"},{\"id\":\"v3-3f0b464f0fdf\",\"accept\":true,\"a\":\"Often kept in a small holder for quick access during meetings.\",\"b\":\"Often handled by several people during a relaxed evening at home.\",\"rationale\":\"The first clue reflects a common professional-access habit but a holder could also contain game cards; the second reflects social game use while professional cards can also be handled by multiple people, just less typically at home.\"}]}"
+}

@@ -1,0 +1,30 @@
+{
+  "request_sha256": "774be3a36850a4172a80dfc345512090f98d2a15cdb1af87979eed72a2934a8c",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1211,
+    "completion_tokens": 4880,
+    "total_tokens": 6091,
+    "cost": 0.00186579,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00186579,
+      "upstream_inference_prompt_cost": 0.00010899,
+      "upstream_inference_completions_cost": 0.0017568
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4565,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-b9a5e8d47e12\",\"accept\":true,\"a\":\"A place where you can ask someone behind a counter for advice on a minor ailment.\",\"b\":\"Shoppers often leave with more than they planned after walking past special offers.\",\"rationale\":\"The first is a common pharmacy situation but can also fit an in-store pharmacy or advice counter; the second is typical of a supermarket but can also happen in a pharmacy with promotions. Neither names or defines the target exclusively.\"},{\"id\":\"v3-fc7a091a30e7\",\"accept\":true,\"a\":\"You might refill it more than once during a long meal.\",\"b\":\"It may be passed around the table when people are sharing food.\",\"rationale\":\"Refilling is more typical of a drinking vessel but a plate can also be refilled with food; passing a serving item around is more typical of a plate but a cup can also be passed. Both remain everyday and plausible for the alternative.\"},{\"id\":\"v3-08580a814eca\",\"accept\":true,\"a\":\"A washable finish is available for rooms that see a lot of splashes.\",\"b\":\"Its design can tie together the colors already in a room.\",\"rationale\":\"Washable finishes are common for painted walls but also exist for some wall coverings; using a design to coordinate colors is common for patterned wall covering but paint color can also tie a room together. Neither is categorical or exclusive.\"}]}"
+}

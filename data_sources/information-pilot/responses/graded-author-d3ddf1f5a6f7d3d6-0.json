@@ -1,0 +1,30 @@
+{
+  "request_sha256": "d3ddf1f5a6f7d3d6c68a8e397960463b347be8a6578bc4adb075f18af38d2415",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "StreamLake",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 853,
+    "completion_tokens": 6153,
+    "total_tokens": 7006,
+    "cost": 0.0022692708,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0022692708,
+      "upstream_inference_prompt_cost": 5.41908e-05,
+      "upstream_inference_completions_cost": 0.00221508
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5954,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-fef503392a08\",\"accept\":true,\"a\":\"Often chosen for its appearance as well as function.\",\"b\":\"Often used to record lap times at a track meet.\",\"rationale\":\"The first clue truthfully favors a wrist timepiece as a wearable accessory, while a stopwatch can also be chosen for its look. The second favors a stopwatch for timing laps, but a chronograph-style watch can also record lap times, so neither clue is exclusive.\"},{\"id\":\"v3-6e2f52eb1496\",\"accept\":true,\"a\":\"Feels soft and powdery when rubbed between the fingers.\",\"b\":\"Feels slightly gritty when rubbed between the fingers.\",\"rationale\":\"Flour commonly feels soft and powdery, though powdered sugar can too. Granulated sugar commonly feels gritty, though whole-grain flour can also feel somewhat gritty; both are everyday texture tendencies rather than definitions.\"}]}"
+}

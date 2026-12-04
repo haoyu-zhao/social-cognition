@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "id": "v3-08580a814eca",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PAINT",
+      "WALLPAPER"
+    ],
+    "concept_ids": [
+      "paint",
+      "wallpaper"
+    ],
+    "category": "construction-materials-and-surfaces",
+    "original_candidate_category": "construction-materials-and-surfaces",
+    "split": "pilot",
+    "sense_notes": "paint = liquid coating for walls; wallpaper = sheet wall covering.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "deepseek_candidate_generation",
+      "candidate_origin": "deepseek_candidate_generation",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-08580a814eca"
+  },
+  "author": {
+    "id": "v3-08580a814eca",
+    "accept": true,
+    "a": "Comes in a can and is rolled onto a surface to change its color.",
+    "b": "Comes in rolls and is pasted in strips to cover a wall.",
+    "rationale": "The first is a familiar application tendency rather than a strict definition; the second is a familiar installation pattern that other sheet materials can sometimes resemble."
+  },
+  "review": {
+    "id": "v3-08580a814eca",
+    "ratings": [
+      [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "Directly describes paint in a fairly categorical way; wallpaper is not plausible. Strong/definitional rather than mild.",
+      "1": "Directly describes wallpaper in a fairly categorical way; paint is not plausible. Strong/definitional rather than mild."
+    }
+  },
+  "revision": 0,
+  "errors": [
+    "a: review rejected [2, 0, 2, 2, 0, 2, 0, 0, 0, 0]",
+    "b: review rejected [0, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}

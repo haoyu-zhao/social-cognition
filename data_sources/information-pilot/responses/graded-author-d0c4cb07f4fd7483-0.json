@@ -1,0 +1,30 @@
+{
+  "request_sha256": "d0c4cb07f4fd7483e0f056339e0f999f86e96433e361b81811a8bc6f2c617a60",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "StreamLake",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 983,
+    "completion_tokens": 4720,
+    "total_tokens": 5703,
+    "cost": 0.00178767,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00178767,
+      "upstream_inference_prompt_cost": 8.847e-05,
+      "upstream_inference_completions_cost": 0.0016992
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4346,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-8c1e54133d6c\",\"accept\":true,\"a\":\"It often sits beside a cutting board while vegetables are prepared for a recipe.\",\"b\":\"Its handle is gripped while pressing down with some force in the kitchen.\",\"rationale\":\"The first is a common kitchen placement for a grater but could also apply to a masher nearby; the second is a typical pressing action for a masher, though a grater is also handled with pressure.\"},{\"id\":\"v3-00383e22469b\",\"accept\":true,\"a\":\"Pictures and shelves are commonly hung on its flat surface.\",\"b\":\"Light fixtures are commonly mounted on its flat surface above head height.\",\"rationale\":\"Walls commonly hold pictures and shelves, though ceilings can also have hanging items; ceilings commonly hold overhead lights, though walls can also carry fixtures above head height.\"},{\"id\":\"v3-830fe784751b\",\"accept\":true,\"a\":\"It is often used for sketching before a drawing is colored in.\",\"b\":\"It is often used for filling in large areas with bright color.\",\"rationale\":\"A pencil is commonly used for sketching, though crayons can also sketch; a crayon is commonly used for filling bright areas, though colored pencils can also fill areas.\"},{\"id\":\"v3-b08b0cba5a55\",\"accept\":true,\"a\":\"Its tart flavor is often balanced with a few spoonfuls of sugar.\",\"b\":\"It often tastes mildly bitter and is sometimes sweetened before serving.\",\"rationale\":\"A tart, sweetened drink fits lemonade, though iced tea can also be tart and sweetened; a mildly bitter drink fits iced tea, though lemonade can also be slightly bitter and sweetened.\"}]}"
+}

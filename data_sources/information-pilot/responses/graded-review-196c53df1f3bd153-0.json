@@ -1,0 +1,30 @@
+{
+  "request_sha256": "196c53df1f3bd15367c9a178e8fd0fdb5a4ecfa093b7ff9e9974620a417d3bc7",
+  "model": "tencent/hy4-flash",
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 405,
+    "completion_tokens": 145,
+    "total_tokens": 550,
+    "cost": 5.1943e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.1943e-05,
+      "upstream_inference_prompt_cost": 1.1198e-05,
+      "upstream_inference_completions_cost": 4.0745e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-00383e22469b\",\"ratings\":[[2,1,2,2,0,1,0,0,0,0],[1,2,2,2,1,1,0,0,0,0]],\"issues\":{\"0\":\"Natural and true for WALL; somewhat plausible for CEILING only in unusual cases, so applicability to the alternative is limited but not false. Mild distinguishing cue.\",\"1\":\"Natural and true for CEILING; for WALL it is plausible only if referring to a wall-mounted fixture or a room whose fixture is not ceiling-centered, so ambiguity is mild. Mild distinguishing cue.\"}}]}"
+}

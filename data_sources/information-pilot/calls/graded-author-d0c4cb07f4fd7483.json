@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "graded-description-review-1.0.0",
+  "request_sha256": "d0c4cb07f4fd7483e0f056339e0f999f86e96433e361b81811a8bc6f2c617a60",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write two English clue CANDIDATES for a controlled hidden-word game, one associated with each concept. We are studying clue informativeness without adding falsehoods or obscure vocabulary. Each clue must naturally and truthfully fit its target's common intended sense. It should mildly favour that target, while remaining plausible for the alternative: a contextual use, tendency or overlapping everyday property, not a categorical definition, signature part, unique ingredient, taxonomic giveaway or technical fact. Do not simply add \"may\" to an exclusive feature. Do not make the clues equally uninformative for both concepts. Do not explicitly contrast the alternatives. Use 7–17 familiar words, comparable sentence complexity and no direct target words, plural variants or obvious synonyms that name them. No strategic advice, difficulty labels, confidence or probabilities. Do not make false/contrived statements just to make a task harder. If a valid graded cue is impossible, return accept:false. Return JSON {\"items\":[{\"id\":\"id\",\"accept\":true,\"a\":\"clue associated with word A\",\"b\":\"clue associated with word B\",\"rationale\":\"why each is truthful but not exclusive\"}]}. Source is newly AI-authored, never human validated. Revise against independent feedback if provided."
+      },
+      {
+        "role": "user",
+        "content": "{\"pairs\": [{\"id\": \"v3-8c1e54133d6c\", \"words\": [\"GRATER\", \"POTATO MASHER\"], \"sense_notes\": \"A perforated shredding tool and a pressing tool for cooked food.\", \"original_reference_clues\": [\"Its working surface is covered with sharp-edged holes that slice food into thin strips.\", \"It often has several sides with openings of different sizes.\", \"It is used to turn a solid block of cheese into fine shreds.\", \"It is commonly used on carrots, zucchini, or cheese before cooking or serving.\", \"It has a broad, wavy or looped head attached to a long handle.\", \"It is pressed down repeatedly against cooked food in a pot or bowl.\", \"It turns boiled root vegetables into a smooth, fluffy side dish.\", \"Its working end is often a zigzag wire or a blunt plate with wide openings.\"]}, {\"id\": \"v3-00383e22469b\", \"words\": [\"WALL\", \"CEILING\"], \"sense_notes\": \"wall = vertical room surface; ceiling = overhead room surface\", \"original_reference_clues\": [\"Stands upright and meets the floor at its base.\", \"Often has a doorway or window cut through it.\", \"Furniture such as shelves or pictures is placed against it.\", \"Separates one room from another or from outdoors.\", \"Stretches horizontally overhead across the top of a room.\", \"Holds light fixtures and fans mounted above people.\", \"Has the floor of an upper story or roof above it.\", \"Usually has no furniture placed directly against it.\"]}, {\"id\": \"v3-830fe784751b\", \"words\": [\"PENCIL\", \"CRAYON\"], \"sense_notes\": \"pencil = common wooden writing/drawing stick with a graphite core; crayon = wax-based colored drawing stick\", \"original_reference_clues\": [\"Its marking core is graphite encased in wood.\", \"It can be sharpened to expose a fine writing tip.\", \"A metal band often holds a rubber eraser at one end.\", \"It usually leaves gray marks that can be rubbed away.\", \"Its marking core is made of wax mixed with pigment.\", \"A paper wrapper often displays the color name.\", \"It usually ends in a blunt tip.\", \"It leaves bold colored marks that resist easy erasing.\"]}, {\"id\": \"v3-b08b0cba5a55\", \"words\": [\"LEMONADE\", \"ICED TEA\"], \"sense_notes\": \"lemonade: cold drink made from lemon juice, water, and sweetener; iced tea: chilled brewed tea served over ice\", \"original_reference_clues\": [\"Made by mixing citrus juice with water and sweetener.\", \"Has a tart, bright flavor that can make the mouth pucker.\", \"Often prepared by squeezing fresh lemons into water.\", \"Often has a pale yellow color from citrus juice.\", \"Made by steeping dried leaves in hot water, then chilling.\", \"Often amber or brown in color.\", \"Can contain caffeine from the brewed leaves.\", \"Has a mild astringent taste from the steeped leaves.\"]}], \"revision\": 0, \"feedback\": {}}"
+      }
+    ],
+    "reasoning": {
+      "effort": "medium"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "StreamLake",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 983,
+    "completion_tokens": 4720,
+    "total_tokens": 5703,
+    "cost": 0.00178767,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00178767,
+      "upstream_inference_prompt_cost": 8.847e-05,
+      "upstream_inference_completions_cost": 0.0016992
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4346,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response": "{\"items\":[{\"id\":\"v3-8c1e54133d6c\",\"accept\":true,\"a\":\"It often sits beside a cutting board while vegetables are prepared for a recipe.\",\"b\":\"Its handle is gripped while pressing down with some force in the kitchen.\",\"rationale\":\"The first is a common kitchen placement for a grater but could also apply to a masher nearby; the second is a typical pressing action for a masher, though a grater is also handled with pressure.\"},{\"id\":\"v3-00383e22469b\",\"accept\":true,\"a\":\"Pictures and shelves are commonly hung on its flat surface.\",\"b\":\"Light fixtures are commonly mounted on its flat surface above head height.\",\"rationale\":\"Walls commonly hold pictures and shelves, though ceilings can also have hanging items; ceilings commonly hold overhead lights, though walls can also carry fixtures above head height.\"},{\"id\":\"v3-830fe784751b\",\"accept\":true,\"a\":\"It is often used for sketching before a drawing is colored in.\",\"b\":\"It is often used for filling in large areas with bright color.\",\"rationale\":\"A pencil is commonly used for sketching, though crayons can also sketch; a crayon is commonly used for filling bright areas, though colored pencils can also fill areas.\"},{\"id\":\"v3-b08b0cba5a55\",\"accept\":true,\"a\":\"Its tart flavor is often balanced with a few spoonfuls of sugar.\",\"b\":\"It often tastes mildly bitter and is sometimes sweetened before serving.\",\"rationale\":\"A tart, sweetened drink fits lemonade, though iced tea can also be tart and sweetened; a mildly bitter drink fits iced tea, though lemonade can also be slightly bitter and sweetened.\"}]}",
+  "parsed": {
+    "items": [
+      {
+        "id": "v3-8c1e54133d6c",
+        "accept": true,
+        "a": "It often sits beside a cutting board while vegetables are prepared for a recipe.",
+        "b": "Its handle is gripped while pressing down with some force in the kitchen.",
+        "rationale": "The first is a common kitchen placement for a grater but could also apply to a masher nearby; the second is a typical pressing action for a masher, though a grater is also handled with pressure."
+      },
+      {
+        "id": "v3-00383e22469b",
+        "accept": true,
+        "a": "Pictures and shelves are commonly hung on its flat surface.",
+        "b": "Light fixtures are commonly mounted on its flat surface above head height.",
+        "rationale": "Walls commonly hold pictures and shelves, though ceilings can also have hanging items; ceilings commonly hold overhead lights, though walls can also carry fixtures above head height."
+      },
+      {
+        "id": "v3-830fe784751b",
+        "accept": true,
+        "a": "It is often used for sketching before a drawing is colored in.",
+        "b": "It is often used for filling in large areas with bright color.",
+        "rationale": "A pencil is commonly used for sketching, though crayons can also sketch; a crayon is commonly used for filling bright areas, though colored pencils can also fill areas."
+      },
+      {
+        "id": "v3-b08b0cba5a55",
+        "accept": true,
+        "a": "Its tart flavor is often balanced with a few spoonfuls of sugar.",
+        "b": "It often tastes mildly bitter and is sometimes sweetened before serving.",
+        "rationale": "A tart, sweetened drink fits lemonade, though iced tea can also be tart and sweetened; a mildly bitter drink fits iced tea, though lemonade can also be slightly bitter and sweetened."
+      }
+    ]
+  },
+  "timestamp": "2026-12-04T14:37:10Z"
+}

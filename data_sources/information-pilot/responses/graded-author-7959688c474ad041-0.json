@@ -1,0 +1,30 @@
+{
+  "request_sha256": "7959688c474ad0410fff1b257e591738b7fa5f926b4fe6cb027c00d5fae8be7e",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Pearl Research",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 964,
+    "completion_tokens": 3343,
+    "total_tokens": 4307,
+    "cost": 0.001046148,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001046148,
+      "upstream_inference_prompt_cost": 4.3248e-05,
+      "upstream_inference_completions_cost": 0.0010029
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2952,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "{\"items\":[{\"id\":\"v3-bda4666e35bc\",\"accept\":true,\"a\":\"It is within easy reach of the driver and often touched during a trip.\",\"b\":\"It is a familiar item in the driver's area that people often check before a trip.\",\"rationale\":\"The first is true of both the steering control and the restraint, though the control is more continuously touched; the second is also true of both, with the restraint more commonly checked or fastened before moving.\"},{\"id\":\"v3-6fbb5f841524\",\"accept\":true,\"a\":\"Dust often gathers on its upper surfaces and is easy to notice.\",\"b\":\"It can make a cozy corner feel brighter after dark.\",\"rationale\":\"Dust on upper surfaces fits both a ceiling-mounted air circulator and a tall lamp; making a corner brighter fits both a lamp and a fan with a light kit, while mildly favoring the lamp.\"},{\"id\":\"v3-b4f8e34e1fa1\",\"accept\":true,\"a\":\"Melted cheese often stretches when a piece is lifted from the serving.\",\"b\":\"It is often folded around a savory filling and eaten from the hand.\",\"rationale\":\"Stretchy melted cheese is common on both a baked flat dish and a folded tortilla dish; folding around filling and eating by hand fits both a taco and a folded slice, while mildly favoring the taco.\"},{\"id\":\"v3-432a20744a57\",\"accept\":true,\"a\":\"It can pull heavy equipment slowly across a field or yard.\",\"b\":\"It is commonly parked in a garage or driveway between errands.\",\"rationale\":\"Pulling heavy equipment slowly is typical of a farm/utility vehicle but not impossible for a passenger vehicle; parking in a garage or driveway between errands fits both, while mildly favoring the passenger automobile.\"}]}"
+}

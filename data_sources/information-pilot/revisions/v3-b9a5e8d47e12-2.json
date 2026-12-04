@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "id": "v3-b9a5e8d47e12",
+    "dataset_version": "3.0.0-pilot",
+    "validation_status": "independent_llm_reviewed_not_human_validated",
+    "words": [
+      "PHARMACY",
+      "SUPERMARKET"
+    ],
+    "concept_ids": [
+      "pharmacy",
+      "supermarket"
+    ],
+    "category": "shops-public-buildings-and-everyday-places",
+    "original_candidate_category": "shops",
+    "split": "pilot",
+    "sense_notes": "A medicine-dispensing shop and a broad grocery retail store.",
+    "provenance": {
+      "origin": "independently_authored",
+      "kind": "authored",
+      "license": "CC0-1.0",
+      "author": "codex_curated",
+      "candidate_origin": "codex_curated",
+      "pair_selection": "Quality-gated candidate graph; matching prioritises concept disjointness, never exhaustive category combinations.",
+      "description_origin": "All fourteen descriptions independently AI-authored for this specific pair; never copied from semantic norms."
+    },
+    "reported_synonyms": [
+      [],
+      []
+    ],
+    "review_record": "reviews.json#v3-b9a5e8d47e12"
+  },
+  "author": {
+    "id": "v3-b9a5e8d47e12",
+    "accept": true,
+    "a": "A short visit for a single item is common, especially when someone feels under the weather.",
+    "b": "Shoppers often carry a basket while choosing among many food and household products.",
+    "rationale": "A is truthful for a pharmacy because quick stops for remedies are common, yet it also fits a supermarket trip for tissues or soup. B is truthful for a supermarket because baskets and food/household selections are typical, while larger pharmacies may carry some household products."
+  },
+  "review": {
+    "id": "v3-b9a5e8d47e12",
+    "ratings": [
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "issues": {
+      "0": "True and natural for both: a quick visit for one item can happen at either pharmacy or supermarket, and feeling under the weather makes pharmacy especially plausible. Mild contextual cue toward pharmacy, but not categorical.",
+      "1": "Strongly points to supermarket: baskets and choosing among many food and household products are typical supermarket features. This is more than a mild cue and risks plainly defining the alternative rather than providing graded evidence."
+    }
+  },
+  "revision": 2,
+  "errors": [
+    "b: review rejected [1, 2, 2, 2, 0, 2, 0, 0, 0, 0]"
+  ],
+  "human_validation": false
+}
