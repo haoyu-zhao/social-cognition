@@ -37,5 +37,11 @@
   },
   "static_meta_max_error": 1.615e-06,
   "joint_meta_max_error": 2.55e-07,
-  "notes": "No human-participant or empirical psychometric validation is claimed. CI/public deployment are recorded separately."
+  "notes": "No human-participant or empirical psychometric validation is claimed. CI/public deployment are recorded separately.",
+  "deployment": {
+    "commit": "da6374ac6f17789c6c348256e487706eea61ac9b",
+    "workflow_url": "https://github.com/haoyu-zhao/undercover-arena/actions/runs/47249034863",
+    "conclusion": "success",
+    "public_verification": "evidence/deployment-v2/report.json"
+  }
 }

@@ -1,0 +1,39 @@
+{
+  "verified_at": "2026-12-04T02:10:03.972Z",
+  "url": "https://haoyu-zhao.github.io/undercover-arena/",
+  "status": "passed",
+  "bank": "2.0.0",
+  "pairs": 600,
+  "http_status": 200,
+  "human_runs": [
+    {
+      "mode": "meta",
+      "payoff": "fixed",
+      "valid": 24,
+      "reward": 0
+    },
+    {
+      "mode": "meta",
+      "payoff": "variable",
+      "valid": 24,
+      "reward": 0
+    },
+    {
+      "mode": "tom1",
+      "payoff": "fixed",
+      "valid": 24,
+      "reward": 120
+    },
+    {
+      "mode": "tom2",
+      "payoff": "fixed",
+      "valid": 24,
+      "reward": 144
+    }
+  ],
+  "published_replays": 4,
+  "editable_svg": true,
+  "js_errors": [],
+  "failed_resources": [],
+  "mobile_chinese": true
+}
