@@ -43,3 +43,15 @@ test('API development mode has a capacity-aware setup and no automatic simulatio
  await expect(page.getByRole('button',{name:'Start API batch',exact:true})).toBeDisabled();
  await expect(page.locator('.setup')).toContainText('No automatic fallback to simulation');
 });
+test('published development comparisons resolve through the public index and keep constant actions unscored',async({page})=>{
+ await page.goto('/#/published/identity-v1-hy4-disabled-identity-examples-6.0.0.json');
+ await expect(page.getByText('40 recorded / 40 planned',{exact:true})).toBeVisible();
+ await expect(page.getByTestId('core-metric-0')).toHaveText('—');
+ await expect(page.locator('.run-provenance')).toContainText('Development only, not ranked');
+ await page.goto('/#/published/information-v1-deepseek-disabled-graded-commitment-3.0.0.json');
+ await expect(page.getByText('40 recorded / 40 planned',{exact:true})).toBeVisible();
+ await expect(page.getByTestId('core-metric-0')).toHaveText('—');
+ await page.goto('/#/results');await page.getByRole('tab',{name:'Variable Payoff',exact:true}).click();
+ await page.getByLabel('Dataset version',{exact:true}).selectOption('3.1.0-dev');
+ await expect(page.getByRole('button',{name:'Open real run',exact:true})).toHaveCount(18);
+});

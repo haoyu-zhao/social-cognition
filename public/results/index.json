@@ -226,5 +226,383 @@
       "reward": 367
     },
     "transport": "Production API adapter on Huawei; reserved pilot items"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-2.0.0",
+    "clue_profile": "original",
+    "file": "information-v1-deepseek-disabled-original-commitment-2.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-3.0.0",
+    "clue_profile": "original",
+    "file": "information-v1-deepseek-disabled-original-commitment-3.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-2.0.0",
+    "clue_profile": "graded",
+    "file": "information-v1-deepseek-disabled-graded-commitment-2.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-3.0.0",
+    "clue_profile": "graded",
+    "file": "information-v1-deepseek-disabled-graded-commitment-3.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "medium"
+    },
+    "meta_prompt_version": "commitment-2.0.0",
+    "clue_profile": "original",
+    "file": "information-v1-deepseek-medium-original-commitment-2.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "medium"
+    },
+    "meta_prompt_version": "commitment-3.0.0",
+    "clue_profile": "original",
+    "file": "information-v1-deepseek-medium-original-commitment-3.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "medium"
+    },
+    "meta_prompt_version": "commitment-2.0.0",
+    "clue_profile": "graded",
+    "file": "information-v1-deepseek-medium-graded-commitment-2.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "medium"
+    },
+    "meta_prompt_version": "commitment-3.0.0",
+    "clue_profile": "graded",
+    "file": "information-v1-deepseek-medium-graded-commitment-3.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-2.0.0",
+    "clue_profile": "original",
+    "file": "information-v1-hy4-disabled-original-commitment-2.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-3.0.0",
+    "clue_profile": "original",
+    "file": "information-v1-hy4-disabled-original-commitment-3.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-2.0.0",
+    "clue_profile": "graded",
+    "file": "information-v1-hy4-disabled-graded-commitment-2.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "commitment-3.0.0",
+    "clue_profile": "graded",
+    "file": "information-v1-hy4-disabled-graded-commitment-3.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "identity-rules-4.0.0",
+    "clue_profile": "original",
+    "file": "identity-v1-deepseek-disabled-identity-rules-4.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "identity-examples-5.0.0",
+    "clue_profile": "original",
+    "file": "identity-v1-deepseek-disabled-identity-examples-5.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": true,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "identity-examples-6.0.0",
+    "clue_profile": "original",
+    "file": "identity-v1-deepseek-disabled-identity-examples-6.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "identity-rules-4.0.0",
+    "clue_profile": "original",
+    "file": "identity-v1-hy4-disabled-identity-rules-4.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "identity-examples-5.0.0",
+    "clue_profile": "original",
+    "file": "identity-v1-hy4-disabled-identity-examples-5.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": true,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
+  },
+  {
+    "mode": "meta",
+    "model": "tencent/hy4-flash",
+    "size": 40,
+    "bank_version": "3.1.0-dev",
+    "sampling_design": "unique-pairs",
+    "reward_protocol": "dynamic",
+    "experiment_version": "mindfold-2.0.0",
+    "sampling": {
+      "temperature": 0,
+      "max_tokens": null,
+      "reasoning": "disabled"
+    },
+    "meta_prompt_version": "identity-examples-6.0.0",
+    "clue_profile": "original",
+    "file": "identity-v1-hy4-disabled-identity-examples-6.0.0.json",
+    "valid": 40,
+    "development_only": true,
+    "contaminated_example": false,
+    "transport": "Actual production API adapter on Huawei; development-only comparison"
   }
 ]

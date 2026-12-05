@@ -4,7 +4,7 @@ import collections,datetime,hashlib,json,pathlib,random,statistics
 ROOT=pathlib.Path(__file__).resolve().parents[1];IN=ROOT/'evidence/information-study';OUT=ROOT/'public/results'
 def read(p):return json.loads(p.read_text())
 def dump(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
-from information_statistics import stats,paired
+from information_statistics import stats,paired,register_runs
 plan=read(IN/'plan.json');entries=[];runs={};calls={}
 for config in plan['configurations']:
  for profile in plan['profiles']:
@@ -38,3 +38,5 @@ main_desc=read(ROOT/'public/data/descriptions.json');specific=[d for d in main_d
 report={'generated_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'plan':plan,'baseline':baseline,'construction_audit':{'specific_clues':len(specific),'strong_LLM_review_labels':sum(d['validation']['llm_ratings'][5]==2 for d in specific),'alternative_inapplicable_LLM_labels':sum(d['validation']['llm_ratings'][1-d['applies_to'][0]]==0 for d in specific),'interpretation':'These are the existing author/reviewer labels, not measured human difficulty or proven truth.'},'runs':entries,'paired_contrasts':contrasts,'payoff_comprehension':[{'model':c['model'],'configuration':c['id'],'passed':sum(x['passed'] for x in comprehension if x['configuration']==c['id']),'scope':'Separate supplied-correctness rules check, not metacognition or part of evaluation logs.'} for c in plan['configurations']],'unique_logged_requests':len(calls),'cost_reported':sum(s.get('usage',{}).get('cost',0) for s in calls.values()),'human_validation':False,'limitations':plan['limitations']+['Unique logged requests deduplicate shared stage-1 decisions; transport-level retries are not individually counted.', 'Do not pool clue profiles to compute M-ratio. Changing external difficulty can create apparent monitoring discrimination.','Grade labels are independent LLM judgments, not empirically calibrated stimulus strength.','A successful known-correctness payoff check does not establish that a model uses uncertainty in the hidden-word task.']}
 dump(OUT/'information-study.json',report)
 print(json.dumps({'published_runs':len(entries),'unique_logged_requests':len(calls),'rows':[{'configuration':r['configuration'],'profile':r['clue_profile'],'prompt':r['prompt_version'],**r['observed']} for r in entries]},indent=2))
+
+register_runs(ROOT,[row['file'] for row in entries])

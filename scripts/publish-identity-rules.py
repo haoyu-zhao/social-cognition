@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish actual rule-comprehension follow-up and retain the overlapping-example arm explicitly."""
 import datetime,hashlib,json,pathlib
-from information_statistics import stats,paired
+from information_statistics import stats,paired,register_runs
 ROOT=pathlib.Path(__file__).resolve().parents[1];OUT=ROOT/'public/results'
 def read(p):return json.loads(p.read_text())
 def dump(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
@@ -26,3 +26,5 @@ for path in [ROOT/'public/data/word_pairs.json',ROOT/'public/data/pilot-v3/word_
  if any(set(p['words'])&{'SOAP','SHAMPOO'} for p in read(path)):raise ValueError('Clean examples overlap stimuli')
 dump(OUT/'identity-rules-study.json',record)
 print(json.dumps({'rows':[{'configuration':r['configuration'],'prompt':r['prompt_version'],**r['observed']} for r in rows],'requests':len(calls)},indent=2))
+
+register_runs(ROOT,[row['file'] for row in rows])

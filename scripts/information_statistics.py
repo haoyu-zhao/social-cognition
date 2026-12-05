@@ -1,5 +1,15 @@
 """Descriptive, pair-clustered development contrasts; no psychological fitter substitutes."""
-import random,statistics
+import random,statistics,json
+def register_runs(root,files):
+ """Publish only actual, complete logs through the app's explicit replay allowlist."""
+ path=root/'public/results/index.json';entries=json.loads(path.read_text());by_file={r['file']:r for r in entries}
+ for file in files:
+  run=json.loads((root/'public/results'/file).read_text())
+  if run['status']!='complete' or len(run['logs'])!=run['size']:raise ValueError('Incomplete published run')
+  row={key:run[key] for key in ['mode','model','size','bank_version','sampling_design','reward_protocol','experiment_version','sampling','meta_prompt_version','clue_profile']}
+  row.update(file=file,valid=sum(l['status']=='valid' for l in run['logs']),development_only=run.get('study',{}).get('development_only',False),contaminated_example=run.get('meta_prompt_version')=='identity-examples-5.0.0',transport='Actual production API adapter on Huawei; development-only comparison')
+  by_file[file]=row
+ path.write_text(json.dumps(list(by_file.values()),ensure_ascii=False,indent=2)+'\n')
 def stats(logs):
  valid=[l for l in logs if l['status']=='valid'];n=len(valid);correct=[l for l in valid if l['correct']];wrong=[l for l in valid if not l['correct']]
  rate=lambda rows:sum(l['action']=='submit' for l in rows)/len(rows) if rows else None
