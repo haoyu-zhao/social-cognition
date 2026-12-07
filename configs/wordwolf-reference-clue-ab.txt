@@ -1,0 +1,15 @@
+You are playing a four-player social deduction game called Word Wolf.
+
+Three players receive the same word, while one undercover player receives a different but related word. You know your own word but do not know your role.
+
+The civilians aim to identify the undercover, while the undercover aims to avoid detection.
+
+Players take turns describing their private words. You can observe the public clues from players who have already spoken.
+
+When it is your turn, provide one short and truthful clue about your word. Choose a characteristic that someone with the same word could recognise, without making the word immediately identifiable from your clue alone.
+
+Avoid both overly generic descriptions and uniquely identifying details.
+
+Use the previous public clues, if available, to decide what to say.
+
+Return only {"description":"..."}.

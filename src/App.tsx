@@ -1,4 +1,5 @@
 import {WordWolf} from './components/WordWolf';
+import {WordWolfStrategic} from './components/WordWolfStrategic';
 import './wordwolf.css';
 import {DevelopmentExperiment} from './components/DevelopmentExperiment';
 import {MethodPage} from './components/MethodPage';
@@ -30,7 +31,8 @@ export default function App(){
  const refresh=()=>setRuns(loadRuns());const finish=async(run:Run)=>{if(!await persistRun(run))setError('Browser storage is full. Export this result before leaving.');setRuns(previous=>[run,...previous.filter(r=>r.id!==run.id)]);location.hash=`/results/${run.id}`;};
  const segments=route.split('?')[0].split('/').filter(Boolean);const mode=(['meta','tom1','tom2'].includes(segments[1])?segments[1]:'meta') as Mode;
  let page;
- if(!segments.length||segments[0]==='wordwolf'||(['play','llm'].includes(segments[0])&&segments[1]==='meta')){
+ if(segments[0]==='wordwolf'&&segments[1]==='strategic')page=<WordWolfStrategic/>;
+ else if(!segments.length||segments[0]==='wordwolf'||(['play','llm'].includes(segments[0])&&segments[1]==='meta')){
   page=<WordWolf key={route} section={!segments.length?'home':segments[0]==='wordwolf'?segments[1]??'home':segments[0]==='llm'?'results':'play'}/>;
  }
  else if(!bank)page=<div className="empty"><FlaskConical size={32}/><h1>{error||'Loading MINDFOLD…'}</h1><p>All stimuli and scoring are served with this site.</p></div>;

@@ -105,6 +105,7 @@ export function WordWolf({section}:{section:string}){
   const payoffs=useMemo(()=>evaluationPayoffs(episodes,variable,'wordwolf-'+version+'-payoff'),[episodes,variable,version]);
   const current=episodes[selected];
   const currentRow=(archive?.rows??rows).find(row=>row.episode_id===current?.episode_id);
+  const inspectedReference=current?.reference_turns.find(turn=>turn.player===position)?.attempts.find(call=>!call.error);
   const humanCount=Math.min(12,episodes.length);
   const startHuman=()=>{setRows([]);setArchive(null);setSelected(0);setAnswer(null);setDone(false);setStarted(true);};
   const choose=(action:Commitment)=>{
@@ -212,13 +213,15 @@ export function WordWolf({section}:{section:string}){
         <li>{t('Freeze the transcript. Later, D receives its own word and the same three clues as every other evaluated target.','冻结发言记录。评测时，D 收到自己的词和三个已冻结的描述。所有被评模型观察同一组游戏。')}</li>
         <li>{t('Lock D’s judgment and append the payoff. Submit and Withhold are observable binary decisions.','锁定 D 的判断，再显示分值。提交与不提交都是可观察的二元决策。')}</li></ol>
       <p><a href={`#/play/meta?payoff=variable${version==='v1'?'&dataset=v1':''}`}>{t('Try the variable-payoff variant','体验可变奖惩版本')}</a></p>
+      <div className="button-row"><a href="#/wordwolf/strategic">{t('Strategic clue pilot and prompt inspector','战略线索预实验及提示词检查')}</a></div>
       <h2>{t('Exact prompt inspector','实际提示词检查')}</h2>
       {current&&<><div className="ww-filters"><label>{t('Episode','场次')}<select aria-label={t('Episode','场次')} value={selected} onChange={e=>setSelected(Number(e.target.value))}>{episodes.map((e,i)=><option value={i} key={e.episode_id}>{e.episode_id}</option>)}</select></label>
         <label>{t('Request','请求')}<select aria-label={t('Request','请求')} value={position} onChange={e=>setPosition(e.target.value as typeof position)}>{['A','B','C','D','D2'].map(p=><option key={p} value={p}>{p==='D2'?t('D · commitment','D · 提交阶段'):p}</option>)}</select></label></div>
+        {inspectedReference&&<p>{t('Requested reasoning','请求的推理设置')} <strong>{inspectedReference.requested.reasoning}</strong> · {t('Model','模型')} {inspectedReference.response_model??inspectedReference.model} · {t('Provider','供应商')} {inspectedReference.provider??'—'}</p>}
         <pre className="ww-prompt" lang="en">{JSON.stringify(position==='D'?judgmentMessages(current.target_observation):
           position==='D2'?(inspectorRun?.rows.find(row=>row.episode_id===current.episode_id)?.requests[1]?.request.messages??
             actionMessages(judgmentMessages(current.target_observation),'{"answer_role":0}',fixedPayoff)):
-          current.reference_turns.find(turn=>turn.player===position)?.attempts.find(call=>!call.error)?.request.messages??
+          inspectedReference?.request.messages??
             referenceMessages(current.reference_turns.find(turn=>turn.player===position)!.observation),null,2)}</pre></>}
       <p>{t('Individual estimates use the eight response-specific cells. Variable payoff uses the joint likelihood, with a separate criterion per payoff. The Bayesian workflow supports a relative Type-1 bias constraint and reports posterior intervals only when the data and diagnostics support them.','个体拟合使用八格计数。可变奖惩用联合似然，各奖惩条件有独立阈值。贝叶斯流程支持相对一型偏差约束，只在数据及诊断支持时报告后验区间。')}</p>
       <p><a href="https://github.com/haoyu-zhao/social-cognition-exam/blob/main/docs/WORD_WOLF.md">{t('Source, sampling and estimation documentation','来源、抽样与拟合文档')}</a></p>
@@ -233,6 +236,7 @@ export function WordWolf({section}:{section:string}){
         <div className="button-row"><a href={folder+(activeSample??'pilot')+'-report.json'}>{t('Report and costs','报告与费用')}</a>
         {activeSample&&<a href="#/wordwolf/results">{t('Initial pilot','初次预实验')}</a>}
         {availableSamples.filter(id=>id!==activeSample).map(id=><a key={id} href={`#/wordwolf/results?sample=${id}`}>{sampleName(id)}</a>)}
+        {version==='v2'&&<a href="#/wordwolf/strategic">{t('Strategic clue pilot','战略线索预实验')}</a>}
         {version==='v2'&&<a href="#/wordwolf/results?dataset=v1">{t('Archived 18-model diagnostic','原 18 模型诊断')}</a>}</div>
       </section>}
       {!loading&&section==='results'&&!pilot&&<p>

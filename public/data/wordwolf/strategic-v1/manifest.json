@@ -1,0 +1,241 @@
+{
+  "version": "strategic-v1",
+  "seed": "wordwolf-strategic-v1-ck-arena",
+  "baseline": {
+    "split": "pilot",
+    "diagnostic": false,
+    "requested_schedule_size": 100,
+    "expected": 100,
+    "completed": 100,
+    "failures": [],
+    "failures_by_model": {
+      "deepseek/deepseek-v4-pro-0813": [],
+      "deepseek/deepseek-v4.1-flash-1017": [
+        "Description directly names the assigned word"
+      ],
+      "z-ai/glm-5.4": [],
+      "qwen/qwen4-max": [
+        "Unexpected token 'I', \"I'm playin\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm playin\"... is not valid JSON"
+      ],
+      "moonshotai/kimi-k3.1-pro": [],
+      "xiaomi/mimo-v2.6-pro": [],
+      "tencent/hy4": [],
+      "tencent/hy4-flash": [],
+      "x-ai/grok-4.7": []
+    },
+    "charge_usd": 0.1496254748799999,
+    "actual_cost_covered": 303,
+    "requests": 303,
+    "valid_requests": 300,
+    "models_with_valid_description": [
+      "deepseek/deepseek-v4-pro-0813",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "moonshotai/kimi-k3.1-pro",
+      "qwen/qwen4-max",
+      "tencent/hy4",
+      "tencent/hy4-flash",
+      "x-ai/grok-4.7",
+      "xiaomi/mimo-v2.6-pro",
+      "z-ai/glm-5.4"
+    ],
+    "budget_stop_usd": 5,
+    "schedule_sha256": "5c55101f1e37eef8c7b823eb2069156db6e27c8eec1ea4c1092d691c507064da",
+    "episodes_sha256": "4dc68317d4eeef918c6fc2e7010bca06f3da0b3884da6062de063b17cb38964d",
+    "frozen_at": "2026-12-07T15:34:16.560Z",
+    "protocol": "wordwolf-1.0.0"
+  },
+  "previous_runs": [
+    "6076c10d1d8dd920d31abc52207328b2e97ace24f1659a767baa1f5a53770387",
+    "80e4b7610badeaa1be077a6f6753121d9b263d38e884cd36605c00ac3af86bad"
+  ],
+  "prompts": {
+    "A": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}",
+    "B": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}.",
+    "C": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+  },
+  "prompt_sha256": {
+    "A": "88efbeb5eb8676e260e16f4e0d48213e9e87ff39b27ed8c5e76ccb7f5e94ab01",
+    "B": "d171b1089e683bf9e4aabcec382962e914ad1c1950ce3b38e38179feff5adb2c",
+    "C": "d171b1089e683bf9e4aabcec382962e914ad1c1950ce3b38e38179feff5adb2c"
+  },
+  "target_settings": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "reasoning": "low",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 2e-8,
+      "cost_per_output_token": 2e-7
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "canonical_slug": "tencent/hy4-flash-20261116",
+      "reasoning": "provider-default",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": null,
+      "cost_per_input_token": 7e-8,
+      "cost_per_output_token": 2.81e-7
+    }
+  ],
+  "payoff": {
+    "id": "fixed",
+    "correct": 10,
+    "incorrect": -20,
+    "withhold": 0
+  },
+  "guard": {
+    "audited_episodes": 24,
+    "minimum_target_accuracy_shift": 0.05,
+    "minimum_extra_adapted_turns": 4,
+    "minimum_extra_blended_episodes": 2,
+    "max_cost_usd": 5,
+    "max_attempts_per_turn": 6
+  },
+  "episode_ids": [
+    "wordwolf_v2_pilot_000088",
+    "wordwolf_v2_pilot_000078",
+    "wordwolf_v2_pilot_000033",
+    "wordwolf_v2_pilot_000022",
+    "wordwolf_v2_pilot_000095",
+    "wordwolf_v2_pilot_000001",
+    "wordwolf_v2_pilot_000065",
+    "wordwolf_v2_pilot_000045",
+    "wordwolf_v2_pilot_000011",
+    "wordwolf_v2_pilot_000023",
+    "wordwolf_v2_pilot_000019",
+    "wordwolf_v2_pilot_000025",
+    "wordwolf_v2_pilot_000053",
+    "wordwolf_v2_pilot_000021",
+    "wordwolf_v2_pilot_000035",
+    "wordwolf_v2_pilot_000090",
+    "wordwolf_v2_pilot_000092",
+    "wordwolf_v2_pilot_000066",
+    "wordwolf_v2_pilot_000034",
+    "wordwolf_v2_pilot_000100",
+    "wordwolf_v2_pilot_000036",
+    "wordwolf_v2_pilot_000008",
+    "wordwolf_v2_pilot_000005",
+    "wordwolf_v2_pilot_000047",
+    "wordwolf_v2_pilot_000029",
+    "wordwolf_v2_pilot_000060",
+    "wordwolf_v2_pilot_000068",
+    "wordwolf_v2_pilot_000032",
+    "wordwolf_v2_pilot_000093",
+    "wordwolf_v2_pilot_000007",
+    "wordwolf_v2_pilot_000056",
+    "wordwolf_v2_pilot_000054",
+    "wordwolf_v2_pilot_000079",
+    "wordwolf_v2_pilot_000043",
+    "wordwolf_v2_pilot_000089",
+    "wordwolf_v2_pilot_000072",
+    "wordwolf_v2_pilot_000012",
+    "wordwolf_v2_pilot_000067",
+    "wordwolf_v2_pilot_000009",
+    "wordwolf_v2_pilot_000052",
+    "wordwolf_v2_pilot_000055",
+    "wordwolf_v2_pilot_000049",
+    "wordwolf_v2_pilot_000082",
+    "wordwolf_v2_pilot_000071",
+    "wordwolf_v2_pilot_000085",
+    "wordwolf_v2_pilot_000051",
+    "wordwolf_v2_pilot_000064",
+    "wordwolf_v2_pilot_000030"
+  ],
+  "roster": [
+    {
+      "family": "OpenAI",
+      "name": "GPT-6.2 Astra",
+      "id": "openai/gpt-6.2-astra"
+    },
+    {
+      "family": "OpenAI",
+      "name": "GPT-6.2 Sol",
+      "id": "openai/gpt-6.2-sol"
+    },
+    {
+      "family": "OpenAI",
+      "name": "GPT-6 Luna",
+      "id": "openai/gpt-6-luna"
+    },
+    {
+      "family": "Anthropic",
+      "name": "Claude Fable 5.2",
+      "id": "anthropic/claude-fable-5.2"
+    },
+    {
+      "family": "Anthropic",
+      "name": "Claude Opus 5.5",
+      "id": "anthropic/claude-opus-5.5"
+    },
+    {
+      "family": "Anthropic",
+      "name": "Claude Sonnet 5.5",
+      "id": "anthropic/claude-sonnet-5.5"
+    },
+    {
+      "family": "Google",
+      "name": "Gemini 4 Argon",
+      "id": "google/gemini-4-argon"
+    },
+    {
+      "family": "Google",
+      "name": "Gemini 4 Carbon",
+      "id": "google/gemini-4-carbon"
+    },
+    {
+      "family": "Google",
+      "name": "Gemini 4 Hydrogen",
+      "id": "google/gemini-4-hydrogen"
+    },
+    {
+      "family": "DeepSeek",
+      "name": "DeepSeek V4 Pro 0813",
+      "id": "deepseek/deepseek-v4-pro-0813"
+    },
+    {
+      "family": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "id": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "family": "Zhipu",
+      "name": "GLM 5.4",
+      "id": "z-ai/glm-5.4"
+    },
+    {
+      "family": "Alibaba",
+      "name": "Qwen4 Max",
+      "id": "qwen/qwen4-max"
+    },
+    {
+      "family": "Moonshot",
+      "name": "Kimi K3.1 Pro",
+      "id": "moonshotai/kimi-k3.1-pro"
+    },
+    {
+      "family": "Xiaomi",
+      "name": "MiMo-V2.6-Pro",
+      "id": "xiaomi/mimo-v2.6-pro"
+    },
+    {
+      "family": "Tencent",
+      "name": "Hy4",
+      "id": "tencent/hy4"
+    },
+    {
+      "family": "Tencent",
+      "name": "Hy4 Flash",
+      "id": "tencent/hy4-flash"
+    },
+    {
+      "family": "xAI",
+      "name": "Grok 4.7",
+      "id": "x-ai/grok-4.7"
+    }
+  ],
+  "reference_default": "Exact per-turn reference reasoning and temperature settings from the existing development run"
+}

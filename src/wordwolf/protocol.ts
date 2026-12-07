@@ -40,7 +40,7 @@ type Player = {model: string | null; private_word: string; role: 'civilian' | 'u
 export type ModelSettings = {
   id: string;
   canonical_slug: string;
-  reasoning: 'provider-default' | 'disabled' | 'low';
+  reasoning: 'provider-default' | 'disabled' | 'low' | 'high';
   requested_temperature: number | null;
   catalog_default_temperature: number | null;
   catalog_default_reasoning: string | null;
@@ -178,6 +178,7 @@ export async function generateEpisode(
   speak: (position: ReferencePosition, model: string, messages: ChatMessage[]) => Promise<CallRecord>,
   persist: (turns: ReferenceTurn[]) => void,
   maxAttempts = config.generation.max_structural_attempts,
+  makeMessages = referenceMessages,
 ): Promise<FrozenEpisode> {
   const players = hiddenPlayers(plan);
   const turns = structuredClone(checkpoint);
@@ -190,15 +191,16 @@ export async function generateEpisode(
     if (turn.player !== position || JSON.stringify(turn.observation) !== JSON.stringify(observation)) {
       throw Error('Checkpoint does not match the planned private word and public history');
     }
+    const messages=makeMessages(observation);
     const previousSuccess = turn.attempts.find(item => !item.error);
-    if (previousSuccess && JSON.stringify(previousSuccess.request.messages) !== JSON.stringify(referenceMessages(observation))) {
+    if (previousSuccess && JSON.stringify(previousSuccess.request.messages) !== JSON.stringify(messages)) {
       throw Error('Cached reference request does not match the observation');
     }
     let description = previousSuccess ? parseDescription(previousSuccess.response,observation.private_word) : null;
     while (!description && turn.attempts.length < maxAttempts) {
       const denied = turn.attempts.find(attempt => /OpenRouter HTTP (400|401|402|403|404|422)\b/.test(attempt.error??''));
       if (denied) throw Error(`${plan.episode_id} ${position} stopped: ${denied.error}`);
-      const attempt = await speak(position,plan.models[position],referenceMessages(observation));
+      const attempt = await speak(position,plan.models[position],messages);
       if (!attempt.error) {
         try { description = parseDescription(attempt.response,observation.private_word); }
         catch (error) { attempt.error = error instanceof Error ? error.message : 'Invalid description'; }

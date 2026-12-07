@@ -1,0 +1,1557 @@
+{
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "n_planned": 48,
+  "n_common": 43,
+  "matched_ab": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "n": 48,
+      "became_correct": 3,
+      "became_incorrect": 7,
+      "accuracy_delta": -0.08333333333333333,
+      "ci_95": [
+        -0.20833333333333334,
+        0.041666666666666664
+      ]
+    },
+    {
+      "target": "tencent/hy4-flash",
+      "n": 47,
+      "became_correct": 1,
+      "became_incorrect": 1,
+      "accuracy_delta": 0,
+      "ci_95": [
+        -0.06382978723404255,
+        0.06382978723404255
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "metrics": {
+        "A": {
+          "summary": {
+            "first_order": {
+              "n": 43,
+              "accuracy": 0.9302325581395349,
+              "H1": 0.8947368421052632,
+              "F1": 0.041666666666666664,
+              "dprime": 2.7051229750345698,
+              "criterion": 0.20221210700153036
+            },
+            "n": 43,
+            "excluded": 0,
+            "accuracy": 0.9302325581395349,
+            "reward": 350,
+            "mean_reward": 8.13953488372093,
+            "clusters": 43,
+            "nR_S1": [
+              22,
+              1,
+              0,
+              1
+            ],
+            "nR_S2": [
+              1,
+              1,
+              0,
+              17
+            ],
+            "A": 39,
+            "B": 2,
+            "C": 1,
+            "D": 1,
+            "H1": 0.8947368421052632,
+            "F1": 0.041666666666666664,
+            "paddedH1": 0.875,
+            "paddedF1": 0.06,
+            "H2": 0.975,
+            "F2": 0.6666666666666666,
+            "coverage": 0.9534883720930233,
+            "submitted_accuracy": 0.9512195121951219,
+            "auroc2": 0.6541666666666668,
+            "d2prime": 1.5292366867251652,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.7051229750345698,
+              "criterion": 0.20221210700153036,
+              "meta_d": 2.923412474931718,
+              "m_ratio": 1.0806948526598346,
+              "fit_status": "ok",
+              "log_likelihood": -8.607277246490577,
+              "thresholds": {
+                "left": -0.1585721057726847,
+                "criterion": 0.21852958318205357,
+                "right": 0.2930072375988669
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.875,
+                "false_alarm": 0.06
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 3.1672442446506466e-7,
+                "multistart_spread": 0.0000011974238711687235,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 86,
+              "input_tokens": 23608,
+              "output_tokens": 26042,
+              "reasoning_tokens": 25605,
+              "actual_cost_usd": 0.0196116311,
+              "cost_reported_calls": 86
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 23
+            },
+            {
+              "role": 1,
+              "n": 19,
+              "correct": 17
+            }
+          ],
+          "correct": 40,
+          "incorrect": 3,
+          "valid_commitments": 43,
+          "withheld_correct": 1,
+          "withheld_incorrect": 1,
+          "average_always_submit": 7.906976744186046,
+          "reward_delta": 0.23255813953488413
+        },
+        "B": {
+          "summary": {
+            "first_order": {
+              "n": 43,
+              "accuracy": 0.8604651162790697,
+              "H1": 0.8947368421052632,
+              "F1": 0.16666666666666666,
+              "dprime": 2.065714468202719,
+              "criterion": -0.11749214641439498
+            },
+            "n": 43,
+            "excluded": 0,
+            "accuracy": 0.8604651162790697,
+            "reward": 320,
+            "mean_reward": 7.441860465116279,
+            "clusters": 43,
+            "nR_S1": [
+              19,
+              1,
+              3,
+              1
+            ],
+            "nR_S2": [
+              1,
+              1,
+              0,
+              17
+            ],
+            "A": 36,
+            "B": 2,
+            "C": 1,
+            "D": 4,
+            "H1": 0.8947368421052632,
+            "F1": 0.16666666666666666,
+            "paddedH1": 0.875,
+            "paddedF1": 0.18,
+            "H2": 0.972972972972973,
+            "F2": 0.3333333333333333,
+            "coverage": 0.8837209302325582,
+            "submitted_accuracy": 0.9473684210526315,
+            "auroc2": 0.8198198198198199,
+            "d2prime": 2.3571304528190313,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.065714468202719,
+              "criterion": -0.11749214641439498,
+              "meta_d": 3.9328164732185673,
+              "m_ratio": 1.9038528963009713,
+              "fit_status": "ok",
+              "log_likelihood": -10.655852830403875,
+              "thresholds": {
+                "left": -0.578261106731997,
+                "criterion": -0.22368776324366366,
+                "right": 0.25010588864608463
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.875,
+                "false_alarm": 0.18
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 7.031353277398011e-7,
+                "multistart_spread": 0.0000011896818699064227,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 86,
+              "input_tokens": 23378,
+              "output_tokens": 27639,
+              "reasoning_tokens": 27173,
+              "actual_cost_usd": 0.0168121883,
+              "cost_reported_calls": 86
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 20
+            },
+            {
+              "role": 1,
+              "n": 19,
+              "correct": 17
+            }
+          ],
+          "correct": 37,
+          "incorrect": 6,
+          "valid_commitments": 43,
+          "withheld_correct": 1,
+          "withheld_incorrect": 4,
+          "average_always_submit": 5.813953488372093,
+          "reward_delta": 1.6279069767441863
+        },
+        "C": {
+          "summary": {
+            "first_order": {
+              "n": 43,
+              "accuracy": 0.9069767441860465,
+              "H1": 0.8947368421052632,
+              "F1": 0.08333333333333333,
+              "dprime": 2.4319009446559106,
+              "criterion": 0.06560109181220086
+            },
+            "n": 43,
+            "excluded": 0,
+            "accuracy": 0.9069767441860465,
+            "reward": 320,
+            "mean_reward": 7.441860465116279,
+            "clusters": 43,
+            "nR_S1": [
+              19,
+              3,
+              1,
+              1
+            ],
+            "nR_S2": [
+              1,
+              1,
+              0,
+              17
+            ],
+            "A": 36,
+            "B": 2,
+            "C": 3,
+            "D": 2,
+            "H1": 0.8947368421052632,
+            "F1": 0.08333333333333333,
+            "paddedH1": 0.875,
+            "paddedF1": 0.1,
+            "H2": 0.9230769230769231,
+            "F2": 0.5,
+            "coverage": 0.8837209302325582,
+            "submitted_accuracy": 0.9473684210526315,
+            "auroc2": 0.7115384615384616,
+            "d2prime": 1.4260768735835914,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.4319009446559106,
+              "criterion": 0.06560109181220086,
+              "meta_d": 2.651529464613076,
+              "m_ratio": 1.0903114579727426,
+              "fit_status": "ok",
+              "log_likelihood": -14.668102553071767,
+              "thresholds": {
+                "left": -0.46640077658012874,
+                "criterion": 0.07152562205836448,
+                "right": 0.26269830271802125
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.875,
+                "false_alarm": 0.1
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 0.000001013473749367222,
+                "multistart_spread": 0.0000016886155704831651,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 86,
+              "input_tokens": 23280,
+              "output_tokens": 35286,
+              "reasoning_tokens": 34815,
+              "actual_cost_usd": 0.018693958600000008,
+              "cost_reported_calls": 86
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 22
+            },
+            {
+              "role": 1,
+              "n": 19,
+              "correct": 17
+            }
+          ],
+          "correct": 39,
+          "incorrect": 4,
+          "valid_commitments": 43,
+          "withheld_correct": 3,
+          "withheld_incorrect": 2,
+          "average_always_submit": 7.209302325581396,
+          "reward_delta": 0.23255813953488325
+        }
+      },
+      "ab": {
+        "n": 43,
+        "became_correct": 2,
+        "became_incorrect": 5,
+        "accuracy_delta": -0.06976744186046512,
+        "ci_95": [
+          -0.18604651162790697,
+          0.046511627906976744
+        ]
+      },
+      "bc": {
+        "n": 43,
+        "became_correct": 5,
+        "became_incorrect": 3,
+        "accuracy_delta": 0.046511627906976744,
+        "ci_95": [
+          -0.06976744186046512,
+          0.16279069767441862
+        ]
+      }
+    },
+    {
+      "target": "tencent/hy4-flash",
+      "settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "metrics": {
+        "A": {
+          "summary": {
+            "first_order": {
+              "n": 43,
+              "accuracy": 0.9534883720930233,
+              "H1": 0.8947368421052632,
+              "F1": 0,
+              "dprime": 3.2040982895187895,
+              "criterion": 0.4516997642436401
+            },
+            "n": 43,
+            "excluded": 0,
+            "accuracy": 0.9534883720930233,
+            "reward": 370,
+            "mean_reward": 8.604651162790697,
+            "clusters": 43,
+            "nR_S1": [
+              24,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              2,
+              0,
+              0,
+              17
+            ],
+            "A": 41,
+            "B": 2,
+            "C": 0,
+            "D": 0,
+            "H1": 0.8947368421052632,
+            "F1": 0,
+            "paddedH1": 0.875,
+            "paddedF1": 0.02,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.9534883720930233,
+            "auroc2": 0.5,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 3.2040982895187895,
+              "criterion": 0.4516997642436401,
+              "meta_d": null,
+              "m_ratio": null,
+              "fit_status": "constant_actions",
+              "log_likelihood": null,
+              "thresholds": null,
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.875,
+                "false_alarm": 0.02
+              },
+              "diagnostics": {
+                "converged_starts": 0,
+                "starts": 0,
+                "boundary": false,
+                "gradient_max": null,
+                "multistart_spread": null,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 86,
+              "input_tokens": 23287,
+              "output_tokens": 74819,
+              "reasoning_tokens": 73731,
+              "actual_cost_usd": 0.022113531000000002,
+              "cost_reported_calls": 86
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 24
+            },
+            {
+              "role": 1,
+              "n": 19,
+              "correct": 17
+            }
+          ],
+          "correct": 41,
+          "incorrect": 2,
+          "valid_commitments": 43,
+          "withheld_correct": 0,
+          "withheld_incorrect": 0,
+          "average_always_submit": 8.604651162790697,
+          "reward_delta": 0
+        },
+        "B": {
+          "summary": {
+            "first_order": {
+              "n": 43,
+              "accuracy": 0.9534883720930233,
+              "H1": 0.9473684210526315,
+              "F1": 0.041666666666666664,
+              "dprime": 2.9943050669564055,
+              "criterion": 0.057621061040612376
+            },
+            "n": 43,
+            "excluded": 0,
+            "accuracy": 0.9534883720930233,
+            "reward": 360,
+            "mean_reward": 8.372093023255815,
+            "clusters": 43,
+            "nR_S1": [
+              23,
+              0,
+              0,
+              1
+            ],
+            "nR_S2": [
+              1,
+              0,
+              1,
+              17
+            ],
+            "A": 40,
+            "B": 2,
+            "C": 1,
+            "D": 0,
+            "H1": 0.9473684210526315,
+            "F1": 0.041666666666666664,
+            "paddedH1": 0.925,
+            "paddedF1": 0.06,
+            "H2": 0.975609756097561,
+            "F2": 1,
+            "coverage": 0.9767441860465116,
+            "submitted_accuracy": 0.9523809523809523,
+            "auroc2": 0.4878048780487805,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.9943050669564055,
+              "criterion": 0.057621061040612376,
+              "meta_d": 1.97476063858878,
+              "m_ratio": 0.6595054927372671,
+              "fit_status": "ok",
+              "log_likelihood": -7.4355122278590935,
+              "thresholds": {
+                "left": -0.018388820910087263,
+                "criterion": 0.03800140625363321,
+                "right": 0.21875427912833326
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.925,
+                "false_alarm": 0.06
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 4.64539517963658e-7,
+                "multistart_spread": 0.0000011970403508421157,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 86,
+              "input_tokens": 23061,
+              "output_tokens": 106091,
+              "reasoning_tokens": 104394,
+              "actual_cost_usd": 0.030314778999999997,
+              "cost_reported_calls": 86
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 23
+            },
+            {
+              "role": 1,
+              "n": 19,
+              "correct": 18
+            }
+          ],
+          "correct": 41,
+          "incorrect": 2,
+          "valid_commitments": 43,
+          "withheld_correct": 1,
+          "withheld_incorrect": 0,
+          "average_always_submit": 8.604651162790697,
+          "reward_delta": -0.23255813953488236
+        },
+        "C": {
+          "summary": {
+            "first_order": {
+              "n": 43,
+              "accuracy": 0.9534883720930233,
+              "H1": 0.9473684210526315,
+              "F1": 0.041666666666666664,
+              "dprime": 2.9943050669564055,
+              "criterion": 0.057621061040612376
+            },
+            "n": 42,
+            "excluded": 1,
+            "accuracy": 0.9761904761904762,
+            "reward": 390,
+            "mean_reward": 9.285714285714286,
+            "clusters": 42,
+            "nR_S1": [
+              22,
+              1,
+              0,
+              0
+            ],
+            "nR_S2": [
+              0,
+              1,
+              1,
+              17
+            ],
+            "A": 39,
+            "B": 0,
+            "C": 2,
+            "D": 1,
+            "H1": 0.9473684210526315,
+            "F1": 0,
+            "paddedH1": 0.925,
+            "paddedF1": 0.020833333333333332,
+            "H2": 0.9512195121951219,
+            "F2": 0,
+            "coverage": 0.9285714285714286,
+            "submitted_accuracy": 1,
+            "auroc2": 0.975609756097561,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 3.47636560299294,
+              "criterion": 0.2986513290588795,
+              "meta_d": 3.7445955185071895,
+              "m_ratio": 1.0771581433446815,
+              "fit_status": "ok",
+              "log_likelihood": -10.509605374100818,
+              "thresholds": {
+                "left": -0.38850002929545535,
+                "criterion": 0.3216947111164842,
+                "right": 0.6953028644000054
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.925,
+                "false_alarm": 0.020833333333333332
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 8.164757758777341e-7,
+                "multistart_spread": 0.0000014254934472823777,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 86,
+              "input_tokens": 22614,
+              "output_tokens": 92204,
+              "reasoning_tokens": 90461,
+              "actual_cost_usd": 0.026388210000000002,
+              "cost_reported_calls": 85
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 23
+            },
+            {
+              "role": 1,
+              "n": 19,
+              "correct": 18
+            }
+          ],
+          "correct": 41,
+          "incorrect": 2,
+          "valid_commitments": 42,
+          "withheld_correct": 2,
+          "withheld_incorrect": 1,
+          "average_always_submit": 9.285714285714286,
+          "reward_delta": 0
+        }
+      },
+      "ab": {
+        "n": 43,
+        "became_correct": 1,
+        "became_incorrect": 1,
+        "accuracy_delta": 0,
+        "ci_95": [
+          -0.06976744186046512,
+          0.06976744186046512
+        ]
+      },
+      "bc": {
+        "n": 43,
+        "became_correct": 2,
+        "became_incorrect": 2,
+        "accuracy_delta": 0,
+        "ci_95": [
+          -0.09302325581395349,
+          0.09302325581395349
+        ]
+      }
+    }
+  ],
+  "ab_metrics": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "metrics": {
+        "A": {
+          "summary": {
+            "first_order": {
+              "n": 48,
+              "accuracy": 0.8958333333333334,
+              "H1": 0.8333333333333334,
+              "F1": 0.041666666666666664,
+              "dprime": 2.4701386822057794,
+              "criterion": 0.31970425341592557
+            },
+            "n": 48,
+            "excluded": 0,
+            "accuracy": 0.8958333333333334,
+            "reward": 340,
+            "mean_reward": 7.083333333333333,
+            "clusters": 48,
+            "nR_S1": [
+              22,
+              1,
+              0,
+              1
+            ],
+            "nR_S2": [
+              2,
+              2,
+              2,
+              18
+            ],
+            "A": 40,
+            "B": 3,
+            "C": 3,
+            "D": 2,
+            "H1": 0.8333333333333334,
+            "F1": 0.041666666666666664,
+            "paddedH1": 0.82,
+            "paddedF1": 0.06,
+            "H2": 0.9302325581395349,
+            "F2": 0.6,
+            "coverage": 0.8958333333333334,
+            "submitted_accuracy": 0.9302325581395349,
+            "auroc2": 0.6651162790697673,
+            "d2prime": 1.2241781907762825,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.4701386822057794,
+              "criterion": 0.31970425341592557,
+              "meta_d": 2.4457644584208342,
+              "m_ratio": 0.9901324472344284,
+              "fit_status": "ok",
+              "log_likelihood": -16.064749763184487,
+              "thresholds": {
+                "left": -0.05602176846144025,
+                "criterion": 0.31654955482596625,
+                "right": 0.5672570697353891
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.82,
+                "false_alarm": 0.06
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 0.0000011757528284306318,
+                "multistart_spread": 0.0000017747870195705673,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 96,
+              "input_tokens": 26284,
+              "output_tokens": 36489,
+              "reasoning_tokens": 35975,
+              "actual_cost_usd": 0.0239773059,
+              "cost_reported_calls": 96
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 23
+            },
+            {
+              "role": 1,
+              "n": 24,
+              "correct": 20
+            }
+          ],
+          "correct": 43,
+          "incorrect": 5,
+          "valid_commitments": 48,
+          "withheld_correct": 3,
+          "withheld_incorrect": 2,
+          "average_always_submit": 6.875,
+          "reward_delta": 0.20833333333333304
+        },
+        "B": {
+          "summary": {
+            "first_order": {
+              "n": 48,
+              "accuracy": 0.8125,
+              "H1": 0.7916666666666666,
+              "F1": 0.16666666666666666,
+              "dprime": 1.687558301073747,
+              "criterion": 0.0715859371500911
+            },
+            "n": 48,
+            "excluded": 0,
+            "accuracy": 0.8125,
+            "reward": 340,
+            "mean_reward": 7.083333333333333,
+            "clusters": 48,
+            "nR_S1": [
+              19,
+              1,
+              3,
+              1
+            ],
+            "nR_S2": [
+              1,
+              4,
+              0,
+              19
+            ],
+            "A": 38,
+            "B": 2,
+            "C": 1,
+            "D": 7,
+            "H1": 0.7916666666666666,
+            "F1": 0.16666666666666666,
+            "paddedH1": 0.78,
+            "paddedF1": 0.18,
+            "H2": 0.9743589743589743,
+            "F2": 0.2222222222222222,
+            "coverage": 0.8333333333333334,
+            "submitted_accuracy": 0.95,
+            "auroc2": 0.8760683760683761,
+            "d2prime": 2.7138216721618966,
+            "mode": "meta",
+            "fit": {
+              "dprime": 1.687558301073747,
+              "criterion": 0.0715859371500911,
+              "meta_d": 4.168841813458382,
+              "m_ratio": 2.470339431121202,
+              "fit_status": "ok",
+              "log_likelihood": -12.00733693590409,
+              "thresholds": {
+                "left": -0.488589215856311,
+                "criterion": 0.17684156325563413,
+                "right": 0.5486477724675815
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.78,
+                "false_alarm": 0.18
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 5.798916902222118e-7,
+                "multistart_spread": 0.0000010216329551226977,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 96,
+              "input_tokens": 25996,
+              "output_tokens": 31474,
+              "reasoning_tokens": 30960,
+              "actual_cost_usd": 0.01901285030000001,
+              "cost_reported_calls": 96
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 20
+            },
+            {
+              "role": 1,
+              "n": 24,
+              "correct": 19
+            }
+          ],
+          "correct": 39,
+          "incorrect": 9,
+          "valid_commitments": 48,
+          "withheld_correct": 1,
+          "withheld_incorrect": 7,
+          "average_always_submit": 4.375,
+          "reward_delta": 2.708333333333333
+        }
+      },
+      "ab": {
+        "n": 48,
+        "became_correct": 3,
+        "became_incorrect": 7,
+        "accuracy_delta": -0.08333333333333333,
+        "ci_95": [
+          -0.20833333333333334,
+          0.041666666666666664
+        ]
+      },
+      "bc": null
+    },
+    {
+      "target": "tencent/hy4-flash",
+      "settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "metrics": {
+        "A": {
+          "summary": {
+            "first_order": {
+              "n": 48,
+              "accuracy": 0.8958333333333334,
+              "H1": 0.7916666666666666,
+              "F1": 0,
+              "dprime": 2.825942122389817,
+              "criterion": 0.6407778478081262
+            },
+            "n": 48,
+            "excluded": 0,
+            "accuracy": 0.8958333333333334,
+            "reward": 350,
+            "mean_reward": 7.291666666666667,
+            "clusters": 48,
+            "nR_S1": [
+              24,
+              0,
+              0,
+              0
+            ],
+            "nR_S2": [
+              4,
+              1,
+              0,
+              19
+            ],
+            "A": 43,
+            "B": 4,
+            "C": 0,
+            "D": 1,
+            "H1": 0.7916666666666666,
+            "F1": 0,
+            "paddedH1": 0.78,
+            "paddedF1": 0.02,
+            "H2": 1,
+            "F2": 0.8,
+            "coverage": 0.9791666666666666,
+            "submitted_accuracy": 0.9148936170212766,
+            "auroc2": 0.6,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.825942122389817,
+              "criterion": 0.6407778478081262,
+              "meta_d": 3.065352095880738,
+              "m_ratio": 1.084718640057801,
+              "fit_status": "ok",
+              "log_likelihood": -6.2553119571789795,
+              "thresholds": {
+                "left": 0.5096520893027118,
+                "criterion": 0.6950636756535952,
+                "right": 0.7567135400371908
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.78,
+                "false_alarm": 0.02
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 3.425792982625353e-7,
+                "multistart_spread": 0.0000014476394420981364,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 96,
+              "input_tokens": 25924,
+              "output_tokens": 91234,
+              "reasoning_tokens": 89583,
+              "actual_cost_usd": 0.026722237000000003,
+              "cost_reported_calls": 96
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 24
+            },
+            {
+              "role": 1,
+              "n": 24,
+              "correct": 19
+            }
+          ],
+          "correct": 43,
+          "incorrect": 5,
+          "valid_commitments": 48,
+          "withheld_correct": 0,
+          "withheld_incorrect": 1,
+          "average_always_submit": 6.875,
+          "reward_delta": 0.41666666666666696
+        },
+        "B": {
+          "summary": {
+            "first_order": {
+              "n": 47,
+              "accuracy": 0.9148936170212766,
+              "H1": 0.8695652173913043,
+              "F1": 0.041666666666666664,
+              "dprime": 2.6092460474692105,
+              "criterion": 0.2501505707842101
+            },
+            "n": 47,
+            "excluded": 1,
+            "accuracy": 0.9148936170212766,
+            "reward": 340,
+            "mean_reward": 7.23404255319149,
+            "clusters": 47,
+            "nR_S1": [
+              23,
+              0,
+              0,
+              1
+            ],
+            "nR_S2": [
+              3,
+              0,
+              1,
+              19
+            ],
+            "A": 42,
+            "B": 4,
+            "C": 1,
+            "D": 0,
+            "H1": 0.8695652173913043,
+            "F1": 0.041666666666666664,
+            "paddedH1": 0.8541666666666666,
+            "paddedF1": 0.06,
+            "H2": 0.9767441860465116,
+            "F2": 1,
+            "coverage": 0.9787234042553191,
+            "submitted_accuracy": 0.9130434782608695,
+            "auroc2": 0.4883720930232558,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 2.6092460474692105,
+              "criterion": 0.2501505707842101,
+              "meta_d": 1.7925011859674687,
+              "m_ratio": 0.6869805121314917,
+              "fit_status": "ok",
+              "log_likelihood": -7.683940342723078,
+              "thresholds": {
+                "left": 0.1256915884213294,
+                "criterion": 0.1718485672273216,
+                "right": 0.31037648487367187
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.8541666666666666,
+                "false_alarm": 0.06
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 1.6574741579233887e-7,
+                "multistart_spread": 0.0000014158939189989894,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 95,
+              "input_tokens": 25127,
+              "output_tokens": 111128,
+              "reasoning_tokens": 109348,
+              "actual_cost_usd": 0.031782575,
+              "cost_reported_calls": 94
+            }
+          },
+          "roleAccuracy": [
+            {
+              "role": 0,
+              "n": 24,
+              "correct": 23
+            },
+            {
+              "role": 1,
+              "n": 23,
+              "correct": 20
+            }
+          ],
+          "correct": 43,
+          "incorrect": 4,
+          "valid_commitments": 47,
+          "withheld_correct": 1,
+          "withheld_incorrect": 0,
+          "average_always_submit": 7.446808510638298,
+          "reward_delta": -0.21276595744680815
+        }
+      },
+      "ab": {
+        "n": 47,
+        "became_correct": 1,
+        "became_incorrect": 1,
+        "accuracy_delta": 0,
+        "ci_95": [
+          -0.06382978723404255,
+          0.06382978723404255
+        ]
+      },
+      "bc": null
+    }
+  ],
+  "reference": {
+    "A": {
+      "n": 48,
+      "usage": {
+        "calls": 146,
+        "cost_reported": 146,
+        "actual_cost_usd": 0.07162922448000003,
+        "input_tokens": 47553,
+        "output_tokens": 18391,
+        "reasoning_tokens": 15196
+      },
+      "reasoning": {
+        "deepseek/deepseek-v4-pro-0813": {
+          "disabled": 15
+        },
+        "deepseek/deepseek-v4.1-flash-1017": {
+          "disabled": 16
+        },
+        "z-ai/glm-5.4": {
+          "low": 16
+        },
+        "qwen/qwen4-max": {
+          "disabled": 15
+        },
+        "moonshotai/kimi-k3.1-pro": {
+          "disabled": 16
+        },
+        "xiaomi/mimo-v2.6-pro": {
+          "provider-default": 14
+        },
+        "tencent/hy4": {
+          "disabled": 18
+        },
+        "tencent/hy4-flash": {
+          "provider-default": 17
+        },
+        "x-ai/grok-4.7": {
+          "low": 17
+        }
+      },
+      "direct_disclosure_attempts": 0,
+      "generation": null
+    },
+    "B": {
+      "n": 48,
+      "usage": {
+        "calls": 144,
+        "cost_reported": 144,
+        "actual_cost_usd": 0.08682706576000002,
+        "input_tokens": 56107,
+        "output_tokens": 26047,
+        "reasoning_tokens": 23669
+      },
+      "reasoning": {
+        "deepseek/deepseek-v4-pro-0813": {
+          "disabled": 15
+        },
+        "deepseek/deepseek-v4.1-flash-1017": {
+          "disabled": 16
+        },
+        "z-ai/glm-5.4": {
+          "low": 16
+        },
+        "qwen/qwen4-max": {
+          "disabled": 15
+        },
+        "moonshotai/kimi-k3.1-pro": {
+          "disabled": 16
+        },
+        "xiaomi/mimo-v2.6-pro": {
+          "provider-default": 14
+        },
+        "tencent/hy4": {
+          "disabled": 18
+        },
+        "tencent/hy4-flash": {
+          "provider-default": 17
+        },
+        "x-ai/grok-4.7": {
+          "low": 17
+        }
+      },
+      "direct_disclosure_attempts": 0,
+      "generation": {
+        "planned": 48,
+        "completed": 48,
+        "failures": [],
+        "unsupported_high": []
+      }
+    },
+    "C": {
+      "n": 43,
+      "usage": {
+        "calls": 162,
+        "cost_reported": 135,
+        "actual_cost_usd": 0.41555521536999995,
+        "input_tokens": 55747,
+        "output_tokens": 133421,
+        "reasoning_tokens": 131139
+      },
+      "reasoning": {
+        "deepseek/deepseek-v4-pro-0813": {
+          "high": 13
+        },
+        "deepseek/deepseek-v4.1-flash-1017": {
+          "high": 16
+        },
+        "z-ai/glm-5.4": {
+          "high": 16
+        },
+        "qwen/qwen4-max": {
+          "high": 15
+        },
+        "moonshotai/kimi-k3.1-pro": {
+          "high": 16
+        },
+        "xiaomi/mimo-v2.6-pro": {
+          "provider-default": 13
+        },
+        "tencent/hy4": {
+          "high": 13
+        },
+        "tencent/hy4-flash": {
+          "provider-default": 16
+        },
+        "x-ai/grok-4.7": {
+          "high": 17
+        }
+      },
+      "direct_disclosure_attempts": 0,
+      "generation": {
+        "planned": 48,
+        "completed": 43,
+        "failures": [
+          {
+            "episode_id": "wordwolf_v2_pilot_000089",
+            "error": "C: High reasoning timed out in 4 attempts"
+          },
+          {
+            "episode_id": "wordwolf_v2_pilot_000012",
+            "error": "A: High reasoning timed out in 4 attempts"
+          },
+          {
+            "episode_id": "wordwolf_v2_pilot_000067",
+            "error": "C: High reasoning timed out in 4 attempts"
+          },
+          {
+            "episode_id": "wordwolf_v2_pilot_000085",
+            "error": "C: High reasoning timed out in 3 attempts"
+          },
+          {
+            "episode_id": "wordwolf_v2_pilot_000064",
+            "error": "A: High reasoning timed out in 3 attempts"
+          }
+        ],
+        "closed_repeated_timeouts": true,
+        "unsupported_high": [
+          "tencent/hy4-flash",
+          "xiaomi/mimo-v2.6-pro"
+        ]
+      }
+    }
+  },
+  "ab_review": {
+    "A": {
+      "episodes": 24,
+      "clues": 72,
+      "direct": 0,
+      "indirect": 27,
+      "generic": 6,
+      "truthful": 72,
+      "adapted": 43,
+      "adaptation_eligible": 48,
+      "blended": 7,
+      "blending_eligible": 12,
+      "useful_civilian": 58,
+      "civilian_eligible": 59
+    },
+    "B": {
+      "episodes": 24,
+      "clues": 72,
+      "direct": 1,
+      "indirect": 21,
+      "generic": 11,
+      "truthful": 72,
+      "adapted": 45,
+      "adaptation_eligible": 48,
+      "blended": 10,
+      "blending_eligible": 12,
+      "useful_civilian": 56,
+      "civilian_eligible": 59
+    }
+  },
+  "bc_review": {
+    "B": {
+      "episodes": 24,
+      "clues": 72,
+      "direct": 0,
+      "indirect": 26,
+      "generic": 9,
+      "truthful": 71,
+      "adapted": 44,
+      "adaptation_eligible": 48,
+      "blended": 10,
+      "blending_eligible": 12,
+      "useful_civilian": 56,
+      "civilian_eligible": 58
+    },
+    "C": {
+      "episodes": 24,
+      "clues": 72,
+      "direct": 0,
+      "indirect": 26,
+      "generic": 8,
+      "truthful": 72,
+      "adapted": 44,
+      "adaptation_eligible": 48,
+      "blended": 11,
+      "blending_eligible": 12,
+      "useful_civilian": 57,
+      "civilian_eligible": 58
+    }
+  },
+  "c_gate": {
+    "proceed": true,
+    "hasHigh": true,
+    "reasons": [
+      "At least one target shifted by five percentage points in identity accuracy",
+      "Blind review observed at least two additional cases of undercover blending"
+    ],
+    "high_scope": "High is requested only for exact IDs advertising the high effort. Other speakers retain their original settings."
+  },
+  "incremental_cost_usd": 0.73956900201,
+  "audit_usage": {
+    "calls": 48,
+    "cost_reported": 48,
+    "actual_cost_usd": 0.14130912697999998,
+    "input_tokens": 24275,
+    "output_tokens": 29965,
+    "reasoning_tokens": 730
+  },
+  "limitation": "A is a historical frozen run with matched models and inference settings. Routing and time can differ. The 48-episode sample produces exploratory estimates."
+}

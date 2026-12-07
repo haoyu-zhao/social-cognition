@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {parseOutput,type ChatMessage} from '../src/core/api';
 import {preflight,requestBody,type Catalog} from '../src/wordwolf/openrouter';
-import {referenceMessages,judgmentMessages,actionMessages,generateEpisode,hiddenPlayers,parseDescription,revealsWord,
+import {referenceMessages,judgmentMessages,actionMessages,generateEpisode,hiddenPlayers,parseDescription,revealsWord,wordWolfConfig,
   officialModels,referencePositions,stimulusOverlap,fixedPayoff,type CallRecord,type FrozenEpisode,type ModelSettings,type Schedule} from '../src/wordwolf/protocol';
 import {evaluateEpisode,evaluationPayoffs,summarizeEvaluation} from '../src/wordwolf/evaluation';
 
@@ -107,6 +107,24 @@ describe('Word Wolf schedules and immutable stimuli',()=>{
     expect(episode.reference_turns[1].attempts).toHaveLength(2);
     expect(episode.reference_turns[1].attempts[0].error).toBeTruthy();
     expect(episode.public_history.map(row=>row.player)).toEqual(['A','B','C']);
+  });
+
+  it('keeps a tested reference prompt isolated from the official prompt and its saved turns',async()=>{
+    const plan=plans[0].episodes[0];
+    const alternate=readFileSync('configs/wordwolf-reference-clue-ab.txt','utf8').trimEnd();
+    const draft:typeof referenceMessages=observation=>[
+      {role:'system',content:alternate},referenceMessages(observation)[1],
+    ];
+    const episode=await generateEpisode(plan,[],async(position,model,messages)=>{
+      expect(messages[0].content).toBe(alternate);
+      return log(model,messages,JSON.stringify({description:'A cryptic clue from position '+position+'.'}));
+    },()=>{},wordWolfConfig.generation.max_structural_attempts,draft);
+    expect(episode.reference_turns[2].observation.previous_descriptions).toEqual(episode.public_history.slice(0,2));
+    const unexpected=async()=>{throw Error('Cached calls should be reused');};
+    await expect(generateEpisode(plan,episode.reference_turns,unexpected,()=>{}))
+      .rejects.toThrow('Cached reference request does not match');
+    await expect(generateEpisode(plan,episode.reference_turns,unexpected,()=>{},wordWolfConfig.generation.max_structural_attempts,draft))
+      .resolves.toEqual(episode);
   });
 
   it('does not keep attempting an explicit provider denial or advance to a later reference agent',async()=>{

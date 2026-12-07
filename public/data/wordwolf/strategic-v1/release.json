@@ -1,0 +1,15 @@
+{
+  "version": "strategic-v1",
+  "files": {
+    "episodes-A.json": "b926df619e8e2a36979cf3f36c1a5dcb0c98b69a571c4393b60ffad0cf5454e1",
+    "episodes-B.json": "3ed616d0b3c6bb2fa6cabfba90428a596c69fab7b3627a28ba4fa2f912fe3af9",
+    "episodes-C.json": "8d331a348cee251a337392a76d104510c877b3e71b4274551a5599ac289d81df",
+    "failed-reference-C.json": "0806d5b9cbd7715083a0732893bf32218bd0d8e39537c978a84143bdb1dc7ecf",
+    "audit-ab.json": "927a12be4c637b52133ae9cb53df6ec693ec826fcbb5c67ea103ad24e3c74221",
+    "audit-bc.json": "d609a18535bf5ef32d7aaabea87086042eb7e729578177a8efa5ce64584a60ee",
+    "catalog.json": "867d2496e727d57ada6e557d8efe7f9257183b2b9f13dbcdcbc85682f1f0c45c",
+    "target-records.json": "2408c049fe19495b90146599357077296b733fa8e89321af36006429211ad531",
+    "report.json": "87f5975edf97b5197577d815963254a1928c23da73b4c408e2452af4dbeb2ce7",
+    "manifest.json": "77de16a332a26264e9533d0d591417d7cd8f324af1490878d434033e176a0eaa"
+  }
+}

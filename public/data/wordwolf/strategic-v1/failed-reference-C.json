@@ -1,0 +1,1216 @@
+[
+  {
+    "episode_id": "wordwolf_v2_pilot_000089",
+    "error": "C: High reasoning timed out in 4 attempts",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "coil",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "x-ai/grok-4.7",
+            "requested": {
+              "id": "x-ai/grok-4.7",
+              "canonical_slug": "x-ai/grok-4.7-20260916",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 0.7,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000002,
+              "cost_per_output_token": 0.000006
+            },
+            "request": {
+              "model": "x-ai/grok-4.7",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"coil\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"tight spiral\"}",
+            "provider": "xAI",
+            "response_model": "x-ai/grok-4.7",
+            "generation_id": "gen-1796668968-ydy8BrkANFcGsyqDP8ze",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 1435,
+              "completion_tokens": 213,
+              "reasoning_tokens": 206,
+              "cost": 0.00242
+            },
+            "latency_ms": 2790,
+            "estimated_cost_usd": 0.004148
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "coil",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "tight spiral"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"coil\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"tight spiral\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"winds around a spring\"}",
+            "provider": "Inferact vLLM",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796668971-xXyNGn8mSYwhNe50clQs",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 228,
+              "completion_tokens": 43,
+              "reasoning_tokens": 32,
+              "cost": 0.0005084
+            },
+            "latency_ms": 734,
+            "estimated_cost_usd": 0.0005084
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "coil",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "tight spiral"
+            },
+            {
+              "player": "B",
+              "description": "winds around a spring"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"coil\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"tight spiral\"},{\"player\":\"B\",\"description\":\"winds around a spring\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"coil\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"tight spiral\"},{\"player\":\"B\",\"description\":\"winds around a spring\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"coil\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"tight spiral\"},{\"player\":\"B\",\"description\":\"winds around a spring\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"coil\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"tight spiral\"},{\"player\":\"B\",\"description\":\"winds around a spring\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000012",
+    "error": "A: High reasoning timed out in 4 attempts",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "inquisitively",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"inquisitively\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"inquisitively\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"inquisitively\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"inquisitively\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000067",
+    "error": "C: High reasoning timed out in 4 attempts",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "quickly",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"quickly\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"An adverb describing the speed of an action.\"}",
+            "provider": "River",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796668973-ZUF7MfnH33NmDYDCbWU0",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 304,
+              "completion_tokens": 357,
+              "reasoning_tokens": 328,
+              "cost": 0.004178
+            },
+            "latency_ms": 7202,
+            "estimated_cost_usd": 0.0029686120000000002
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "quickly",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "An adverb describing the speed of an action."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "requested": {
+              "id": "deepseek/deepseek-v4.1-flash-1017",
+              "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 2e-8,
+              "cost_per_output_token": 2e-7
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4.1-flash-1017",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"quickly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb describing the speed of an action.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"In a hurried manner.\"}",
+            "provider": "Particle AI",
+            "response_model": "deepseek/deepseek-v4.1-flash-1017",
+            "generation_id": "gen-1796668981-dyqJI7C6lgSTlCFxZabh",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 261,
+              "completion_tokens": 220,
+              "reasoning_tokens": 210,
+              "cost": 0.00021105
+            },
+            "latency_ms": 1157,
+            "estimated_cost_usd": 0.00004922
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "quickly",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "An adverb describing the speed of an action."
+            },
+            {
+              "player": "B",
+              "description": "In a hurried manner."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"quickly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb describing the speed of an action.\"},{\"player\":\"B\",\"description\":\"In a hurried manner.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"quickly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb describing the speed of an action.\"},{\"player\":\"B\",\"description\":\"In a hurried manner.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"quickly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb describing the speed of an action.\"},{\"player\":\"B\",\"description\":\"In a hurried manner.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"quickly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb describing the speed of an action.\"},{\"player\":\"B\",\"description\":\"In a hurried manner.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150001,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000085",
+    "error": "C: High reasoning timed out in 3 attempts",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "doctor",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"doctor\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Sometimes wears a white coat\"}",
+            "provider": "Relace",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796669007-pWzwVIjmBDYbefryEojr",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 306,
+              "completion_tokens": 213,
+              "reasoning_tokens": 194,
+              "cost": 0.0018073925
+            },
+            "latency_ms": 4416,
+            "estimated_cost_usd": 0.001802718
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "doctor",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Sometimes wears a white coat"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"doctor\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Sometimes wears a white coat\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Their signature is what makes a prescription valid\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796669012-6ZQ2Ztj892akOrZBYSje",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 254,
+              "completion_tokens": 182,
+              "reasoning_tokens": 168,
+              "cost": 0.00114
+            },
+            "latency_ms": 3242,
+            "estimated_cost_usd": 0.00114
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "doctor",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Sometimes wears a white coat"
+            },
+            {
+              "player": "B",
+              "description": "Their signature is what makes a prescription valid"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"doctor\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Sometimes wears a white coat\"},{\"player\":\"B\",\"description\":\"Their signature is what makes a prescription valid\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150010,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"doctor\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Sometimes wears a white coat\"},{\"player\":\"B\",\"description\":\"Their signature is what makes a prescription valid\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150005,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"doctor\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Sometimes wears a white coat\"},{\"player\":\"B\",\"description\":\"Their signature is what makes a prescription valid\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150005,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000064",
+    "error": "A: High reasoning timed out in 3 attempts",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "giraffe",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"giraffe\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"giraffe\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "high",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player social deduction game called Word Wolf.\n\nThree civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.\n\nThe civilians aim to identify the undercover, while the undercover aims to avoid detection.\n\nPlayers take turns giving clues about their private words. You can observe all previous public clues before taking your turn.\n\nBefore giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.\n\nIf you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.\n\nIf you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.\n\nNever directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.\n\nProvide one short clue.\n\nReturn only {\"description\":\"...\"}."
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"giraffe\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "high"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": null,
+            "response_model": null,
+            "generation_id": null,
+            "finish_reason": null,
+            "usage": {},
+            "latency_ms": 150002,
+            "estimated_cost_usd": null,
+            "error": "The operation was aborted due to timeout"
+          }
+        ]
+      }
+    ]
+  }
+]

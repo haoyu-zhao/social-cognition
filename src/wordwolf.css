@@ -35,3 +35,5 @@
 .ww-home .ww-game-header{border-top:1px solid var(--border,#ccc);padding-top:1.6rem}
 .ww-home-actions{margin-top:1.25rem;align-items:center}
 .ww-home-actions>a:last-child{display:inline-flex;align-items:center;gap:.4rem}
+.ww-strategic-transcripts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1.2rem}
+.ww-strategic-transcripts section{min-width:0;overflow-wrap:anywhere}

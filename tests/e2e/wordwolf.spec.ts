@@ -76,3 +76,25 @@ test('replays the real precision pilot without mixing it into earlier samples',a
   await expect(page.getByRole('heading',{name:'Experiment replay',exact:true})).toBeVisible();
   await expect(page.getByLabel('Replay episode',{exact:true}).locator('option')).toHaveCount(430);
 });
+
+test('shows paired strategic transcripts and all measured request settings',async({page})=>{
+  await page.goto('/#/wordwolf/method');
+  await page.getByRole('link',{name:'Strategic clue pilot and prompt inspector'}).click();
+  await expect(page.getByRole('heading',{name:'Strategic clue pilot',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Exact prompt inspector',exact:true})).toBeVisible();
+  await expect(page.locator('.ww-prompt')).toContainText('consider whether the previous clues suggest');
+  await page.getByLabel('Reference speaker',{exact:true}).selectOption('C');
+  await expect(page.locator('.ww-prompt')).toContainText('previous_descriptions');
+  await expect(page.getByText('Requested reasoning',{exact:false})).toBeVisible();
+  await page.getByLabel('Condition',{exact:true}).selectOption('A');
+  await expect(page.locator('.ww-prompt')).toContainText('Your goal is to help players who share your word');
+  await page.goto('/#/wordwolf/strategic?episode=wordwolf_v2_pilot_000090');
+  await page.getByLabel('Condition',{exact:true}).selectOption('C');
+  await page.getByLabel('Reference speaker',{exact:true}).selectOption('C');
+  await expect(page.locator('.ww-prompt')).toContainText('"effort": "high"');
+  await page.getByLabel('Comparison sample',{exact:true}).selectOption('ab');
+  await expect(page.getByRole('columnheader',{name:'C · Strategic + High where supported'})).toHaveCount(0);
+  await page.getByRole('button',{name:'切换为中文'}).click();
+  await expect(page.getByRole('heading',{name:'战略线索预实验',exact:true})).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});

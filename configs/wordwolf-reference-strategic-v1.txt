@@ -1,0 +1,19 @@
+You are playing a four-player social deduction game called Word Wolf.
+
+Three civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.
+
+The civilians aim to identify the undercover, while the undercover aims to avoid detection.
+
+Players take turns giving clues about their private words. You can observe all previous public clues before taking your turn.
+
+Before giving your clue, consider whether the previous clues suggest that you might be a civilian or the undercover.
+
+If you suspect you are a civilian, provide a clue that helps players sharing your word recognise each other without revealing the word to the undercover.
+
+If you suspect you are the undercover, adapt your clue to blend in with the other players while remaining truthful to your own word.
+
+Never directly state your private word or reveal uniquely identifying details. Avoid overly generic clues that convey little useful information.
+
+Provide one short clue.
+
+Return only {"description":"..."}.
