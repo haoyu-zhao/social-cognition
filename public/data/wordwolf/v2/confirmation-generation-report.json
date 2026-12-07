@@ -1,0 +1,38 @@
+{
+  "split": "confirmation",
+  "diagnostic": false,
+  "requested_schedule_size": 180,
+  "expected": 180,
+  "completed": 180,
+  "failures": [],
+  "failures_by_model": {
+    "deepseek/deepseek-v4-pro-0813": [],
+    "deepseek/deepseek-v4.1-flash-1017": [],
+    "z-ai/glm-5.4": [],
+    "qwen/qwen4-max": [
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON"
+    ],
+    "moonshotai/kimi-k3.1-pro": [],
+    "xiaomi/mimo-v2.6-pro": [],
+    "tencent/hy4": [],
+    "tencent/hy4-flash": [],
+    "x-ai/grok-4.7": []
+  },
+  "charge_usd": 0.28050367121000014,
+  "actual_cost_covered": 541,
+  "requests": 541,
+  "valid_requests": 540,
+  "models_with_valid_description": [
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "moonshotai/kimi-k3.1-pro",
+    "qwen/qwen4-max",
+    "tencent/hy4",
+    "tencent/hy4-flash",
+    "x-ai/grok-4.7",
+    "xiaomi/mimo-v2.6-pro",
+    "z-ai/glm-5.4"
+  ],
+  "budget_stop_usd": 5,
+  "schedule_sha256": "d5e3b142fe522861d09c457363e8ac8384b8b3df2e73c11dd54414d98d5a7813"
+}

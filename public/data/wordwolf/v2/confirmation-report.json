@@ -1,0 +1,187 @@
+{
+  "passed": false,
+  "diagnostic": false,
+  "confirmation": true,
+  "reasons": [
+    "No target cleared the preregistered data and fit-precision screen"
+  ],
+  "episode_count": 180,
+  "pilot_sha256": "6a8d13e03e9a272ed83858ae2822336745f4b082de9497f849303be1b8db4edd",
+  "formal_schedule_sha256": "b5bb13456d684f950b46b8103565d5f614a86e46422b015d559d9568d4ed121f",
+  "review": {
+    "planned": 30,
+    "completed": 30,
+    "flags": []
+  },
+  "target_results": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "result_file": "confirmation-target-deepseek-deepseek-v4-1-flash-1017.json",
+      "statistical_pass": false,
+      "reported_m_ratio": null,
+      "summary": {
+        "first_order": {
+          "n": 180,
+          "accuracy": 0.9555555555555556,
+          "H1": 0.9555555555555556,
+          "F1": 0.044444444444444446,
+          "dprime": 3.300409171239517,
+          "criterion": -7.771561172376096e-16
+        },
+        "n": 180,
+        "excluded": 0,
+        "accuracy": 0.9555555555555556,
+        "reward": 1600,
+        "mean_reward": 8.88888888888889,
+        "clusters": 180,
+        "nR_S1": [
+          83,
+          3,
+          1,
+          3
+        ],
+        "nR_S2": [
+          1,
+          3,
+          1,
+          85
+        ],
+        "A": 168,
+        "B": 4,
+        "C": 4,
+        "D": 4,
+        "H1": 0.9555555555555556,
+        "F1": 0.044444444444444446,
+        "paddedH1": 0.9505494505494505,
+        "paddedF1": 0.04945054945054945,
+        "H2": 0.9767441860465116,
+        "F2": 0.5,
+        "coverage": 0.9555555555555556,
+        "submitted_accuracy": 0.9767441860465116,
+        "auroc2": 0.7383720930232558,
+        "d2prime": 1.9907204625824553,
+        "mode": "meta",
+        "fit": {
+          "dprime": 3.300409171239517,
+          "criterion": -7.771561172376096e-16,
+          "meta_d": 3.9277385697342257,
+          "m_ratio": 1.1900762499272495,
+          "fit_status": "ok",
+          "log_likelihood": -25.79697383942955,
+          "thresholds": {
+            "left": -0.44399021120882415,
+            "criterion": -9.248750376101564e-16,
+            "right": 0.16560354650992837
+          },
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.9505494505494505,
+            "false_alarm": 0.04945054945054945
+          },
+          "diagnostics": {
+            "converged_starts": 12,
+            "starts": 12,
+            "boundary": false,
+            "gradient_max": 0.0000012564349560761912,
+            "multistart_spread": 0.0000014093260549685738,
+            "warnings": []
+          }
+        },
+        "uncertainty": {
+          "status": "estimated",
+          "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+          "method": "95% percentile word-pair cluster bootstrap",
+          "repetitions": 100,
+          "clusters": 180,
+          "accuracy": [
+            0.9277777777777778,
+            0.9888888888888889
+          ],
+          "reward_per_trial": [
+            8.222222222222221,
+            9.5
+          ],
+          "dprime": [
+            2.867457063302399,
+            4.262242444722118
+          ],
+          "meta_d": [
+            2.4870815546362444,
+            5.446738667343355
+          ],
+          "m_ratio": [
+            0.6744998681613128,
+            1.773987499127963
+          ],
+          "auroc2": [
+            0.5537790697674418,
+            0.934593023255814
+          ],
+          "fit_coverage": 1,
+          "meta_fit_coverage": 1,
+          "ratio_fit_coverage": 1,
+          "successful_fits": 100,
+          "ratio_status": "estimated"
+        },
+        "usage": {
+          "calls": 360,
+          "input_tokens": 101654,
+          "output_tokens": 87644,
+          "reasoning_tokens": 85469,
+          "actual_cost_usd": 0.05433924829999999,
+          "cost_reported_calls": 360
+        }
+      },
+      "accuracy_wilson_95": [
+        0.9147621269171728,
+        0.9773101788068854
+      ]
+    }
+  ],
+  "skipped_targets": [],
+  "generation": {
+    "split": "confirmation",
+    "diagnostic": false,
+    "requested_schedule_size": 180,
+    "expected": 180,
+    "completed": 180,
+    "failures": [],
+    "failures_by_model": {
+      "deepseek/deepseek-v4-pro-0813": [],
+      "deepseek/deepseek-v4.1-flash-1017": [],
+      "z-ai/glm-5.4": [],
+      "qwen/qwen4-max": [
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON"
+      ],
+      "moonshotai/kimi-k3.1-pro": [],
+      "xiaomi/mimo-v2.6-pro": [],
+      "tencent/hy4": [],
+      "tencent/hy4-flash": [],
+      "x-ai/grok-4.7": []
+    },
+    "charge_usd": 0.28050367121000014,
+    "actual_cost_covered": 541,
+    "requests": 541,
+    "valid_requests": 540,
+    "models_with_valid_description": [
+      "deepseek/deepseek-v4-pro-0813",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "moonshotai/kimi-k3.1-pro",
+      "qwen/qwen4-max",
+      "tencent/hy4",
+      "tencent/hy4-flash",
+      "x-ai/grok-4.7",
+      "xiaomi/mimo-v2.6-pro",
+      "z-ai/glm-5.4"
+    ],
+    "budget_stop_usd": 5,
+    "schedule_sha256": "d5e3b142fe522861d09c457363e8ac8384b8b3df2e73c11dd54414d98d5a7813",
+    "episodes_sha256": "6a8d13e03e9a272ed83858ae2822336745f4b082de9497f849303be1b8db4edd",
+    "frozen_at": "2026-12-07T15:47:42.846Z",
+    "protocol": "wordwolf-1.0.0"
+  },
+  "cost_usd": 0.3562118668699997,
+  "bayesian_status": "Awaiting identification and adequate groups",
+  "budget_projection_usd": 0.935012237366667,
+  "budget_projection_note": "Extrapolation from observed generation only. The projection is scoped to the configured reference roster and excludes future target evaluation."
+}

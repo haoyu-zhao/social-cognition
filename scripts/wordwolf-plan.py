@@ -33,7 +33,7 @@ def category(stem):
     return re.sub(r"_\d+_?$", "", stem)
 
 
-def import_bank():
+def import_bank(reserve=0):
     pairs, rejected, files = {}, [], []
     def add(words, entry):
         if not isinstance(words, list) or len(words) != 2 or any(
@@ -75,7 +75,7 @@ def import_bank():
         for index, item in enumerate(values["pairs"]):
             add([item.get("c"), item.get("m")], {"source": "masjv", "category": key,
                 "source_id": f"words.json#/{key}/pairs/{index}", "source_revision": MASJV, "license": "MIT"})
-    target = sum(CONFIG["splits"].values())
+    target = sum(CONFIG["splits"].values()) + reserve
     extra = stratified([p for p in pairs.values() if p["source"] == "masjv"], max(0, target-len(primary)),
                        random.Random(CONFIG["seed"] + 100))
     audit = {"source_files": files, "structural_rejections": dict(Counter((f'{r["source"]}:{r["reason"]}') for r in rejected)),

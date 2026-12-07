@@ -42,6 +42,7 @@ export function WordWolf({section}:{section:string}){
   const [episodes,setEpisodes]=useState<FrozenEpisode[]>([]),[release,setRelease]=useState<Release|null>(null);
   const [pilot,setPilot]=useState<PilotReport|null>(null),[bank,setBank]=useState<BankManifest|null>(null);
   const [formalRelease,setFormalRelease]=useState<Release|null>(null);
+  const [hasConfirmation,setHasConfirmation]=useState(false);
   const [coverage,setCoverage]=useState<Coverage|null>(null),[pairs,setPairs]=useState<WordPair[]>([]);
   const [loading,setLoading]=useState(true),[error,setError]=useState('');
   const [query,setQuery]=useState(''),[category,setCategory]=useState('');
@@ -52,6 +53,7 @@ export function WordWolf({section}:{section:string}){
   const folder=dataRoot+version+'/';
   const versionQuery=version==='v1'?'?dataset=v1':'';
   const models=version==='v2'?wordWolfV2Models:officialModels;
+  const confirmation=section==='results'&&version==='v2'&&parameters.get('sample')==='confirmation';
   const variable=parameters.get('payoff')==='variable';
   const [started,setStarted]=useState(false),[done,setDone]=useState(false);
   const [answer,setAnswer]=useState<Role|null>(null),[rows,setRows]=useState<EvaluationRow[]>([]);
@@ -63,13 +65,16 @@ export function WordWolf({section}:{section:string}){
       const activeVersion=v2Manifest?'v2':'v1';
       const activeFolder=dataRoot+activeVersion+'/';
       setVersion(activeVersion);
-      const [manifest,report,smoke,allPairs]=await Promise.all([
+      const [manifest,report,smoke,allPairs,confirmationReport]=await Promise.all([
         v2Manifest??get<BankManifest>(activeFolder,'bank-manifest.json'),get<PilotReport>(activeFolder,'pilot-report.json'),
         get<Coverage>(activeFolder,'smoke-coverage.json'),get<WordPair[]>(activeFolder,'word-pairs.json'),
+        activeVersion==='v2'?get<PilotReport>(activeFolder,'confirmation-report.json'):null,
       ]);
-      setBank(manifest);setPilot(report);setCoverage(smoke);setPairs(allPairs??[]);
-      if (report?.passed) setFormalRelease(await get<Release>(activeFolder,'test-release.json'));
-      const pick=report?.diagnostic?historicalRun:'pilot';
+      const useConfirmation=confirmation&&!!confirmationReport;
+      setBank(manifest);setPilot(useConfirmation?confirmationReport:report);setCoverage(smoke);setPairs(allPairs??[]);
+      setHasConfirmation(!!confirmationReport);
+      if (report?.passed||confirmationReport?.passed) setFormalRelease(await get<Release>(activeFolder,'test-release.json'));
+      const pick=useConfirmation?'confirmation':report?.diagnostic?historicalRun:'pilot';
       const metadata=await get<Release>(activeFolder,pick+'-release.json');
       if (metadata) {
         const response=await fetch(activeFolder+pick+'-episodes.json');
@@ -182,7 +187,7 @@ export function WordWolf({section}:{section:string}){
       <h2>{t('Word pairs and planned splits','词对与计划分组')}</h2>
       {bank&&<p>{bank.size} {t('unique pairs','个唯一词对')} · CK-Arena {bank.primary} · MASJV {bank.supplement}. {t('100 pilot and 600 test assignments.','100 道预实验和 600 道正式评测的题目分配。')}</p>}
       <p>{t('The import preserves original words, categories and source row locations. The test file is a schedule. Generated episodes have a separate release and checksum.','保留原始词语、类别和源文件行号。正式测试分配表与生成后的游戏记录各自保存，可验证哈希。')}</p>
-      <div className="button-row">{['word-pairs','bank-manifest','pilot-schedule','test-schedule',...(formalRelease?['test-episodes','test-release']:[])].map(file=>
+      <div className="button-row">{['word-pairs','bank-manifest','pilot-schedule','test-schedule',...(version==='v2'?['confirmation-schedule']:[]),...(formalRelease?['test-episodes','test-release']:[])].map(file=>
         <a className="button secondary" href={folder+file+'.json'} key={file} download>{file}.json</a>)}</div>
       <div className="ww-filters"><label>{t('Find a pair','搜索词对')}<input type="search" value={query} onChange={e=>setQuery(e.target.value)}/></label>
         <label>{t('Category','类别')}<select aria-label={t('Category','类别')} value={category} onChange={e=>setCategory(e.target.value)}><option value="">{t('All','全部')}</option>{cats.map(c=><option key={c}>{c}</option>)}</select></label></div>
@@ -213,12 +218,14 @@ export function WordWolf({section}:{section:string}){
       <p><a href="https://github.com/haoyu-zhao/social-cognition-exam/blob/main/docs/WORD_WOLF.md">{t('Source, sampling and estimation documentation','来源、抽样与拟合文档')}</a></p>
     </>:<>
       {section==='results'&&pilot&&<section className="ww-status">
-        <h2>{pilot.passed?t('Pilot checks passed','预实验通过'):t('Pilot status','预实验状态')} · {version}</h2>
+        <h2>{confirmation&&hasConfirmation?t('Independent confirmation','独立确认样本'):t('Initial pilot','初次预实验')} · {version}</h2>
+        <p>{pilot.passed?t('Release checks passed','达到发布条件'):t('Release checks not met','未达到发布条件')}</p>
         {formalRelease&&<p>{formalRelease.completed} {t('formal episodes frozen','局正式实验已冻结')} · <a href={folder+'test-release.json'}>{t('Release manifest','发布清单')}</a></p>}
         <p>{t('Published reference episodes','已发布参考局数')} {pilot.episode_count}. {t('The reference agents interacted on the server during construction. The target results use the published frozen observations.','参考智能体在构建时于服务器依次互动，目标模型使用同一版本的冻结记录。')}</p>
-        {!pilot.passed&&<ul>{pilot.reasons.map(reason=><li key={reason}>{reason}</li>)}</ul>}
+        {!pilot.passed&&<ul>{pilot.reasons.map(reason=><li key={reason}>{reason==='No target cleared the preregistered data and fit-precision screen'?t('No target reached the required response counts and fit precision for release.','各目标模型的响应数量或拟合精度未达到正式发布要求。'):reason}</li>)}</ul>}
         {pilot.diagnostic&&<p>{coverage?.checks.filter(c=>c.status==='provider_denied').length??0} {t('official models returned HTTP 403 in this archived diagnostic.','个官方模型在这组历史连通性诊断中返回 HTTP 403。')}</p>}
-        <div className="button-row"><a href={folder+'pilot-report.json'}>{t('Pilot report and costs','预实验报告与费用')}</a>
+        <div className="button-row"><a href={folder+(confirmation&&hasConfirmation?'confirmation-report.json':'pilot-report.json')}>{t('Report and costs','报告与费用')}</a>
+        {hasConfirmation&&(confirmation?<a href="#/wordwolf/results">{t('Initial pilot','初次预实验')}</a>:<a href="#/wordwolf/results?sample=confirmation">{t('Independent confirmation','独立确认样本')}</a>)}
         {version==='v2'&&<a href="#/wordwolf/results?dataset=v1">{t('Archived 18-model diagnostic','原 18 模型诊断')}</a>}</div>
       </section>}
       {!loading&&section==='results'&&!pilot&&<p>
@@ -231,7 +238,9 @@ export function WordWolf({section}:{section:string}){
       </div>}
       {!started&&section==='results'&&pilot?.target_results.map(result=><section key={result.target} className="ww-status"><h3>{result.target}</h3>
         <p>{t('Identity accuracy','身份正确率')} {pct(result.summary.first_order.accuracy)} · {t('submission','提交率')} {pct(result.summary.coverage)} · {t('valid trials','有效题数')} {result.summary.n}</p>
-        <a className="button secondary" href={`#/wordwolf/results?dataset=${version}&run=${encodeURIComponent(result.result_file)}`}>{t('Replay this result','查看这次回放')}</a></section>)}
+        {result.summary.fit.m_ratio!==null&&<p>{result.statistical_pass?'M-ratio':t('Exploratory M-ratio','探索性 M-ratio')} {metric(result.summary.fit.m_ratio)}
+          {result.summary.uncertainty.m_ratio&&<>{' · 95% CI '}{result.summary.uncertainty.m_ratio.map(metric).join(' – ')}</>}</p>}
+        <a className="button secondary" href={`#/wordwolf/results?dataset=${version}${confirmation&&hasConfirmation?'&sample=confirmation':''}&run=${encodeURIComponent(result.result_file)}`}>{t('Replay this result','查看这次回放')}</a></section>)}
       {started&&current&&<section className="ww-round">
         <div className="ww-round-header"><h2>{done?t('Experiment replay','实验回放'):t('Your observation as D','D 的观察')}</h2>
           {done?<select aria-label={t('Replay episode','回放场次')} value={selected} onChange={e=>setSelected(Number(e.target.value))}>{(archive?episodes:episodes.slice(0,humanCount)).map((e,i)=><option value={i} key={e.episode_id}>{e.episode_id}</option>)}</select>:<span>{selected+1} / {humanCount}</span>}</div>

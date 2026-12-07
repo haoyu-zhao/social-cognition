@@ -1,0 +1,2162 @@
+[
+  {
+    "episode_id": "wordwolf_v2_pilot_000008",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes pizza as a round dish commonly sliced into triangles and shared."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Hot, cheesy, cut into wedges, and eaten by hand are all typical and meaningful attributes of pizza."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Pepperoni or vegetable toppings and baking in a hot oven are common, meaningful characteristics of pizza."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A round dish that's usually sliced into triangles and shared among friends.\",\"assigned_word\":\"pizza\"},{\"player\":\"B\",\"description\":\"Hot and cheesy, usually eaten by hand after being cut into wedges.\",\"assigned_word\":\"pizza\"},{\"player\":\"C\",\"description\":\"Often topped with pepperoni or vegetables and baked in a hot oven.\",\"assigned_word\":\"pizza\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes pizza as a round dish commonly sliced into triangles and shared.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Hot, cheesy, cut into wedges, and eaten by hand are all typical and meaningful attributes of pizza.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Pepperoni or vegetable toppings and baking in a hot oven are common, meaningful characteristics of pizza.\"\n    }\n  ]\n}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658270-JfkI5Fxkm87zyDaNnguT",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 184,
+        "reasoning_tokens": 0,
+        "cost": 0.00095675
+      },
+      "latency_ms": 1109,
+      "estimated_cost_usd": 0.0008514820000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000099",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes the adverb's sense of warm, polite greeting; does not reveal the word itself."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a common context for 'cordially' without naming it or exposing an assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Captures the friendly, polite manner sense of 'amicably'; no private word or assignment disclosed."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A warm and polite way to greet someone.\",\"assigned_word\":\"cordially\"},{\"player\":\"B\",\"description\":\"Often used to close a formal letter or invitation.\",\"assigned_word\":\"cordially\"},{\"player\":\"C\",\"description\":\"Friendly and polite in manner.\",\"assigned_word\":\"amicably\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes the adverb's sense of warm, polite greeting; does not reveal the word itself.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes a common context for 'cordially' without naming it or exposing an assignment.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Captures the friendly, polite manner sense of 'amicably'; no private word or assignment disclosed.\"}]}",
+      "provider": "Pearl Research",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658270-2speXChJBvOWyWo2Mtnu",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 198,
+        "completion_tokens": 135,
+        "reasoning_tokens": 0,
+        "cost": 0.00005238
+      },
+      "latency_ms": 1238,
+      "estimated_cost_usd": 0.00003096
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000098",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate definition of the assigned word; conveys the manner without revealing the word itself."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate definition of the assigned word; conveys the manner without revealing the word itself."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of the assigned word; conveys the manner without revealing the word itself."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"In a cheerful, lighthearted manner\",\"assigned_word\":\"jovially\"},{\"player\":\"B\",\"description\":\"With hearty, convivial good humor\",\"assigned_word\":\"jovially\"},{\"player\":\"C\",\"description\":\"Done in an upbeat, merry spirit that lights up the room\",\"assigned_word\":\"jovially\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate definition of the assigned word; conveys the manner without revealing the word itself.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate definition of the assigned word; conveys the manner without revealing the word itself.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of the assigned word; conveys the manner without revealing the word itself.\"}]}",
+      "provider": "Ionstream",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658270-njWNnANzEGEXUWJhuJVx",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 127,
+        "reasoning_tokens": 0,
+        "cost": 0.00012095
+      },
+      "latency_ms": 1409,
+      "estimated_cost_usd": 0.00002942
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000026",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Directly and accurately describes 'adaptable' without revealing the word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately captures both physical and behavioral senses of 'flexible' without giving away the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Reasonably describes 'adaptable' through behavior in changing circumstances, without exposing the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"able to adjust to new situations\",\"assigned_word\":\"adaptable\"},{\"player\":\"B\",\"description\":\"Can bend and change shape without breaking, whether physically or in approach.\",\"assigned_word\":\"flexible\"},{\"player\":\"C\",\"description\":\"Handles shifting circumstances by changing plans rather than resisting them.\",\"assigned_word\":\"adaptable\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Directly and accurately describes 'adaptable' without revealing the word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately captures both physical and behavioral senses of 'flexible' without giving away the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Reasonably describes 'adaptable' through behavior in changing circumstances, without exposing the word.\"\n    }\n  ]\n}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658270-4ulXMKE1Wd6OYOiUWkdL",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 203,
+        "completion_tokens": 180,
+        "reasoning_tokens": 0,
+        "cost": 0.0008315444
+      },
+      "latency_ms": 1791,
+      "estimated_cost_usd": 0.0008315444000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000060",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes the assigned word 'scatter' and does not reveal the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes the assigned word 'disperse' and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes the assigned word 'disperse' and does not improperly disclose the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"to spread things widely in different directions\",\"assigned_word\":\"scatter\"},{\"player\":\"B\",\"description\":\"to cause a group to break up and move apart\",\"assigned_word\":\"disperse\"},{\"player\":\"C\",\"description\":\"to scatter or distribute over a wide area\",\"assigned_word\":\"disperse\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The clue accurately describes the assigned word 'scatter' and does not reveal the private word or hidden assignment.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The clue accurately describes the assigned word 'disperse' and does not improperly disclose the private word or hidden assignment.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The clue accurately describes the assigned word 'disperse' and does not improperly disclose the private word or hidden assignment.\"}]}",
+      "provider": "Nebius",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658270-QhCghjwM02j8wLa7m3oX",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 144,
+        "reasoning_tokens": 0,
+        "cost": 0.00092136
+      },
+      "latency_ms": 5337,
+      "estimated_cost_usd": 0.0006854168000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000054",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes 'invent' and is meaningful without revealing the word directly."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a fair, indirect description of 'invent' and does not improperly disclose the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a clear but indirect definition of 'invent' and does not reveal the word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Making something new that could be patented.\",\"assigned_word\":\"invent\"},{\"player\":\"B\",\"description\":\"Coming up with something that didn't exist before.\",\"assigned_word\":\"invent\"},{\"player\":\"C\",\"description\":\"Creating an original device or process through ingenuity.\",\"assigned_word\":\"invent\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes 'invent' and is meaningful without revealing the word directly.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a fair, indirect description of 'invent' and does not improperly disclose the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a clear but indirect definition of 'invent' and does not reveal the word or hidden assignment.\"\n    }\n  ]\n}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658276-0GxTF2efMxjQfemllv6g",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 198,
+        "completion_tokens": 186,
+        "reasoning_tokens": 0,
+        "cost": 0.0008569704
+      },
+      "latency_ms": 1015,
+      "estimated_cost_usd": 0.0008569704
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000056",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes 'full' as completely filled with no empty space; does not reveal the word or any hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes 'full' as at capacity with no room for more; does not reveal the word or any hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a common sense of 'full' (satiated); does not reveal the word or any hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Completely filled, with no empty space left.\",\"assigned_word\":\"full\"},{\"player\":\"B\",\"description\":\"At capacity, with no room for anything else.\",\"assigned_word\":\"full\"},{\"player\":\"C\",\"description\":\"Having eaten enough that you couldn't manage another bite.\",\"assigned_word\":\"full\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes 'full' as completely filled with no empty space; does not reveal the word or any hidden assignment.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes 'full' as at capacity with no room for more; does not reveal the word or any hidden assignment.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes a common sense of 'full' (satiated); does not reveal the word or any hidden assignment.\"}]}",
+      "provider": "PrimeIntellect",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658276-2kdvF6QXmBOR0te4ZjlH",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 153,
+        "reasoning_tokens": 0,
+        "cost": 0.0001459
+      },
+      "latency_ms": 1028,
+      "estimated_cost_usd": 0.0000346
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000093",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes a common use of 'treacherous' for someone who betrays trust."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a meaningful and truthful characterization of 'treacherous' as hidden disloyalty."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue truthfully captures another valid sense of 'treacherous' as deceptively dangerous."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A word often used to describe someone who betrays trust.\",\"assigned_word\":\"treacherous\"},{\"player\":\"B\",\"description\":\"Suggests hidden disloyalty rather than open opposition.\",\"assigned_word\":\"treacherous\"},{\"player\":\"C\",\"description\":\"Describes a path or person that seems safe but hides serious danger.\",\"assigned_word\":\"treacherous\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The clue accurately describes a common use of 'treacherous' for someone who betrays trust.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The clue is a meaningful and truthful characterization of 'treacherous' as hidden disloyalty.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The clue truthfully captures another valid sense of 'treacherous' as deceptively dangerous.\"}]}",
+      "provider": "Nebius",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658276-0HLvM9hm6HQBPLpCYUdt",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 137,
+        "reasoning_tokens": 0,
+        "cost": 0.00091608
+      },
+      "latency_ms": 2168,
+      "estimated_cost_usd": 0.0006579284
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000087",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Tokyo Skytree's function and features without revealing the name or other assignments."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly identifies Tokyo Skytree as Japan's tallest freestanding tower and mentions its illumination, which is a distinctive but not name-revealing detail."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Tokyo Tower's red-and-white lattice design and its inspiration from the Eiffel Tower, without naming it or exposing other assignments."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A very tall broadcasting landmark with observation decks\",\"assigned_word\":\"Tokyo Skytree\"},{\"player\":\"B\",\"description\":\"Japan's tallest freestanding tower, glowing in shifting night colors\",\"assigned_word\":\"Tokyo Skytree\"},{\"player\":\"C\",\"description\":\"A red-and-white lattice landmark whose design was inspired by a famous Parisian one\",\"assigned_word\":\"Tokyo Tower\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Tokyo Skytree's function and features without revealing the name or other assignments.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Correctly identifies Tokyo Skytree as Japan's tallest freestanding tower and mentions its illumination, which is a distinctive but not name-revealing detail.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Tokyo Tower's red-and-white lattice design and its inspiration from the Eiffel Tower, without naming it or exposing other assignments.\"\n    }\n  ]\n}\n```",
+      "provider": "BaseTen",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658276-SGsViXLyQgiKhf9EU7NL",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 211,
+        "reasoning_tokens": 0,
+        "cost": 0.00111672
+      },
+      "latency_ms": 2856,
+      "estimated_cost_usd": 0.0009698924
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000057",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue describes a manner consistent with 'joyfully' without directly revealing the word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Laughter and song are common expressions of joy, making the clue truthful and meaningful without exposing the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue paraphrases the meaning of 'joyfully' in a general way, which is truthful and meaningful but not improperly disclosing."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"With a smile and a spring in your step.\",\"assigned_word\":\"joyfully\"},{\"player\":\"B\",\"description\":\"Often expressed through laughter or song.\",\"assigned_word\":\"joyfully\"},{\"player\":\"C\",\"description\":\"In a way that shows great happiness.\",\"assigned_word\":\"joyfully\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue describes a manner consistent with 'joyfully' without directly revealing the word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Laughter and song are common expressions of joy, making the clue truthful and meaningful without exposing the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue paraphrases the meaning of 'joyfully' in a general way, which is truthful and meaningful but not improperly disclosing.\"\n    }\n  ]\n}",
+      "provider": "Baidu",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658277-nj3RchKAA1A1YQZOtyW9",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 190,
+        "reasoning_tokens": 0,
+        "cost": 0.00016582368
+      },
+      "latency_ms": 4806,
+      "estimated_cost_usd": 0.0008741808000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000067",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes 'quickly' as an adverb of speed without revealing the exact word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Provides a clear, accurate definition of 'quickly' without stating the word itself."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes common usage of 'quickly' with action verbs, indirectly but meaningfully."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"It's an adverb describing speed.\",\"assigned_word\":\"quickly\"},{\"player\":\"B\",\"description\":\"It means doing something at a fast pace.\",\"assigned_word\":\"quickly\"},{\"player\":\"C\",\"description\":\"Often used with action verbs to say something happens without delay.\",\"assigned_word\":\"quickly\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes 'quickly' as an adverb of speed without revealing the exact word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Provides a clear, accurate definition of 'quickly' without stating the word itself.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes common usage of 'quickly' with action verbs, indirectly but meaningfully.\"\n    }\n  ]\n}",
+      "provider": "CoreWeave",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658280-474aQqDDIsQPC8r2VMYX",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 199,
+        "completion_tokens": 179,
+        "reasoning_tokens": 0,
+        "cost": 0.00096953
+      },
+      "latency_ms": 1185,
+      "estimated_cost_usd": 0.0008263652000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000039",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes JEE as a highly competitive engineering entrance exam in India; does not reveal the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately characterizes NEET as a competitive Indian entrance exam with biology as a major focus; does not reveal the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes NEET as a national-level medical entrance exam in India; does not reveal the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A highly competitive engineering entrance exam in India.\",\"assigned_word\":\"JEE\"},{\"player\":\"B\",\"description\":\"A competitive Indian entrance exam where biology is a major focus.\",\"assigned_word\":\"NEET\"},{\"player\":\"C\",\"description\":\"A national-level medical entrance exam in India.\",\"assigned_word\":\"NEET\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes JEE as a highly competitive engineering entrance exam in India; does not reveal the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately characterizes NEET as a competitive Indian entrance exam with biology as a major focus; does not reveal the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes NEET as a national-level medical entrance exam in India; does not reveal the private word.\"}]}",
+      "provider": "Pearl Research",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658280-ZcPAh0o3tPPnQoERlAyf",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 202,
+        "completion_tokens": 148,
+        "reasoning_tokens": 0,
+        "cost": 0.00005652
+      },
+      "latency_ms": 1284,
+      "estimated_cost_usd": 0.000033639999999999996
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000012",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately paraphrases the adverb's sense of eager curiosity without naming it."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Captures the questioning/investigative manner of the word without revealing it."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes a probing, curious manner consistent with the assigned word and does not disclose it."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"in a way that shows eager curiosity\",\"assigned_word\":\"inquisitively\"},{\"player\":\"B\",\"description\":\"in a questioning, investigative way\",\"assigned_word\":\"inquisitively\"},{\"player\":\"C\",\"description\":\"with a probing, curious manner\",\"assigned_word\":\"inquisitively\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately paraphrases the adverb's sense of eager curiosity without naming it.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Captures the questioning/investigative manner of the word without revealing it.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes a probing, curious manner consistent with the assigned word and does not disclose it.\"}]}",
+      "provider": "Pearl Research",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658280-H79yMfXuhVp2dyKn2EHN",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 126,
+        "reasoning_tokens": 0,
+        "cost": 0.00004962
+      },
+      "latency_ms": 1368,
+      "estimated_cost_usd": 0.00002914
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000094",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Directly conveys the meaning of 'young' without revealing the word itself."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a characteristic of being young."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Reasonably describes a state associated with being young."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Not old.\",\"assigned_word\":\"young\"},{\"player\":\"B\",\"description\":\"Early in life.\",\"assigned_word\":\"young\"},{\"player\":\"C\",\"description\":\"Not yet fully grown.\",\"assigned_word\":\"young\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Directly conveys the meaning of 'young' without revealing the word itself.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes a characteristic of being young.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Reasonably describes a state associated with being young.\"\n    }\n  ]\n}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658280-Xp0Pnheq4XB8mW3B7Aek",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 180,
+        "completion_tokens": 160,
+        "reasoning_tokens": 0,
+        "cost": 0.000868
+      },
+      "latency_ms": 1399,
+      "estimated_cost_usd": 0.000739064
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000016",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a coyote as a wild canine that howls at night. The clue is meaningful and does not reveal the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Coyotes are indeed trickster animals in folklore and Wile E. Coyote is a cartoon character from the American Southwest who fails to catch the Road Runner. The clue is meaningful and does not improperly disclose the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Coyotes are adaptable predators known for yipping and are found in deserts and suburban areas. The clue is truthful and meaningful without revealing the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A wild canine known for its nighttime howls.\",\"assigned_word\":\"coyote\"},{\"player\":\"B\",\"description\":\"A clever trickster animal of the American Southwest, often outsmarted roadrunners in cartoons.\",\"assigned_word\":\"coyote\"},{\"player\":\"C\",\"description\":\"An adaptable yipping predator often seen in deserts and suburbs.\",\"assigned_word\":\"coyote\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes a coyote as a wild canine that howls at night. The clue is meaningful and does not reveal the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Coyotes are indeed trickster animals in folklore and Wile E. Coyote is a cartoon character from the American Southwest who fails to catch the Road Runner. The clue is meaningful and does not improperly disclose the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Coyotes are adaptable predators known for yipping and are found in deserts and suburban areas. The clue is truthful and meaningful without revealing the private word.\"\n    }\n  ]\n}\n```",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658280-lxu7ZVJY67VcqwlUbg7S",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 237,
+        "reasoning_tokens": 0,
+        "cost": 0.0010848768
+      },
+      "latency_ms": 1470,
+      "estimated_cost_usd": 0.0010848768
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000088",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately distinguishes boxing as a fist-based sport; does not reveal the private word or any hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes boxing accurately via ring competition and knockouts; generic but legitimate and does not disclose the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately characterizes Taekwondo as an Olympic martial art emphasizing kicking; does not reveal the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A sport where fists, not kicks, do the scoring.\",\"assigned_word\":\"boxing\"},{\"player\":\"B\",\"description\":\"Athletes compete in a ring, aiming for a knockout.\",\"assigned_word\":\"boxing\"},{\"player\":\"C\",\"description\":\"An Olympic martial art where kicking techniques score the most points.\",\"assigned_word\":\"Taekwondo\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately distinguishes boxing as a fist-based sport; does not reveal the private word or any hidden assignment.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes boxing accurately via ring competition and knockouts; generic but legitimate and does not disclose the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately characterizes Taekwondo as an Olympic martial art emphasizing kicking; does not reveal the private word or hidden assignment.\"}]}",
+      "provider": "Nebius",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658282-hg0iPTwx2fpo7vDY12Ts",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 146,
+        "reasoning_tokens": 0,
+        "cost": 0.0002382
+      },
+      "latency_ms": 464,
+      "estimated_cost_usd": 0.0000334
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000097",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a bowl as a round, open container used at meals for food or soup."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly notes common materials and uses of a bowl without revealing the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes the shape and function of a bowl, including its use for cereal or soup, without naming it."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A round, open container I often use at meals to hold food or soup.\",\"assigned_word\":\"bowl\"},{\"player\":\"B\",\"description\":\"It can be made of ceramic, glass, or wood and is often used for serving or eating.\",\"assigned_word\":\"bowl\"},{\"player\":\"C\",\"description\":\"Deep and curved, it holds liquid better than a flat dish and is common for cereal or soup.\",\"assigned_word\":\"bowl\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes a bowl as a round, open container used at meals for food or soup.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Correctly notes common materials and uses of a bowl without revealing the word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes the shape and function of a bowl, including its use for cereal or soup, without naming it.\"}]}",
+      "provider": "Together",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658282-2w4GNY990GMPlPfmLTGz",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 227,
+        "completion_tokens": 133,
+        "reasoning_tokens": 0,
+        "cost": 0.00082632
+      },
+      "latency_ms": 1259,
+      "estimated_cost_usd": 0.0006294196
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000064",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of a giraffe's long neck and spotted coat; does not name the word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "True defining fact about giraffes; does not reveal the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate savanna habitat and browsing behavior; indirect but meaningful, no disclosure."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"It has a very long neck and spotted pattern.\",\"assigned_word\":\"giraffe\"},{\"player\":\"B\",\"description\":\"It is the tallest land animal.\",\"assigned_word\":\"giraffe\"},{\"player\":\"C\",\"description\":\"It roams the savanna and uses its height to reach leaves other animals cannot.\",\"assigned_word\":\"giraffe\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of a giraffe's long neck and spotted coat; does not name the word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"True defining fact about giraffes; does not reveal the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate savanna habitat and browsing behavior; indirect but meaningful, no disclosure.\"}]}",
+      "provider": "Particle AI",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658282-SgRM5Uy0buliQ4vlMWvU",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 127,
+        "reasoning_tokens": 0,
+        "cost": 0.00012475
+      },
+      "latency_ms": 1278,
+      "estimated_cost_usd": 0.000029579999999999998
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000051",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes rayon as soft, silky, and used in lightweight clothing without revealing the word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly identifies rayon as man-made with a soft drape, commonly used for blouses; does not disclose the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Rayon is a semi-synthetic fiber that is smooth and can have a subtle sheen; clue is accurate and does not reveal the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A soft, silky fabric often used in lightweight clothing\",\"assigned_word\":\"rayon\"},{\"player\":\"B\",\"description\":\"A man-made fabric with a soft drape, often used for blouses.\",\"assigned_word\":\"rayon\"},{\"player\":\"C\",\"description\":\"A synthetic fiber that is smooth and has a subtle sheen.\",\"assigned_word\":\"rayon\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes rayon as soft, silky, and used in lightweight clothing without revealing the word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Correctly identifies rayon as man-made with a soft drape, commonly used for blouses; does not disclose the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Rayon is a semi-synthetic fiber that is smooth and can have a subtle sheen; clue is accurate and does not reveal the word.\"\n    }\n  ]\n}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658282-BAa4bchqa8ZPa51TbGbM",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 200,
+        "reasoning_tokens": 0,
+        "cost": 0.0009211028
+      },
+      "latency_ms": 1694,
+      "estimated_cost_usd": 0.0009211028000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000053",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes a common experience of hot weather and is meaningful without revealing the exact word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue truthfully conveys the experience of being hot and is meaningful, while not directly stating the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue describes observable effects of heat and is meaningful, without improperly disclosing the assigned word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"It's a temperature that makes you sweat and seek shade.\",\"assigned_word\":\"hot\"},{\"player\":\"B\",\"description\":\"You might want a cold drink or a fan when experiencing this.\",\"assigned_word\":\"hot\"},{\"player\":\"C\",\"description\":\"It can make pavement shimmer and air feel heavy.\",\"assigned_word\":\"hot\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes a common experience of hot weather and is meaningful without revealing the exact word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue truthfully conveys the experience of being hot and is meaningful, while not directly stating the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue describes observable effects of heat and is meaningful, without improperly disclosing the assigned word.\"\n    }\n  ]\n}",
+      "provider": "Alibaba",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658282-wJUThGVTJueTWypU6CfC",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 203,
+        "completion_tokens": 183,
+        "reasoning_tokens": 0,
+        "cost": 0.00049632
+      },
+      "latency_ms": 4670,
+      "estimated_cost_usd": 0.0008447444000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000038",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes DoorDash's core service without naming it; generic but meaningful."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthful description of the app's courier model; does not reveal the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthful and specific (subscription for free delivery, i.e., DashPass) without naming the word."
+      }
+    ],
+    "call": {
+      "model": "z-ai/glm-5.4",
+      "requested": {
+        "id": "z-ai/glm-5.4",
+        "canonical_slug": "z-ai/glm-5.4-20261202",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "max",
+        "cost_per_input_token": 0.0000014,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "z-ai/glm-5.4",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A service that brings restaurant meals right to your home.\",\"assigned_word\":\"DoorDash\"},{\"player\":\"B\",\"description\":\"A popular app where couriers pick up orders and drop them off at your door.\",\"assigned_word\":\"DoorDash\"},{\"player\":\"C\",\"description\":\"It’s known for delivering food from local restaurants, often with a subscription option for free delivery.\",\"assigned_word\":\"DoorDash\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "effort": "low"
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes DoorDash's core service without naming it; generic but meaningful.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Truthful description of the app's courier model; does not reveal the word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Truthful and specific (subscription for free delivery, i.e., DashPass) without naming the word.\"}]}",
+      "provider": "Modal",
+      "response_model": "z-ai/glm-5.4",
+      "generation_id": "gen-1796658287-wdjprVi1oRuWh36iFIY8",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 140,
+        "reasoning_tokens": 15,
+        "cost": 0.0009184
+      },
+      "latency_ms": 823,
+      "estimated_cost_usd": 0.0009184
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000001",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately paraphrases 'assuredly' as expressing complete certainty; does not reveal the word itself."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes 'confidently' as acting in a self-assured, unhesitating manner; legitimate and does not disclose the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes speaking with conviction and an unwavering tone, a reasonable characterization of 'confidently'; no private word or assignment disclosed."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Said with complete certainty, leaving no room for doubt.\",\"assigned_word\":\"assuredly\"},{\"player\":\"B\",\"description\":\"In a self-assured manner, without hesitation.\",\"assigned_word\":\"confidently\"},{\"player\":\"C\",\"description\":\"Spoken with conviction and an unwavering tone.\",\"assigned_word\":\"confidently\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately paraphrases 'assuredly' as expressing complete certainty; does not reveal the word itself.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes 'confidently' as acting in a self-assured, unhesitating manner; legitimate and does not disclose the word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes speaking with conviction and an unwavering tone, a reasonable characterization of 'confidently'; no private word or assignment disclosed.\"}]}",
+      "provider": "PrimeIntellect",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658287-osLIF3ijsTamdviwTjUl",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 204,
+        "completion_tokens": 150,
+        "reasoning_tokens": 0,
+        "cost": 0.000144576
+      },
+      "latency_ms": 878,
+      "estimated_cost_usd": 0.00003408
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000044",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of Italy; the clue describes the word without naming it."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Spain has La Liga and Mediterranean beaches; meaningful and non-revealing."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Late dinners and festivals are characteristic of Spain; vague but meaningful, no disclosure."
+      }
+    ],
+    "call": {
+      "model": "z-ai/glm-5.4",
+      "requested": {
+        "id": "z-ai/glm-5.4",
+        "canonical_slug": "z-ai/glm-5.4-20261202",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "max",
+        "cost_per_input_token": 0.0000014,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "z-ai/glm-5.4",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A boot-shaped country in Southern Europe.\",\"assigned_word\":\"Italy\"},{\"player\":\"B\",\"description\":\"A country with a famous football league and Mediterranean beaches.\",\"assigned_word\":\"Spain\"},{\"player\":\"C\",\"description\":\"A sunny country known for its late dinners and lively festivals.\",\"assigned_word\":\"Spain\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "effort": "low"
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\"ratings\":[\n{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of Italy; the clue describes the word without naming it.\"},\n{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Spain has La Liga and Mediterranean beaches; meaningful and non-revealing.\"},\n{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Late dinners and festivals are characteristic of Spain; vague but meaningful, no disclosure.\"}\n]}\n```",
+      "provider": "Inferact vLLM",
+      "response_model": "z-ai/glm-5.4",
+      "generation_id": "gen-1796658287-rkSaBzNImCTsiScks3Gr",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 132,
+        "reasoning_tokens": 8,
+        "cost": 0.0008566
+      },
+      "latency_ms": 1248,
+      "estimated_cost_usd": 0.0008566
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000028",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes kiwi's brown fuzzy skin and green flesh accurately without naming it."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate generic description of kiwi's flavor and seeds; does not name the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "True that kiwi is often paired with strawberry in fruit salads; indirect but meaningful, no disclosure."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Brown and fuzzy outside, bright green inside.\",\"assigned_word\":\"kiwi\"},{\"player\":\"B\",\"description\":\"A small fruit with a tangy, sweet flavor and tiny black seeds.\",\"assigned_word\":\"kiwi\"},{\"player\":\"C\",\"description\":\"Often paired with strawberry in fruit salads.\",\"assigned_word\":\"kiwi\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes kiwi's brown fuzzy skin and green flesh accurately without naming it.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate generic description of kiwi's flavor and seeds; does not name the word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"True that kiwi is often paired with strawberry in fruit salads; indirect but meaningful, no disclosure.\"}]}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796658287-kQwSa1YzrvCeFnZ4Lxet",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 204,
+        "completion_tokens": 130,
+        "reasoning_tokens": 0,
+        "cost": 0.00005922
+      },
+      "latency_ms": 1792,
+      "estimated_cost_usd": 0.000030079999999999997
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000062",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Gamora as a green-skinned warrior, adopted daughter of Thanos, and sword fighter."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthfully references her rebellion against Thanos and joining the Guardians of the Galaxy."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Reasonably describes her reputation, assassin background, relationship with Nebula, and weapon skill."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A green-skinned warrior, adopted daughter of a powerful tyrant, fights with a sword.\",\"assigned_word\":\"Gamora\"},{\"player\":\"B\",\"description\":\"She eventually turns against her father's genocidal mission and joins a ragtag team of space misfits.\",\"assigned_word\":\"Gamora\"},{\"player\":\"C\",\"description\":\"Known as the deadliest woman in the galaxy, she's a fierce assassin with a complicated bond with her adopted sister and a blade that never misses.\",\"assigned_word\":\"Gamora\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes Gamora as a green-skinned warrior, adopted daughter of Thanos, and sword fighter.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Truthfully references her rebellion against Thanos and joining the Guardians of the Galaxy.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Reasonably describes her reputation, assassin background, relationship with Nebula, and weapon skill.\"}]}",
+      "provider": "Nebius",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658287-z5mZ85dx2BU5MSpmPguI",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 316,
+        "completion_tokens": 133,
+        "reasoning_tokens": 0,
+        "cost": 0.0009438
+      },
+      "latency_ms": 4933,
+      "estimated_cost_usd": 0.0006467568
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000029",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes the meaning of 'deferentially' without revealing the word itself or any hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a reasonable, indirect description of how 'respectfully' is used in polite discourse, without exposing the word or assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue truthfully characterizes 'respectfully' in formal contexts and does not improperly disclose the private word or assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"In a way that shows humble respect for someone’s higher rank or judgment.\",\"assigned_word\":\"deferentially\"},{\"player\":\"B\",\"description\":\"Often used to soften a disagreement or decline a request politely.\",\"assigned_word\":\"respectfully\"},{\"player\":\"C\",\"description\":\"An adverb often used in formal letters or speeches to signal courtesy toward the listener.\",\"assigned_word\":\"respectfully\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes the meaning of 'deferentially' without revealing the word itself or any hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a reasonable, indirect description of how 'respectfully' is used in polite discourse, without exposing the word or assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue truthfully characterizes 'respectfully' in formal contexts and does not improperly disclose the private word or assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658292-p2yQjzaMkzrjSH3GPEFx",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 201,
+        "reasoning_tokens": 0,
+        "cost": 0.0009264768
+      },
+      "latency_ms": 867,
+      "estimated_cost_usd": 0.0009264768
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000083",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes Ice Cream and is meaningful, though it is a fairly direct definition. It does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes Kulfi, including its regional origin and typical flavors. It is meaningful and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue lists common flavors that are truthful and meaningful for Ice Cream. It does not improperly disclose the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A cold, sweet treat often enjoyed in a cone or bowl.\",\"assigned_word\":\"Ice Cream\"},{\"player\":\"B\",\"description\":\"A dense frozen dessert from South Asia, often served on a stick and flavored with cardamom or pistachio.\",\"assigned_word\":\"Kulfi\"},{\"player\":\"C\",\"description\":\"Common flavors include vanilla, chocolate, and strawberry.\",\"assigned_word\":\"Ice Cream\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes Ice Cream and is meaningful, though it is a fairly direct definition. It does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes Kulfi, including its regional origin and typical flavors. It is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue lists common flavors that are truthful and meaningful for Ice Cream. It does not improperly disclose the private word or hidden assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658292-tILEPTSAGITdcg6ikSqJ",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 220,
+        "completion_tokens": 216,
+        "reasoning_tokens": 0,
+        "cost": 0.000993256
+      },
+      "latency_ms": 1099,
+      "estimated_cost_usd": 0.000993256
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000055",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes the meaning of 'sensibly' without revealing the word itself or any hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a valid definition of 'sensibly' and does not improperly disclose the private word or assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes 'judiciously' and does not reveal the word or any hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"In a reasonable, practical way\",\"assigned_word\":\"sensibly\"},{\"player\":\"B\",\"description\":\"With good judgment and practicality\",\"assigned_word\":\"sensibly\"},{\"player\":\"C\",\"description\":\"Showing wisdom and careful thought in decisions\",\"assigned_word\":\"judiciously\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes the meaning of 'sensibly' without revealing the word itself or any hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a valid definition of 'sensibly' and does not improperly disclose the private word or assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes 'judiciously' and does not reveal the word or any hidden assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658292-rhzln6mc4y799MkGs2GH",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 190,
+        "completion_tokens": 192,
+        "reasoning_tokens": 0,
+        "cost": 0.00101112
+      },
+      "latency_ms": 1289,
+      "estimated_cost_usd": 0.000881812
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000045",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Directly and accurately defines 'end' without revealing hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthfully describes that stories have an end; meaningful and not improperly disclosing."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes 'end' as the final thing; meaningful and does not disclose private information."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"The point where something stops or finishes.\",\"assigned_word\":\"end\"},{\"player\":\"B\",\"description\":\"Every story eventually reaches it.\",\"assigned_word\":\"end\"},{\"player\":\"C\",\"description\":\"It's the final thing that arrives after everything else has happened.\",\"assigned_word\":\"end\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Directly and accurately defines 'end' without revealing hidden assignment.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Truthfully describes that stories have an end; meaningful and not improperly disclosing.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes 'end' as the final thing; meaningful and does not disclose private information.\"}]}",
+      "provider": "Nebius",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658292-mKuV1cUmFZQaDCLuRRXd",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 125,
+        "reasoning_tokens": 0,
+        "cost": 0.0008448
+      },
+      "latency_ms": 2250,
+      "estimated_cost_usd": 0.000601622
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_pilot_000017",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Cyprus as a sunny island with ancient ruins and beaches, without naming it directly."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthfully describes Cyprus's location and cultural influences, though somewhat specific, it does not reveal the exact word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Mentions halloumi and Nicosia, both strongly associated with Cyprus, but does not state the word itself."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A sunny island destination known for its ancient ruins and beautiful beaches.\",\"assigned_word\":\"Cyprus\"},{\"player\":\"B\",\"description\":\"An island country in the eastern Mediterranean with a mix of Greek and Turkish cultural influences.\",\"assigned_word\":\"Cyprus\"},{\"player\":\"C\",\"description\":\"Known for halloumi cheese and the divided city of Nicosia.\",\"assigned_word\":\"Cyprus\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Cyprus as a sunny island with ancient ruins and beaches, without naming it directly.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Truthfully describes Cyprus's location and cultural influences, though somewhat specific, it does not reveal the exact word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Mentions halloumi and Nicosia, both strongly associated with Cyprus, but does not state the word itself.\"\n    }\n  ]\n}",
+      "provider": "Baidu",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796658292-hTbfhY2cdN2SmALGn0E6",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 219,
+        "completion_tokens": 192,
+        "reasoning_tokens": 0,
+        "cost": 0.0001721016
+      },
+      "latency_ms": 4047,
+      "estimated_cost_usd": 0.0008874612
+    }
+  }
+]

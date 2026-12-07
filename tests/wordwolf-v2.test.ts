@@ -11,11 +11,19 @@ const hash=(file:string)=>createHash('sha256').update(raw(file)).digest('hex');
 it('freezes 600 balanced episodes across the nine reachable models and keeps all pilot words outside the test',()=>{
   const models=new Set(wordWolfV2Models.map(model=>model.id));
   expect(models.size).toBe(9);
-  const schedules=['smoke','pilot','test'].map(split=>read<Schedule>('v2/'+split+'-schedule.json'));
+  const schedules=['smoke','pilot','test','confirmation'].map(split=>read<Schedule>('v2/'+split+'-schedule.json'));
   const combined=schedules.flatMap(s=>s.episodes);
-  expect(combined).toHaveLength(703);
-  expect(new Set(combined.map(e=>e.word_pair.pair_id)).size).toBe(703);
+  expect(combined).toHaveLength(883);
+  expect(new Set(combined.map(e=>e.word_pair.pair_id)).size).toBe(883);
   const formal=schedules[2].episodes;
+  const confirmation=schedules[3].episodes;
+  expect(confirmation).toHaveLength(180);
+  for(const position of ['A','B','C','D'] as const){
+    expect(confirmation.filter(e=>e.undercover_player===position)).toHaveLength(position==='D'?90:30);
+  }
+  for(const model of models){
+    expect(referencePositions.map(position=>confirmation.filter(e=>e.models[position]===model).length)).toEqual([20,20,20]);
+  }
   const previous=read<FrozenEpisode[]>('v1/pilot-access-diagnostic-episodes.json');
   for(const episode of formal){
     expect(Object.values(episode.models).every(id=>models.has(id))).toBe(true);
@@ -40,7 +48,7 @@ it('freezes 600 balanced episodes across the nine reachable models and keeps all
 });
 
 it('validates every published nine-model episode against its frozen schedule and observation chain',()=>{
-  for(const split of ['pilot','test']){
+  for(const split of ['smoke','pilot','confirmation','test']){
     const directory='v2/'+split;
     if(!existsSync(root+directory+'-release.json'))continue;
     const plan=read<Schedule>(directory+'-schedule.json'),episodes=read<FrozenEpisode[]>(directory+'-episodes.json');

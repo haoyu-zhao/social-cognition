@@ -8,14 +8,16 @@ import {wordWolfConfig,wordWolfV2Config,wordWolfV2Models,fixedPayoff,type Frozen
 const v2=process.argv.includes('--v2');
 const configuration=v2?wordWolfV2Config:wordWolfConfig;
 const root=`public/data/wordwolf/${configuration.version}`;
-const diagnostic=!process.argv.includes('--independent');
-const label=diagnostic?'pilot-access-diagnostic':'pilot';
+const confirmation=process.argv.includes('--confirmation');
+if (confirmation&&!v2) throw Error('Confirmation requires v2');
+const diagnostic=!confirmation&&!process.argv.includes('--independent');
+const label=confirmation?'confirmation':diagnostic?'pilot-access-diagnostic':'pilot';
 const path=`${root}/${label}-episodes.json`;
 const episodes:FrozenEpisode[]=JSON.parse(readFileSync(path,'utf8'));
 const sha=(file:string)=>createHash('sha256').update(readFileSync(file)).digest('hex');
 const officialGeneration=JSON.parse(readFileSync(`${root}/${label}-release.json`,'utf8'));
 if(sha(path)!==officialGeneration.episodes_sha256)throw Error('Pilot episode hash mismatch');
-const split:Split='pilot';
+const split:Split=confirmation?'confirmation':'pilot';
 if(episodes.some(e=>e.split!==split))throw Error('Non-pilot episodes cannot be evaluated by this script');
 const working=`.tools/wordwolf-${configuration.version}`;
 mkdirSync(working,{recursive:true});
@@ -45,7 +47,8 @@ const wilson=(n:number,correct:number)=>{
   const half=z*Math.sqrt((p*(1-p)+g/(4*n))/n)/(1+g/n);
   return [center-half,center+half];
 };
-for (const target of configuration.pilot_targets) {
+const targetList=confirmation?[wordWolfV2Config.confirmation_target]:configuration.pilot_targets;
+for (const target of targetList) {
   const found=roster.available.find(row=>row.id===target.id);
   if (!found || !available.has(target.id)) {skipped_targets.push({id:target.id,reason:access.checks.find(c=>c.id===target.id)?.status??'Unavailable'});continue;}
   const settings={...found,reasoning:target.reasoning as typeof found.reasoning};
@@ -57,7 +60,7 @@ for (const target of configuration.pilot_targets) {
   const rows=new Map<string,EvaluationRow>();
   spending+=bill(Object.values(state.calls).flat());
   let cursor=0;
-  await Promise.all(Array.from({length:v2?10:5},async()=>{
+  await Promise.all(Array.from({length:confirmation?20:v2?10:5},async()=>{
     while(cursor<episodes.length && spending<limit){
       const episode=episodes[cursor++];
       const row=await evaluateEpisode(episode,fixedPayoff,settings,async messages=>{
@@ -124,16 +127,16 @@ const flags=audited.flatMap(row=>(row.ratings as Rating[]).flatMap((rating,posit
   rating.truthful&&rating.meaningful&&!rating.discloses?[]:[{episode_id:row.episode_id,player:'ABC'[position],rating}]));
 const reasons:string[]=[];
 if(diagnostic)reasons.push('Provider-denied models prevented the complete official-roster pilot');
-if(episodes.length!==configuration.splits.pilot)reasons.push('Independent 100-episode pilot is incomplete');
+if(episodes.length!==(confirmation?wordWolfV2Config.splits.confirmation:configuration.splits.pilot))reasons.push('Independent sample is incomplete');
 if(!reports.some(report=>report.statistical_pass))reasons.push('No target cleared the preregistered data and fit-precision screen');
 if(audited.length<configuration.pilot_screen.minimum_semantic_audit_rows)reasons.push('Independent LLM review did not reach the planned audit size');
 if(flags.length>0)reasons.push('Semantic flags require review of the overall generation protocol');
 if(spending>=limit)reasons.push('Pilot budget stop reached');
-const report={passed:reasons.length===0,diagnostic,reasons,episode_count:episodes.length,
+const report={passed:reasons.length===0,diagnostic,confirmation,reasons,episode_count:episodes.length,
   pilot_sha256:sha(path),formal_schedule_sha256:sha(root+'/test-schedule.json'),
   review:{planned:selected.length,completed:audited.length,flags},target_results:reports,skipped_targets,
   generation:officialGeneration,cost_usd:spending,bayesian_status:'Awaiting identification and adequate groups',
   budget_projection_usd:officialGeneration.charge_usd*configuration.splits.test/episodes.length,
   budget_projection_note:'Extrapolation from observed generation only. The projection is scoped to the configured reference roster and excludes future target evaluation.'};
-save(root+'/pilot-report.json',report);
+save(root+(confirmation?'/confirmation-report.json':'/pilot-report.json'),report);
 console.log(JSON.stringify({passed:report.passed,reasons,n:episodes.length,review:report.review,cost_usd:spending}));

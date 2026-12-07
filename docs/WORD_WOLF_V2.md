@@ -11,3 +11,21 @@ The nine-model formal plan uses 588 triples from seven copies of all 84 unordere
 Run `python3 scripts/wordwolf-plan-v2.py` to reproduce the plan. Pass the OpenRouter credential as JSON via stdin to `scripts/wordwolf-generate.ts smoke --v2`, then `pilot --v2`. `scripts/wordwolf-pilot.ts --v2 --independent` evaluates the pilot under the fixed payoff. `scripts/wordwolf-generate.ts test --v2` requires the bound pilot report to pass. The reference call and target prompts are unchanged from the specified Word Wolf protocol. Existing model inference controls remain recorded with each request. Formal checkpoint files retain completed turns without rewriting the whole growing transcript log.
 
 The screening thresholds are identical to v1, including at least ten correct and ten incorrect judgments, ten of each action, at least 80% ratio bootstrap fitting coverage, and a width screen of 2.0 for the 95% M interval. These are release heuristics. A numerically identifiable M with a bootstrap interval may still be a useful exploratory estimate when the screening rule is not met. We keep the point estimate and confidence interval in the raw report and do not convert a constant policy into M=0.
+
+
+## Executed pilots and release decision
+
+The smoke test covered all nine retained model IDs with three sequential games and nine valid calls. The initial pilot used 100 games. A prospective confirmation used 180 different supplementary MASJV/MIT word pairs, selected by category from the structural reserve. Its pairs are disjoint from the 706-pair primary bank, including the 600 formal assignments. The pilot and confirmation used the same agent prompts, fixed payoff, and release criteria. The confirmation preselected only DeepSeek with low reasoning. Its source mix differs from the primary bank.
+
+| Sample | Target | Valid initial judgments | Valid commitments | Correct initial judgments | Submit | Withhold | d′ | Exploratory M (95% pair bootstrap interval) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Pilot | DeepSeek V4.1 Flash 1017, low reasoning | 100 | 100 | 92 | 91 | 9 | 2.793 | 1.073 (0.402–1.659) |
+| Pilot | Hy4 Flash, provider default | 100 | 99 | 91 | 96 | 3 | 3.225 | 1.160 (interval unavailable) |
+| Pilot | MiMo-V2.6-Pro, provider default | 84 | 82 | 78 | 80 | 2 | 3.287 | 1.006 (interval unavailable) |
+| Confirmation | DeepSeek V4.1 Flash 1017, low reasoning | 180 | 180 | 172 | 172 | 8 | 3.300 | 1.190 (0.674–1.774) |
+
+In the confirmation, DeepSeek submitted 168 of 172 correct judgments and 4 of 8 incorrect judgments. The optimiser returned an identifiable numerical fit, but eight errors and eight withholds both fell short of the preregistered minimum of ten. Hy4 and MiMo had too few valid commitments and too few withholds. The two DeepSeek samples are reported separately. The larger sample showed higher accuracy, so adding trials did not yield more mistakes or withholds. These data show selective submission in the tested context, with a low count of errors and withholds limiting precision and generalisation.
+
+A separate LLM judged 30 randomly selected transcripts in each sample. It flagged zero of 180 clues across those 60 transcripts on the recorded audit rubric. This is sampled LLM review. There has been no human validation. The three smoke games cost $0.00670. Generation, evaluation and review cost $0.33828 for the initial pilot and $0.35621 for the confirmation.
+
+The preregistered release gate remains closed. The final 600 pair assignments are frozen and unchanged, with no formal transcript generation or target evaluation. The source mix and difficulty of the pilot samples do not establish difficulty for the formal schedule. Run `scripts/wordwolf-generate.ts confirmation --v2` and `scripts/wordwolf-pilot.ts --v2 --confirmation` to reproduce the confirmation workflow from its published schedule, with completed calls reused from the checkpoint. Release reports bind the supplied sample and formal schedule by SHA-256.

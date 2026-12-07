@@ -59,6 +59,15 @@ def orient(triples, quotas, rng):
     raise ValueError("Could not orient the schedule")
 
 
+def original_blocks(models, count, rng):
+    rows=[]
+    for _ in range(count):
+        ordered=rng.sample(models,9)
+        offsets=[0,*rng.sample(range(1,9),2)]
+        rows.extend(tuple(ordered[(shift+j)%9] for j in offsets) for shift in range(9))
+    return rows
+
+
 def slots(split, rng):
     models = list(range(9))
     rng.shuffle(models)
@@ -77,6 +86,10 @@ def slots(split, rng):
         quotas = [Counter({m:66 if m in models[i*3:(i+1)*3] else 67 for m in models}) for i in range(3)]
         oriented = orient(triples, quotas, rng)
         undercover = {(p,m):11+int(m==models[i]) for i,p in enumerate(POSITIONS) for m in models}
+    elif split == "confirmation":
+        oriented = original_blocks(models,20,rng)
+        # 30 per reference position. Each model serves 10 times as undercover.
+        undercover = {(p,m):3+int(m in models[i*3:(i+1)*3]) for i,p in enumerate(POSITIONS) for m in models}
     else:
         blocks = []
         for _ in range(11):
@@ -91,7 +104,7 @@ def slots(split, rng):
 
 
 def plan(split, selected):
-    seed = SETTINGS["seed"] + {"smoke":1,"pilot":2,"test":3}[split]
+    seed = SETTINGS["seed"] + {"smoke":1,"pilot":2,"test":3,"confirmation":4}[split]
     rng = random.Random(seed)
     assignments = slots(split,rng)
     rng.shuffle(assignments)
@@ -153,11 +166,20 @@ def main():
     bank_raw = (BANK/"word-pairs.json").read_bytes()
     (OUT/"word-pairs.json").write_bytes(bank_raw)
     fingerprints["word-pairs.json"] = original.sha256(bank_raw).hexdigest()
+    eligible,_ = original.import_bank(reserve=280)
+    existing={p["pair_id"] for p in json.loads(bank_raw)}
+    reserve = original.stratified([pair for pair in eligible if pair["pair_id"] not in existing],
+                                 SETTINGS["splits"]["confirmation"],random.Random(SETTINGS["seed"]+99))
+    confirmation = plan("confirmation",reserve)
+    path = OUT / "confirmation-schedule.json"
+    original.save(path,confirmation)
+    fingerprints[path.name] = original.sha256(path.read_bytes()).hexdigest()
+    splits["confirmation"] = confirmation
     previous = json.loads((BANK/"bank-manifest.json").read_text())
     original.save(OUT/"bank-manifest.json", {
         **previous,"version":"v2","roster_version":SETTINGS["roster_version"],"reference_models":MODELS,
         "counts":{split:dict(value["balance"]["sources"]) for split,value in splits.items()},
-        "files":fingerprints,"split_policy":"Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets.",
+        "files":fingerprints,"split_policy":"Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets. Confirmation uses 180 MIT reserve pairs disjoint from the 706-word-pair bank and all planned assignments.",
     })
     print("v2 planned:", {k:v["balance"]["episodes"] for k,v in splits.items()},
           "formal pair co-occurrences:", set(splits["test"]["balance"]["cooccurrence"].values()))

@@ -4,9 +4,10 @@ import {fetchRoster,callRouter} from '../src/wordwolf/openrouter';
 import {generateEpisode,wordWolfConfig,wordWolfV2Config,wordWolfV2Models,type CallRecord,type Schedule,type ReferenceTurn,type Split} from '../src/wordwolf/protocol';
 
 const split=process.argv[2] as Split;
-if (!['smoke','pilot','test'].includes(split)) throw Error('Usage: wordwolf-generate.ts smoke|pilot|test');
+if (!['smoke','pilot','confirmation','test'].includes(split)) throw Error('Usage: wordwolf-generate.ts smoke|pilot|confirmation|test');
 const v2=process.argv.includes('--v2');
 const configuration=v2?wordWolfV2Config:wordWolfConfig;
+if (split==='confirmation' && !v2) throw Error('Confirmation requires v2');
 const root=`public/data/wordwolf/${configuration.version}`;
 const diagnostic=process.argv.includes('--available-only');
 if (diagnostic && split!=='pilot') throw Error('Access diagnostics can only use the pilot schedule');
@@ -24,16 +25,30 @@ const store=(path:string,value:unknown)=>{
 const schedulePath=`${root}/${split}-schedule.json`;
 const manifest=json<{files:Record<string,string>}>(root+'/bank-manifest.json');
 if (manifest.files[`${split}-schedule.json`]!==hash(schedulePath)) throw Error('Schedule hash mismatch');
-if (split==='test') {
-  const gate=json<{passed:boolean;pilot_sha256:string;formal_schedule_sha256:string}>(root+'/pilot-report.json');
-  if (!gate.passed || gate.pilot_sha256!==hash(root+'/pilot-episodes.json') ||
-      gate.formal_schedule_sha256!==hash(schedulePath)) throw Error('Independent pilot has not passed for this schedule');
+type Qualification={passed:boolean;reasons:string[];pilot_sha256:string;formal_schedule_sha256:string};
+if (split==='test'||split==='confirmation') {
+  const gate=json<Qualification>(root+'/pilot-report.json');
+  const formalPath=root+'/test-schedule.json';
+  if (gate.pilot_sha256!==hash(root+'/pilot-episodes.json') ||
+      gate.formal_schedule_sha256!==hash(formalPath)) throw Error('Pilot gate has mismatched source hashes');
+  if (!gate.passed && split==='test') {
+    if (!v2 || gate.reasons.length!==1 || !gate.reasons[0].includes('data and fit-precision')) {
+      throw Error('Independent pilot has not passed for this schedule');
+    }
+    const confirmation=json<Qualification>(root+'/confirmation-report.json');
+    if (!confirmation.passed||confirmation.pilot_sha256!==hash(root+'/confirmation-episodes.json')||
+      confirmation.formal_schedule_sha256!==hash(formalPath)) throw Error('Independent confirmation has not passed for this schedule');
+  }
+  if (split==='confirmation' && (gate.passed || gate.reasons.length!==1 || !gate.reasons[0].includes('data and fit-precision'))) {
+    throw Error('Confirmation is reserved for an otherwise clean pilot whose target counts/precision were insufficient');
+  }
 }
-const expected=configuration.splits[split];
+const expected=split==='confirmation'?wordWolfV2Config.splits.confirmation:configuration.splits[split];
 const schedule=json<Schedule>(schedulePath);
 if (schedule.episodes.length!==expected || new Set(schedule.episodes.map(row=>row.word_pair.pair_id)).size!==expected ||
   schedule.episodes.some(row=>new Set(Object.values(row.models)).size!==3)) throw Error('Invalid frozen schedule');
-for (const other of (['smoke','pilot','test'] as const).filter(s=>s!==split)) {
+const allSplits:Split[]=v2?['smoke','pilot','confirmation','test']:['smoke','pilot','test'];
+for (const other of allSplits.filter(s=>s!==split)) {
   const ids=new Set(json<Schedule>(`${root}/${other}-schedule.json`).episodes.map(row=>row.word_pair.pair_id));
   if (schedule.episodes.some(row=>ids.has(row.word_pair.pair_id))) throw Error('Splits overlap');
 }
@@ -66,7 +81,7 @@ if (existsSync(activeSchedule)) {
 }
 // Large runs checkpoint per episode instead of rewriting the entire growing
 // log after each API call. The small historical schemas are preserved.
-const perEpisode=v2&&split==='test';
+const perEpisode=v2&&(split==='test'||split==='confirmation');
 const checkpoints=`${working}/${outputName}-turns`;
 if (perEpisode) {
   mkdirSync(checkpoints,{recursive:true});
@@ -80,7 +95,7 @@ const completed=new Map();
 const failures: {episode_id:string;error:string}[]=[];
 const cost=(item:CallRecord)=>item.usage.cost??item.estimated_cost_usd??0;
 const costs=()=>Object.values(state.turns).flatMap(turns=>turns.flatMap(turn=>turn.attempts)).reduce((sum,call)=>sum+cost(call),0);
-const spendLimit=configuration.cost_stop_usd[split];
+const spendLimit=configuration.cost_stop_usd[split==='confirmation'?'pilot':split];
 let cursor=0;
 async function worker() {
   while (cursor<n && costs()<spendLimit) {
@@ -102,7 +117,7 @@ async function worker() {
     }
   }
 }
-await Promise.all(Array.from({length:split==='smoke'?3:v2?12:6},worker));
+await Promise.all(Array.from({length:split==='smoke'?3:v2?split==='test'?32:18:6},worker));
 const attempts=Object.values(state.turns).flatMap(turns=>turns.flatMap(turn=>turn.attempts));
 const failuresByModel=Object.fromEntries(roster.available.map(model=>[model.id,
   attempts.filter(call=>call.model===model.id&&call.error).map(call=>call.error)]));

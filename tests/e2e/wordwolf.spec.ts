@@ -43,3 +43,26 @@ test('replays actual pilot and inspects isolated reference requests',async({page
   await expect(page.locator('.wordwolf table').last().locator('tbody tr')).toHaveCount(18);
   await expect(page.locator('.wordwolf table').last().getByText('HTTP 403',{exact:true})).toHaveCount(9);
 });
+
+
+test('shows model results separately from keyless play and replays the disjoint confirmation',async({page})=>{
+  await page.goto('/#/play/meta');
+  await expect(page.getByRole('button',{name:'Play as D',exact:true})).toBeEnabled();
+  await expect(page.getByText(/OpenRouter key|Target model D|frozen episodes in this session/)).toHaveCount(0);
+  await expect(page.locator('input, select')).toHaveCount(0);
+  await page.getByRole('button',{name:'Play as D',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Submit or withhold?',exact:true})).toHaveCount(0);
+  await page.getByRole('button',{name:'Yes · Undercover',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Submit or withhold?',exact:true})).toBeVisible();
+
+  await page.goto('/#/wordwolf/results');
+  await expect(page.getByRole('heading',{name:'Initial pilot · v2',exact:true})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Replay this result',exact:true})).toHaveCount(3);
+  await page.getByRole('link',{name:'Independent confirmation',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Independent confirmation · v2',exact:true})).toBeVisible();
+  await expect(page.getByText(/Exploratory M-ratio 1.190/)).toBeVisible();
+  await page.getByRole('link',{name:'Replay this result',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Experiment replay',exact:true})).toBeVisible();
+  await expect(page.getByLabel('Replay episode',{exact:true}).locator('option')).toHaveCount(180);
+  await expect(page.getByLabel('Replay episode',{exact:true})).toHaveValue('0');
+});

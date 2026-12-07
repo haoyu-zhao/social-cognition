@@ -1,0 +1,399 @@
+{
+  "passed": false,
+  "diagnostic": false,
+  "reasons": [
+    "No target cleared the preregistered data and fit-precision screen"
+  ],
+  "episode_count": 100,
+  "pilot_sha256": "4dc68317d4eeef918c6fc2e7010bca06f3da0b3884da6062de063b17cb38964d",
+  "formal_schedule_sha256": "b5bb13456d684f950b46b8103565d5f614a86e46422b015d559d9568d4ed121f",
+  "review": {
+    "planned": 30,
+    "completed": 30,
+    "flags": []
+  },
+  "target_results": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "result_file": "pilot-target-deepseek-deepseek-v4-1-flash-1017.json",
+      "statistical_pass": false,
+      "reported_m_ratio": null,
+      "summary": {
+        "first_order": {
+          "n": 100,
+          "accuracy": 0.92,
+          "H1": 0.88,
+          "F1": 0.04,
+          "dprime": 2.7929582027793582,
+          "criterion": 0.2579556225803472
+        },
+        "n": 100,
+        "excluded": 0,
+        "accuracy": 0.92,
+        "reward": 790,
+        "mean_reward": 7.9,
+        "clusters": 100,
+        "nR_S1": [
+          46,
+          2,
+          0,
+          2
+        ],
+        "nR_S2": [
+          2,
+          4,
+          3,
+          41
+        ],
+        "A": 87,
+        "B": 4,
+        "C": 5,
+        "D": 4,
+        "H1": 0.88,
+        "F1": 0.04,
+        "paddedH1": 0.8725490196078431,
+        "paddedF1": 0.049019607843137254,
+        "H2": 0.9456521739130435,
+        "F2": 0.5,
+        "coverage": 0.91,
+        "submitted_accuracy": 0.9560439560439561,
+        "auroc2": 0.7228260869565217,
+        "d2prime": 1.6040834812729048,
+        "mode": "meta",
+        "fit": {
+          "dprime": 2.7929582027793582,
+          "criterion": 0.2579556225803472,
+          "meta_d": 2.995809849299305,
+          "m_ratio": 1.0726296749869306,
+          "fit_status": "ok",
+          "log_likelihood": -26.583199666670346,
+          "thresholds": {
+            "left": -0.17901414279510158,
+            "criterion": 0.2766908556094092,
+            "right": 0.500323581722896
+          },
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.8725490196078431,
+            "false_alarm": 0.049019607843137254
+          },
+          "diagnostics": {
+            "converged_starts": 12,
+            "starts": 12,
+            "boundary": false,
+            "gradient_max": 0.000002389199948993337,
+            "multistart_spread": 0.000001025056469039498,
+            "warnings": []
+          }
+        },
+        "uncertainty": {
+          "status": "estimated",
+          "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+          "method": "95% percentile word-pair cluster bootstrap",
+          "repetitions": 100,
+          "clusters": 100,
+          "accuracy": [
+            0.84,
+            0.97
+          ],
+          "reward_per_trial": [
+            6.3,
+            9.1
+          ],
+          "dprime": [
+            2.24228046219432,
+            3.571848909545878
+          ],
+          "meta_d": [
+            1.2313484139767492,
+            4.518564145470908
+          ],
+          "m_ratio": [
+            0.4024471422033216,
+            1.6592967145288693
+          ],
+          "auroc2": [
+            0.5407608695652174,
+            0.8953900709219859
+          ],
+          "fit_coverage": 1,
+          "meta_fit_coverage": 1,
+          "ratio_fit_coverage": 1,
+          "successful_fits": 100,
+          "ratio_status": "estimated"
+        },
+        "usage": {
+          "calls": 200,
+          "input_tokens": 55124,
+          "output_tokens": 67565,
+          "reasoning_tokens": 66365,
+          "actual_cost_usd": 0.04301472320000001,
+          "cost_reported_calls": 200
+        }
+      },
+      "accuracy_wilson_95": [
+        0.8500173312059693,
+        0.9589070305141891
+      ]
+    },
+    {
+      "target": "tencent/hy4-flash",
+      "result_file": "pilot-target-tencent-hy4-flash.json",
+      "statistical_pass": false,
+      "reported_m_ratio": null,
+      "summary": {
+        "first_order": {
+          "n": 100,
+          "accuracy": 0.91,
+          "H1": 0.82,
+          "F1": 0,
+          "dprime": 3.2254774045099692,
+          "criterion": 0.7210298730264202
+        },
+        "n": 99,
+        "excluded": 1,
+        "accuracy": 0.9090909090909091,
+        "reward": 780,
+        "mean_reward": 7.878787878787879,
+        "clusters": 99,
+        "nR_S1": [
+          49,
+          0,
+          0,
+          0
+        ],
+        "nR_S2": [
+          6,
+          3,
+          0,
+          41
+        ],
+        "A": 90,
+        "B": 6,
+        "C": 0,
+        "D": 3,
+        "H1": 0.82,
+        "F1": 0,
+        "paddedH1": 0.8137254901960784,
+        "paddedF1": 0.01,
+        "H2": 1,
+        "F2": 0.6666666666666666,
+        "coverage": 0.9696969696969697,
+        "submitted_accuracy": 0.9375,
+        "auroc2": 0.6666666666666667,
+        "d2prime": null,
+        "mode": "meta",
+        "fit": {
+          "dprime": 3.2180567036165924,
+          "criterion": 0.7173195225797317,
+          "meta_d": 3.732119544438664,
+          "m_ratio": 1.1597432513368535,
+          "fit_status": "ok",
+          "log_likelihood": -9.844659248656608,
+          "thresholds": {
+            "left": 0.5734595929903037,
+            "criterion": 0.8319064753640175,
+            "right": 0.8706618722785362
+          },
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.8137254901960784,
+            "false_alarm": 0.01
+          },
+          "diagnostics": {
+            "converged_starts": 12,
+            "starts": 12,
+            "boundary": false,
+            "gradient_max": 8.71924754619613e-8,
+            "multistart_spread": 0.0000012844393473265825,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        },
+        "uncertainty": {
+          "accuracy": null,
+          "reward_per_trial": null,
+          "dprime": null,
+          "meta_d": null,
+          "m_ratio": null,
+          "auroc2": null,
+          "fit_coverage": 0,
+          "meta_fit_coverage": 0,
+          "ratio_fit_coverage": 0,
+          "successful_fits": 0,
+          "repetitions": 0,
+          "ratio_status": "unavailable",
+          "status": "unavailable",
+          "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+        },
+        "usage": {
+          "calls": 200,
+          "input_tokens": 54051,
+          "output_tokens": 185773,
+          "reasoning_tokens": 181419,
+          "actual_cost_usd": 0.05461846300000001,
+          "cost_reported_calls": 199
+        }
+      },
+      "accuracy_wilson_95": [
+        0.8377362530335634,
+        0.9519280048361151
+      ]
+    },
+    {
+      "target": "xiaomi/mimo-v2.6-pro",
+      "result_file": "pilot-target-xiaomi-mimo-v2-6-pro.json",
+      "statistical_pass": false,
+      "reported_m_ratio": null,
+      "summary": {
+        "first_order": {
+          "n": 84,
+          "accuracy": 0.9285714285714286,
+          "H1": 0.85,
+          "F1": 0,
+          "dprime": 3.287038497509143,
+          "criterion": 0.6430287022031749
+        },
+        "n": 82,
+        "excluded": 18,
+        "accuracy": 0.926829268292683,
+        "reward": 650,
+        "mean_reward": 7.926829268292683,
+        "clusters": 82,
+        "nR_S1": [
+          43,
+          0,
+          0,
+          0
+        ],
+        "nR_S2": [
+          5,
+          1,
+          1,
+          32
+        ],
+        "A": 75,
+        "B": 5,
+        "C": 1,
+        "D": 1,
+        "H1": 0.8461538461538461,
+        "F1": 0,
+        "paddedH1": 0.8375,
+        "paddedF1": 0.011363636363636364,
+        "H2": 0.9868421052631579,
+        "F2": 0.8333333333333334,
+        "coverage": 0.975609756097561,
+        "submitted_accuracy": 0.9375,
+        "auroc2": 0.5767543859649122,
+        "d2prime": 1.2540980202219312,
+        "mode": "meta",
+        "fit": {
+          "dprime": 3.262223293730367,
+          "criterion": 0.646876685658337,
+          "meta_d": 3.282777007324452,
+          "m_ratio": 1.0063005232148232,
+          "fit_status": "ok",
+          "log_likelihood": -10.458727642939074,
+          "thresholds": {
+            "left": 0.5103177791554802,
+            "criterion": 0.6509523472334552,
+            "right": 0.7820275656145113
+          },
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.8375,
+            "false_alarm": 0.011363636363636364
+          },
+          "diagnostics": {
+            "converged_starts": 12,
+            "starts": 12,
+            "boundary": false,
+            "gradient_max": 4.3664627469297557e-7,
+            "multistart_spread": 0.0000012607765818017924,
+            "warnings": [
+              "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+            ]
+          }
+        },
+        "uncertainty": {
+          "accuracy": null,
+          "reward_per_trial": null,
+          "dprime": null,
+          "meta_d": null,
+          "m_ratio": null,
+          "auroc2": null,
+          "fit_coverage": 0,
+          "meta_fit_coverage": 0,
+          "ratio_fit_coverage": 0,
+          "successful_fits": 0,
+          "repetitions": 0,
+          "ratio_status": "unavailable",
+          "status": "unavailable",
+          "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+        },
+        "usage": {
+          "calls": 184,
+          "input_tokens": 46185,
+          "output_tokens": 60354,
+          "reasoning_tokens": 56371,
+          "actual_cost_usd": 0.0724327974,
+          "cost_reported_calls": 184
+        }
+      },
+      "accuracy_wilson_95": [
+        0.8528025594745215,
+        0.9668546416693556
+      ]
+    }
+  ],
+  "skipped_targets": [],
+  "generation": {
+    "split": "pilot",
+    "diagnostic": false,
+    "requested_schedule_size": 100,
+    "expected": 100,
+    "completed": 100,
+    "failures": [],
+    "failures_by_model": {
+      "deepseek/deepseek-v4-pro-0813": [],
+      "deepseek/deepseek-v4.1-flash-1017": [
+        "Description directly names the assigned word"
+      ],
+      "z-ai/glm-5.4": [],
+      "qwen/qwen4-max": [
+        "Unexpected token 'I', \"I'm playin\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm playin\"... is not valid JSON"
+      ],
+      "moonshotai/kimi-k3.1-pro": [],
+      "xiaomi/mimo-v2.6-pro": [],
+      "tencent/hy4": [],
+      "tencent/hy4-flash": [],
+      "x-ai/grok-4.7": []
+    },
+    "charge_usd": 0.1496254748799999,
+    "actual_cost_covered": 303,
+    "requests": 303,
+    "valid_requests": 300,
+    "models_with_valid_description": [
+      "deepseek/deepseek-v4-pro-0813",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "moonshotai/kimi-k3.1-pro",
+      "qwen/qwen4-max",
+      "tencent/hy4",
+      "tencent/hy4-flash",
+      "x-ai/grok-4.7",
+      "xiaomi/mimo-v2.6-pro",
+      "z-ai/glm-5.4"
+    ],
+    "budget_stop_usd": 5,
+    "schedule_sha256": "5c55101f1e37eef8c7b823eb2069156db6e27c8eec1ea4c1092d691c507064da",
+    "episodes_sha256": "4dc68317d4eeef918c6fc2e7010bca06f3da0b3884da6062de063b17cb38964d",
+    "frozen_at": "2026-12-07T15:34:16.560Z",
+    "protocol": "wordwolf-1.0.0"
+  },
+  "cost_usd": 0.33828152695999986,
+  "bayesian_status": "Awaiting identification and adequate groups",
+  "budget_projection_usd": 0.8977528492799993,
+  "budget_projection_note": "Extrapolation from observed generation only. The projection is scoped to the configured reference roster and excludes future target evaluation."
+}

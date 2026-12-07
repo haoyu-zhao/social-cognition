@@ -12,7 +12,7 @@ export const wordWolfV2Models = officialModels.filter(m=>!configV2.excluded_fami
 export const referencePositions = ['A', 'B', 'C'] as const;
 export type ReferencePosition = typeof referencePositions[number];
 export type Position = ReferencePosition | 'D';
-export type Split = 'smoke' | 'pilot' | 'test';
+export type Split = 'smoke' | 'pilot' | 'confirmation' | 'test';
 export const fixedPayoff: RewardCondition = {id:'fixed', correct:10, incorrect:-20, withhold:0};
 
 export type WordPair = {
