@@ -15,6 +15,9 @@
     },
     "confirmation": {
       "masjv": 180
+    },
+    "precision-pilot": {
+      "masjv": 432
     }
   },
   "size": 706,
@@ -29,7 +32,8 @@
     "pilot-schedule.json": "5c55101f1e37eef8c7b823eb2069156db6e27c8eec1ea4c1092d691c507064da",
     "test-schedule.json": "b5bb13456d684f950b46b8103565d5f614a86e46422b015d559d9568d4ed121f",
     "word-pairs.json": "0f9635db5494daa05613e226e0801e8c6f314e21244ea3a5faa3661182578dc0",
-    "confirmation-schedule.json": "d5e3b142fe522861d09c457363e8ac8384b8b3df2e73c11dd54414d98d5a7813"
+    "confirmation-schedule.json": "d5e3b142fe522861d09c457363e8ac8384b8b3df2e73c11dd54414d98d5a7813",
+    "precision-pilot-schedule.json": "8166d8be4842af63b934ed11d6b62fc874901888ce514c791846ad5c2426b3fe"
   },
   "roster_version": "wordwolf-roster-9",
   "reference_models": [
@@ -43,5 +47,5 @@
     "tencent/hy4-flash",
     "x-ai/grok-4.7"
   ],
-  "split_policy": "Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets. Confirmation uses 180 MIT reserve pairs disjoint from the 706-word-pair bank and all planned assignments."
+  "split_policy": "Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets. Confirmation uses 180 MIT reserve pairs disjoint from the 706-word-pair bank and all planned assignments. The precision pilot uses another 432 untouched MIT reserve pairs."
 }

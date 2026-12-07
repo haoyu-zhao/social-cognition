@@ -75,7 +75,7 @@ def import_bank(reserve=0):
         for index, item in enumerate(values["pairs"]):
             add([item.get("c"), item.get("m")], {"source": "masjv", "category": key,
                 "source_id": f"words.json#/{key}/pairs/{index}", "source_revision": MASJV, "license": "MIT"})
-    target = sum(CONFIG["splits"].values()) + reserve
+    target = len(pairs) if reserve is None else sum(CONFIG["splits"].values()) + reserve
     extra = stratified([p for p in pairs.values() if p["source"] == "masjv"], max(0, target-len(primary)),
                        random.Random(CONFIG["seed"] + 100))
     audit = {"source_files": files, "structural_rejections": dict(Counter((f'{r["source"]}:{r["reason"]}') for r in rejected)),

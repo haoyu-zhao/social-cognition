@@ -2,10 +2,14 @@
   "version":"v2",
   "roster_version":"wordwolf-roster-9",
   "seed":261208,
-  "splits":{"smoke":3,"pilot":100,"confirmation":180,"test":600},
+  "splits":{"smoke":3,"pilot":100,"confirmation":180,"precision-pilot":432,"test":600},
   "excluded_families":["OpenAI","Anthropic","Google"],
   "restriction_evidence":"data/wordwolf/v1/smoke-coverage.json",
   "confirmation_target":{"id":"deepseek/deepseek-v4.1-flash-1017","reasoning":"low"},
+  "precision_targets":[
+    {"id":"deepseek/deepseek-v4.1-flash-1017","reasoning":"low"},
+    {"id":"tencent/hy4-flash","reasoning":"provider-default"}
+  ],
   "pilot_targets":[
     {"id":"deepseek/deepseek-v4.1-flash-1017","reasoning":"low"},
     {"id":"tencent/hy4-flash","reasoning":"provider-default"},

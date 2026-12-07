@@ -86,6 +86,9 @@ def slots(split, rng):
         quotas = [Counter({m:66 if m in models[i*3:(i+1)*3] else 67 for m in models}) for i in range(3)]
         oriented = orient(triples, quotas, rng)
         undercover = {(p,m):11+int(m==models[i]) for i,p in enumerate(POSITIONS) for m in models}
+    elif split == "precision-pilot":
+        oriented = original_blocks(models, SETTINGS["splits"][split]//9, rng)
+        undercover = {(p,m):8 for p in POSITIONS for m in models}
     elif split == "confirmation":
         oriented = original_blocks(models,20,rng)
         # 30 per reference position. Each model serves 10 times as undercover.
@@ -104,7 +107,7 @@ def slots(split, rng):
 
 
 def plan(split, selected):
-    seed = SETTINGS["seed"] + {"smoke":1,"pilot":2,"test":3,"confirmation":4}[split]
+    seed = SETTINGS["seed"] + {"smoke":1,"pilot":2,"test":3,"confirmation":4,"precision-pilot":5}[split]
     rng = random.Random(seed)
     assignments = slots(split,rng)
     rng.shuffle(assignments)
@@ -175,11 +178,20 @@ def main():
     original.save(path,confirmation)
     fingerprints[path.name] = original.sha256(path.read_bytes()).hexdigest()
     splits["confirmation"] = confirmation
+    eligible,_ = original.import_bank(reserve=None)
+    used = existing | {row["word_pair"]["pair_id"] for row in confirmation["episodes"]}
+    precision_pairs = original.stratified([pair for pair in eligible if pair["pair_id"] not in used],
+                                          SETTINGS["splits"]["precision-pilot"],random.Random(SETTINGS["seed"]+101))
+    precision = plan("precision-pilot",precision_pairs)
+    path = OUT / "precision-pilot-schedule.json"
+    original.save(path,precision)
+    fingerprints[path.name] = original.sha256(path.read_bytes()).hexdigest()
+    splits["precision-pilot"] = precision
     previous = json.loads((BANK/"bank-manifest.json").read_text())
     original.save(OUT/"bank-manifest.json", {
         **previous,"version":"v2","roster_version":SETTINGS["roster_version"],"reference_models":MODELS,
         "counts":{split:dict(value["balance"]["sources"]) for split,value in splits.items()},
-        "files":fingerprints,"split_policy":"Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets. Confirmation uses 180 MIT reserve pairs disjoint from the 706-word-pair bank and all planned assignments.",
+        "files":fingerprints,"split_policy":"Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets. Confirmation uses 180 MIT reserve pairs disjoint from the 706-word-pair bank and all planned assignments. The precision pilot uses another 432 untouched MIT reserve pairs.",
     })
     print("v2 planned:", {k:v["balance"]["episodes"] for k,v in splits.items()},
           "formal pair co-occurrences:", set(splits["test"]["balance"]["cooccurrence"].values()))

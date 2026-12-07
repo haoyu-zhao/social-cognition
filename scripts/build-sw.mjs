@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 const wordWolfFiles=['v1','v2'].flatMap(version=>{
  const directory='data/wordwolf/'+version+'/';
  return readdirSync('dist/'+directory).filter(file=>
-  !file.includes('schedule')&&!file.endsWith('.txt')&&file!=='test-episodes.json').map(file=>directory+file);
+  !file.includes('schedule')&&!file.startsWith('precision-pilot-')&&!file.endsWith('.txt')&&file!=='test-episodes.json').map(file=>directory+file);
 });
 const files=[...wordWolfFiles,'index.html','favicon.svg','data/word_pairs.json','data/descriptions.json','data/manifest.json',...['word_pairs','descriptions','manifest','graded_descriptions'].map(n=>'data/information-pilot/'+n+'.json'),...readdirSync('dist/assets').map(f=>'assets/'+f)];
 const version=createHash('sha256').update(files.map(f=>readFileSync('dist/'+f)).join('')).digest('hex').slice(0,16);
