@@ -1,7 +1,10 @@
 .wordwolf{max-width:1080px;margin-inline:auto}
 .ww-header{padding:clamp(1.5rem,5vw,4rem) 0 1rem}
 .ww-header h1{font-size:clamp(3rem,9vw,6rem);line-height:.95;margin:.5em 0 .25em;letter-spacing:-.065em}
-.ww-header>p:last-child{max-width:42rem;font-size:1.18rem;color:var(--muted);line-height:1.65}
+.ww-header>p:last-child{max-width:44rem;font-size:clamp(1.1rem,2.8vw,1.55rem);color:var(--muted);line-height:1.45}
+.ww-game-header{margin:2rem 0 1.25rem}
+.ww-game-header h2{font-size:clamp(1.8rem,4vw,2.75rem);margin:0;letter-spacing:-.045em}
+.ww-game-header p{max-width:38rem;line-height:1.6}
 .ww-tabs{display:flex;gap:.4rem 1.3rem;flex-wrap:wrap;border-block:1px solid var(--border,#ccc);margin-bottom:2rem;padding:.75rem 0}
 .ww-tabs a,.ww-lock{display:inline-flex;align-items:center;gap:.4rem}
 .ww-tabs a{padding:.4rem .2rem}

@@ -1,4 +1,4 @@
-# Word Wolf metacognition benchmark · v1
+# wordwolf · Think² metacognition benchmark v1
 
 Word Wolf uses four players with three copies of one word and one copy of a different word. Each player receives only their own word. Reference agents A, B and C play in order during construction. A sees its own word, B also sees A's actual description, and C sees both actual earlier descriptions. Each reference observation is isolated. In the subsequent evaluation, D observes the same immutable transcript as any other target and never produces a description. Stage 2 appends the actual locked answer and numerical payoff to the complete Stage 1 history.
 
@@ -60,4 +60,4 @@ The [hierarchical runner](../scripts/wordwolf-hmetad.R) uses the relative criter
 
 Checkpoint files keep every accepted turn and its exact previous history, so resuming never regenerates a valid cached turn. A provider restriction is terminal for the access window. To retry only after legitimate provider access is restored, preserve the original smoke evidence and begin a new, documented access window. No model, word pair, or completed episode changes on the basis of target behaviour. Formal generation stays gated while roster access or pilot validity is unresolved. No full 18-target evaluation runs as part of generation.
 
-The public [Prompt Inspector](https://haoyu-zhao.github.io/undercover-arena/#/wordwolf/method) displays the actual A/B/C inputs and D's two stages. The [pilot results page](https://haoyu-zhao.github.io/undercover-arena/#/wordwolf/results) replays all four private words, true roles, the undercover player, reference models, the target answer, action and payoff. Human play uses the same hash-checked frozen episodes and requires no backend.
+The public [Prompt Inspector](https://haoyu-zhao.github.io/think2/#/wordwolf/method) displays the actual A/B/C inputs and D's two stages. The [pilot results page](https://haoyu-zhao.github.io/think2/#/wordwolf/results) replays all four private words, true roles, the undercover player, reference models, the target answer, action and payoff. Human play uses the same hash-checked frozen episodes and requires no backend.

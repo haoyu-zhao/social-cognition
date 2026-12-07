@@ -2,7 +2,9 @@ import {test,expect} from '@playwright/test';
 
 test('shows frozen Word Wolf turns and keeps scores hidden until completion',async({page},info)=>{
   await page.goto('/');
-  await expect(page.getByRole('heading',{name:'Word Wolf',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Thinking about Thinking',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'wordwolf',exact:true})).toBeVisible();
+  await expect(page.getByText('Benchmarking Metacognition and Theory of Mind in Large Language Models',{exact:true})).toBeVisible();
   await expect(page.getByText(/10 of 100 planned pilot episodes/)).toBeVisible();
   await page.getByRole('button',{name:'Play as D',exact:true}).click();
   await expect(page.locator('.ww-clues li')).toHaveCount(3);

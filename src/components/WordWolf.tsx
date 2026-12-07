@@ -161,8 +161,9 @@ export function WordWolf({section,defaultModel,keyFromSettings}:{
   const matching=pairs.filter(pair=>(!category||pair.category===category)&&
     `${pair.word_a} ${pair.word_b} ${pair.source_id}`.toLowerCase().includes(query.toLowerCase()));
   return <article className="page wordwolf">
-    <header className="ww-header"><p className="eyebrow">{t('FROZEN SOCIAL STIMULI · v1','冻结社会互动材料 · v1')}</p>
-      <h1>Word Wolf</h1><p>{t('Three agents speak in turn. A fourth judges their own identity and decides whether to submit.','三个参考智能体依次发言。第四位参与者判断自己的身份，再决定是否提交。')}</p>
+    <header className="ww-header">
+      <h1>Thinking about Thinking</h1>
+      <p className="ww-research-title">Benchmarking Metacognition and Theory of Mind in Large Language Models</p>
     </header>
     <nav className="ww-tabs" aria-label={t('Word Wolf pages','Word Wolf 页面')}>
       <a aria-current={!section||section==='play'?'page':undefined} href="#/play/meta"><FlaskConical size={16}/>{t('Play & evaluate','试玩与评测')}</a>
@@ -203,8 +204,12 @@ export function WordWolf({section,defaultModel,keyFromSettings}:{
           current.reference_turns.find(turn=>turn.player===position)?.attempts.find(call=>!call.error)?.request.messages??
             referenceMessages(current.reference_turns.find(turn=>turn.player===position)!.observation),null,2)}</pre></>}
       <p>{t('Individual estimates use the eight response-specific cells. Variable payoff uses the joint likelihood, with a separate criterion per payoff. The Bayesian workflow supports a relative Type-1 bias constraint and reports posterior intervals only when the data and diagnostics support them.','个体拟合使用八格计数。可变奖惩用联合似然，各奖惩条件有独立阈值。贝叶斯流程支持相对一型偏差约束，只在数据及诊断支持时报告后验区间。')}</p>
-      <p><a href="https://github.com/haoyu-zhao/undercover-arena/blob/main/docs/WORD_WOLF.md">{t('Source, sampling and estimation documentation','来源、抽样与拟合文档')}</a></p>
+      <p><a href="https://github.com/haoyu-zhao/think2/blob/main/docs/WORD_WOLF.md">{t('Source, sampling and estimation documentation','来源、抽样与拟合文档')}</a></p>
     </>:<>
+      <header className="ww-game-header">
+        <h2 translate="no">wordwolf</h2>
+        <p>{t('Three agents speak in turn. A fourth judges their own identity and decides whether to submit.','三个参考智能体依次发言。第四位参与者判断自己的身份，再决定是否提交。')}</p>
+      </header>
       {pilot&&<section className="ww-status"><h2>{pilot.passed?t('Pilot checks passed','预实验通过'):t('Pilot status','预实验状态')}</h2>
         <p>{pilot.episode_count} {pilot.diagnostic?t('of 100 planned pilot episodes completed under the current access restrictions','／100 局预实验在当前访问限制下完成'):t('independent pilot episodes generated','个独立预实验场次已生成')}. {pilot.passed?t('The 600-episode test uses a separate release.','600 局测试使用单独版本。'):t('Formal 600-episode generation is pending the official-roster and pilot checks.','正式 600 局须等待官方模型连通和预实验检查。')}</p>
         {!pilot.passed&&<p>{coverage?.checks.filter(c=>c.status==='provider_denied').length??0} {t('official models returned HTTP 403. This partial sample provides two observed action counts, with no supported precision estimate for M.','个官方模型返回 HTTP 403。这组部分样本可查看实际动作计数，M 的估计精度尚未确立。')}</p>}
