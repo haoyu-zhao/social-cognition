@@ -204,7 +204,7 @@ export function WordWolf({section,defaultModel,keyFromSettings}:{
           current.reference_turns.find(turn=>turn.player===position)?.attempts.find(call=>!call.error)?.request.messages??
             referenceMessages(current.reference_turns.find(turn=>turn.player===position)!.observation),null,2)}</pre></>}
       <p>{t('Individual estimates use the eight response-specific cells. Variable payoff uses the joint likelihood, with a separate criterion per payoff. The Bayesian workflow supports a relative Type-1 bias constraint and reports posterior intervals only when the data and diagnostics support them.','个体拟合使用八格计数。可变奖惩用联合似然，各奖惩条件有独立阈值。贝叶斯流程支持相对一型偏差约束，只在数据及诊断支持时报告后验区间。')}</p>
-      <p><a href="https://github.com/haoyu-zhao/think2/blob/main/docs/WORD_WOLF.md">{t('Source, sampling and estimation documentation','来源、抽样与拟合文档')}</a></p>
+      <p><a href="https://github.com/haoyu-zhao/social-cognition/blob/main/docs/WORD_WOLF.md">{t('Source, sampling and estimation documentation','来源、抽样与拟合文档')}</a></p>
     </>:<>
       <header className="ww-game-header">
         <h2 translate="no">wordwolf</h2>

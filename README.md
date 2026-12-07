@@ -71,9 +71,9 @@ Heavy builds, Python fits and Chromium runs were performed on `huawei-uk:~/under
 
 The [behavior-log investigation](docs/PROMPT_AND_CLUE_DIAGNOSIS.md) documents actual paired API comparisons, the clear-rule and disjoint-example prompt, and why improved task accuracy does not by itself identify M-ratio. Main stimuli and scoring remain frozen; development materials and historical prompt versions are explicit.
 
-## Think² · Thinking about Thinking
+## Social Cognition · Thinking about Thinking
 
-Thinking about Thinking benchmarks metacognition and theory of mind in large language models. The [Think² homepage](https://haoyu-zhao.github.io/think2/) presents the four-player wordwolf metacognition experiment. The previous project address and its published result links remain accessible.
+Thinking about Thinking benchmarks metacognition and theory of mind in large language models. The [Social Cognition homepage](https://haoyu-zhao.github.io/social-cognition/) presents the four-player wordwolf metacognition experiment. The previous project address and its published result links remain accessible.
 [Method, source versions and pilot results](docs/WORD_WOLF.md) document the
 licensed original word-pair import, balanced schedules, elicited sequential
 transcripts, access restrictions and reproducible metrics. Historical MINDFOLD
