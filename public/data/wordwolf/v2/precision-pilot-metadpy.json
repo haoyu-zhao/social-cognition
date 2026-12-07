@@ -1,0 +1,94 @@
+{
+  "oracle": "metadpy.mle.metad",
+  "version": "0.1.1",
+  "numpy": "1.26.4",
+  "scipy": "1.12.0",
+  "signature": "(data=None, nRatings=4, stimuli='Stimuli', accuracy='Accuracy', confidence='Confidence', within=None, between=None, subject=None, padAmount=None, nR_S1=None, nR_S2=None, s=1, padding=True, collapse=None, fncdf=<numba._DUFunc 'norm_cdf'>, fninv=<bound method rv_continuous.ppf of <scipy.stats._continuous_distns.norm_gen object at 0x71832016ad80>>, verbose=0)",
+  "padding": 0.25,
+  "nRatings": 2,
+  "s": 1,
+  "fixtures": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "nR_S1": [
+        208,
+        4,
+        1,
+        3
+      ],
+      "nR_S2": [
+        4,
+        1,
+        0,
+        208
+      ],
+      "expected_status": "ok",
+      "n": 429.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 3.986862751929741,
+        "meta_d": 3.6280064099411433,
+        "m_ratio": 0.9099902945455289,
+        "log_likelihood": -29.48720777801262,
+        "thresholds": {
+          "left": -0.14847813403519236,
+          "criterion": 0.041242519162890824,
+          "right": 0.09447134923240874
+        }
+      },
+      "oracle_status": "executed",
+      "absolute_differences": {
+        "dprime": 9.706253578656288e-10,
+        "meta_d": 5.8728149010534025e-08,
+        "m_ratio": 1.4508874102148184e-08
+      },
+      "browser_fit": {
+        "fit_status": "ok",
+        "dprime": 3.9868627529003664,
+        "meta_d": 3.6280064686692923,
+        "m_ratio": 0.909990309054403
+      }
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "nR_S1": [
+        215,
+        0,
+        1,
+        0
+      ],
+      "nR_S2": [
+        3,
+        0,
+        1,
+        210
+      ],
+      "expected_status": "ok",
+      "n": 430.0,
+      "padding": 0.25,
+      "reference": {
+        "dprime": 4.599271763818026,
+        "meta_d": 5.604101767915678,
+        "m_ratio": 1.2184758926407744,
+        "log_likelihood": -11.553456053480206,
+        "thresholds": {
+          "left": 0.15069441191647667,
+          "criterion": 0.19757056811582704,
+          "right": 0.5360186062206379
+        }
+      },
+      "oracle_status": "executed",
+      "absolute_differences": {
+        "dprime": 1.1271072963836559e-10,
+        "meta_d": 7.038782285917478e-07,
+        "m_ratio": 1.530710946884284e-07
+      },
+      "browser_fit": {
+        "fit_status": "ok",
+        "dprime": 4.599271763705315,
+        "meta_d": 5.604102471793906,
+        "m_ratio": 1.218476045711869
+      }
+    }
+  ]
+}

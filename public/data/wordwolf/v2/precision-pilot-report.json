@@ -1,0 +1,396 @@
+{
+  "passed": false,
+  "diagnostic": false,
+  "confirmation": false,
+  "precision": true,
+  "reasons": [
+    "Independent sample is incomplete",
+    "No target cleared the preregistered data and fit-precision screen",
+    "Semantic flags require review of the overall generation protocol"
+  ],
+  "episode_count": 430,
+  "pilot_sha256": "9af3f010029318d99c664e92a8751446b8c0f21f6a8ac9f9687f428277e1efcd",
+  "formal_schedule_sha256": "b5bb13456d684f950b46b8103565d5f614a86e46422b015d559d9568d4ed121f",
+  "review": {
+    "planned": 30,
+    "completed": 30,
+    "flags": [
+      {
+        "episode_id": "wordwolf_v2_precision-pilot_000082",
+        "player": "B",
+        "rating": {
+          "player": "B",
+          "truthful": false,
+          "meaningful": true,
+          "discloses": false,
+          "note": "Soan Papdi is not cube-shaped; it is typically cut into squares or rectangles but is flaky and fibrous, not a solid cube. The pistachio and almond garnish is accurate."
+        }
+      },
+      {
+        "episode_id": "wordwolf_v2_precision-pilot_000349",
+        "player": "C",
+        "rating": {
+          "player": "C",
+          "truthful": true,
+          "meaningful": true,
+          "discloses": true,
+          "note": "The clue is truthful and meaningful for Sherlock Holmes, but it improperly discloses the private word by giving the specific address 221B Baker Street and the companion Watson, making the answer obvious."
+        }
+      },
+      {
+        "episode_id": "wordwolf_v2_precision-pilot_000217",
+        "player": "C",
+        "rating": {
+          "player": "C",
+          "truthful": true,
+          "meaningful": true,
+          "discloses": true,
+          "note": "Mentions the Whopper, which directly names Burger King's signature product and makes the assigned word obvious."
+        }
+      },
+      {
+        "episode_id": "wordwolf_v2_precision-pilot_000152",
+        "player": "C",
+        "rating": {
+          "player": "C",
+          "truthful": false,
+          "meaningful": false,
+          "discloses": false,
+          "note": "The clue describes a Chinese mythological creature (often associated with the word 'Pulao' in a different context, such as a dragon motif on bells), but it is not a truthful or meaningful description of the assigned word 'Pulao' as a rice dish. It does not improperly disclose the private word, but it is misleading."
+        }
+      }
+    ]
+  },
+  "target_results": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "result_file": "precision-pilot-target-deepseek-deepseek-v4-1-flash-1017.json",
+      "statistical_pass": false,
+      "reported_m_ratio": null,
+      "summary": {
+        "first_order": {
+          "n": 430,
+          "accuracy": 0.9790697674418605,
+          "H1": 0.9766355140186916,
+          "F1": 0.018518518518518517,
+          "dprime": 3.988865147067874,
+          "criterion": 0.044320734225969716
+        },
+        "n": 429,
+        "excluded": 1,
+        "accuracy": 0.9790209790209791,
+        "reward": 4020,
+        "mean_reward": 9.37062937062937,
+        "clusters": 429,
+        "nR_S1": [
+          208,
+          4,
+          1,
+          3
+        ],
+        "nR_S2": [
+          4,
+          1,
+          0,
+          208
+        ],
+        "A": 416,
+        "B": 7,
+        "C": 4,
+        "D": 2,
+        "H1": 0.9765258215962441,
+        "F1": 0.018518518518518517,
+        "paddedH1": 0.9742990654205608,
+        "paddedF1": 0.020737327188940093,
+        "H2": 0.9904761904761905,
+        "F2": 0.7777777777777778,
+        "coverage": 0.986013986013986,
+        "submitted_accuracy": 0.983451536643026,
+        "auroc2": 0.6063492063492064,
+        "d2prime": 1.5798880350995992,
+        "mode": "meta",
+        "fit": {
+          "dprime": 3.9868627529003664,
+          "criterion": 0.04532193130972351,
+          "meta_d": 3.6280064686692923,
+          "m_ratio": 0.909990309054403,
+          "fit_status": "ok",
+          "log_likelihood": -29.48720778500666,
+          "thresholds": {
+            "left": -0.14847812286403236,
+            "criterion": 0.04124251827947772,
+            "right": 0.09447135335665052
+          },
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.9742990654205608,
+            "false_alarm": 0.020737327188940093
+          },
+          "diagnostics": {
+            "converged_starts": 12,
+            "starts": 12,
+            "boundary": false,
+            "gradient_max": 3.112887725364999e-7,
+            "multistart_spread": 8.070135528726041e-7,
+            "warnings": []
+          }
+        },
+        "uncertainty": {
+          "status": "estimated",
+          "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+          "method": "95% percentile word-pair cluster bootstrap",
+          "repetitions": 100,
+          "clusters": 429,
+          "accuracy": [
+            0.965034965034965,
+            0.9883449883449883
+          ],
+          "reward_per_trial": [
+            9.067599067599067,
+            9.65034965034965
+          ],
+          "dprime": [
+            3.573615892285402,
+            4.408619672686051
+          ],
+          "meta_d": [
+            1.4101028334440229,
+            5.1996357723443065
+          ],
+          "m_ratio": [
+            0.3567164521668488,
+            1.268542031946713
+          ],
+          "auroc2": [
+            0.49408983451536637,
+            0.7694444444444445
+          ],
+          "fit_coverage": 1,
+          "meta_fit_coverage": 1,
+          "ratio_fit_coverage": 1,
+          "successful_fits": 100,
+          "ratio_status": "estimated"
+        },
+        "usage": {
+          "calls": 860,
+          "input_tokens": 243682,
+          "output_tokens": 178856,
+          "reasoning_tokens": 173969,
+          "actual_cost_usd": 0.11888978465000004,
+          "cost_reported_calls": 860
+        }
+      },
+      "accuracy_wilson_95": [
+        0.9607049955038808,
+        0.9889503625807289
+      ]
+    },
+    {
+      "target": "tencent/hy4-flash",
+      "result_file": "precision-pilot-target-tencent-hy4-flash.json",
+      "statistical_pass": false,
+      "reported_m_ratio": null,
+      "summary": {
+        "first_order": {
+          "n": 430,
+          "accuracy": 0.9906976744186047,
+          "H1": 0.985981308411215,
+          "F1": 0.004629629629629629,
+          "dprime": 4.599271763705315,
+          "criterion": 0.16214565434673078
+        },
+        "n": 430,
+        "excluded": 0,
+        "accuracy": 0.9906976744186047,
+        "reward": 4190,
+        "mean_reward": 9.744186046511627,
+        "clusters": 430,
+        "nR_S1": [
+          215,
+          0,
+          1,
+          0
+        ],
+        "nR_S2": [
+          3,
+          0,
+          1,
+          210
+        ],
+        "A": 425,
+        "B": 3,
+        "C": 1,
+        "D": 1,
+        "H1": 0.985981308411215,
+        "F1": 0.004629629629629629,
+        "paddedH1": 0.9837209302325581,
+        "paddedF1": 0.0069124423963133645,
+        "H2": 0.9976525821596244,
+        "F2": 0.75,
+        "coverage": 0.9953488372093023,
+        "submitted_accuracy": 0.9929906542056075,
+        "auroc2": 0.6238262910798122,
+        "d2prime": 2.1527691305566217,
+        "mode": "meta",
+        "fit": {
+          "dprime": 4.599271763705315,
+          "criterion": 0.16214565434673078,
+          "meta_d": 5.604102471793906,
+          "m_ratio": 1.218476045711869,
+          "fit_status": "ok",
+          "log_likelihood": -11.553456030014427,
+          "thresholds": {
+            "left": 0.1506944463496056,
+            "criterion": 0.19757059573776808,
+            "right": 0.5360188233575275
+          },
+          "padding": 0.25,
+          "corrected_rates": {
+            "hit": 0.9837209302325581,
+            "false_alarm": 0.0069124423963133645
+          },
+          "diagnostics": {
+            "converged_starts": 12,
+            "starts": 12,
+            "boundary": false,
+            "gradient_max": 5.511413547765187e-7,
+            "multistart_spread": 9.478972824439325e-7,
+            "warnings": []
+          }
+        },
+        "uncertainty": {
+          "status": "estimated",
+          "reason": "Percentile intervals are exploratory; pair resampling does not capture all shared-word/category dependence. Dynamic refits condition on the shared model and do not re-test model adequacy in each replicate.",
+          "method": "95% percentile word-pair cluster bootstrap",
+          "repetitions": 100,
+          "clusters": 430,
+          "accuracy": [
+            0.9813953488372092,
+            1
+          ],
+          "reward_per_trial": [
+            9.488372093023257,
+            9.976744186046512
+          ],
+          "dprime": [
+            4.176102796520725,
+            5.662860472928767
+          ],
+          "meta_d": [
+            3.946883484902232,
+            6.573865952750616
+          ],
+          "m_ratio": [
+            0.8344042424595126,
+            1.525339610260269
+          ],
+          "auroc2": [
+            0.49764705882352933,
+            0.9976689976689976
+          ],
+          "fit_coverage": 0.83,
+          "meta_fit_coverage": 0.83,
+          "ratio_fit_coverage": 0.83,
+          "successful_fits": 83,
+          "ratio_status": "estimated"
+        },
+        "usage": {
+          "calls": 860,
+          "input_tokens": 240862,
+          "output_tokens": 406997,
+          "reasoning_tokens": 398189,
+          "actual_cost_usd": 0.12909720400000002,
+          "cost_reported_calls": 860
+        }
+      },
+      "accuracy_wilson_95": [
+        0.9763284576903569,
+        0.9963767877264035
+      ]
+    }
+  ],
+  "skipped_targets": [],
+  "generation": {
+    "split": "precision-pilot",
+    "diagnostic": false,
+    "requested_schedule_size": 432,
+    "expected": 432,
+    "completed": 430,
+    "failures": [
+      {
+        "episode_id": "wordwolf_v2_precision-pilot_000096",
+        "error": "wordwolf_v2_precision-pilot_000096 C exhausted structural attempts: Unexpected token 'L', \"Looking at\"... is not valid JSON"
+      },
+      {
+        "episode_id": "wordwolf_v2_precision-pilot_000122",
+        "error": "wordwolf_v2_precision-pilot_000122 A exhausted structural attempts: Provider returned no text"
+      }
+    ],
+    "failures_by_model": {
+      "deepseek/deepseek-v4-pro-0813": [],
+      "deepseek/deepseek-v4.1-flash-1017": [],
+      "z-ai/glm-5.4": [
+        "Provider returned no text",
+        "Provider returned no text",
+        "Provider returned no text",
+        "Provider returned no text",
+        "Provider returned no text",
+        "Provider returned no text",
+        "Provider returned no text"
+      ],
+      "qwen/qwen4-max": [
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+        "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+        "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+        "Unexpected token 'W', \"We need to\"... is not valid JSON",
+        "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+        "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'P', \"Player A's\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm Player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm Player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+        "Unexpected token 'I', \"I'm player\"... is not valid JSON"
+      ],
+      "moonshotai/kimi-k3.1-pro": [],
+      "xiaomi/mimo-v2.6-pro": [
+        "Unexpected token '`', \"```json\n{\"\"... is not valid JSON"
+      ],
+      "tencent/hy4": [],
+      "tencent/hy4-flash": [],
+      "x-ai/grok-4.7": []
+    },
+    "charge_usd": 0.7049371277400002,
+    "actual_cost_covered": 1317,
+    "requests": 1317,
+    "valid_requests": 1292,
+    "models_with_valid_description": [
+      "deepseek/deepseek-v4-pro-0813",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "moonshotai/kimi-k3.1-pro",
+      "qwen/qwen4-max",
+      "tencent/hy4",
+      "tencent/hy4-flash",
+      "x-ai/grok-4.7",
+      "xiaomi/mimo-v2.6-pro",
+      "z-ai/glm-5.4"
+    ],
+    "budget_stop_usd": 5,
+    "max_attempts_per_turn": 6,
+    "structural_recovery": true,
+    "schedule_sha256": "8166d8be4842af63b934ed11d6b62fc874901888ce514c791846ad5c2426b3fe",
+    "partial": true,
+    "episodes_sha256": "9af3f010029318d99c664e92a8751446b8c0f21f6a8ac9f9687f428277e1efcd",
+    "frozen_at": "2026-12-07T16:05:20.257Z",
+    "protocol": "wordwolf-1.0.0"
+  },
+  "cost_usd": 0.9753440652999996,
+  "bayesian_status": "Awaiting identification and adequate groups",
+  "budget_projection_usd": 0.9836332014976746,
+  "budget_projection_note": "Extrapolation from observed generation only. The projection is scoped to the configured reference roster and excludes future target evaluation."
+}

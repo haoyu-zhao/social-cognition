@@ -89,6 +89,26 @@ describe('Word Wolf schedules and immutable stimuli',()=>{
     expect(await generateEpisode(plan,checkpoint,async()=>{throw Error('Attempt to regenerate cached turns');},()=>{})).toEqual(result);
   });
 
+  it('recovers an exhausted description while retaining successful turns and prior failures',async()=>{
+    const plan=plans[0].episodes[0];
+    let checkpoint:Parameters<typeof generateEpisode>[1]=[];
+    const save:Parameters<typeof generateEpisode>[3]=turns=>{checkpoint=structuredClone(turns);};
+    const clue=(position:string)=>JSON.stringify({description:'A cryptic example clue from position '+position+'.'});
+    await expect(generateEpisode(plan,[],async(position,model,messages)=>
+      log(model,messages,position==='B'?'Unstructured reply':clue(position)),save,1)).rejects.toThrow('B exhausted structural attempts');
+    const earlier=checkpoint[0];
+    const called:string[]=[];
+    const episode=await generateEpisode(plan,checkpoint,async(position,model,messages)=>{
+      called.push(position);
+      return log(model,messages,clue(position));
+    },save,2);
+    expect(called).toEqual(['B','C']);
+    expect(episode.reference_turns[0]).toEqual(earlier);
+    expect(episode.reference_turns[1].attempts).toHaveLength(2);
+    expect(episode.reference_turns[1].attempts[0].error).toBeTruthy();
+    expect(episode.public_history.map(row=>row.player)).toEqual(['A','B','C']);
+  });
+
   it('does not keep attempting an explicit provider denial or advance to a later reference agent',async()=>{
     const called:string[]=[];
     await expect(generateEpisode(plans[0].episodes[0],[],async(position,model,messages)=>{

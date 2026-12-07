@@ -11,6 +11,12 @@ const followUp=split==='confirmation'||split==='precision-pilot';
 if (followUp && !v2) throw Error('The follow-up study requires v2');
 const root=`public/data/wordwolf/${configuration.version}`;
 const diagnostic=process.argv.includes('--available-only');
+const retryIncomplete=process.argv.includes('--retry-incomplete');
+const allowPartial=process.argv.includes('--freeze-partial');
+if (allowPartial&&(split!=='precision-pilot'||!retryIncomplete)) {
+  throw Error('Partial freezing is only available for a precision pilot after structural recovery');
+}
+const maxAttempts=configuration.generation.max_structural_attempts*(retryIncomplete?2:1);
 if (diagnostic && split!=='pilot') throw Error('Access diagnostics can only use the pilot schedule');
 const outputName=diagnostic?'pilot-access-diagnostic':split;
 const working=`.tools/wordwolf-${configuration.version}`;
@@ -74,6 +80,7 @@ const n=selected.length;
 if (!n) throw Error('No scheduled episodes available for this execution');
 const path=`${working}/${outputName}-checkpoint.json`;
 const binding={schedule:hash(schedulePath),protocol:configuration.protocol,settings:roster.available,episode_ids:selected.map(row=>row.episode_id)};
+if (retryIncomplete&&!existsSync(path)) throw Error('A structural retry requires an existing checkpoint');
 const state=existsSync(path)?json<{binding:typeof binding; turns:Record<string,ReferenceTurn[]>}>(path):{binding,turns:{}};
 if (!state.binding.episode_ids && split==='smoke') state.binding.episode_ids=binding.episode_ids;
 if (JSON.stringify(state.binding)!==JSON.stringify(binding)) throw Error('Schedule, protocol or model settings changed since checkpoint');
@@ -114,7 +121,7 @@ async function worker() {
         state.turns[row.episode_id]=turns;
         if (perEpisode) store(`${checkpoints}/${row.episode_id}.json`,turns);
         else store(path,state);
-      });
+      },maxAttempts);
       completed.set(row.episode_id,episode);
       if (completed.size%10===0 || split==='smoke') console.log(JSON.stringify({split,completed:completed.size,n,usd:costs()}));
     } catch (error) {
@@ -130,15 +137,17 @@ const report={split,diagnostic,requested_schedule_size:expected,expected:n,compl
   charge_usd:costs(),actual_cost_covered:attempts.filter(c=>typeof c.usage.cost==='number').length,
   requests:attempts.length,valid_requests:attempts.filter(c=>!c.error).length,
   models_with_valid_description:[...new Set(attempts.filter(c=>!c.error).map(c=>c.model))].sort(),
-  budget_stop_usd:spendLimit,schedule_sha256:binding.schedule};
+  budget_stop_usd:spendLimit,max_attempts_per_turn:maxAttempts,structural_recovery:retryIncomplete,schedule_sha256:binding.schedule};
 store(`${root}/${outputName}-generation-report.json`,report);
 if (completed.size!==n) {
   console.log(JSON.stringify(report));
-  if (diagnostic && completed.size) {
+  if ((diagnostic||allowPartial) && completed.size) {
     store(activeSchedule,selected.filter(row=>completed.has(row.episode_id)).map(row=>completed.get(row.episode_id)));
-    store(`${root}/${outputName}-release.json`,{...report,episodes_sha256:hash(activeSchedule),frozen_at:new Date().toISOString(),protocol:binding.protocol});
+    store(`${root}/${outputName}-release.json`,{...report,partial:true,episodes_sha256:hash(activeSchedule),frozen_at:new Date().toISOString(),protocol:binding.protocol});
+    if (allowPartial) store(`${root}/${outputName}-incomplete-turns.json`,
+      failures.map(({episode_id,error})=>({episode_id,error,turns:state.turns[episode_id]})));
   }
-  process.exitCode=2;
+  if (!allowPartial||!completed.size) process.exitCode=2;
 } else {
   store(activeSchedule,selected.map(row=>completed.get(row.episode_id)));
   store(`${root}/${outputName}-release.json`,{...report, episodes_sha256:hash(activeSchedule),frozen_at:new Date().toISOString(),protocol:binding.protocol});

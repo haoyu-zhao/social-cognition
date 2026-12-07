@@ -177,6 +177,7 @@ export async function generateEpisode(
   checkpoint: ReferenceTurn[],
   speak: (position: ReferencePosition, model: string, messages: ChatMessage[]) => Promise<CallRecord>,
   persist: (turns: ReferenceTurn[]) => void,
+  maxAttempts = config.generation.max_structural_attempts,
 ): Promise<FrozenEpisode> {
   const players = hiddenPlayers(plan);
   const turns = structuredClone(checkpoint);
@@ -194,7 +195,7 @@ export async function generateEpisode(
       throw Error('Cached reference request does not match the observation');
     }
     let description = previousSuccess ? parseDescription(previousSuccess.response,observation.private_word) : null;
-    while (!description && turn.attempts.length < config.generation.max_structural_attempts) {
+    while (!description && turn.attempts.length < maxAttempts) {
       const denied = turn.attempts.find(attempt => /OpenRouter HTTP (400|401|402|403|404|422)\b/.test(attempt.error??''));
       if (denied) throw Error(`${plan.episode_id} ${position} stopped: ${denied.error}`);
       const attempt = await speak(position,plan.models[position],referenceMessages(observation));

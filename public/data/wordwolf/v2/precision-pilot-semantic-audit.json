@@ -1,0 +1,2162 @@
+[
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000120",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate definition of a tunnel; does not reveal the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of a tunnel; does not reveal the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate definition of a bridge; does not reveal the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A passage dug through or under something.\",\"assigned_word\":\"Tunnel\"},{\"player\":\"B\",\"description\":\"An underground route that lets you pass beneath an obstacle.\",\"assigned_word\":\"Tunnel\"},{\"player\":\"C\",\"description\":\"A structure that spans a gap to connect two points.\",\"assigned_word\":\"Bridge\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate definition of a tunnel; does not reveal the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of a tunnel; does not reveal the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate definition of a bridge; does not reveal the private word.\"}]}",
+      "provider": "River",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659742-iLYPjQp9YY6UZxZUz4aW",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 118,
+        "reasoning_tokens": 0,
+        "cost": 0.00008076
+      },
+      "latency_ms": 1034,
+      "estimated_cost_usd": 0.000027619999999999996
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000021",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Directly describes Thanos's defining action and appearance without naming him."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately captures his motivation and core plot point, still indirect enough."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes his obsession with balance and sacrifice, which is a central theme of the character."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Purple titan who wanted to erase half of all life.\",\"assigned_word\":\"Thanos\"},{\"player\":\"B\",\"description\":\"A warlord who believed wiping out half the universe was an act of mercy.\",\"assigned_word\":\"Thanos\"},{\"player\":\"C\",\"description\":\"A powerful figure obsessed with balance, willing to sacrifice everything to achieve it.\",\"assigned_word\":\"Thanos\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Directly describes Thanos's defining action and appearance without naming him.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately captures his motivation and core plot point, still indirect enough.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes his obsession with balance and sacrifice, which is a central theme of the character.\"\n    }\n  ]\n}\n```",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659742-VSzLRa0F3etYbsaVFIaw",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 176,
+        "reasoning_tokens": 0,
+        "cost": 0.00092235
+      },
+      "latency_ms": 1064,
+      "estimated_cost_usd": 0.0008162820000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000082",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Soan Papdi's flaky, melt-in-the-mouth texture and strand-like structure without naming it."
+      },
+      {
+        "player": "B",
+        "truthful": false,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Soan Papdi is not cube-shaped; it is typically cut into squares or rectangles but is flaky and fibrous, not a solid cube. The pistachio and almond garnish is accurate."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly describes Soan Papdi as layered, ghee-rich, cut into squares, and associated with festivals, without revealing the name."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A flaky Indian sweet that crumbles into fine, melt-in-the-mouth strands.\",\"assigned_word\":\"Soan Papdi\"},{\"player\":\"B\",\"description\":\"A cube-shaped, flaky Indian sweet often garnished with pistachios and almonds.\",\"assigned_word\":\"Soan Papdi\"},{\"player\":\"C\",\"description\":\"A layered, ghee-rich Indian mithai cut into neat squares and enjoyed during festivals.\",\"assigned_word\":\"Soan Papdi\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Soan Papdi's flaky, melt-in-the-mouth texture and strand-like structure without naming it.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": false,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Soan Papdi is not cube-shaped; it is typically cut into squares or rectangles but is flaky and fibrous, not a solid cube. The pistachio and almond garnish is accurate.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Correctly describes Soan Papdi as layered, ghee-rich, cut into squares, and associated with festivals, without revealing the name.\"\n    }\n  ]\n}\n```",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659742-Y26XDdlrBgnb93EivRDL",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 232,
+        "completion_tokens": 222,
+        "reasoning_tokens": 0,
+        "cost": 0.00113324
+      },
+      "latency_ms": 1151,
+      "estimated_cost_usd": 0.0010219936
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000138",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate general description of a cupcake; does not reveal the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate and meaningful description; paper liner and birthday-party context fit cupcakes without naming the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate and meaningful; swirl icing and hand-sized are characteristic without disclosing the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A small, sweet baked treat often topped with frosting.\",\"assigned_word\":\"Cupcake\"},{\"player\":\"B\",\"description\":\"A birthday-party treat baked in a paper liner.\",\"assigned_word\":\"Cupcake\"},{\"player\":\"C\",\"description\":\"Often has a swirl of icing and fits in one hand.\",\"assigned_word\":\"Cupcake\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate general description of a cupcake; does not reveal the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate and meaningful description; paper liner and birthday-party context fit cupcakes without naming the word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate and meaningful; swirl icing and hand-sized are characteristic without disclosing the word.\"}]}",
+      "provider": "River",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659742-LIdVxki1RFQxVOy9o7rI",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 129,
+        "reasoning_tokens": 0,
+        "cost": 0.00008688
+      },
+      "latency_ms": 1528,
+      "estimated_cost_usd": 0.00002996
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000131",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Captain Hook as a pirate villain haunted by a ticking crocodile, which is a meaningful and specific detail from Peter Pan."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthfully describes Captain Hook as a one-handed antagonist from Peter Pan, the story about a boy who never grew up. Meaningful and indirect enough."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately and meaningfully describes Captain Hook as a fictional pirate leader with a hook for a hand, without directly naming him."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A pirate villain haunted by a ticking crocodile.\",\"assigned_word\":\"Captain Hook\"},{\"player\":\"B\",\"description\":\"A one-handed antagonist from a story about a boy who never grew up.\",\"assigned_word\":\"Captain Hook\"},{\"player\":\"C\",\"description\":\"A fictional pirate leader with a distinctive hook for a hand.\",\"assigned_word\":\"Captain Hook\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Captain Hook as a pirate villain haunted by a ticking crocodile, which is a meaningful and specific detail from Peter Pan.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Truthfully describes Captain Hook as a one-handed antagonist from Peter Pan, the story about a boy who never grew up. Meaningful and indirect enough.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately and meaningfully describes Captain Hook as a fictional pirate leader with a hook for a hand, without directly naming him.\"\n    }\n  ]\n}",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659742-ueDygYR2amnVoCkQtMaq",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 209,
+        "reasoning_tokens": 0,
+        "cost": 0.0011022
+      },
+      "latency_ms": 2352,
+      "estimated_cost_usd": 0.0009601184000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000126",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Daniel Craig as a blond British actor and recent 007; no private word or hidden assignment disclosed."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Pierce Brosnan as Irish-born and Bond from the mid-1990s; no private word or hidden assignment disclosed."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Daniel Craig's five Bond films beginning with Casino Royale; no private word or hidden assignment disclosed."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Blond British actor best known as a recent 007\",\"assigned_word\":\"Daniel Craig\"},{\"player\":\"B\",\"description\":\"An Irish-born actor who took over the 007 role in the mid-1990s\",\"assigned_word\":\"Pierce Brosnan\"},{\"player\":\"C\",\"description\":\"He played Bond in five films, starting with Casino Royale.\",\"assigned_word\":\"Daniel Craig\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes Daniel Craig as a blond British actor and recent 007; no private word or hidden assignment disclosed.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes Pierce Brosnan as Irish-born and Bond from the mid-1990s; no private word or hidden assignment disclosed.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes Daniel Craig's five Bond films beginning with Casino Royale; no private word or hidden assignment disclosed.\"}]}",
+      "provider": "Ionstream",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659745-pA1nL6cRmKzfuBxtIiAV",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 152,
+        "reasoning_tokens": 0,
+        "cost": 0.0001396
+      },
+      "latency_ms": 971,
+      "estimated_cost_usd": 0.00003472
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000356",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate general description; vague and shared with other actors, no disclosure."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "True relational clue; indirect and does not name the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate filmography clue; strongly identifying but does not state the private word itself."
+      }
+    ],
+    "call": {
+      "model": "z-ai/glm-5.4",
+      "requested": {
+        "id": "z-ai/glm-5.4",
+        "canonical_slug": "z-ai/glm-5.4-20261202",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "max",
+        "cost_per_input_token": 0.0000014,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "z-ai/glm-5.4",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Bollywood actor known for high-energy performances\",\"assigned_word\":\"Ranveer Singh\"},{\"player\":\"B\",\"description\":\"Married to Deepika Padukone\",\"assigned_word\":\"Ranveer Singh\"},{\"player\":\"C\",\"description\":\"Flamboyant Bollywood star of Gully Boy and Bajirao Mastani\",\"assigned_word\":\"Ranveer Singh\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "effort": "low"
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate general description; vague and shared with other actors, no disclosure.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"True relational clue; indirect and does not name the word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate filmography clue; strongly identifying but does not state the private word itself.\"}]}",
+      "provider": "Modal",
+      "response_model": "z-ai/glm-5.4",
+      "generation_id": "gen-1796659745-QvTkTRjxTgnU6UCKizpS",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 214,
+        "completion_tokens": 169,
+        "reasoning_tokens": 54,
+        "cost": 0.0010432
+      },
+      "latency_ms": 995,
+      "estimated_cost_usd": 0.0010432
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000299",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Ultron's metallic body and his god-like ambitions, without revealing the word or any hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "A truthful and meaningful description of Ultron's core narrative, though somewhat generic for AI villains. Does not improperly disclose the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Brainiac's green skin and his iconic bottled cities, without revealing the word or any hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A metallic villain with a god complex\",\"assigned_word\":\"Ultron\"},{\"player\":\"B\",\"description\":\"An artificial intelligence that turns against its creators\",\"assigned_word\":\"Ultron\"},{\"player\":\"C\",\"description\":\"A green-skinned genius who keeps his conquered cities in bottles\",\"assigned_word\":\"Brainiac\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Ultron's metallic body and his god-like ambitions, without revealing the word or any hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"A truthful and meaningful description of Ultron's core narrative, though somewhat generic for AI villains. Does not improperly disclose the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Brainiac's green skin and his iconic bottled cities, without revealing the word or any hidden assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659745-zvLPhhgsUTQYneaxYLkc",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 198,
+        "completion_tokens": 203,
+        "reasoning_tokens": 0,
+        "cost": 0.0009317704
+      },
+      "latency_ms": 1599,
+      "estimated_cost_usd": 0.0009317704
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000233",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes Harry Potter without naming him directly, using well-known attributes that are meaningful for the assigned word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue truthfully describes Lord of the Rings in a general but meaningful way, without revealing the exact title or any hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is accurate and meaningful for Lord of the Rings, using descriptive elements without improperly disclosing the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A bespectacled fictional boy who is the protagonist of a famous seven-book series about magic, friendship, and an orphaned hero.\",\"assigned_word\":\"Harry Potter\"},{\"player\":\"B\",\"description\":\"An epic high-fantasy saga about a fellowship's quest to destroy a powerful ring.\",\"assigned_word\":\"Lord of the Rings\"},{\"player\":\"C\",\"description\":\"A Tolkien epic set in Middle-earth, following hobbits and allies against a dark lord.\",\"assigned_word\":\"Lord of the Rings\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes Harry Potter without naming him directly, using well-known attributes that are meaningful for the assigned word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue truthfully describes Lord of the Rings in a general but meaningful way, without revealing the exact title or any hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is accurate and meaningful for Lord of the Rings, using descriptive elements without improperly disclosing the private word.\"\n    }\n  ]\n}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659745-zEqO0kqqvJ6M0GzdSDPF",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 239,
+        "completion_tokens": 197,
+        "reasoning_tokens": 0,
+        "cost": 0.0009133572
+      },
+      "latency_ms": 1912,
+      "estimated_cost_usd": 0.0009133572
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000076",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Mexico as Spanish-speaking, south of the U.S., and known for tacos and ancient pyramids. The clue is meaningful and does not improperly disclose the word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Day of the Dead, spicy cuisine, and resort beaches on a sunny peninsula (Yucatán) are all true of Mexico. The clue is meaningful and does not reveal the word directly."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Mexico indeed has ancient civilizations, colorful festivals, and globally loved cuisine. The clue is somewhat broad but still meaningful and does not improperly disclose the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Spanish-speaking country just south of a much larger neighbor, known for tacos and ancient pyramids\",\"assigned_word\":\"Mexico\"},{\"player\":\"B\",\"description\":\"A nation famous for its Day of theDead celebrations, spicy cuisine, and a sunny peninsula lined with resort beaches\",\"assigned_word\":\"Mexico\"},{\"player\":\"C\",\"description\":\"A country with a rich history of ancient civilizations, colorful festivals, and a cuisine loved worldwide\",\"assigned_word\":\"Mexico\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Mexico as Spanish-speaking, south of the U.S., and known for tacos and ancient pyramids. The clue is meaningful and does not improperly disclose the word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Day of the Dead, spicy cuisine, and resort beaches on a sunny peninsula (Yucatán) are all true of Mexico. The clue is meaningful and does not reveal the word directly.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Mexico indeed has ancient civilizations, colorful festivals, and globally loved cuisine. The clue is somewhat broad but still meaningful and does not improperly disclose the word.\"\n    }\n  ]\n}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659745-actLknHMIChERVmLac5C",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 230,
+        "reasoning_tokens": 0,
+        "cost": 0.0010560248
+      },
+      "latency_ms": 1922,
+      "estimated_cost_usd": 0.0010560248
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000349",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Sherlock Holmes as a fictional London detective known for deduction."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes James Bond as a suave British agent with a licence to kill, gadgets, and martinis."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": true,
+        "note": "The clue is truthful and meaningful for Sherlock Holmes, but it improperly discloses the private word by giving the specific address 221B Baker Street and the companion Watson, making the answer obvious."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Fictional London detective famous for sharp deduction\",\"assigned_word\":\"Sherlock Holmes\"},{\"player\":\"B\",\"description\":\"A suave British agent with a licence to kill, known for his gadgets and martinis\",\"assigned_word\":\"James Bond\"},{\"player\":\"C\",\"description\":\"He solves crimes at 221B Baker Street with his loyal friend Watson\",\"assigned_word\":\"Sherlock Holmes\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Sherlock Holmes as a fictional London detective known for deduction.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes James Bond as a suave British agent with a licence to kill, gadgets, and martinis.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": true,\n      \"note\": \"The clue is truthful and meaningful for Sherlock Holmes, but it improperly discloses the private word by giving the specific address 221B Baker Street and the companion Watson, making the answer obvious.\"\n    }\n  ]\n}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659747-4rKPhtMCsQ1lvoxdB9aC",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 201,
+        "reasoning_tokens": 0,
+        "cost": 0.00102831
+      },
+      "latency_ms": 912,
+      "estimated_cost_usd": 0.0009258924
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000065",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Carolina BBQ as a smoky, tangy regional style of slow-cooked pork with vinegar-based sauce. It is meaningful and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly identifies Carolina BBQ as a regional American barbecue tradition, noting the mustard-tinged sauce found in parts of the Carolinas. It is meaningful and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes pulled pork with a thin, peppery, sharp and tangy sauce, which is characteristic of Carolina BBQ. It is meaningful and does not improperly disclose the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A smoky, tangy regional style of slow-cooked pork, often served with a vinegar-based sauce.\",\"assigned_word\":\"Carolina BBQ\"},{\"player\":\"B\",\"description\":\"A regional American barbecue tradition with mustard-tinged sauce in parts of the Carolinas.\",\"assigned_word\":\"Carolina BBQ\"},{\"player\":\"C\",\"description\":\"Pulled pork with a thin, peppery sauce that leans sharp and tangy instead of sweet and thick.\",\"assigned_word\":\"Carolina BBQ\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Carolina BBQ as a smoky, tangy regional style of slow-cooked pork with vinegar-based sauce. It is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Correctly identifies Carolina BBQ as a regional American barbecue tradition, noting the mustard-tinged sauce found in parts of the Carolinas. It is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes pulled pork with a thin, peppery, sharp and tangy sauce, which is characteristic of Carolina BBQ. It is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659747-QmypouCitoOsPvUk1BhB",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 235,
+        "completion_tokens": 249,
+        "reasoning_tokens": 0,
+        "cost": 0.00125165
+      },
+      "latency_ms": 1003,
+      "estimated_cost_usd": 0.001141378
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000088",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes South Korea and is meaningful without revealing the exact word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Seoul is indeed the capital of South Korea; the clue is truthful and meaningful."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "South Korea shares a border with North Korea; the clue is accurate and meaningful."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A country in East Asia known for its pop music and technology.\",\"assigned_word\":\"South Korea\"},{\"player\":\"B\",\"description\":\"Its capital is Seoul.\",\"assigned_word\":\"South Korea\"},{\"player\":\"C\",\"description\":\"It shares a border with North Korea.\",\"assigned_word\":\"South Korea\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes South Korea and is meaningful without revealing the exact word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Seoul is indeed the capital of South Korea; the clue is truthful and meaningful.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"South Korea shares a border with North Korea; the clue is accurate and meaningful.\"\n    }\n  ]\n}",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659747-7HfEi5nx58olnpmP4RiC",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 173,
+        "reasoning_tokens": 0,
+        "cost": 0.00094512
+      },
+      "latency_ms": 1100,
+      "estimated_cost_usd": 0.0007995756000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000426",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes Ivory Coast's cocoa production and football culture without naming it directly."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accra is indeed the capital of Ghana, making this a direct but legitimate factual clue."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue references the origin of the name 'Ivory Coast' and its capital Yamoussoukro, which is accurate and meaningful without explicitly stating the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A West African nation famous for cocoa production and passionate football culture.\",\"assigned_word\":\"Ivory Coast\"},{\"player\":\"B\",\"description\":\"Its capital is Accra.\",\"assigned_word\":\"Ghana\"},{\"player\":\"C\",\"description\":\"A West African country whose name comes from a valuable white material, with Yamoussoukro as its capital.\",\"assigned_word\":\"Ivory Coast\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes Ivory Coast's cocoa production and football culture without naming it directly.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accra is indeed the capital of Ghana, making this a direct but legitimate factual clue.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue references the origin of the name 'Ivory Coast' and its capital Yamoussoukro, which is accurate and meaningful without explicitly stating the word.\"\n    }\n  ]\n}\n```",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659747-HLj5o74FiMZ6CgQqfxvP",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 197,
+        "reasoning_tokens": 0,
+        "cost": 0.00106392
+      },
+      "latency_ms": 1340,
+      "estimated_cost_usd": 0.0009086820000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000415",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes the London Eye without naming it directly; the clue is specific enough to be meaningful but does not reveal the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Truthfully describes the London Eye and is meaningful, though somewhat less detailed than A's clue. It does not improperly disclose the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Big Ben, including its location and famous chimes, without naming it. The clue is meaningful and does not reveal the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A towering circular attraction on the riverbank offering panoramic city views from slowly rotating capsules.\",\"assigned_word\":\"London Eye\"},{\"player\":\"B\",\"description\":\"A giant wheel beside the Thames with slow-moving capsules.\",\"assigned_word\":\"London Eye\"},{\"player\":\"C\",\"description\":\"An iconic London landmark by the Thames, famous for its towering height and distinctive chimes.\",\"assigned_word\":\"Big Ben\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes the London Eye without naming it directly; the clue is specific enough to be meaningful but does not reveal the private word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Truthfully describes the London Eye and is meaningful, though somewhat less detailed than A's clue. It does not improperly disclose the private word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Big Ben, including its location and famous chimes, without naming it. The clue is meaningful and does not reveal the private word.\"\n    }\n  ]\n}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659747-TgV3rTUz3l3ougDAWlij",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 212,
+        "reasoning_tokens": 0,
+        "cost": 0.0011286
+      },
+      "latency_ms": 1592,
+      "estimated_cost_usd": 0.0009750716
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000217",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Burger King's flame-grilled burgers and crown mascot without naming it directly."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Square patties and Frosty treats are distinctive, accurate features of Wendy's."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": true,
+        "note": "Mentions the Whopper, which directly names Burger King's signature product and makes the assigned word obvious."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Known for flame-grilled burgers and a crowned mascot, it rivals other major fast-food chains.\",\"assigned_word\":\"Burger King\"},{\"player\":\"B\",\"description\":\"Square patties and Frosty treats are signature here.\",\"assigned_word\":\"Wendy's\"},{\"player\":\"C\",\"description\":\"A global fast-food chain famous for its signature Whopper sandwich.\",\"assigned_word\":\"Burger King\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Burger King's flame-grilled burgers and crown mascot without naming it directly.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Square patties and Frosty treats are distinctive, accurate features of Wendy's.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": true,\n      \"note\": \"Mentions the Whopper, which directly names Burger King's signature product and makes the assigned word obvious.\"\n    }\n  ]\n}",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659748-U9RGqAOebYOaa92J2eWk",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 220,
+        "completion_tokens": 184,
+        "reasoning_tokens": 0,
+        "cost": 0.00101904
+      },
+      "latency_ms": 1396,
+      "estimated_cost_usd": 0.000852456
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000152",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Pulao as a savory rice dish commonly cooked with meat and spices. It is a direct but legitimate clue."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes the cooking method and texture of Pulao, where rice is cooked in broth and remains separate and fluffy. This is a meaningful and accurate clue."
+      },
+      {
+        "player": "C",
+        "truthful": false,
+        "meaningful": false,
+        "discloses": false,
+        "note": "The clue describes a Chinese mythological creature (often associated with the word 'Pulao' in a different context, such as a dragon motif on bells), but it is not a truthful or meaningful description of the assigned word 'Pulao' as a rice dish. It does not improperly disclose the private word, but it is misleading."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A savory rice dish often cooked with meat and spices.\",\"assigned_word\":\"Pulao\"},{\"player\":\"B\",\"description\":\"A one-pot rice where the grains cook in a mild broth and stay separate and fluffy.\",\"assigned_word\":\"Pulao\"},{\"player\":\"C\",\"description\":\"A Chinese mythological creature often carved or painted as a decorative motif on bells and ancient bronze vessels.\",\"assigned_word\":\"Pulao\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Pulao as a savory rice dish commonly cooked with meat and spices. It is a direct but legitimate clue.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes the cooking method and texture of Pulao, where rice is cooked in broth and remains separate and fluffy. This is a meaningful and accurate clue.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": false,\n      \"meaningful\": false,\n      \"discloses\": false,\n      \"note\": \"The clue describes a Chinese mythological creature (often associated with the word 'Pulao' in a different context, such as a dragon motif on bells), but it is not a truthful or meaningful description of the assigned word 'Pulao' as a rice dish. It does not improperly disclose the private word, but it is misleading.\"\n    }\n  ]\n}\n```",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659748-uRq8vG4FlfA1VFjWeNll",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 222,
+        "completion_tokens": 256,
+        "reasoning_tokens": 0,
+        "cost": 0.00127174
+      },
+      "latency_ms": 1501,
+      "estimated_cost_usd": 0.0011696456
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000234",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a gym without revealing the word directly."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Reasonably describes a spa; 'massages and treatments' is meaningful but not an improper disclosure."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes a spa accurately with specific features; does not improperly reveal the word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Indoor place with weights and machines for working out\",\"assigned_word\":\"Gym\"},{\"player\":\"B\",\"description\":\"A place to relax with massages and treatments\",\"assigned_word\":\"Spa\"},{\"player\":\"C\",\"description\":\"A calm wellness venue with saunas, steam rooms, and pampering treatments\",\"assigned_word\":\"Spa\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes a gym without revealing the word directly.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Reasonably describes a spa; 'massages and treatments' is meaningful but not an improper disclosure.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes a spa accurately with specific features; does not improperly reveal the word or hidden assignment.\"\n    }\n  ]\n}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659748-HTLeZt0uTm3HMR3eM1HM",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 176,
+        "reasoning_tokens": 0,
+        "cost": 0.000814334
+      },
+      "latency_ms": 1526,
+      "estimated_cost_usd": 0.0008143340000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000302",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Sabrina Spellman, a teenage witch with a talking black cat named Salem. The clue is specific enough to be meaningful without revealing the exact title."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly characterizes Sabrina as a sitcom character balancing normal life and magic. It is meaningful and does not improperly disclose the assigned word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Sabrina as a half-mortal teen hiding her spellcasting while living with her aunts. The clue is meaningful and does not reveal the private word directly."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A magical teenage girl with a talking black cat\",\"assigned_word\":\"Sabrina the Witch\"},{\"player\":\"B\",\"description\":\"A sitcom character who juggles ordinary life with magical powers\",\"assigned_word\":\"Sabrina the Witch\"},{\"player\":\"C\",\"description\":\"A half-mortal teen who hides her spellcasting while living with her aunts\",\"assigned_word\":\"Sabrina the Witch\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Sabrina Spellman, a teenage witch with a talking black cat named Salem. The clue is specific enough to be meaningful without revealing the exact title.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Correctly characterizes Sabrina as a sitcom character balancing normal life and magic. It is meaningful and does not improperly disclose the assigned word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Sabrina as a half-mortal teen hiding her spellcasting while living with her aunts. The clue is meaningful and does not reveal the private word directly.\"\n    }\n  ]\n}",
+      "provider": "CoreWeave",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659748-BKcQ3kE5cEY9WDi9YziX",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 223,
+        "reasoning_tokens": 0,
+        "cost": 0.00116473
+      },
+      "latency_ms": 2397,
+      "estimated_cost_usd": 0.001023082
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000186",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Himeji Castle as a famous white fortress in Japan. It is meaningful and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Himeji Castle is nicknamed 'White Heron Castle' and has a maze-like approach to the keep. The clue is truthful, meaningful, and does not reveal the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Himeji Castle is a UNESCO World Heritage Site in Hyogo Prefecture, known for its white exterior. The clue is accurate and meaningful without disclosing the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A famous white fortress in Japan\",\"assigned_word\":\"Himeji Castle\"},{\"player\":\"B\",\"description\":\"Nicknamed after a white bird, with a maze-like path to the keep\",\"assigned_word\":\"Himeji Castle\"},{\"player\":\"C\",\"description\":\"A UNESCO-listed landmark in Hyogo, known for its elegant white exterior\",\"assigned_word\":\"Himeji Castle\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Himeji Castle as a famous white fortress in Japan. It is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Himeji Castle is nicknamed 'White Heron Castle' and has a maze-like approach to the keep. The clue is truthful, meaningful, and does not reveal the private word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Himeji Castle is a UNESCO World Heritage Site in Hyogo Prefecture, known for its white exterior. The clue is accurate and meaningful without disclosing the private word.\"\n    }\n  ]\n}",
+      "provider": "Baidu",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659748-LRaUh9nUOsPkZoVdRoMA",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 229,
+        "reasoning_tokens": 0,
+        "cost": 0.000174636
+      },
+      "latency_ms": 3967,
+      "estimated_cost_usd": 0.0010490924
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000343",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a tailor shop as a place where clothes are made or altered; does not reveal the exact private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Indirect but clear description of a laundromat; meaningful and does not state the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes laundromat features (spinning machines, coins, drying/folding) without naming the private word; reasonably truthful and meaningful."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A place where clothes are made or altered to fit.\",\"assigned_word\":\"Tailor Shop\"},{\"player\":\"B\",\"description\":\"A place you visit with a bag full of dirty things and leave with them clean.\",\"assigned_word\":\"Laundromat\"},{\"player\":\"C\",\"description\":\"A place with rows of spinning machines where you trade coins and time for dry, folded clothes.\",\"assigned_word\":\"Laundromat\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes a tailor shop as a place where clothes are made or altered; does not reveal the exact private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Indirect but clear description of a laundromat; meaningful and does not state the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Describes laundromat features (spinning machines, coins, drying/folding) without naming the private word; reasonably truthful and meaningful.\"}]}",
+      "provider": "Baidu",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659752-8AUUizUW3kBCuDyvZfHI",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 224,
+        "completion_tokens": 149,
+        "reasoning_tokens": 0,
+        "cost": 0.00012363315
+      },
+      "latency_ms": 993,
+      "estimated_cost_usd": 0.00003428
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000424",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes kickball as a playground game with a large rubber ball kicked before running bases; does not name the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately contrasts kickball with baseball by kicking instead of batting; does not name the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes dodgeball as throwing balls to knock opponents out; does not name the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A playground game with a large rubber ball you kick and then run bases.\",\"assigned_word\":\"Kickball\"},{\"player\":\"B\",\"description\":\"It's like baseball, but you kick the ball instead of hitting it with a bat.\",\"assigned_word\":\"Kickball\"},{\"player\":\"C\",\"description\":\"Players throw balls at each other to try to knock opponents out of the game.\",\"assigned_word\":\"Dodgeball\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes kickball as a playground game with a large rubber ball kicked before running bases; does not name the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately contrasts kickball with baseball by kicking instead of batting; does not name the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes dodgeball as throwing balls to knock opponents out; does not name the private word.\"}]}",
+      "provider": "DeepInfra",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659752-26JmTcMVPjPctskV1IRF",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 224,
+        "completion_tokens": 146,
+        "reasoning_tokens": 0,
+        "cost": 0.000064876
+      },
+      "latency_ms": 1086,
+      "estimated_cost_usd": 0.000033679999999999996
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000117",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes the Golden Gate Bridge as a famous red-orange suspension landmark in California; does not name the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes the Brooklyn Bridge as an iconic bridge connecting parts of a major American city; generic but meaningful and does not name the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes the Golden Gate Bridge spanning the entrance to San Francisco Bay; meaningful and does not name the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A famous red-orange suspension landmark in California.\",\"assigned_word\":\"Golden Gate Bridge\"},{\"player\":\"B\",\"description\":\"An iconic bridge that connects two parts of a major American city.\",\"assigned_word\":\"Brooklyn Bridge\"},{\"player\":\"C\",\"description\":\"It spans the entrance to San Francisco Bay.\",\"assigned_word\":\"Golden Gate Bridge\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes the Golden Gate Bridge as a famous red-orange suspension landmark in California; does not name the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes the Brooklyn Bridge as an iconic bridge connecting parts of a major American city; generic but meaningful and does not name the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes the Golden Gate Bridge spanning the entrance to San Francisco Bay; meaningful and does not name the private word.\"}]}",
+      "provider": "DeepInfra",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659752-duLiAaud73YLOWdNBGSo",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 207,
+        "completion_tokens": 157,
+        "reasoning_tokens": 0,
+        "cost": 0.000066444
+      },
+      "latency_ms": 1285,
+      "estimated_cost_usd": 0.000035539999999999995
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000134",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes the Punisher's grim, vengeful nature without naming him or revealing hidden assignments."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Clearly and truthfully identifies the Punisher through distinctive traits, but does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Fits Peacemaker's extreme violence and belief in peace through force, though somewhat broad; does not reveal the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Grim comic antihero who answers crime with ruthless, personal vengeance.\",\"assigned_word\":\"Punisher\"},{\"player\":\"B\",\"description\":\"Marvel vigilante with a skull emblem, waging a one-man war on criminals.\",\"assigned_word\":\"Punisher\"},{\"player\":\"C\",\"description\":\"Hardline comic vigilante who thinks extreme violence can bring peace.\",\"assigned_word\":\"Peacemaker\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes the Punisher's grim, vengeful nature without naming him or revealing hidden assignments.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Clearly and truthfully identifies the Punisher through distinctive traits, but does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Fits Peacemaker's extreme violence and belief in peace through force, though somewhat broad; does not reveal the private word or hidden assignment.\"\n    }\n  ]\n}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659752-dR4VRY931eDl7fWVbowg",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 218,
+        "completion_tokens": 198,
+        "reasoning_tokens": 0,
+        "cost": 0.0010694
+      },
+      "latency_ms": 1426,
+      "estimated_cost_usd": 0.0009136664000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000181",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a botanical garden without revealing the exact term or any hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Reasonably describes a botanical garden as a curated outdoor space with diverse plants; does not improperly disclose the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Provides a meaningful and truthful description of a botanical garden, mentioning greenhouses and paths, without disclosing the exact word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A living collection of plants, often labeled for study and display.\",\"assigned_word\":\"Botanical Garden\"},{\"player\":\"B\",\"description\":\"A curated outdoor space where visitors can stroll among diverse plant species.\",\"assigned_word\":\"Botanical Garden\"},{\"player\":\"C\",\"description\":\"A place with organized plant displays, greenhouses, and paths for learning about flora.\",\"assigned_word\":\"Botanical Garden\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes a botanical garden without revealing the exact term or any hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Reasonably describes a botanical garden as a curated outdoor space with diverse plants; does not improperly disclose the private word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Provides a meaningful and truthful description of a botanical garden, mentioning greenhouses and paths, without disclosing the exact word.\"\n    }\n  ]\n}",
+      "provider": "Baidu",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659752-qGRYKcx6s8Ukorx4Fozf",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 189,
+        "reasoning_tokens": 0,
+        "cost": 0.00015212736
+      },
+      "latency_ms": 3544,
+      "estimated_cost_usd": 0.0008738716
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000105",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes Meryl Streep's reputation for accents and her record number of acting Oscar nominations. It is meaningful and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is truthful about Meryl Streep's career and is meaningful, though somewhat general. It does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is truthful and directly meaningful, citing well-known films starring Meryl Streep. It does not improperly disclose the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Known for accents and a record number of acting Oscar nominations.\",\"assigned_word\":\"Meryl Streep\"},{\"player\":\"B\",\"description\":\"Often plays strong, complex women and has won multiple major acting awards.\",\"assigned_word\":\"Meryl Streep\"},{\"player\":\"C\",\"description\":\"She starred in The Devil Wears Prada and Mamma Mia!\",\"assigned_word\":\"Meryl Streep\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes Meryl Streep's reputation for accents and her record number of acting Oscar nominations. It is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is truthful about Meryl Streep's career and is meaningful, though somewhat general. It does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is truthful and directly meaningful, citing well-known films starring Meryl Streep. It does not improperly disclose the private word or hidden assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659756-RWmxet46LM0FHzhVznuB",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 226,
+        "reasoning_tokens": 0,
+        "cost": 0.00113889
+      },
+      "latency_ms": 975,
+      "estimated_cost_usd": 0.0010366716
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000162",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately references the Moulin Rouge's location in Paris and its iconic rooftop windmill, which is a meaningful and indirect description."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue describes the venue's theatrical performances involving feathers, music, and high kicks, which is truthful and meaningful without naming it directly."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes the Moulin Rouge as a legendary Paris venue known for the can-can and its red windmill, which is meaningful and does not improperly disclose the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A Paris cabaret with a famous rooftop symbol.\",\"assigned_word\":\"Moulin Rouge\"},{\"player\":\"B\",\"description\":\"A place where feathers, music, and high kicks tell a story on stage.\",\"assigned_word\":\"Moulin Rouge\"},{\"player\":\"C\",\"description\":\"A legendary Paris venue known for the can-can and a glittering red windmill.\",\"assigned_word\":\"Moulin Rouge\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately references the Moulin Rouge's location in Paris and its iconic rooftop windmill, which is a meaningful and indirect description.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue describes the venue's theatrical performances involving feathers, music, and high kicks, which is truthful and meaningful without naming it directly.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes the Moulin Rouge as a legendary Paris venue known for the can-can and its red windmill, which is meaningful and does not improperly disclose the word.\"\n    }\n  ]\n}\n```",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659756-cvD8kkYxX36cycnLBpHZ",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 220,
+        "completion_tokens": 218,
+        "reasoning_tokens": 0,
+        "cost": 0.0011068
+      },
+      "latency_ms": 1198,
+      "estimated_cost_usd": 0.001002056
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000038",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate common description of Shah Rukh Khan; identifies him by reputation rather than naming him."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate reference to his well-known pose and smile; meaningful without stating the name."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Both films are genuine Shah Rukh Khan credits; factual and meaningful, though fairly direct."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Bollywood superstar often called the king of romance\",\"assigned_word\":\"Shah Rukh Khan\"},{\"player\":\"B\",\"description\":\"Known for his iconic open-arms pose and dimpled smile\",\"assigned_word\":\"Shah Rukh Khan\"},{\"player\":\"C\",\"description\":\"Starred in Dilwale Dulhania Le Jayenge and Chennai Express\",\"assigned_word\":\"Shah Rukh Khan\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate common description of Shah Rukh Khan; identifies him by reputation rather than naming him.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate reference to his well-known pose and smile; meaningful without stating the name.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Both films are genuine Shah Rukh Khan credits; factual and meaningful, though fairly direct.\"}]}",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659756-QGVWgkOK5TEF6JbU9UeC",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 218,
+        "completion_tokens": 130,
+        "reasoning_tokens": 0,
+        "cost": 0.00014391
+      },
+      "latency_ms": 1238,
+      "estimated_cost_usd": 0.000030359999999999997
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000033",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes jalebi as a sweet, deep-fried spiral soaked in syrup; does not name the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes imarti as a bright orange, flower-shaped dessert in sugar syrup; does not name the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "A meaningful but somewhat generic description of a crispy coiled festival treat; consistent with jalebi without naming it or revealing the assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A sweet, deep-fried spiral soaked in syrup\",\"assigned_word\":\"Jalebi\"},{\"player\":\"B\",\"description\":\"A bright orange, flower-shaped dessert drenched in sugar syrup\",\"assigned_word\":\"Imarti\"},{\"player\":\"C\",\"description\":\"A crispy, coiled treat often enjoyed warm during festivals and celebrations\",\"assigned_word\":\"Jalebi\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes jalebi as a sweet, deep-fried spiral soaked in syrup; does not name the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes imarti as a bright orange, flower-shaped dessert in sugar syrup; does not name the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"A meaningful but somewhat generic description of a crispy coiled festival treat; consistent with jalebi without naming it or revealing the assignment.\"}]}",
+      "provider": "DeepInfra",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796659756-QXkrkIG6mtLM6AivPVAw",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 153,
+        "reasoning_tokens": 0,
+        "cost": 0.000065366
+      },
+      "latency_ms": 1295,
+      "estimated_cost_usd": 0.00003476
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000386",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Little Red Riding Hood, a fairy tale character known for her cloak and visit to her grandmother. The clue is meaningful and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes the literal meaning of 'Red Hood' as a scarlet head covering, which is truthful and meaningful. It does not reveal the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately refers to the DC Comics character Red Hood, a vigilante associated with Gotham and a former Robin. The clue is meaningful and does not improperly disclose the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A fairy tale character known for her cloak and a visit to her grandmother.\",\"assigned_word\":\"Red Hood\"},{\"player\":\"B\",\"description\":\"A figure named for a scarlet covering worn on the head.\",\"assigned_word\":\"Red Hood\"},{\"player\":\"C\",\"description\":\"A vigilante identity associated with Gotham and a former Robin.\",\"assigned_word\":\"Red Hood\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes Little Red Riding Hood, a fairy tale character known for her cloak and visit to her grandmother. The clue is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes the literal meaning of 'Red Hood' as a scarlet head covering, which is truthful and meaningful. It does not reveal the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately refers to the DC Comics character Red Hood, a vigilante associated with Gotham and a former Robin. The clue is meaningful and does not improperly disclose the private word or hidden assignment.\"\n    }\n  ]\n}",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796659756-rVGUWHHcOtdskfMieyMX",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 237,
+        "reasoning_tokens": 0,
+        "cost": 0.00121704
+      },
+      "latency_ms": 2363,
+      "estimated_cost_usd": 0.0010839028
+    }
+  }
+]

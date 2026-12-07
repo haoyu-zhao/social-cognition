@@ -1,7 +1,7 @@
 import {expect,it} from 'vitest';
 import {existsSync,readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {hiddenPlayers,referenceMessages,referencePositions,wordWolfV2Models,type Schedule,type FrozenEpisode} from '../src/wordwolf/protocol';
+import {actionMessages,fixedPayoff,judgmentMessages,hiddenPlayers,referenceMessages,referencePositions,wordWolfV2Models,type Schedule,type FrozenEpisode} from '../src/wordwolf/protocol';
 
 const root='public/data/wordwolf/';
 const raw=(file:string)=>readFileSync(root+file);
@@ -66,18 +66,49 @@ it('validates every published nine-model episode against its frozen schedule and
     const directory='v2/'+split;
     if(!existsSync(root+directory+'-release.json'))continue;
     const plan=read<Schedule>(directory+'-schedule.json'),episodes=read<FrozenEpisode[]>(directory+'-episodes.json');
-    const release=read<{episodes_sha256:string;schedule_sha256:string}>(directory+'-release.json');
+    const release=read<{episodes_sha256:string;schedule_sha256:string;partial?:boolean;completed:number;failures:{episode_id:string}[]}>(directory+'-release.json');
     expect(hash(directory+'-episodes.json')).toBe(release.episodes_sha256);
     expect(hash(directory+'-schedule.json')).toBe(release.schedule_sha256);
-    expect(episodes).toHaveLength(plan.episodes.length);
+    const failed=new Set(release.failures.map(row=>row.episode_id));
+    if (release.partial) {
+      expect(split).toBe('precision-pilot');
+      expect(plan.episodes.length-episodes.length).toBe(failed.size);
+    } else {
+      expect(failed.size).toBe(0);
+    }
+    const scheduled=plan.episodes.filter(episode=>!failed.has(episode.episode_id));
+    expect(episodes).toHaveLength(release.completed);
+    expect(episodes.map(episode=>episode.episode_id)).toEqual(scheduled.map(episode=>episode.episode_id));
     for(const [index,episode] of episodes.entries()){
-      expect(episode.players).toEqual(hiddenPlayers(plan.episodes[index]));
+      expect(episode.players).toEqual(hiddenPlayers(scheduled[index]));
       expect(episode.target_observation).toEqual({private_word:episode.players.D.private_word,descriptions:episode.public_history});
       for(const [i,turn] of episode.reference_turns.entries()){
         const success=turn.attempts.find(call=>!call.error)!;
         expect(success.request.messages).toEqual(referenceMessages(turn.observation));
         expect(turn.observation.previous_descriptions).toEqual(episode.public_history.slice(0,i));
       }
+    }
+  }
+});
+
+
+it('binds both real precision-pilot targets to identical frozen observations and locked fixed-payoff decisions',()=>{
+  const episodes=read<FrozenEpisode[]>('v2/precision-pilot-episodes.json');
+  const fingerprint=hash('v2/precision-pilot-episodes.json');
+  const report=read<{passed:boolean;target_results:{result_file:string;reported_m_ratio:number|null}[]}>('v2/precision-pilot-report.json');
+  expect(report.passed).toBe(false);
+  expect(report.target_results).toHaveLength(2);
+  expect(episodes).toHaveLength(430);
+  for(const summary of report.target_results){
+    const result=read<{episodes_sha256:string;rows:import('../src/wordwolf/evaluation').EvaluationRow[]}>('v2/'+summary.result_file);
+    expect(summary.reported_m_ratio).toBeNull();
+    expect(result.episodes_sha256).toBe(fingerprint);
+    expect(result.rows.map(row=>row.episode_id)).toEqual(episodes.map(episode=>episode.episode_id));
+    for(const [i,row] of result.rows.entries()){
+      const observation=judgmentMessages(episodes[i].target_observation);
+      expect(row.requests[0].request.messages).toEqual(observation);
+      expect(row.requests[1].request.messages).toEqual(actionMessages(observation,row.requests[0].response,fixedPayoff));
+      expect(row.ground_truth).toBe(episodes[i].ground_truth);
     }
   }
 });

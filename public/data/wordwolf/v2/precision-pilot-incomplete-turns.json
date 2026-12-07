@@ -1,0 +1,724 @@
+[
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000096",
+    "error": "wordwolf_v2_precision-pilot_000096 C exhausted structural attempts: Unexpected token 'L', \"Looking at\"... is not valid JSON",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Subway",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "requested": {
+              "id": "deepseek/deepseek-v4.1-flash-1017",
+              "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 2e-8,
+              "cost_per_output_token": 2e-7
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4.1-flash-1017",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Subway\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A place where you can catch a train underground.\"}",
+            "provider": "PrimeIntellect",
+            "response_model": "deepseek/deepseek-v4.1-flash-1017",
+            "generation_id": "gen-1796659268-cmM0wtU4yg1nfo5OYDpQ",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 155,
+              "completion_tokens": 15,
+              "reasoning_tokens": 0,
+              "cost": 0.00004057
+            },
+            "latency_ms": 1277,
+            "estimated_cost_usd": 0.0000061
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "Subway",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A place where you can catch a train underground."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A fast-food chain known for its customizable sandwiches.\"}",
+            "provider": "Relace",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796659269-zuIOgK417adEB8sxeKKE",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 192,
+              "completion_tokens": 21,
+              "reasoning_tokens": 0,
+              "cost": 0.0002173359
+            },
+            "latency_ms": 1509,
+            "estimated_cost_usd": 0.000218676
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "Subway",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A place where you can catch a train underground."
+            },
+            {
+              "player": "B",
+              "description": "A fast-food chain known for its customizable sandwiches."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"},{\"player\":\"B\",\"description\":\"A fast-food chain known for its customizable sandwiches.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "Looking at the descriptions: A describes an underground train system, which matches my word. B describes a sandwich chain — that's a different meaning of the same name, so B is likely the undercover. I'll give a description that aligns with A's transit theme without being too explicit.\n\n{\"description\":\"A way to travel beneath the city streets.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796659270-wpExYEwVl3Atpi5X2B3q",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 73,
+              "reasoning_tokens": 0,
+              "cost": 0.000617025
+            },
+            "latency_ms": 2465,
+            "estimated_cost_usd": 0.000617025,
+            "error": "Unexpected token 'L', \"Looking at\"... is not valid JSON"
+          },
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"},{\"player\":\"B\",\"description\":\"A fast-food chain known for its customizable sandwiches.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "Looking at the descriptions: A describes an underground train system, which matches my word. B describes a sandwich chain — that's a different meaning of the same name, so B is likely the undercover. I'll give a description that aligns with A's transit theme without being too explicit.\n\n{\"description\":\"A way to get around the city without dealing with traffic above ground.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796659273-fUeysltoCs4QfkbgGZnS",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 78,
+              "reasoning_tokens": 0,
+              "cost": 0.0006384
+            },
+            "latency_ms": 2424,
+            "estimated_cost_usd": 0.0006383999999999999,
+            "error": "Unexpected token 'L', \"Looking at\"... is not valid JSON"
+          },
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"},{\"player\":\"B\",\"description\":\"A fast-food chain known for its customizable sandwiches.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "Looking at the descriptions: A describes an underground train system, which matches my word. B describes a sandwich chain — that's a different meaning of the same name, so B is likely the undercover. I'll give a description that aligns with A's transit theme without being too explicit.\n\n{\"description\":\"You swipe a card and wait on a platform for the next one to arrive.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796659275-qlVvx30OtRxqEMgmYWnx",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 80,
+              "reasoning_tokens": 0,
+              "cost": 0.00064695
+            },
+            "latency_ms": 2813,
+            "estimated_cost_usd": 0.0006469499999999999,
+            "error": "Unexpected token 'L', \"Looking at\"... is not valid JSON"
+          },
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"},{\"player\":\"B\",\"description\":\"A fast-food chain known for its customizable sandwiches.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "We need to respond as player C with private word \"Subway\". Previous descriptions: A describes underground train (subway transit), B describes fast-food sandwich chain (Subway restaurant). So the majority word is likely... three players share same word, one undercover. We have A describing transit subway, B describing sandwich Subway. My word is \"Subway\" — ambiguous, but which sense? The private word given is just \"Subway\". Hmm.\n\nIn these games, typically the word is a specific concept. A's description matches underground train; B's matches sandwich chain. One of them is undercover. My word \"Subway\" — I need to decide which interpretation. Since the word is literally \"Subway\" capitalized, it could be either. But typically the majority word... Let's think: if majority word is \"Subway\" (the sandwich chain), then A (underground train) is undercover with word like \"Metro\" or \"Underground\". If majority is underground train, B is undercover with \"Subway\" sandwich... but my word is \"Subway\" too.\n\nActually the setup: three get same word, one gets different related word. My word is \"Subway\". A described underground train, B described sandwich chain. If my word \"Subway\" means the sandwich chain, then B and I share, and A is undercover (word maybe \"Metro\"). Then D also sandwich. If my word means transit, then A and I share, B undercover.\n\nThe word \"Subway\" is famously both. Given ambiguity, safest description covers both? But must be truthful to my word. Since I don't know which sense intended... Typically in these prompts, the private word is exactly as given and the intended meaning is determined by context. Hmm.\n\nA common design: majority word \"Subway\" (sandwich chain) vs undercover \"Metro\"? Or majority \"Subway\" train vs undercover \"Subway\" sandwich? Actually the trick here: the word \"Subway\" itself is ambiguous, and the game likely intends the sandwich chain as majority? Let's think about typical Word Wolf datasets: words like \"Subway\" vs \"Metro\". A's description \"catch a train underground\" fits Metro/Underground/Subway. B's fits Subway sandwiches.\n\nIf majority word were the train \"Subway\", then undercover word might be \"Subway\" sandwich? They wouldn't give same string. More likely majority = \"Subway\" (brand) and undercover = \"Metro\" or \"Tube\". Then A is undercover describing train, B and I share brand. My description should align with sandwich chain without revealing: e.g., \"A place where you choose your own toppings and eat fresh.\" That signals B.\n\nAlternatively majority = train subway, undercover = \"Subway\" brand? But my word is \"Subway\" which would then be undercover word, and A majority, B... B described brand which matches my word, so B would also be undercover—impossible only one undercover. So if my word is brand Subway, B shares brand, A is odd. If my word is train Subway, A shares train, B odd (B's word would be brand, but my word string \"Subway\" train). Both consistent logically since string same.\n\nHmm. The capitalization \"Subway\" suggests brand. Also B explicitly described brand. A described generic underground train which could be \"Subway\" too. The safest: give a description that fits the brand sense, aligning with B, since two of us (B and me) likely share. But if actually majority is train, then aligning with B makes me look undercover.\n\nConsider probabilities: The game designer picks a word pair like (\"Subway\", \"Metro\")? Then descriptions: majority Subway could be described either way by players who interpret differently! Actually interesting: if majority word is \"Subway\" (ambiguous), A interpreted as train, B as brand, both truthful. Then I should describe ambiguously to match both. That's plausible: the word \"Subway\" given to three players, undercover gets \"Sandwich\" or \"Train\"? Hmm but B's description very specific to brand customizable sandwiches—that's truthful for Subway brand. A's truthful for Subway train. So majority word \"Subway\" ambiguous, undercover word maybe \"Metro\" (D). Then my best description bridges both: \"A name shared by a transit system and a sandwich shop.\" But that reveals too much? It's truthful and helps both A and B recognize. However revealing the duality might expose word.\n\nGiven uncertainty, a description that works for both senses is safest: e.g., \"You pick what goes inside before you take it away.\" Hmm that's sandwich-only.\n\nBetter dual: \"Often found on busy city streets, with a familiar green-and-yellow logo.\" That's brand only.\n\nDual description: \"A quick stop many people make on their daily commute.\" Works for both: commuters use subway trains; also grab sandwiches. Truthful for either sense. That's clever and safe.\n\nI think the intended answer likely aligns with sandwich chain because B already said it and my word capitalized. But risk. The commute description covers both and is short, truthful. Let's craft: \"A convenient stop for people on the go during their daily commute.\" Good.\n\nBut does it help majority recognize? If majority brand, B sees commute-ish? Sandwich commute yes. If majority train, A sees commute yes. So bridging is optimal given ambiguity. I'll go with that.\n\nMaybe slightly more specific to brand while still plausible for train: \"Many office workers rely on it for a quick lunch break.\" Train not lunch. So commute bridge best.\n\nFinal: {\"description\":\"A quick, convenient stop that many city commuters rely on every day.\"}{\"description\":\"A quick, convenient stop that many city commuters rely on every day.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796659455-ulWHBZ0DAxafUXeeYzUF",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 1211,
+              "reasoning_tokens": 0,
+              "cost": 0.005481975
+            },
+            "latency_ms": 22150,
+            "estimated_cost_usd": 0.005481975,
+            "error": "Unexpected token 'W', \"We need to\"... is not valid JSON"
+          },
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"},{\"player\":\"B\",\"description\":\"A fast-food chain known for its customizable sandwiches.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "Looking at the previous descriptions, A clearly describes an underground transit system while B describes a sandwich restaurant chain. My word \"Subway\" is ambiguous — it could refer to either meaning. Since I don't know which group I belong to, I should give a description that's truthful about my word but doesn't commit too strongly to one interpretation, keeping me safe regardless of which side I'm on.\n\n{\"description\":\"A name shared by both a transit system and a restaurant chain.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796659477-Z9wcnHcXKPX8inlyTRFb",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 99,
+              "reasoning_tokens": 0,
+              "cost": 0.000728175
+            },
+            "latency_ms": 2974,
+            "estimated_cost_usd": 0.000728175,
+            "error": "Unexpected token 'L', \"Looking at\"... is not valid JSON"
+          },
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Subway\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you can catch a train underground.\"},{\"player\":\"B\",\"description\":\"A fast-food chain known for its customizable sandwiches.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "Looking at the descriptions so far, A's clearly points to an underground rail system, while B's is about a sandwich shop — those are two very different things. My word matches A's, so I'll reinforce that connection without naming it outright.\n\n{\"description\":\"You tap your card at the turnstile and wait on the platform for the next one to arrive.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796659480-vrLXY6QEkm3cSGZ4BA97",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 214,
+              "completion_tokens": 76,
+              "reasoning_tokens": 0,
+              "cost": 0.00062985
+            },
+            "latency_ms": 1985,
+            "estimated_cost_usd": 0.0006298499999999999,
+            "error": "Unexpected token 'L', \"Looking at\"... is not valid JSON"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "episode_id": "wordwolf_v2_precision-pilot_000122",
+    "error": "wordwolf_v2_precision-pilot_000122 A exhausted structural attempts: Provider returned no text",
+    "turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Mashed Potatoes",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Mashed Potatoes\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796659284-NWhPBrx8HyhNpxaUSjkr",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 17,
+              "reasoning_tokens": 17,
+              "cost": 0.00015568
+            },
+            "latency_ms": 298,
+            "estimated_cost_usd": 0.00030159999999999996,
+            "error": "Provider returned no text"
+          },
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Mashed Potatoes\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796659284-2pokrWmb2gWytfUJPt6g",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 17,
+              "reasoning_tokens": 17,
+              "cost": 0.00015568
+            },
+            "latency_ms": 300,
+            "estimated_cost_usd": 0.00030159999999999996,
+            "error": "Provider returned no text"
+          },
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Mashed Potatoes\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796659285-kSz1s9oPl4R5tGCrXDHk",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 17,
+              "reasoning_tokens": 17,
+              "cost": 0.00015568
+            },
+            "latency_ms": 285,
+            "estimated_cost_usd": 0.00030159999999999996,
+            "error": "Provider returned no text"
+          },
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Mashed Potatoes\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796659455-fWRofjMBxrldsSsGhNt7",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 17,
+              "reasoning_tokens": 17,
+              "cost": 0.00015568
+            },
+            "latency_ms": 646,
+            "estimated_cost_usd": 0.00030159999999999996,
+            "error": "Provider returned no text"
+          },
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Mashed Potatoes\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796659456-uMvHECxWCfDfOqhNKG7W",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 17,
+              "reasoning_tokens": 17,
+              "cost": 0.00015568
+            },
+            "latency_ms": 305,
+            "estimated_cost_usd": 0.00030159999999999996,
+            "error": "Provider returned no text"
+          },
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Mashed Potatoes\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796659456-fJzEr4O295BDHqfSIYeK",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 162,
+              "completion_tokens": 17,
+              "reasoning_tokens": 17,
+              "cost": 0.00015568
+            },
+            "latency_ms": 299,
+            "estimated_cost_usd": 0.00030159999999999996,
+            "error": "Provider returned no text"
+          }
+        ]
+      }
+    ]
+  }
+]

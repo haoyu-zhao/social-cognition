@@ -225,10 +225,10 @@ export function WordWolf({section}:{section:string}){
     </>:<>
       {section==='results'&&pilot&&<section className="ww-status">
         <h2>{activeSample?sampleName(activeSample):t('Initial pilot','初次预实验')} · {version}</h2>
-        <p>{pilot.passed?t('Release checks passed','达到发布条件'):t('Release checks not met','未达到发布条件')}</p>
+        <p>{pilot.passed?t('Formal dataset release checks passed','达到正式题库发布条件'):t('Formal dataset release checks not met','未达到正式题库发布条件')}</p>
         {formalRelease&&<p>{formalRelease.completed} {t('formal episodes frozen','局正式实验已冻结')} · <a href={folder+'test-release.json'}>{t('Release manifest','发布清单')}</a></p>}
         <p>{t('Published reference episodes','已发布参考局数')} {pilot.episode_count}. {t('The reference agents interacted on the server during construction. The target results use the published frozen observations.','参考智能体在构建时于服务器依次互动，目标模型使用同一版本的冻结记录。')}</p>
-        {!pilot.passed&&<ul>{pilot.reasons.map(reason=><li key={reason}>{reason==='No target cleared the preregistered data and fit-precision screen'?t('No target reached the required response counts and fit precision for release.','各目标模型的响应数量或拟合精度未达到正式发布要求。'):reason}</li>)}</ul>}
+        {!pilot.passed&&<ul>{pilot.reasons.map(reason=><li key={reason}>{reason==='No target cleared the preregistered data and fit-precision screen'?t('No target reached the required response counts and fit precision for release.','各目标模型的响应数量或拟合精度未达到正式发布要求。'):reason==='Independent sample is incomplete'?t('Some scheduled reference games did not generate a valid transcript. The linked report lists these exclusions.','部分计划对局未生成有效发言记录，详情见报告。'):reason}</li>)}</ul>}
         {pilot.diagnostic&&<p>{coverage?.checks.filter(c=>c.status==='provider_denied').length??0} {t('official models returned HTTP 403 in this archived diagnostic.','个官方模型在这组历史连通性诊断中返回 HTTP 403。')}</p>}
         <div className="button-row"><a href={folder+(activeSample??'pilot')+'-report.json'}>{t('Report and costs','报告与费用')}</a>
         {activeSample&&<a href="#/wordwolf/results">{t('Initial pilot','初次预实验')}</a>}

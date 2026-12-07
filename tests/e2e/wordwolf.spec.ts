@@ -66,3 +66,13 @@ test('shows model results separately from keyless play and replays the disjoint 
   await expect(page.getByLabel('Replay episode',{exact:true}).locator('option')).toHaveCount(180);
   await expect(page.getByLabel('Replay episode',{exact:true})).toHaveValue('0');
 });
+
+test('replays the real precision pilot without mixing it into earlier samples',async({page})=>{
+  await page.goto('/#/wordwolf/results?sample=precision-pilot');
+  await expect(page.getByRole('heading',{name:'Precision pilot · v2',exact:true})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Replay this result',exact:true})).toHaveCount(2);
+  await expect(page.getByText(/Submit when correct/)).toHaveCount(2);
+  await page.getByRole('link',{name:'Replay this result',exact:true}).first().click();
+  await expect(page.getByRole('heading',{name:'Experiment replay',exact:true})).toBeVisible();
+  await expect(page.getByLabel('Replay episode',{exact:true}).locator('option')).toHaveCount(430);
+});

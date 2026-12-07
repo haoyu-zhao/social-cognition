@@ -1,0 +1,79 @@
+{
+  "split": "precision-pilot",
+  "diagnostic": false,
+  "requested_schedule_size": 432,
+  "expected": 432,
+  "completed": 430,
+  "failures": [
+    {
+      "episode_id": "wordwolf_v2_precision-pilot_000096",
+      "error": "wordwolf_v2_precision-pilot_000096 C exhausted structural attempts: Unexpected token 'L', \"Looking at\"... is not valid JSON"
+    },
+    {
+      "episode_id": "wordwolf_v2_precision-pilot_000122",
+      "error": "wordwolf_v2_precision-pilot_000122 A exhausted structural attempts: Provider returned no text"
+    }
+  ],
+  "failures_by_model": {
+    "deepseek/deepseek-v4-pro-0813": [],
+    "deepseek/deepseek-v4.1-flash-1017": [],
+    "z-ai/glm-5.4": [
+      "Provider returned no text",
+      "Provider returned no text",
+      "Provider returned no text",
+      "Provider returned no text",
+      "Provider returned no text",
+      "Provider returned no text",
+      "Provider returned no text"
+    ],
+    "qwen/qwen4-max": [
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+      "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+      "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+      "Unexpected token 'W', \"We need to\"... is not valid JSON",
+      "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+      "Unexpected token 'L', \"Looking at\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'P', \"Player A's\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm Player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm Player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON",
+      "Unexpected token 'I', \"I'm player\"... is not valid JSON"
+    ],
+    "moonshotai/kimi-k3.1-pro": [],
+    "xiaomi/mimo-v2.6-pro": [
+      "Unexpected token '`', \"```json\n{\"\"... is not valid JSON"
+    ],
+    "tencent/hy4": [],
+    "tencent/hy4-flash": [],
+    "x-ai/grok-4.7": []
+  },
+  "charge_usd": 0.7049371277400002,
+  "actual_cost_covered": 1317,
+  "requests": 1317,
+  "valid_requests": 1292,
+  "models_with_valid_description": [
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "moonshotai/kimi-k3.1-pro",
+    "qwen/qwen4-max",
+    "tencent/hy4",
+    "tencent/hy4-flash",
+    "x-ai/grok-4.7",
+    "xiaomi/mimo-v2.6-pro",
+    "z-ai/glm-5.4"
+  ],
+  "budget_stop_usd": 5,
+  "max_attempts_per_turn": 6,
+  "structural_recovery": true,
+  "schedule_sha256": "8166d8be4842af63b934ed11d6b62fc874901888ce514c791846ad5c2426b3fe",
+  "partial": true,
+  "episodes_sha256": "9af3f010029318d99c664e92a8751446b8c0f21f6a8ac9f9687f428277e1efcd",
+  "frozen_at": "2026-12-07T16:05:20.257Z",
+  "protocol": "wordwolf-1.0.0"
+}
