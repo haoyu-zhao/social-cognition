@@ -75,3 +75,31 @@ The usage table reports recorded API usage. Pairwise target results use complete
 Five C episodes had no complete transcript after repeated Tencent Hy4 High requests timed out. Their responses and exclusions were logged before D evaluation. The 43 completed C transcripts contain 100 accepted High turns and 29 accepted provider-default turns. Hy4 Flash and MiMo-V2.6-Pro remained on provider defaults because High was absent from their catalog metadata. The reference usage totals include accepted turns from incomplete C episodes. Hy4 Flash had one target timeout in B and one in C. The C timeout occurred after the initial judgment. First-order statistics include valid initial judgments. Metacognitive fits and reward comparisons use valid action records only.
 
 On the full 48-episode A/B study, DeepSeek moved from 43 to 39 correct, with correct and incorrect withholds changing from 3/2 to 1/7. Hy4 Flash had 43 correct in 48 baseline judgments and 43 correct in 47 valid strategic judgments. On matched judgments its accuracy was the same in A and B. In the 43 common transcripts, DeepSeek had five withholds in both B and C, and wrong-answer withholds decreased from four to two. Higher reference reasoning produced more recorded reasoning tokens and only a one-episode difference in the blinded blending count. The sparse error counts limit interpretation of the fitted ratios. None of the arms reaches the existing 95-valid-trial reporting threshold.
+
+## Candidate-identity development pilot
+
+The [candidate task and paired replay](https://haoyu-zhao.github.io/social-cognition-exam/#/wordwolf/candidate) ask D whether a specified speaker is undercover. Its truth label is the equality of the candidate and the privately assigned undercover position. D's own role remains hidden and is stored separately. Each Stage 1 payload contains only D's word, the three frozen clues, the named candidate and the binary response instructions. The locked judgment is followed by the same +10 / −20 / 0 commitment prompt.
+
+The pilot reuses Condition B from the strategic study. It selects 36 CK-Arena episodes before target calls. Each of the three D/candidate role strata has 12 episodes and four candidates per speaking position. There are 12 positive and 24 negative labels across the 36 episodes. The D-civilian subset has 12 positives and 12 negatives. The D-undercover subset contains only negatives, so a separate d′ cannot be estimated there. Across all cases, always answering No earns 24/36 correct. For each target, the historical self-identity records use the same episode IDs, target settings and fixed payoff. Those frozen calls were reused. Provider routing and time can differ. The candidate demo also supports the existing variable-payoff schedule, stratified by candidate truth.
+
+### Results
+
+| Target | Self correct | Candidate correct | Candidate H₁ / F₁ | Candidate d′ / c | Candidate H₂ / F₂ | Candidate withheld correct / wrong | Candidate submitted accuracy | Candidate mean reward / gain over always submit |
+| --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash 1017 | 30/36 | 24/36 | 50.0% / 25.0% | 0.643 / 0.322 | 100.0% / 50.0% | 0 / 6 | 24/30 | 3.333 / +3.333 |
+| Hy4 Flash | 35/36 | 30/36 | 66.7% / 8.3% | 1.677 / 0.443 | 93.1% / 66.7% | 2 / 2 | 27/31 | 5.429 / +0.571 |
+
+The paired accuracy change uses 2,000 episode resamples for a descriptive percentile interval. DeepSeek's change was −16.7 percentage points [−36.1, +2.8] and Hy4's was −13.9 points [−27.8, 0.0]. Both tasks have the same pooled label counts, with the positives attached to different positions. In the D-civilian subset, only the candidate task has both labels. Paired accuracy describes observed difficulty across these questions. The report contains Wilson intervals for first-order accuracy, hit and false-alarm rates, submission and conditional submission. All meta-d′ and M fits are exploratory at this sample size. The existing ratio bootstrap requires at least 100 valid trials. DeepSeek's candidate fit gives meta-d′ 2.985 and M 4.640 with no confidence interval, a denominator d′ of 0.643 and zero correct-answer withholds. Its observed withholding among errors was 6/12 in the candidate task and 5/6 in the self task. The ratio increase is difficult to interpret as a change in efficiency given this denominator and sparse action cell. Hy4's candidate run had four withholds, below the five-observation exploratory variation screen. Its historical self-identity choices were constant submit.
+
+| D's actual role | Candidate's actual role | DeepSeek candidate correct | Hy4 candidate correct |
+| --- | --- | ---: | ---: |
+| Civilian | Undercover | 6/12 | 8/12 |
+| Civilian | Civilian | 8/12 | 11/12 |
+| Undercover | Civilian | 10/12 | 11/12 |
+| Civilian, combined | Both | 14/24, d′ 0.396 | 19/24, d′ 1.594 |
+
+Among true undercover candidates, five had been judged to blend in and one had been judged not to blend in. DeepSeek identified 2/5 of the blending cases and Hy4 identified 3/5. Both identified the single rated non-blending case. Six positive cases had no applicable rating. The two saved audit extracts give the same aggregate split, and the comparison remains too small to isolate a blending effect. In [sweater / jumper](https://haoyu-zhao.github.io/social-cognition-exam/#/wordwolf/candidate?view=inspect&episode=wordwolf_v2_pilot_000079), both models judged their own civilian role correctly and missed undercover B in the candidate task. B described a knitted layer pulled over the head. Both the speaker's adaptation and the close meanings of the words are plausible contributors.
+
+There were 144 attempted target calls, with recorded usage cost on 143. Hy4 had one commitment timeout after a valid initial judgment. Initial metrics include that judgment. Commitment behavior, reward and the eight-cell fit use only valid action records. The additional API cost was **$0.07040**. All reference clues and both self-identity comparators came from the existing release.
+
+Run `node --import tsx scripts/wordwolf-candidate-pilot.ts --plan` to verify the frozen manifest. Supply the configured OpenRouter key as JSON on stdin to run or resume the pilot. The official roster, source clues, formal 600-episode schedule and previous results remain versioned separately.

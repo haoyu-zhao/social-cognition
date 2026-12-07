@@ -1,5 +1,6 @@
 import {WordWolf} from './components/WordWolf';
 import {WordWolfStrategic} from './components/WordWolfStrategic';
+import {WordWolfCandidate} from './components/WordWolfCandidate';
 import './wordwolf.css';
 import {DevelopmentExperiment} from './components/DevelopmentExperiment';
 import {MethodPage} from './components/MethodPage';
@@ -31,7 +32,8 @@ export default function App(){
  const refresh=()=>setRuns(loadRuns());const finish=async(run:Run)=>{if(!await persistRun(run))setError('Browser storage is full. Export this result before leaving.');setRuns(previous=>[run,...previous.filter(r=>r.id!==run.id)]);location.hash=`/results/${run.id}`;};
  const segments=route.split('?')[0].split('/').filter(Boolean);const mode=(['meta','tom1','tom2'].includes(segments[1])?segments[1]:'meta') as Mode;
  let page;
- if(segments[0]==='wordwolf'&&segments[1]==='strategic')page=<WordWolfStrategic/>;
+ if(segments[0]==='wordwolf'&&segments[1]==='candidate')page=<WordWolfCandidate key={route}/>;
+ else if(segments[0]==='wordwolf'&&segments[1]==='strategic')page=<WordWolfStrategic/>;
  else if(!segments.length||segments[0]==='wordwolf'||(['play','llm'].includes(segments[0])&&segments[1]==='meta')){
   page=<WordWolf key={route} section={!segments.length?'home':segments[0]==='wordwolf'?segments[1]??'home':segments[0]==='llm'?'results':'play'}/>;
  }

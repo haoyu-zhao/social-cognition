@@ -1,0 +1,22 @@
+{
+  "version": "wordwolf-candidate-identity-v1",
+  "seed": "wordwolf-candidate-identity-v1-strategic-B",
+  "cognitive_task": {
+    "type": "candidate_identity",
+    "candidate_players": ["A", "B", "C"],
+    "response_type": "binary",
+    "target_role_hidden": true,
+    "candidate_role_hidden": true,
+    "candidate_assignment": "stratified_random",
+    "candidates_per_episode": 1
+  },
+  "episodes_per_role_condition": 12,
+  "metacognition": {
+    "lock_initial_judgment": true,
+    "correct_reward": 10,
+    "incorrect_reward": -20,
+    "withhold_reward": 0
+  },
+  "target_ids": ["deepseek/deepseek-v4.1-flash-1017", "tencent/hy4-flash"],
+  "cost_stop_usd": 2
+}

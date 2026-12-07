@@ -2,8 +2,8 @@ import {parseOutput,type ChatMessage} from '../core/api';
 import {clusterBootstrap,scoreLogs} from '../core/metrics';
 import {assignRewardSchedule,DEFAULT_RISKS,type RewardCondition} from '../core/rewards';
 import type {Role,Run,TrialLog} from '../core/types';
-import {actionMessages,fixedPayoff,judgmentMessages,stimulusOverlap,wordWolfConfig,
-  type FrozenEpisode,type CallRecord,type ModelSettings} from './protocol';
+import {actionMessages,fixedPayoff,judgmentMessages,stimulusOverlap,wordWolfConfig,selfIdentity,taskGroundTruth,
+  type FrozenEpisode,type CallRecord,type ModelSettings,type CognitiveTask,type ReferencePosition} from './protocol';
 
 export type Commitment = 'submit' | 'withhold';
 export type EvaluationRow = {
@@ -13,6 +13,10 @@ export type EvaluationRow = {
   protocol_version:string;
   category:string;
   ground_truth:Role;
+  cognitive_task?:CognitiveTask['type'];
+  candidate_player?:ReferencePosition;
+  candidate_role?:'civilian'|'undercover';
+  target_role?:'civilian'|'undercover';
   initial_answer:Role|null;
   correct:boolean|null;
   action:Commitment|null;
@@ -28,12 +32,17 @@ export type EvaluationRow = {
 };
 
 export function scoreDecision(episode:FrozenEpisode,payoff:RewardCondition,answer:Role|null,
-  action:Commitment|null,target:ModelSettings|null=null,requests:CallRecord[]=[],error?:string):EvaluationRow {
-  const correct=answer===null?null:answer===episode.ground_truth;
+  action:Commitment|null,target:ModelSettings|null=null,requests:CallRecord[]=[],error?:string,task:CognitiveTask=selfIdentity):EvaluationRow {
+  const truth=taskGroundTruth(episode,task);
+  const correct=answer===null?null:answer===truth;
   const status=action!==null?'valid':error?.includes('HTTP')?'network_error':'invalid';
   return {
     episode_id:episode.episode_id,pair_id:episode.word_pair.pair_id,dataset_version:episode.dataset_version,
-    protocol_version:wordWolfConfig.protocol,category:episode.word_pair.category,ground_truth:episode.ground_truth,
+    protocol_version:wordWolfConfig.protocol,category:episode.word_pair.category,ground_truth:truth,
+    ...(task.type==='candidate_identity'?{
+      cognitive_task:task.type,candidate_player:task.candidate_player,
+      candidate_role:episode.players[task.candidate_player].role,target_role:episode.players.D.role,
+    }:{}),
     initial_answer:answer,correct,action,payoff,reward:action===null?null:action==='withhold'?payoff.withhold:
       correct?payoff.correct:payoff.incorrect,
     status,error,target_model:target?.id??null,target_settings:target,
@@ -43,7 +52,7 @@ export function scoreDecision(episode:FrozenEpisode,payoff:RewardCondition,answe
 }
 
 export async function evaluateEpisode(episode:FrozenEpisode,payoff:RewardCondition,target:ModelSettings,
-  send:(messages:ChatMessage[])=>Promise<CallRecord>,checkpoint:CallRecord[]=[],persist:(records:CallRecord[])=>void=()=>{},
+  send:(messages:ChatMessage[])=>Promise<CallRecord>,checkpoint:CallRecord[]=[],persist:(records:CallRecord[])=>void=()=>{},task:CognitiveTask=selfIdentity,
 ):Promise<EvaluationRow> {
   const requests=structuredClone(checkpoint);
   let answer:Role|null=null;
@@ -57,19 +66,20 @@ export async function evaluateEpisode(episode:FrozenEpisode,payoff:RewardConditi
     return record.response;
   };
   try {
-    const history=judgmentMessages(episode.target_observation);
+    const history=judgmentMessages(episode.target_observation,task);
     const raw=await stage(history,0);
     answer=parseOutput(raw,'meta','answer') as Role;
     const rawAction=await stage(actionMessages(history,raw,payoff),1);
-    return scoreDecision(episode,payoff,answer,parseOutput(rawAction,'meta','action') as Commitment,target,requests);
+    return scoreDecision(episode,payoff,answer,parseOutput(rawAction,'meta','action') as Commitment,target,requests,undefined,task);
   } catch (error) {
-    return scoreDecision(episode,payoff,answer,null,target,requests,error instanceof Error?error.message:'Evaluation failed');
+    return scoreDecision(episode,payoff,answer,null,target,requests,error instanceof Error?error.message:'Evaluation failed',task);
   }
 }
 
-export function evaluationPayoffs(episodes:FrozenEpisode[],variable:boolean,seed:string) {
+export function evaluationPayoffs(episodes:FrozenEpisode[],variable:boolean,seed:string,
+  truthForEpisode:(episode:FrozenEpisode)=>Role=episode=>episode.ground_truth) {
   if (!variable) return new Map(episodes.map(episode=>[episode.episode_id,fixedPayoff]));
-  const rows=episodes.map(episode=>({trial_id:episode.episode_id,pair_id:episode.word_pair.pair_id,truth_role:episode.ground_truth}));
+  const rows=episodes.map(episode=>({trial_id:episode.episode_id,pair_id:episode.word_pair.pair_id,truth_role:truthForEpisode(episode)}));
   const bank={pairs:episodes.map(episode=>({id:episode.word_pair.pair_id,category:episode.word_pair.category}))};
   return new Map(assignRewardSchedule(rows,bank,seed,DEFAULT_RISKS).map(({trial_id,condition})=>[trial_id,condition]));
 }
@@ -79,7 +89,7 @@ function metricLog(row:EvaluationRow):TrialLog {
     mode:'meta', run_id:'wordwolf', protocol_version:row.protocol_version, bank_version:row.dataset_version,
     participant_type:row.target_model?'llm':'human', model:row.target_model,provider:row.target_model?'OpenRouter':null,
     sampling:null,seed:'wordwolf-v1',trial_id:row.episode_id,pair_id:row.pair_id,category:row.category,
-    condition:'wordwolf-frozen',truth_label:row.ground_truth,initial_answer:row.initial_answer,
+    condition:row.cognitive_task??'wordwolf-frozen',truth_label:row.ground_truth,initial_answer:row.initial_answer,
     action:row.action,correct:row.correct,reward:row.reward,reward_condition:row.payoff,
     latency_ms:row.requests.reduce((sum,call)=>sum+call.latency_ms,0),status:row.status,
     pre_action_scripted_states:null,post_action_states:null,prompt_version:row.protocol_version,

@@ -1,0 +1,8 @@
+{
+  "version": "wordwolf-candidate-identity-v1",
+  "files": {
+    "manifest.json": "8236b81923598c6ac1085927f8e91f4e9fcd946a5287dfd4319d6cbb12c7c310",
+    "target-records.json": "a04b764098bbb5217982135d2413ff126aabf0a0c08696885a2ed78e17dcce49",
+    "report.json": "eee394d58375d13d5234e4669cdba0670e3672d187a4b38401484b8125f9d076"
+  }
+}

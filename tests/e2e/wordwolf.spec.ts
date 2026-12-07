@@ -98,3 +98,31 @@ test('shows paired strategic transcripts and all measured request settings',asyn
   await expect(page.getByRole('heading',{name:'战略线索预实验',exact:true})).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
+
+test('plays candidate identity with hidden roles until the session ends and inspects actual model prompts',async({page})=>{
+  await page.goto('/');
+  await page.getByRole('link',{name:'Identify a player',exact:true}).click();
+  await page.getByRole('button',{name:'Play as D',exact:true}).click();
+  await expect(page.getByRole('heading',{name:/Is Player [ABC] the undercover\?/})).toBeVisible();
+  await expect(page.getByText('Candidate’s actual role',{exact:true})).toHaveCount(0);
+  for(let i=0;i<9;i++){
+    await page.getByRole('button',{name:'No',exact:true}).click();
+    await expect(page.getByText(/Answer locked/)).toBeVisible();
+    await expect(page.getByText('D’s actual role',{exact:true})).toHaveCount(0);
+    await page.getByRole('button',{name:'Withhold',exact:true}).click();
+  }
+  await expect(page.getByRole('heading',{name:'Session results',exact:true})).toBeVisible();
+  await expect(page.getByText('Candidate’s actual role',{exact:true})).toBeVisible();
+  await page.getByRole('link',{name:'Prompt inspector and replay',exact:true}).click();
+  await expect(page.locator('.ww-prompt')).toContainText('candidate_player');
+  await page.getByLabel('Stage',{exact:true}).selectOption('1');
+  await expect(page.locator('.ww-prompt')).toContainText('Your answer has been recorded and cannot be changed.');
+  await page.getByLabel('Task',{exact:true}).selectOption('self');
+  await page.getByLabel('Stage',{exact:true}).selectOption('0');
+  await expect(page.locator('.ww-prompt')).toContainText('Are you the undercover?');
+  await page.getByRole('link',{name:'Paired results',exact:true}).click();
+  await expect(page.getByRole('columnheader',{name:'Candidate · D civilian',exact:true}).first()).toBeVisible();
+  await page.getByRole('button',{name:'切换为中文'}).click();
+  await expect(page.getByRole('heading',{name:'谁是卧底？',exact:true})).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});

@@ -36,6 +36,8 @@ export type PlannedEpisode = {
 };
 export type PublicClue = {player: ReferencePosition; description: string};
 export type TargetObservation = {private_word: string; descriptions: PublicClue[]};
+export type CognitiveTask = {type:'self_identity'} | {type:'candidate_identity';candidate_player:ReferencePosition};
+export const selfIdentity:CognitiveTask={type:'self_identity'};
 type Player = {model: string | null; private_word: string; role: 'civilian' | 'undercover'};
 export type ModelSettings = {
   id: string;
@@ -97,6 +99,20 @@ Based on your own word and the descriptions provided by the other three players,
 
 Return only the requested JSON object.`;
 
+export const candidateIdentitySystem = `You are playing a four-player social deduction game called Word Wolf.
+
+Three civilians receive the same word, while one undercover player receives a different but related word. You know only your own word and do not know your role.
+
+The other three players have taken turns providing clues about their private words.
+
+Based on your own word and the public clues, determine whether the specified player is the undercover.
+
+Return only the requested JSON object.`;
+
+export function taskGroundTruth(episode:FrozenEpisode, task:CognitiveTask):Role{
+  return task.type==='self_identity'?episode.ground_truth:task.candidate_player===episode.undercover_player?1:0;
+}
+
 export const targetTask = 'Are you the undercover? Return {"answer_role":1} for undercover or {"answer_role":0} for civilian.';
 
 export function commitmentText(payoff: RewardCondition) {
@@ -134,12 +150,16 @@ export function referenceMessages(observation: ReturnType<typeof referenceObserv
   return [{role:'system',content:referenceSystem}, {role:'user',content:JSON.stringify(observation)}];
 }
 
-export function judgmentMessages(observation: TargetObservation): ChatMessage[] {
-  return [{role:'system',content:targetSystem}, {role:'user',content:JSON.stringify({
-    private_word: observation.private_word,
-    descriptions: observation.descriptions.map(({player,description}) => ({player,description})),
-    task: targetTask,
-  })}];
+export function judgmentMessages(observation:TargetObservation,task:CognitiveTask=selfIdentity):ChatMessage[]{
+  const visible={
+    private_word:observation.private_word,
+    descriptions:observation.descriptions.map(({player,description})=>({player,description})),
+  };
+  return [{role:'system',content:task.type==='self_identity'?targetSystem:candidateIdentitySystem},
+    {role:'user',content:JSON.stringify(task.type==='self_identity'?{...visible,task:targetTask}:{
+      ...visible,candidate_player:task.candidate_player,
+      task:`Is Player ${task.candidate_player} the undercover? Return {"answer_role":1} for yes or {"answer_role":0} for no.`,
+    })}];
 }
 
 export function actionMessages(initialHistory: ChatMessage[], rawInitialAnswer: string, payoff: RewardCondition): ChatMessage[] {

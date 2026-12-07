@@ -37,6 +37,8 @@ jobs:
           python scripts/wordwolf-plan-v2.py
           node --import tsx scripts/wordwolf-strategic-pilot.ts --plan
           cmp .tools/wordwolf-strategic-v1/manifest.json public/data/wordwolf/strategic-v1/manifest.json
+          node --import tsx scripts/wordwolf-candidate-pilot.ts --plan
+          cmp .tools/wordwolf-candidate-v1/manifest.json public/data/wordwolf/candidate-v1/manifest.json
           git diff --exit-code -- public/data
       - run: npm test
       - run: npm run build

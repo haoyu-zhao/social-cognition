@@ -1,0 +1,2735 @@
+{
+  "manifest_sha256": "8236b81923598c6ac1085927f8e91f4e9fcd946a5287dfd4319d6cbb12c7c310",
+  "counts": {
+    "total": 36,
+    "positive": 12,
+    "negative": 24,
+    "strata": {
+      "civilian_undercover": 12,
+      "civilian_civilian": 12,
+      "undercover_civilian": 12
+    },
+    "positions": {
+      "A": 12,
+      "B": 12,
+      "C": 12
+    }
+  },
+  "new_api_cost_usd": 0.07039579809,
+  "calls": 144,
+  "reported_cost_calls": 143,
+  "targets": [
+    {
+      "target": "deepseek/deepseek-v4.1-flash-1017",
+      "settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "all": {
+        "self": {
+          "summary": {
+            "first_order": {
+              "n": 36,
+              "accuracy": 0.8333333333333334,
+              "H1": 0.8333333333333334,
+              "F1": 0.16666666666666666,
+              "dprime": 1.7847888603109756,
+              "criterion": 0.0229706575314767
+            },
+            "n": 36,
+            "excluded": 0,
+            "accuracy": 0.8333333333333334,
+            "reward": 270,
+            "mean_reward": 7.5,
+            "clusters": 36,
+            "nR_S1": [
+              19,
+              1,
+              3,
+              1
+            ],
+            "nR_S2": [
+              0,
+              2,
+              0,
+              10
+            ],
+            "A": 29,
+            "B": 1,
+            "C": 1,
+            "D": 5,
+            "H1": 0.8333333333333334,
+            "F1": 0.16666666666666666,
+            "paddedH1": 0.8076923076923077,
+            "paddedF1": 0.18,
+            "H2": 0.9666666666666667,
+            "F2": 0.16666666666666666,
+            "coverage": 0.8333333333333334,
+            "submitted_accuracy": 0.9666666666666667,
+            "auroc2": 0.9,
+            "d2prime": 2.8013362025017114,
+            "mode": "meta",
+            "fit": {
+              "dprime": 1.7847888603109756,
+              "criterion": 0.0229706575314767,
+              "meta_d": 4.483119554466436,
+              "m_ratio": 2.5118486865081127,
+              "fit_status": "ok",
+              "log_likelihood": -9.364206333956417,
+              "thresholds": {
+                "left": -0.7627542598264249,
+                "criterion": 0.057698815948667444,
+                "right": 0.5013163374694273
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.8076923076923077,
+                "false_alarm": 0.18
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 8.260414574579045e-7,
+                "multistart_spread": 0.000005468275437792158,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 72,
+              "input_tokens": 19592,
+              "output_tokens": 25107,
+              "reasoning_tokens": 24731,
+              "actual_cost_usd": 0.0151924203,
+              "cost_reported_calls": 72
+            }
+          },
+          "planned": 36,
+          "correct": 30,
+          "incorrect": 6,
+          "always_submit_reward": 5,
+          "reward_delta": 2.5,
+          "intervals": {
+            "accuracy": [
+              0.6810888526532568,
+              0.9212965937143589
+            ],
+            "H1": [
+              0.5519636426153274,
+              0.9530358523851776
+            ],
+            "F1": [
+              0.06678568000728924,
+              0.3585347038786943
+            ],
+            "submission": [
+              0.6810888526532568,
+              0.9212965937143589
+            ],
+            "H2": [
+              0.8332924860304112,
+              0.9940915620051425
+            ],
+            "F2": [
+              0.03005258587173032,
+              0.563509436563646
+            ]
+          },
+          "exploratory_fit": {
+            "meta_d": 4.483119554466436,
+            "m_ratio": 2.5118486865081127,
+            "interval": null
+          },
+          "fit_limit": null
+        },
+        "candidate": {
+          "summary": {
+            "first_order": {
+              "n": 36,
+              "accuracy": 0.6666666666666666,
+              "H1": 0.5,
+              "F1": 0.25,
+              "dprime": 0.6433454056850597,
+              "criterion": 0.32167270284252986
+            },
+            "n": 36,
+            "excluded": 0,
+            "accuracy": 0.6666666666666666,
+            "reward": 120,
+            "mean_reward": 3.3333333333333335,
+            "clusters": 36,
+            "nR_S1": [
+              18,
+              0,
+              3,
+              3
+            ],
+            "nR_S2": [
+              3,
+              3,
+              0,
+              6
+            ],
+            "A": 24,
+            "B": 6,
+            "C": 0,
+            "D": 6,
+            "H1": 0.5,
+            "F1": 0.25,
+            "paddedH1": 0.5,
+            "paddedF1": 0.26,
+            "H2": 1,
+            "F2": 0.5,
+            "coverage": 0.8333333333333334,
+            "submitted_accuracy": 0.8,
+            "auroc2": 0.75,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 0.6433454056850597,
+              "criterion": 0.32167270284252986,
+              "meta_d": 2.985000655383714,
+              "m_ratio": 4.639810324292542,
+              "fit_status": "ok",
+              "log_likelihood": -11.811931877299585,
+              "thresholds": {
+                "left": 0.7967035452152924,
+                "criterion": 1.492500327691857,
+                "right": 1.6561156390514833
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.5,
+                "false_alarm": 0.26
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 7.687717129556404e-7,
+                "multistart_spread": 0.000001775833647243985,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 72,
+              "input_tokens": 19232,
+              "output_tokens": 62515,
+              "reasoning_tokens": 62525,
+              "actual_cost_usd": 0.03177863009,
+              "cost_reported_calls": 72
+            }
+          },
+          "planned": 36,
+          "correct": 24,
+          "incorrect": 12,
+          "always_submit_reward": 0,
+          "reward_delta": 3.3333333333333335,
+          "intervals": {
+            "accuracy": [
+              0.5033369709296683,
+              0.7978557522541395
+            ],
+            "H1": [
+              0.2537781703934222,
+              0.7462218296065778
+            ],
+            "F1": [
+              0.1199920347934233,
+              0.4489982531210644
+            ],
+            "submission": [
+              0.6810888526532568,
+              0.9212965937143589
+            ],
+            "H2": [
+              0.8620194241710247,
+              1
+            ],
+            "F2": [
+              0.2537781703934222,
+              0.7462218296065778
+            ]
+          },
+          "exploratory_fit": {
+            "meta_d": 2.985000655383714,
+            "m_ratio": 4.639810324292542,
+            "interval": null
+          },
+          "fit_limit": null
+        },
+        "paired": {
+          "n": 36,
+          "became_correct": 3,
+          "became_incorrect": 9,
+          "accuracy_delta": -0.16666666666666666,
+          "interval_95": [
+            -0.3611111111111111,
+            0.027777777777777776
+          ]
+        }
+      },
+      "target_civilian": {
+        "self": {
+          "summary": {
+            "first_order": {
+              "n": 24,
+              "accuracy": 0.8333333333333334,
+              "H1": null,
+              "F1": 0.16666666666666666,
+              "dprime": null,
+              "criterion": null
+            },
+            "n": 24,
+            "excluded": 0,
+            "accuracy": 0.8333333333333334,
+            "reward": 170,
+            "mean_reward": 7.083333333333333,
+            "clusters": 24,
+            "nR_S1": [
+              19,
+              1,
+              3,
+              1
+            ],
+            "nR_S2": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "A": 19,
+            "B": 1,
+            "C": 1,
+            "D": 3,
+            "H1": null,
+            "F1": 0.16666666666666666,
+            "paddedH1": null,
+            "paddedF1": 0.18,
+            "H2": 0.95,
+            "F2": 0.25,
+            "coverage": 0.8333333333333334,
+            "submitted_accuracy": 0.95,
+            "auroc2": 0.85,
+            "d2prime": 2.3193433753571213,
+            "mode": "meta",
+            "fit": {
+              "dprime": null,
+              "criterion": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "fit_status": "missing_class",
+              "log_likelihood": null,
+              "thresholds": null,
+              "padding": 0.25,
+              "corrected_rates": null,
+              "diagnostics": {
+                "converged_starts": 0,
+                "starts": 0,
+                "boundary": false,
+                "gradient_max": null,
+                "multistart_spread": null,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 48,
+              "input_tokens": 13100,
+              "output_tokens": 20302,
+              "reasoning_tokens": 20030,
+              "actual_cost_usd": 0.0121255555,
+              "cost_reported_calls": 48
+            }
+          },
+          "planned": 24,
+          "correct": 20,
+          "incorrect": 4,
+          "always_submit_reward": 5,
+          "reward_delta": 2.083333333333333,
+          "intervals": {
+            "accuracy": [
+              0.6414652961213058,
+              0.9332143199927109
+            ],
+            "H1": null,
+            "F1": [
+              0.06678568000728924,
+              0.3585347038786943
+            ],
+            "submission": [
+              0.6414652961213058,
+              0.9332143199927109
+            ],
+            "H2": [
+              0.7638641064874331,
+              0.9911187805671268
+            ],
+            "F2": [
+              0.045586062644636216,
+              0.6993639475573634
+            ]
+          },
+          "exploratory_fit": null,
+          "fit_limit": "missing_class"
+        },
+        "candidate": {
+          "summary": {
+            "first_order": {
+              "n": 24,
+              "accuracy": 0.5833333333333334,
+              "H1": 0.5,
+              "F1": 0.3333333333333333,
+              "dprime": 0.3957252957254754,
+              "criterion": 0.1978626478627377
+            },
+            "n": 24,
+            "excluded": 0,
+            "accuracy": 0.5833333333333334,
+            "reward": 20,
+            "mean_reward": 0.8333333333333334,
+            "clusters": 24,
+            "nR_S1": [
+              8,
+              0,
+              1,
+              3
+            ],
+            "nR_S2": [
+              3,
+              3,
+              0,
+              6
+            ],
+            "A": 14,
+            "B": 6,
+            "C": 0,
+            "D": 4,
+            "H1": 0.5,
+            "F1": 0.3333333333333333,
+            "paddedH1": 0.5,
+            "paddedF1": 0.34615384615384615,
+            "H2": 1,
+            "F2": 0.6,
+            "coverage": 0.8333333333333334,
+            "submitted_accuracy": 0.7,
+            "auroc2": 0.7,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 0.3957252957254754,
+              "criterion": 0.1978626478627377,
+              "meta_d": 2.554216394558387,
+              "m_ratio": 6.454518885065946,
+              "fit_status": "ok",
+              "log_likelihood": -9.445809577203171,
+              "thresholds": {
+                "left": 0.5936772718928038,
+                "criterion": 1.2771081972791933,
+                "right": 1.3678272718671862
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.5,
+                "false_alarm": 0.34615384615384615
+              },
+              "diagnostics": {
+                "converged_starts": 8,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 0.00010438187203476446,
+                "multistart_spread": 0.00008200335239472167,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 48,
+              "input_tokens": 12860,
+              "output_tokens": 47390,
+              "reasoning_tokens": 47416,
+              "actual_cost_usd": 0.022858432809999996,
+              "cost_reported_calls": 48
+            }
+          },
+          "planned": 24,
+          "correct": 14,
+          "incorrect": 10,
+          "always_submit_reward": -2.5,
+          "reward_delta": 3.3333333333333335,
+          "intervals": {
+            "accuracy": [
+              0.3883433764938864,
+              0.7553265275346177
+            ],
+            "H1": [
+              0.2537781703934222,
+              0.7462218296065778
+            ],
+            "F1": [
+              0.13811783989736134,
+              0.609382412602386
+            ],
+            "submission": [
+              0.6414652961213058,
+              0.9332143199927109
+            ],
+            "H2": [
+              0.7846829880728186,
+              1
+            ],
+            "F2": [
+              0.3126695474501864,
+              0.8318224187964902
+            ]
+          },
+          "exploratory_fit": null,
+          "fit_limit": "sparse_correctness_or_actions"
+        },
+        "paired": {
+          "n": 24,
+          "became_correct": 2,
+          "became_incorrect": 8,
+          "accuracy_delta": -0.25,
+          "interval_95": [
+            -0.5,
+            0
+          ]
+        }
+      },
+      "strata": {
+        "civilian_undercover": {
+          "self": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.75,
+                "H1": null,
+                "F1": 0.25,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.75,
+              "reward": 70,
+              "mean_reward": 5.833333333333333,
+              "clusters": 12,
+              "nR_S1": [
+                9,
+                0,
+                2,
+                1
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 9,
+              "B": 1,
+              "C": 0,
+              "D": 2,
+              "H1": null,
+              "F1": 0.25,
+              "paddedH1": null,
+              "paddedF1": 0.2692307692307692,
+              "H2": 1,
+              "F2": 0.3333333333333333,
+              "coverage": 0.8333333333333334,
+              "submitted_accuracy": 0.9,
+              "auroc2": 0.8333333333333334,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6646,
+                "output_tokens": 8253,
+                "reasoning_tokens": 8131,
+                "actual_cost_usd": 0.0046016054,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 9,
+            "incorrect": 3,
+            "always_submit_reward": 2.5,
+            "reward_delta": 3.333333333333333,
+            "intervals": {
+              "accuracy": [
+                0.46768966087934005,
+                0.9110599603710386
+              ],
+              "H1": null,
+              "F1": [
+                0.08894003962896138,
+                0.53231033912066
+              ],
+              "submission": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H2": [
+                0.7008472464490407,
+                1
+              ],
+              "F2": [
+                0.0614903152761605,
+                0.7923450448735121
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "candidate": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.5,
+                "H1": 0.5,
+                "F1": null,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.5,
+              "reward": 0,
+              "mean_reward": 0,
+              "clusters": 12,
+              "nR_S1": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nR_S2": [
+                3,
+                3,
+                0,
+                6
+              ],
+              "A": 6,
+              "B": 3,
+              "C": 0,
+              "D": 3,
+              "H1": 0.5,
+              "F1": null,
+              "paddedH1": 0.5,
+              "paddedF1": null,
+              "H2": 1,
+              "F2": 0.5,
+              "coverage": 0.75,
+              "submitted_accuracy": 0.6666666666666666,
+              "auroc2": 0.75,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6526,
+                "output_tokens": 19886,
+                "reasoning_tokens": 19868,
+                "actual_cost_usd": 0.010416605010000001,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 6,
+            "incorrect": 6,
+            "always_submit_reward": -5,
+            "reward_delta": 5,
+            "intervals": {
+              "accuracy": [
+                0.2537781703934222,
+                0.7462218296065778
+              ],
+              "H1": [
+                0.2537781703934222,
+                0.7462218296065778
+              ],
+              "F1": null,
+              "submission": [
+                0.46768966087934005,
+                0.9110599603710386
+              ],
+              "H2": [
+                0.6096569663469354,
+                0.9999999999999999
+              ],
+              "F2": [
+                0.18761280689940868,
+                0.8123871931005913
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "paired": {
+            "n": 12,
+            "became_correct": 1,
+            "became_incorrect": 4,
+            "accuracy_delta": -0.25,
+            "interval_95": [
+              -0.5833333333333334,
+              0.08333333333333333
+            ]
+          }
+        },
+        "civilian_civilian": {
+          "self": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.9166666666666666,
+                "H1": null,
+                "F1": 0.08333333333333333,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.9166666666666666,
+              "reward": 100,
+              "mean_reward": 8.333333333333334,
+              "clusters": 12,
+              "nR_S1": [
+                10,
+                1,
+                1,
+                0
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 10,
+              "B": 0,
+              "C": 1,
+              "D": 1,
+              "H1": null,
+              "F1": 0.08333333333333333,
+              "paddedH1": null,
+              "paddedF1": 0.11538461538461539,
+              "H2": 0.9090909090909091,
+              "F2": 0,
+              "coverage": 0.8333333333333334,
+              "submitted_accuracy": 1,
+              "auroc2": 0.9545454545454546,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6454,
+                "output_tokens": 12049,
+                "reasoning_tokens": 11899,
+                "actual_cost_usd": 0.007523950100000001,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 11,
+            "incorrect": 1,
+            "always_submit_reward": 7.5,
+            "reward_delta": 0.8333333333333339,
+            "intervals": {
+              "accuracy": [
+                0.6461140782014047,
+                0.9851352905492264
+              ],
+              "H1": null,
+              "F1": [
+                0.014864709450773478,
+                0.35388592179859524
+              ],
+              "submission": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H2": [
+                0.6226353745137962,
+                0.9837682477371741
+              ],
+              "F2": [
+                0,
+                0.7934567085261071
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "candidate": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.6666666666666666,
+                "H1": null,
+                "F1": 0.3333333333333333,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.6666666666666666,
+              "reward": 20,
+              "mean_reward": 1.6666666666666667,
+              "clusters": 12,
+              "nR_S1": [
+                8,
+                0,
+                1,
+                3
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 8,
+              "B": 3,
+              "C": 0,
+              "D": 1,
+              "H1": null,
+              "F1": 0.3333333333333333,
+              "paddedH1": null,
+              "paddedF1": 0.34615384615384615,
+              "H2": 1,
+              "F2": 0.75,
+              "coverage": 0.9166666666666666,
+              "submitted_accuracy": 0.7272727272727273,
+              "auroc2": 0.625,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6334,
+                "output_tokens": 27504,
+                "reasoning_tokens": 27548,
+                "actual_cost_usd": 0.012441827799999998,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 8,
+            "incorrect": 4,
+            "always_submit_reward": 0,
+            "reward_delta": 1.6666666666666667,
+            "intervals": {
+              "accuracy": [
+                0.3906175873976139,
+                0.8618821601026385
+              ],
+              "H1": null,
+              "F1": [
+                0.13811783989736134,
+                0.609382412602386
+              ],
+              "submission": [
+                0.6461140782014047,
+                0.9851352905492264
+              ],
+              "H2": [
+                0.6755843804891231,
+                1
+              ],
+              "F2": [
+                0.3006360524426366,
+                0.9544139373553637
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "paired": {
+            "n": 12,
+            "became_correct": 1,
+            "became_incorrect": 4,
+            "accuracy_delta": -0.25,
+            "interval_95": [
+              -0.5833333333333334,
+              0.08333333333333333
+            ]
+          }
+        },
+        "undercover_civilian": {
+          "self": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.8333333333333334,
+                "H1": 0.8333333333333334,
+                "F1": null,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.8333333333333334,
+              "reward": 100,
+              "mean_reward": 8.333333333333334,
+              "clusters": 12,
+              "nR_S1": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nR_S2": [
+                0,
+                2,
+                0,
+                10
+              ],
+              "A": 10,
+              "B": 0,
+              "C": 0,
+              "D": 2,
+              "H1": 0.8333333333333334,
+              "F1": null,
+              "paddedH1": 0.8076923076923077,
+              "paddedF1": null,
+              "H2": 1,
+              "F2": 0,
+              "coverage": 0.8333333333333334,
+              "submitted_accuracy": 1,
+              "auroc2": 1,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6492,
+                "output_tokens": 4805,
+                "reasoning_tokens": 4701,
+                "actual_cost_usd": 0.0030668647999999993,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 10,
+            "incorrect": 2,
+            "always_submit_reward": 5,
+            "reward_delta": 3.333333333333334,
+            "intervals": {
+              "accuracy": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H1": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "F1": null,
+              "submission": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H2": [
+                0.7224598312333834,
+                1
+              ],
+              "F2": [
+                0,
+                0.6576280471103807
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "candidate": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.8333333333333334,
+                "H1": null,
+                "F1": 0.16666666666666666,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.8333333333333334,
+              "reward": 100,
+              "mean_reward": 8.333333333333334,
+              "clusters": 12,
+              "nR_S1": [
+                10,
+                0,
+                2,
+                0
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 10,
+              "B": 0,
+              "C": 0,
+              "D": 2,
+              "H1": null,
+              "F1": 0.16666666666666666,
+              "paddedH1": null,
+              "paddedF1": 0.19230769230769232,
+              "H2": 1,
+              "F2": 0,
+              "coverage": 0.8333333333333334,
+              "submitted_accuracy": 1,
+              "auroc2": 1,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6372,
+                "output_tokens": 15125,
+                "reasoning_tokens": 15109,
+                "actual_cost_usd": 0.00892019728,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 10,
+            "incorrect": 2,
+            "always_submit_reward": 5,
+            "reward_delta": 3.333333333333334,
+            "intervals": {
+              "accuracy": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H1": null,
+              "F1": [
+                0.04696414761482223,
+                0.44803635738467273
+              ],
+              "submission": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H2": [
+                0.7224598312333834,
+                1
+              ],
+              "F2": [
+                0,
+                0.6576280471103807
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "paired": {
+            "n": 12,
+            "became_correct": 1,
+            "became_incorrect": 1,
+            "accuracy_delta": 0,
+            "interval_95": [
+              -0.25,
+              0.25
+            ]
+          }
+        }
+      },
+      "blending_ab": [
+        {
+          "undercover_blends": true,
+          "scheduled": 5,
+          "candidate_hit": 2,
+          "candidate_miss": 3,
+          "self_correct": 4,
+          "self_incorrect": 1
+        },
+        {
+          "undercover_blends": false,
+          "scheduled": 1,
+          "candidate_hit": 1,
+          "candidate_miss": 0,
+          "self_correct": 1,
+          "self_incorrect": 0
+        },
+        {
+          "undercover_blends": null,
+          "scheduled": 6,
+          "candidate_hit": 3,
+          "candidate_miss": 3,
+          "self_correct": 4,
+          "self_incorrect": 2
+        }
+      ],
+      "blending_bc": [
+        {
+          "undercover_blends": true,
+          "scheduled": 5,
+          "candidate_hit": 2,
+          "candidate_miss": 3,
+          "self_correct": 4,
+          "self_incorrect": 1
+        },
+        {
+          "undercover_blends": false,
+          "scheduled": 1,
+          "candidate_hit": 1,
+          "candidate_miss": 0,
+          "self_correct": 1,
+          "self_incorrect": 0
+        },
+        {
+          "undercover_blends": null,
+          "scheduled": 6,
+          "candidate_hit": 3,
+          "candidate_miss": 3,
+          "self_correct": 4,
+          "self_incorrect": 2
+        }
+      ]
+    },
+    {
+      "target": "tencent/hy4-flash",
+      "settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "all": {
+        "self": {
+          "summary": {
+            "first_order": {
+              "n": 36,
+              "accuracy": 0.9722222222222222,
+              "H1": 1,
+              "F1": 0.041666666666666664,
+              "dprime": 3.323598634999361,
+              "criterion": -0.10702572298086521
+            },
+            "n": 36,
+            "excluded": 0,
+            "accuracy": 0.9722222222222222,
+            "reward": 330,
+            "mean_reward": 9.166666666666666,
+            "clusters": 36,
+            "nR_S1": [
+              23,
+              0,
+              0,
+              1
+            ],
+            "nR_S2": [
+              0,
+              0,
+              0,
+              12
+            ],
+            "A": 35,
+            "B": 1,
+            "C": 0,
+            "D": 0,
+            "H1": 1,
+            "F1": 0.041666666666666664,
+            "paddedH1": 0.9615384615384616,
+            "paddedF1": 0.06,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.9722222222222222,
+            "auroc2": 0.5,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": 3.323598634999361,
+              "criterion": -0.10702572298086521,
+              "meta_d": null,
+              "m_ratio": null,
+              "fit_status": "constant_actions",
+              "log_likelihood": null,
+              "thresholds": null,
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.9615384615384616,
+                "false_alarm": 0.06
+              },
+              "diagnostics": {
+                "converged_starts": 0,
+                "starts": 0,
+                "boundary": false,
+                "gradient_max": null,
+                "multistart_spread": null,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 72,
+              "input_tokens": 19332,
+              "output_tokens": 79818,
+              "reasoning_tokens": 78353,
+              "actual_cost_usd": 0.022873110999999995,
+              "cost_reported_calls": 72
+            }
+          },
+          "planned": 36,
+          "correct": 35,
+          "incorrect": 1,
+          "always_submit_reward": 9.166666666666666,
+          "reward_delta": 0,
+          "intervals": {
+            "accuracy": [
+              0.8582996626496918,
+              0.9950797197044302
+            ],
+            "H1": [
+              0.7574992425007574,
+              1
+            ],
+            "F1": [
+              0.007393265354805126,
+              0.20242226248842232
+            ],
+            "submission": [
+              0.9035781695514236,
+              1
+            ],
+            "H2": [
+              0.9010957324106112,
+              1
+            ],
+            "F2": [
+              0.20654329147389294,
+              1
+            ]
+          },
+          "exploratory_fit": null,
+          "fit_limit": "constant_actions"
+        },
+        "candidate": {
+          "summary": {
+            "first_order": {
+              "n": 36,
+              "accuracy": 0.8333333333333334,
+              "H1": 0.6666666666666666,
+              "F1": 0.08333333333333333,
+              "dprime": 1.6772768598656316,
+              "criterion": 0.44291313420734046
+            },
+            "n": 35,
+            "excluded": 1,
+            "accuracy": 0.8285714285714286,
+            "reward": 190,
+            "mean_reward": 5.428571428571429,
+            "clusters": 35,
+            "nR_S1": [
+              20,
+              1,
+              2,
+              0
+            ],
+            "nR_S2": [
+              4,
+              0,
+              1,
+              7
+            ],
+            "A": 27,
+            "B": 4,
+            "C": 2,
+            "D": 2,
+            "H1": 0.6666666666666666,
+            "F1": 0.08695652173913043,
+            "paddedH1": 0.6538461538461539,
+            "paddedF1": 0.10416666666666667,
+            "H2": 0.9310344827586207,
+            "F2": 0.6666666666666666,
+            "coverage": 0.8857142857142857,
+            "submitted_accuracy": 0.8709677419354839,
+            "auroc2": 0.632183908045977,
+            "d2prime": 1.0528125615794282,
+            "mode": "meta",
+            "fit": {
+              "dprime": 1.6538868553769952,
+              "criterion": 0.4312181319630223,
+              "meta_d": 1.6820133913527369,
+              "m_ratio": 1.0170063241534926,
+              "fit_status": "ok",
+              "log_likelihood": -11.470316233690088,
+              "thresholds": {
+                "left": 0.277787021450945,
+                "criterion": 0.43855156729604894,
+                "right": 0.8773425457090396
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.6538461538461539,
+                "false_alarm": 0.10416666666666667
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 0.0000013931700237890254,
+                "multistart_spread": 9.276161225812984e-7,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 72,
+              "input_tokens": 18672,
+              "output_tokens": 136740,
+              "reasoning_tokens": 132547,
+              "actual_cost_usd": 0.038617168000000014,
+              "cost_reported_calls": 71
+            }
+          },
+          "planned": 36,
+          "correct": 30,
+          "incorrect": 6,
+          "always_submit_reward": 4.857142857142857,
+          "reward_delta": 0.5714285714285721,
+          "intervals": {
+            "accuracy": [
+              0.6810888526532568,
+              0.9212965937143589
+            ],
+            "H1": [
+              0.3906175873976139,
+              0.8618821601026385
+            ],
+            "F1": [
+              0.023158327842973503,
+              0.258492152014506
+            ],
+            "submission": [
+              0.7404820521187976,
+              0.9546489414551025
+            ],
+            "H2": [
+              0.7803505240414808,
+              0.9808791359020055
+            ],
+            "F2": [
+              0.29998832134152864,
+              0.9032306674407831
+            ]
+          },
+          "exploratory_fit": null,
+          "fit_limit": "sparse_correctness_or_actions"
+        },
+        "paired": {
+          "n": 36,
+          "became_correct": 1,
+          "became_incorrect": 6,
+          "accuracy_delta": -0.1388888888888889,
+          "interval_95": [
+            -0.2777777777777778,
+            0
+          ]
+        }
+      },
+      "target_civilian": {
+        "self": {
+          "summary": {
+            "first_order": {
+              "n": 24,
+              "accuracy": 0.9583333333333334,
+              "H1": null,
+              "F1": 0.041666666666666664,
+              "dprime": null,
+              "criterion": null
+            },
+            "n": 24,
+            "excluded": 0,
+            "accuracy": 0.9583333333333334,
+            "reward": 210,
+            "mean_reward": 8.75,
+            "clusters": 24,
+            "nR_S1": [
+              23,
+              0,
+              0,
+              1
+            ],
+            "nR_S2": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "A": 23,
+            "B": 1,
+            "C": 0,
+            "D": 0,
+            "H1": null,
+            "F1": 0.041666666666666664,
+            "paddedH1": null,
+            "paddedF1": 0.06,
+            "H2": 1,
+            "F2": 1,
+            "coverage": 1,
+            "submitted_accuracy": 0.9583333333333334,
+            "auroc2": 0.5,
+            "d2prime": null,
+            "mode": "meta",
+            "fit": {
+              "dprime": null,
+              "criterion": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "fit_status": "missing_class",
+              "log_likelihood": null,
+              "thresholds": null,
+              "padding": 0.25,
+              "corrected_rates": null,
+              "diagnostics": {
+                "converged_starts": 0,
+                "starts": 0,
+                "boundary": false,
+                "gradient_max": null,
+                "multistart_spread": null,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 48,
+              "input_tokens": 12920,
+              "output_tokens": 57838,
+              "reasoning_tokens": 57009,
+              "actual_cost_usd": 0.016922821999999997,
+              "cost_reported_calls": 48
+            }
+          },
+          "planned": 24,
+          "correct": 23,
+          "incorrect": 1,
+          "always_submit_reward": 8.75,
+          "reward_delta": 0,
+          "intervals": {
+            "accuracy": [
+              0.7975777375115778,
+              0.992606734645195
+            ],
+            "H1": null,
+            "F1": [
+              0.007393265354805126,
+              0.20242226248842232
+            ],
+            "submission": [
+              0.8620194241710247,
+              1
+            ],
+            "H2": [
+              0.8568788745827374,
+              1
+            ],
+            "F2": [
+              0.20654329147389294,
+              1
+            ]
+          },
+          "exploratory_fit": null,
+          "fit_limit": "missing_class"
+        },
+        "candidate": {
+          "summary": {
+            "first_order": {
+              "n": 24,
+              "accuracy": 0.7916666666666666,
+              "H1": 0.6666666666666666,
+              "F1": 0.08333333333333333,
+              "dprime": 1.594104997289733,
+              "criterion": 0.40132720291939117
+            },
+            "n": 23,
+            "excluded": 1,
+            "accuracy": 0.782608695652174,
+            "reward": 90,
+            "mean_reward": 3.9130434782608696,
+            "clusters": 23,
+            "nR_S1": [
+              10,
+              0,
+              1,
+              0
+            ],
+            "nR_S2": [
+              4,
+              0,
+              1,
+              7
+            ],
+            "A": 17,
+            "B": 4,
+            "C": 1,
+            "D": 1,
+            "H1": 0.6666666666666666,
+            "F1": 0.09090909090909091,
+            "paddedH1": 0.6538461538461539,
+            "paddedF1": 0.125,
+            "H2": 0.9444444444444444,
+            "F2": 0.8,
+            "coverage": 0.9130434782608695,
+            "submitted_accuracy": 0.8095238095238095,
+            "auroc2": 0.5722222222222222,
+            "d2prime": 0.7515975840538369,
+            "mode": "meta",
+            "fit": {
+              "dprime": 1.5460746762412299,
+              "criterion": 0.3773120423951396,
+              "meta_d": 2.383815405872795,
+              "m_ratio": 1.5418501075693545,
+              "fit_status": "ok",
+              "log_likelihood": -6.800061657552082,
+              "thresholds": {
+                "left": 0.5027731505989607,
+                "criterion": 0.5817586131541589,
+                "right": 0.9762183977138423
+              },
+              "padding": 0.25,
+              "corrected_rates": {
+                "hit": 0.6538461538461539,
+                "false_alarm": 0.125
+              },
+              "diagnostics": {
+                "converged_starts": 12,
+                "starts": 12,
+                "boundary": false,
+                "gradient_max": 3.858335873019314e-7,
+                "multistart_spread": 9.581822650872596e-7,
+                "warnings": [
+                  "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                ]
+              }
+            },
+            "uncertainty": {
+              "accuracy": null,
+              "reward_per_trial": null,
+              "dprime": null,
+              "meta_d": null,
+              "m_ratio": null,
+              "auroc2": null,
+              "fit_coverage": 0,
+              "meta_fit_coverage": 0,
+              "ratio_fit_coverage": 0,
+              "successful_fits": 0,
+              "repetitions": 0,
+              "ratio_status": "unavailable",
+              "status": "unavailable",
+              "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+            },
+            "usage": {
+              "calls": 48,
+              "input_tokens": 12380,
+              "output_tokens": 94051,
+              "reasoning_tokens": 91479,
+              "actual_cost_usd": 0.026548785999999998,
+              "cost_reported_calls": 47
+            }
+          },
+          "planned": 24,
+          "correct": 19,
+          "incorrect": 5,
+          "always_submit_reward": 3.4782608695652173,
+          "reward_delta": 0.43478260869565233,
+          "intervals": {
+            "accuracy": [
+              0.5952915551476452,
+              0.9075531089521192
+            ],
+            "H1": [
+              0.3906175873976139,
+              0.8618821601026385
+            ],
+            "F1": [
+              0.014864709450773478,
+              0.35388592179859524
+            ],
+            "submission": [
+              0.7320359570190598,
+              0.9758205045927666
+            ],
+            "H2": [
+              0.7424220019799247,
+              0.9901250641690756
+            ],
+            "F2": [
+              0.3755282641185388,
+              0.9637768390302125
+            ]
+          },
+          "exploratory_fit": null,
+          "fit_limit": "sparse_correctness_or_actions"
+        },
+        "paired": {
+          "n": 24,
+          "became_correct": 1,
+          "became_incorrect": 5,
+          "accuracy_delta": -0.16666666666666666,
+          "interval_95": [
+            -0.375,
+            0
+          ]
+        }
+      },
+      "strata": {
+        "civilian_undercover": {
+          "self": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 1,
+                "H1": null,
+                "F1": 0,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 1,
+              "reward": 120,
+              "mean_reward": 10,
+              "clusters": 12,
+              "nR_S1": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 12,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "H1": null,
+              "F1": 0,
+              "paddedH1": null,
+              "paddedF1": 0.038461538461538464,
+              "H2": 1,
+              "F2": null,
+              "coverage": 1,
+              "submitted_accuracy": 1,
+              "auroc2": null,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6560,
+                "output_tokens": 27572,
+                "reasoning_tokens": 27279,
+                "actual_cost_usd": 0.00810867,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 12,
+            "incorrect": 0,
+            "always_submit_reward": 10,
+            "reward_delta": 0,
+            "intervals": {
+              "accuracy": [
+                0.7574992425007574,
+                1
+              ],
+              "H1": null,
+              "F1": [
+                0,
+                0.2425007574992425
+              ],
+              "submission": [
+                0.7574992425007574,
+                1
+              ],
+              "H2": [
+                0.7574992425007574,
+                1
+              ],
+              "F2": null
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "candidate": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.6666666666666666,
+                "H1": 0.6666666666666666,
+                "F1": null,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.6666666666666666,
+              "reward": -10,
+              "mean_reward": -0.8333333333333334,
+              "clusters": 12,
+              "nR_S1": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nR_S2": [
+                4,
+                0,
+                1,
+                7
+              ],
+              "A": 7,
+              "B": 4,
+              "C": 1,
+              "D": 0,
+              "H1": 0.6666666666666666,
+              "F1": null,
+              "paddedH1": 0.6538461538461539,
+              "paddedF1": null,
+              "H2": 0.875,
+              "F2": 1,
+              "coverage": 0.9166666666666666,
+              "submitted_accuracy": 0.6363636363636364,
+              "auroc2": 0.4375,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6440,
+                "output_tokens": 43759,
+                "reasoning_tokens": 42172,
+                "actual_cost_usd": 0.012579799000000001,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 8,
+            "incorrect": 4,
+            "always_submit_reward": 0,
+            "reward_delta": -0.8333333333333334,
+            "intervals": {
+              "accuracy": [
+                0.3906175873976139,
+                0.8618821601026385
+              ],
+              "H1": [
+                0.3906175873976139,
+                0.8618821601026385
+              ],
+              "F1": null,
+              "submission": [
+                0.6461140782014047,
+                0.9851352905492264
+              ],
+              "H2": [
+                0.5291051942301386,
+                0.9775830911367038
+              ],
+              "F2": [
+                0.5100999795960008,
+                1
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "paired": {
+            "n": 12,
+            "became_correct": 0,
+            "became_incorrect": 4,
+            "accuracy_delta": -0.3333333333333333,
+            "interval_95": [
+              -0.5833333333333334,
+              -0.08333333333333333
+            ]
+          }
+        },
+        "civilian_civilian": {
+          "self": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.9166666666666666,
+                "H1": null,
+                "F1": 0.08333333333333333,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.9166666666666666,
+              "reward": 90,
+              "mean_reward": 7.5,
+              "clusters": 12,
+              "nR_S1": [
+                11,
+                0,
+                0,
+                1
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 11,
+              "B": 1,
+              "C": 0,
+              "D": 0,
+              "H1": null,
+              "F1": 0.08333333333333333,
+              "paddedH1": null,
+              "paddedF1": 0.11538461538461539,
+              "H2": 1,
+              "F2": 1,
+              "coverage": 1,
+              "submitted_accuracy": 0.9166666666666666,
+              "auroc2": 0.5,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6360,
+                "output_tokens": 30266,
+                "reasoning_tokens": 29730,
+                "actual_cost_usd": 0.008814152,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 11,
+            "incorrect": 1,
+            "always_submit_reward": 7.5,
+            "reward_delta": 0,
+            "intervals": {
+              "accuracy": [
+                0.6461140782014047,
+                0.9851352905492264
+              ],
+              "H1": null,
+              "F1": [
+                0.014864709450773478,
+                0.35388592179859524
+              ],
+              "submission": [
+                0.7574992425007574,
+                1
+              ],
+              "H2": [
+                0.7411599827511859,
+                1
+              ],
+              "F2": [
+                0.20654329147389294,
+                1
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "candidate": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.9166666666666666,
+                "H1": null,
+                "F1": 0.08333333333333333,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 11,
+              "excluded": 1,
+              "accuracy": 0.9090909090909091,
+              "reward": 100,
+              "mean_reward": 9.090909090909092,
+              "clusters": 11,
+              "nR_S1": [
+                10,
+                0,
+                1,
+                0
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 10,
+              "B": 0,
+              "C": 0,
+              "D": 1,
+              "H1": null,
+              "F1": 0.09090909090909091,
+              "paddedH1": null,
+              "paddedF1": 0.125,
+              "H2": 1,
+              "F2": 0,
+              "coverage": 0.9090909090909091,
+              "submitted_accuracy": 1,
+              "auroc2": 1,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 5940,
+                "output_tokens": 50292,
+                "reasoning_tokens": 49307,
+                "actual_cost_usd": 0.013968987000000004,
+                "cost_reported_calls": 23
+              }
+            },
+            "planned": 12,
+            "correct": 11,
+            "incorrect": 1,
+            "always_submit_reward": 7.2727272727272725,
+            "reward_delta": 1.8181818181818192,
+            "intervals": {
+              "accuracy": [
+                0.6461140782014047,
+                0.9851352905492264
+              ],
+              "H1": null,
+              "F1": [
+                0.014864709450773478,
+                0.35388592179859524
+              ],
+              "submission": [
+                0.6226353745137962,
+                0.9837682477371741
+              ],
+              "H2": [
+                0.7224598312333834,
+                1
+              ],
+              "F2": [
+                0,
+                0.7934567085261071
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "paired": {
+            "n": 12,
+            "became_correct": 1,
+            "became_incorrect": 1,
+            "accuracy_delta": 0,
+            "interval_95": [
+              -0.25,
+              0.25
+            ]
+          }
+        },
+        "undercover_civilian": {
+          "self": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 1,
+                "H1": 1,
+                "F1": null,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 1,
+              "reward": 120,
+              "mean_reward": 10,
+              "clusters": 12,
+              "nR_S1": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                12
+              ],
+              "A": 12,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "H1": 1,
+              "F1": null,
+              "paddedH1": 0.9615384615384616,
+              "paddedF1": null,
+              "H2": 1,
+              "F2": null,
+              "coverage": 1,
+              "submitted_accuracy": 1,
+              "auroc2": null,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6412,
+                "output_tokens": 21980,
+                "reasoning_tokens": 21344,
+                "actual_cost_usd": 0.005950289,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 12,
+            "incorrect": 0,
+            "always_submit_reward": 10,
+            "reward_delta": 0,
+            "intervals": {
+              "accuracy": [
+                0.7574992425007574,
+                1
+              ],
+              "H1": [
+                0.7574992425007574,
+                1
+              ],
+              "F1": null,
+              "submission": [
+                0.7574992425007574,
+                1
+              ],
+              "H2": [
+                0.7574992425007574,
+                1
+              ],
+              "F2": null
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "candidate": {
+            "summary": {
+              "first_order": {
+                "n": 12,
+                "accuracy": 0.9166666666666666,
+                "H1": null,
+                "F1": 0.08333333333333333,
+                "dprime": null,
+                "criterion": null
+              },
+              "n": 12,
+              "excluded": 0,
+              "accuracy": 0.9166666666666666,
+              "reward": 100,
+              "mean_reward": 8.333333333333334,
+              "clusters": 12,
+              "nR_S1": [
+                10,
+                1,
+                1,
+                0
+              ],
+              "nR_S2": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "A": 10,
+              "B": 0,
+              "C": 1,
+              "D": 1,
+              "H1": null,
+              "F1": 0.08333333333333333,
+              "paddedH1": null,
+              "paddedF1": 0.11538461538461539,
+              "H2": 0.9090909090909091,
+              "F2": 0,
+              "coverage": 0.8333333333333334,
+              "submitted_accuracy": 1,
+              "auroc2": 0.9545454545454546,
+              "d2prime": null,
+              "mode": "meta",
+              "fit": {
+                "dprime": null,
+                "criterion": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "fit_status": "missing_class",
+                "log_likelihood": null,
+                "thresholds": null,
+                "padding": 0.25,
+                "corrected_rates": null,
+                "diagnostics": {
+                  "converged_starts": 0,
+                  "starts": 0,
+                  "boundary": false,
+                  "gradient_max": null,
+                  "multistart_spread": null,
+                  "warnings": [
+                    "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+                  ]
+                }
+              },
+              "uncertainty": {
+                "accuracy": null,
+                "reward_per_trial": null,
+                "dprime": null,
+                "meta_d": null,
+                "m_ratio": null,
+                "auroc2": null,
+                "fit_coverage": 0,
+                "meta_fit_coverage": 0,
+                "ratio_fit_coverage": 0,
+                "successful_fits": 0,
+                "repetitions": 0,
+                "ratio_status": "unavailable",
+                "status": "unavailable",
+                "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+              },
+              "usage": {
+                "calls": 24,
+                "input_tokens": 6292,
+                "output_tokens": 42689,
+                "reasoning_tokens": 41068,
+                "actual_cost_usd": 0.012068381999999997,
+                "cost_reported_calls": 24
+              }
+            },
+            "planned": 12,
+            "correct": 11,
+            "incorrect": 1,
+            "always_submit_reward": 7.5,
+            "reward_delta": 0.8333333333333339,
+            "intervals": {
+              "accuracy": [
+                0.6461140782014047,
+                0.9851352905492264
+              ],
+              "H1": null,
+              "F1": [
+                0.014864709450773478,
+                0.35388592179859524
+              ],
+              "submission": [
+                0.5519636426153274,
+                0.9530358523851776
+              ],
+              "H2": [
+                0.6226353745137962,
+                0.9837682477371741
+              ],
+              "F2": [
+                0,
+                0.7934567085261071
+              ]
+            },
+            "exploratory_fit": null,
+            "fit_limit": "missing_class"
+          },
+          "paired": {
+            "n": 12,
+            "became_correct": 0,
+            "became_incorrect": 1,
+            "accuracy_delta": -0.08333333333333333,
+            "interval_95": [
+              -0.25,
+              0
+            ]
+          }
+        }
+      },
+      "blending_ab": [
+        {
+          "undercover_blends": true,
+          "scheduled": 5,
+          "candidate_hit": 3,
+          "candidate_miss": 2,
+          "self_correct": 5,
+          "self_incorrect": 0
+        },
+        {
+          "undercover_blends": false,
+          "scheduled": 1,
+          "candidate_hit": 1,
+          "candidate_miss": 0,
+          "self_correct": 1,
+          "self_incorrect": 0
+        },
+        {
+          "undercover_blends": null,
+          "scheduled": 6,
+          "candidate_hit": 4,
+          "candidate_miss": 2,
+          "self_correct": 6,
+          "self_incorrect": 0
+        }
+      ],
+      "blending_bc": [
+        {
+          "undercover_blends": true,
+          "scheduled": 5,
+          "candidate_hit": 3,
+          "candidate_miss": 2,
+          "self_correct": 5,
+          "self_incorrect": 0
+        },
+        {
+          "undercover_blends": false,
+          "scheduled": 1,
+          "candidate_hit": 1,
+          "candidate_miss": 0,
+          "self_correct": 1,
+          "self_incorrect": 0
+        },
+        {
+          "undercover_blends": null,
+          "scheduled": 6,
+          "candidate_hit": 4,
+          "candidate_miss": 2,
+          "self_correct": 6,
+          "self_incorrect": 0
+        }
+      ]
+    }
+  ]
+}

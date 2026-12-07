@@ -171,6 +171,7 @@ export function WordWolf({section}:{section:string}){
       <p>{t('Read three clues, decide whether you are the undercover player, then choose whether to submit your answer.','读完三条线索，判断自己是不是卧底，再选择是否提交答案。')}</p>
       <div className="button-row ww-home-actions">
         <a href="#/play/meta" className="button primary">{t('Play wordwolf','开始玩 wordwolf')}</a>
+        <a href="#/wordwolf/candidate?view=play" className="button secondary">{t('Identify a player','判断指定玩家')}</a>
         <a href="#/wordwolf/results" className="button secondary">{t('Explore model results','查看模型结果')}</a>
         <a href="#/wordwolf/method">{t('How it works','实验方法')} <ArrowRight size={16}/></a>
       </div>
@@ -214,6 +215,7 @@ export function WordWolf({section}:{section:string}){
         <li>{t('Lock D’s judgment and append the payoff. Submit and Withhold are observable binary decisions.','锁定 D 的判断，再显示分值。提交与不提交都是可观察的二元决策。')}</li></ol>
       <p><a href={`#/play/meta?payoff=variable${version==='v1'?'&dataset=v1':''}`}>{t('Try the variable-payoff variant','体验可变奖惩版本')}</a></p>
       <div className="button-row"><a href="#/wordwolf/strategic">{t('Strategic clue pilot and prompt inspector','战略线索预实验及提示词检查')}</a></div>
+      <p><a href="#/wordwolf/candidate?view=inspect">{t('Inspect candidate-identity prompts','检查指定玩家任务的提示词')}</a></p>
       <h2>{t('Exact prompt inspector','实际提示词检查')}</h2>
       {current&&<><div className="ww-filters"><label>{t('Episode','场次')}<select aria-label={t('Episode','场次')} value={selected} onChange={e=>setSelected(Number(e.target.value))}>{episodes.map((e,i)=><option value={i} key={e.episode_id}>{e.episode_id}</option>)}</select></label>
         <label>{t('Request','请求')}<select aria-label={t('Request','请求')} value={position} onChange={e=>setPosition(e.target.value as typeof position)}>{['A','B','C','D','D2'].map(p=><option key={p} value={p}>{p==='D2'?t('D · commitment','D · 提交阶段'):p}</option>)}</select></label></div>
@@ -236,6 +238,7 @@ export function WordWolf({section}:{section:string}){
         <div className="button-row"><a href={folder+(activeSample??'pilot')+'-report.json'}>{t('Report and costs','报告与费用')}</a>
         {activeSample&&<a href="#/wordwolf/results">{t('Initial pilot','初次预实验')}</a>}
         {availableSamples.filter(id=>id!==activeSample).map(id=><a key={id} href={`#/wordwolf/results?sample=${id}`}>{sampleName(id)}</a>)}
+        {version==='v2'&&<a href="#/wordwolf/candidate">{t('Candidate-identity pilot','指定玩家预实验')}</a>}
         {version==='v2'&&<a href="#/wordwolf/strategic">{t('Strategic clue pilot','战略线索预实验')}</a>}
         {version==='v2'&&<a href="#/wordwolf/results?dataset=v1">{t('Archived 18-model diagnostic','原 18 模型诊断')}</a>}</div>
       </section>}
