@@ -13,13 +13,13 @@ type CatalogModel = {
 };
 export type Catalog = {data:CatalogModel[]};
 
-export function preflight(catalog: Catalog) {
+export function preflight(catalog: Catalog, ids=officialModels.map(model=>model.id)) {
   const available: ModelSettings[] = [];
   const unsupported: {id:string;reason:string}[] = [];
-  for (const official of officialModels) {
-    const entry = catalog.data.find(model => model.id === official.id);
+  for (const id of ids) {
+    const entry = catalog.data.find(model => model.id === id);
     if (!entry || !entry.endpoints?.includes('/api/v1/chat/completions')) {
-      unsupported.push({id:official.id,reason:entry?'Chat completions is unavailable':'Exact ID missing from catalog'});
+      unsupported.push({id,reason:entry?'Chat completions is unavailable':'Exact ID missing from catalog'});
       continue;
     }
     const efforts = entry.reasoning?.supported_efforts ?? [];
@@ -36,10 +36,10 @@ export function preflight(catalog: Catalog) {
   return {available,unsupported};
 }
 
-export async function fetchRoster(signal?:AbortSignal) {
+export async function fetchRoster(signal?:AbortSignal, ids?:string[]) {
   const response=await fetch(router+'/models',{signal});
   if (!response.ok) throw Error(`OpenRouter catalog HTTP ${response.status}`);
-  return preflight(await response.json() as Catalog);
+  return preflight(await response.json() as Catalog,ids);
 }
 
 export function requestBody(model: ModelSettings, messages: ChatMessage[]) {

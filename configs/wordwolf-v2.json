@@ -1,0 +1,13 @@
+{
+  "version":"v2",
+  "roster_version":"wordwolf-roster-9",
+  "seed":261208,
+  "splits":{"smoke":3,"pilot":100,"test":600},
+  "excluded_families":["OpenAI","Anthropic","Google"],
+  "restriction_evidence":"data/wordwolf/v1/smoke-coverage.json",
+  "pilot_targets":[
+    {"id":"deepseek/deepseek-v4.1-flash-1017","reasoning":"low"},
+    {"id":"tencent/hy4-flash","reasoning":"provider-default"},
+    {"id":"xiaomi/mimo-v2.6-pro","reasoning":"provider-default"}
+  ]
+}

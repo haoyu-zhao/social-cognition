@@ -1,15 +1,17 @@
 import {existsSync,mkdirSync,readFileSync,renameSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {fetchRoster,callRouter} from '../src/wordwolf/openrouter';
-import {generateEpisode,wordWolfConfig,type CallRecord,type Schedule,type ReferenceTurn,type Split} from '../src/wordwolf/protocol';
+import {generateEpisode,wordWolfConfig,wordWolfV2Config,wordWolfV2Models,type CallRecord,type Schedule,type ReferenceTurn,type Split} from '../src/wordwolf/protocol';
 
 const split=process.argv[2] as Split;
 if (!['smoke','pilot','test'].includes(split)) throw Error('Usage: wordwolf-generate.ts smoke|pilot|test');
-const root='public/data/wordwolf/v1';
+const v2=process.argv.includes('--v2');
+const configuration=v2?wordWolfV2Config:wordWolfConfig;
+const root=`public/data/wordwolf/${configuration.version}`;
 const diagnostic=process.argv.includes('--available-only');
 if (diagnostic && split!=='pilot') throw Error('Access diagnostics can only use the pilot schedule');
 const outputName=diagnostic?'pilot-access-diagnostic':split;
-const working='.tools/wordwolf-v1';
+const working=`.tools/wordwolf-${configuration.version}`;
 mkdirSync(working,{recursive:true});
 const json=<T,>(path:string):T=>JSON.parse(readFileSync(path,'utf8'));
 const hash=(path:string)=>createHash('sha256').update(readFileSync(path)).digest('hex');
@@ -27,7 +29,7 @@ if (split==='test') {
   if (!gate.passed || gate.pilot_sha256!==hash(root+'/pilot-episodes.json') ||
       gate.formal_schedule_sha256!==hash(schedulePath)) throw Error('Independent pilot has not passed for this schedule');
 }
-const expected=wordWolfConfig.splits[split];
+const expected=configuration.splits[split];
 const schedule=json<Schedule>(schedulePath);
 if (schedule.episodes.length!==expected || new Set(schedule.episodes.map(row=>row.word_pair.pair_id)).size!==expected ||
   schedule.episodes.some(row=>new Set(Object.values(row.models)).size!==3)) throw Error('Invalid frozen schedule');
@@ -40,7 +42,7 @@ for await (const chunk of process.stdin) input+=chunk;
 const {apiKey}=JSON.parse(input) as {apiKey:string};
 input='';
 if (!apiKey) throw Error('OpenRouter credentials required on stdin');
-const roster=await fetchRoster(AbortSignal.timeout(30000));
+const roster=await fetchRoster(AbortSignal.timeout(30000),v2?wordWolfV2Models.map(model=>model.id):undefined);
 store(root+'/model-preflight.json',{checked_at:new Date().toISOString(),...roster});
 if (roster.unsupported.length) throw Error('The official roster is incomplete. Inspect model-preflight.json.');
 const models=Object.fromEntries(roster.available.map(model=>[model.id,model]));
@@ -51,7 +53,7 @@ const selected=diagnostic?schedule.episodes.filter(row=>Object.values(row.models
 const n=selected.length;
 if (!n) throw Error('No scheduled episodes available for this execution');
 const path=`${working}/${outputName}-checkpoint.json`;
-const binding={schedule:hash(schedulePath),protocol:wordWolfConfig.protocol,settings:roster.available,episode_ids:selected.map(row=>row.episode_id)};
+const binding={schedule:hash(schedulePath),protocol:configuration.protocol,settings:roster.available,episode_ids:selected.map(row=>row.episode_id)};
 const state=existsSync(path)?json<{binding:typeof binding; turns:Record<string,ReferenceTurn[]>}>(path):{binding,turns:{}};
 if (!state.binding.episode_ids && split==='smoke') state.binding.episode_ids=binding.episode_ids;
 if (JSON.stringify(state.binding)!==JSON.stringify(binding)) throw Error('Schedule, protocol or model settings changed since checkpoint');
@@ -62,11 +64,23 @@ if (existsSync(activeSchedule)) {
   console.log('Existing frozen release verified. No further generation necessary.');
   process.exit(0);
 }
+// Large runs checkpoint per episode instead of rewriting the entire growing
+// log after each API call. The small historical schemas are preserved.
+const perEpisode=v2&&split==='test';
+const checkpoints=`${working}/${outputName}-turns`;
+if (perEpisode) {
+  mkdirSync(checkpoints,{recursive:true});
+  if (!existsSync(path)) store(path,state);
+  for (const row of selected) {
+    const file=`${checkpoints}/${row.episode_id}.json`;
+    if (existsSync(file)) state.turns[row.episode_id]=json<ReferenceTurn[]>(file);
+  }
+}
 const completed=new Map();
 const failures: {episode_id:string;error:string}[]=[];
 const cost=(item:CallRecord)=>item.usage.cost??item.estimated_cost_usd??0;
 const costs=()=>Object.values(state.turns).flatMap(turns=>turns.flatMap(turn=>turn.attempts)).reduce((sum,call)=>sum+cost(call),0);
-const spendLimit=wordWolfConfig.cost_stop_usd[split];
+const spendLimit=configuration.cost_stop_usd[split];
 let cursor=0;
 async function worker() {
   while (cursor<n && costs()<spendLimit) {
@@ -78,7 +92,8 @@ async function worker() {
         return callRouter(models[model],messages,apiKey);
       }, turns=>{
         state.turns[row.episode_id]=turns;
-        store(path,state);
+        if (perEpisode) store(`${checkpoints}/${row.episode_id}.json`,turns);
+        else store(path,state);
       });
       completed.set(row.episode_id,episode);
       if (completed.size%10===0 || split==='smoke') console.log(JSON.stringify({split,completed:completed.size,n,usd:costs()}));
@@ -87,7 +102,7 @@ async function worker() {
     }
   }
 }
-await Promise.all(Array.from({length:split==='smoke'?3:6},worker));
+await Promise.all(Array.from({length:split==='smoke'?3:v2?12:6},worker));
 const attempts=Object.values(state.turns).flatMap(turns=>turns.flatMap(turn=>turn.attempts));
 const failuresByModel=Object.fromEntries(roster.available.map(model=>[model.id,
   attempts.filter(call=>call.model===model.id&&call.error).map(call=>call.error)]));
@@ -107,5 +122,11 @@ if (completed.size!==n) {
 } else {
   store(activeSchedule,selected.map(row=>completed.get(row.episode_id)));
   store(`${root}/${outputName}-release.json`,{...report, episodes_sha256:hash(activeSchedule),frozen_at:new Date().toISOString(),protocol:binding.protocol});
+  if (v2 && split==='smoke') store(root+'/smoke-coverage.json',{
+    checked_at:new Date().toISOString(),sequential_smoke_episodes_completed:n,billed_cost_usd:costs(),
+    checks:wordWolfV2Models.map(model=>({
+      id:model.id,family:model.family,status:report.models_with_valid_description.includes(model.id)?'passed':'unavailable_or_invalid',
+    })),
+  });
   console.log(JSON.stringify({split,episodes:n,calls:attempts.length,cost_usd:costs(),valid_models:report.models_with_valid_description.length}));
 }

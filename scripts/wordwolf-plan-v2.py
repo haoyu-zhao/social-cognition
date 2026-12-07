@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Plan the nine-model release without model outcomes or network calls."""
+from collections import Counter, defaultdict
+from itertools import combinations
+import json
+import random
+from importlib.util import module_from_spec, spec_from_file_location
+from pathlib import Path
+
+spec = spec_from_file_location("wordwolf_plan_v1", Path(__file__).with_name("wordwolf-plan.py"))
+original = module_from_spec(spec)
+spec.loader.exec_module(original)
+
+ROOT = original.ROOT
+SETTINGS = json.loads((ROOT / "configs/wordwolf-v2.json").read_text())
+BANK = ROOT / "public/data/wordwolf/v1"
+OUT = ROOT / "public/data/wordwolf/v2"
+MODELS = [m["id"] for m in original.ROSTER["models"] if m["family"] not in SETTINGS["excluded_families"]]
+POSITIONS = "ABC"
+
+
+def match(quotas, candidate, rng):
+    """Assign each required position/model token to a distinct eligible episode."""
+    tokens = [key for key, count in quotas.items() for _ in range(count)]
+    order = list(range(len(tokens)))
+    rng.shuffle(order)
+    eligible = {key: [i for i, row in enumerate(candidate) if key in row] for key in quotas}
+    for values in eligible.values():
+        rng.shuffle(values)
+    owners = {}
+
+    def place(index, visited):
+        for slot in eligible[tokens[index]]:
+            if slot in visited:
+                continue
+            visited.add(slot)
+            if slot not in owners or place(owners[slot], visited):
+                owners[slot] = index
+                return True
+        return False
+
+    for index in order:
+        if not place(index, set()):
+            raise ValueError("Could not allocate balanced schedule")
+    return {slot: tokens[index] for slot, index in owners.items()}
+
+
+def orient(triples, quotas, rng):
+    for _ in range(20):
+        first = match(quotas[0], triples, rng)
+        remaining = [tuple(model for model in triple if model != first[i]) for i, triple in enumerate(triples)]
+        try:
+            second = match(quotas[1], remaining, rng)
+        except ValueError:
+            continue
+        out = [(first[i], second[i], next(m for m in triple if m not in (first[i], second[i]))) for i, triple in enumerate(triples)]
+        assert all(Counter(row[p] for row in out) == quotas[p] for p in range(3))
+        return out
+    raise ValueError("Could not orient the schedule")
+
+
+def slots(split, rng):
+    models = list(range(9))
+    rng.shuffle(models)
+    if split == "smoke":
+        return [(tuple(models[i:i+3]),role) for i,role in zip(range(0,9,3),"ABD")]
+    if split == "test":
+        # Seven copies of the complete 3-uniform hypergraph contribute
+        # 49 occurrences of every unordered model pair. The 12 lines of
+        # the affine plane over F_3 contribute one further co-occurrence.
+        points = lambda a,b: models[3*a+b]
+        lines = [tuple(points(x,b) for x in range(3)) for b in range(3)]
+        lines += [tuple(points((slope*y+offset)%3,y) for y in range(3))
+                  for slope in range(3) for offset in range(3)]
+        triples = list(combinations(models,3))*7 + lines
+        rng.shuffle(triples)
+        quotas = [Counter({m:66 if m in models[i*3:(i+1)*3] else 67 for m in models}) for i in range(3)]
+        oriented = orient(triples, quotas, rng)
+        undercover = {(p,m):11+int(m==models[i]) for i,p in enumerate(POSITIONS) for m in models}
+    else:
+        blocks = []
+        for _ in range(11):
+            order = rng.sample(models,9)
+            offsets = [0,*rng.sample(range(1,9),2)]
+            blocks.extend(tuple(order[(shift+j)%9] for j in offsets) for shift in range(9))
+        oriented = blocks+[tuple(models[:3])]
+        # 17 A, 17 B, 16 C; each model serves 5 or 6 times.
+        undercover = {(p,m):2-int(m in low) for p,low in zip(POSITIONS,[models[:1],models[1:2],models[2:4]]) for m in models}
+    allocated = match(undercover, [tuple(zip(POSITIONS,row)) for row in oriented], rng)
+    return [(row,allocated[i][0] if i in allocated else "D") for i,row in enumerate(oriented)]
+
+
+def plan(split, selected):
+    seed = SETTINGS["seed"] + {"smoke":1,"pilot":2,"test":3}[split]
+    rng = random.Random(seed)
+    assignments = slots(split,rng)
+    rng.shuffle(assignments)
+    counts = Counter(role for _,role in assignments)
+    directions = {p:([0,1]*(n//2)+([rng.randrange(2)] if n%2 else [])) for p,n in counts.items()}
+    for d in directions.values():
+        rng.shuffle(d)
+    result = []
+    for i,(pair,(triple,role)) in enumerate(zip(selected,assignments,strict=True),1):
+        row = {"episode_id":f"wordwolf_v2_{split}_{i:06}","dataset_version":"v2","split":split,"word_pair":pair,
+               "undercover_player":role,"majority_index":directions[role].pop(),"models":dict(zip(POSITIONS,(MODELS[m] for m in triple)))}
+        result.append(row)
+    rng.shuffle(result)
+    positions = {m:Counter() for m in MODELS}
+    appearances = Counter()
+    cooccurrences = Counter()
+    undercover = Counter()
+    cross_roles = defaultdict(Counter)
+    categories = defaultdict(Counter)
+    directions_by_role = defaultdict(Counter)
+    for row in result:
+        role = row["undercover_player"]
+        directions_by_role[role][row["majority_index"]] += 1
+        for p,m in row["models"].items():
+            positions[m][p] += 1
+            appearances[m] += 1
+            cross_roles[m][role] += 1
+            categories[row["word_pair"]["category"]][m] += 1
+            if role == p:
+                undercover[m] += 1
+        cooccurrences.update(" | ".join(pair) for pair in combinations(sorted(row["models"].values()),2))
+    if split == "test":
+        assert counts == {"A":100,"B":100,"C":100,"D":300}
+        assert set(appearances.values()) == {200}
+        assert all(sorted(pos.values()) == [66,67,67] for pos in positions.values())
+        assert len(cooccurrences) == 36 and set(cooccurrences.values()) == {50}
+        assert sorted(undercover.values()) == [33]*6+[34]*3
+    return {"seed":seed,"split":split,"roster_version":SETTINGS["roster_version"],"balance":{
+        "episodes":len(result),"sources":Counter(r["word_pair"]["source"] for r in result),
+        "categories":Counter(r["word_pair"]["category"] for r in result),"undercover_by_player":counts,
+        "majority_direction_by_undercover":directions_by_role,"appearances":appearances,"positions":positions,
+        "reference_undercover":undercover,"role_cross_table":cross_roles,"cooccurrence":cooccurrences,
+        "category_by_model":categories},"episodes":result}
+
+
+def main():
+    # Preserve pilot/formal pair membership across the roster revision. The prior
+    # ten diagnostic pairs can occur only in the pilot, never as test stimuli.
+    fingerprints = {}
+    splits = {}
+    for split in ["smoke","pilot","test"]:
+        original_schedule = json.loads((BANK / f"{split}-schedule.json").read_text())
+        subset = original.stratified([r["word_pair"] for r in original_schedule["episodes"]],
+                    SETTINGS["splits"][split], random.Random(SETTINGS["seed"]+98))
+        splits[split] = plan(split,subset)
+        path = OUT / f"{split}-schedule.json"
+        original.save(path,splits[split])
+        fingerprints[path.name] = original.sha256(path.read_bytes()).hexdigest()
+    bank_raw = (BANK/"word-pairs.json").read_bytes()
+    (OUT/"word-pairs.json").write_bytes(bank_raw)
+    fingerprints["word-pairs.json"] = original.sha256(bank_raw).hexdigest()
+    previous = json.loads((BANK/"bank-manifest.json").read_text())
+    original.save(OUT/"bank-manifest.json", {
+        **previous,"version":"v2","roster_version":SETTINGS["roster_version"],"reference_models":MODELS,
+        "counts":{split:dict(value["balance"]["sources"]) for split,value in splits.items()},
+        "files":fingerprints,"split_policy":"Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets.",
+    })
+    print("v2 planned:", {k:v["balance"]["episodes"] for k,v in splits.items()},
+          "formal pair co-occurrences:", set(splits["test"]["balance"]["cooccurrence"].values()))
+
+
+if __name__ == "__main__":
+    main()

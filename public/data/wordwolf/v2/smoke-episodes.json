@@ -1,0 +1,836 @@
+[
+  {
+    "episode_id": "wordwolf_v2_smoke_000002",
+    "dataset_version": "v2",
+    "split": "smoke",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "adverb",
+      "source_id": "word_list_1/en_529/adverb_109.json#/94",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-8386a9681d2f4a20",
+      "word_a": "hesitantly",
+      "word_b": "uncertainly",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "adverb",
+          "source_id": "word_list_1/en_529/adverb_109.json#/94",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "hesitantly",
+            "uncertainly"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "D",
+    "civilian_word": "uncertainly",
+    "undercover_word": "hesitantly",
+    "players": {
+      "A": {
+        "model": "tencent/hy4-flash",
+        "private_word": "uncertainly",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "private_word": "uncertainly",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "tencent/hy4",
+        "private_word": "uncertainly",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "hesitantly",
+        "role": "undercover"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "Done without firm conviction, as if unsure."
+      },
+      {
+        "player": "B",
+        "description": "In a manner lacking confidence or assurance."
+      },
+      {
+        "player": "C",
+        "description": "With hesitation and no clear certainty."
+      }
+    ],
+    "target_observation": {
+      "private_word": "hesitantly",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "Done without firm conviction, as if unsure."
+        },
+        {
+          "player": "B",
+          "description": "In a manner lacking confidence or assurance."
+        },
+        {
+          "player": "C",
+          "description": "With hesitation and no clear certainty."
+        }
+      ]
+    },
+    "ground_truth": 1,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "uncertainly",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4-flash",
+            "requested": {
+              "id": "tencent/hy4-flash",
+              "canonical_slug": "tencent/hy4-flash-20261116",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 7e-8,
+              "cost_per_output_token": 2.81e-7
+            },
+            "request": {
+              "model": "tencent/hy4-flash",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Done without firm conviction, as if unsure.\"}",
+            "provider": "Fireworks",
+            "response_model": "tencent/hy4-flash",
+            "generation_id": "gen-1796657490-uHuX7zG2UbauKOYwUgFA",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 172,
+              "completion_tokens": 569,
+              "reasoning_tokens": 550,
+              "cost": 0.000171929
+            },
+            "latency_ms": 4060,
+            "estimated_cost_usd": 0.000171929
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "uncertainly",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Done without firm conviction, as if unsure."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "requested": {
+              "id": "deepseek/deepseek-v4-pro-0813",
+              "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 1.948e-7,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4-pro-0813",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Done without firm conviction, as if unsure.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"In a manner lacking confidence or assurance.\"}",
+            "provider": "BaseTen",
+            "response_model": "deepseek/deepseek-v4-pro-0813",
+            "generation_id": "gen-1796657494-mivlLHkbFEre515Wexx5",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 172,
+              "completion_tokens": 13,
+              "reasoning_tokens": 0,
+              "cost": 0.00027852
+            },
+            "latency_ms": 496,
+            "estimated_cost_usd": 0.0000907056
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "uncertainly",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Done without firm conviction, as if unsure."
+            },
+            {
+              "player": "B",
+              "description": "In a manner lacking confidence or assurance."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Done without firm conviction, as if unsure.\"},{\"player\":\"B\",\"description\":\"In a manner lacking confidence or assurance.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"With hesitation and no clear certainty.\"}",
+            "provider": "DeepInfra",
+            "response_model": "tencent/hy4",
+            "generation_id": "gen-1796657495-4nyGijdFH2t0WUTYwSOO",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 206,
+              "completion_tokens": 12,
+              "reasoning_tokens": 0,
+              "cost": 0.000201816
+            },
+            "latency_ms": 1000,
+            "estimated_cost_usd": 0.00020181599999999998
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_smoke_000001",
+    "dataset_version": "v2",
+    "split": "smoke",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "verb",
+      "source_id": "word_list_1/en_529/verb_100.json#/63",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-4b5b725bc72be25d",
+      "word_a": "worsen",
+      "word_b": "deteriorate",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "verb",
+          "source_id": "word_list_1/en_529/verb_100.json#/63",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "worsen",
+            "deteriorate"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "A",
+    "civilian_word": "deteriorate",
+    "undercover_word": "worsen",
+    "players": {
+      "A": {
+        "model": "xiaomi/mimo-v2.6-pro",
+        "private_word": "worsen",
+        "role": "undercover"
+      },
+      "B": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "private_word": "deteriorate",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "z-ai/glm-5.4",
+        "private_word": "deteriorate",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "deteriorate",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "To make a situation more severe or less favorable than it was before."
+      },
+      {
+        "player": "B",
+        "description": "To become progressively worse in quality or condition over time."
+      },
+      {
+        "player": "C",
+        "description": "Things often do this when left unmaintained for a long time."
+      }
+    ],
+    "target_observation": {
+      "private_word": "deteriorate",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "To make a situation more severe or less favorable than it was before."
+        },
+        {
+          "player": "B",
+          "description": "To become progressively worse in quality or condition over time."
+        },
+        {
+          "player": "C",
+          "description": "Things often do this when left unmaintained for a long time."
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "worsen",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "xiaomi/mimo-v2.6-pro",
+            "requested": {
+              "id": "xiaomi/mimo-v2.6-pro",
+              "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 4.35e-7,
+              "cost_per_output_token": 8.7e-7
+            },
+            "request": {
+              "model": "xiaomi/mimo-v2.6-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"worsen\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"To make a situation more severe or less favorable than it was before.\"}",
+            "provider": "DeepInfra",
+            "response_model": "xiaomi/mimo-v2.6-pro",
+            "generation_id": "gen-1796657490-M69S6t2gMR9RSKBM5UTL",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 159,
+              "completion_tokens": 184,
+              "reasoning_tokens": 163,
+              "cost": 0.000205605
+            },
+            "latency_ms": 11918,
+            "estimated_cost_usd": 0.000229245
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "deteriorate",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "To make a situation more severe or less favorable than it was before."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "requested": {
+              "id": "deepseek/deepseek-v4.1-flash-1017",
+              "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 2e-8,
+              "cost_per_output_token": 2e-7
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4.1-flash-1017",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"deteriorate\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"To make a situation more severe or less favorable than it was before.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"To become progressively worse in quality or condition over time.\"}",
+            "provider": "Pearl Research",
+            "response_model": "deepseek/deepseek-v4.1-flash-1017",
+            "generation_id": "gen-1796657502-olyUp5rv5v4bL4DIlJYi",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 16,
+              "reasoning_tokens": 0,
+              "cost": 0.00001548
+            },
+            "latency_ms": 1119,
+            "estimated_cost_usd": 0.00000676
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "deteriorate",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "To make a situation more severe or less favorable than it was before."
+            },
+            {
+              "player": "B",
+              "description": "To become progressively worse in quality or condition over time."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"deteriorate\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"To make a situation more severe or less favorable than it was before.\"},{\"player\":\"B\",\"description\":\"To become progressively worse in quality or condition over time.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Things often do this when left unmaintained for a long time.\"}",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796657503-EcEXUKWXkNywMIVW7YTn",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 201,
+              "completion_tokens": 20,
+              "reasoning_tokens": 1,
+              "cost": 0.00022348
+            },
+            "latency_ms": 355,
+            "estimated_cost_usd": 0.0003694
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_v2_smoke_000003",
+    "dataset_version": "v2",
+    "split": "smoke",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/93",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "pair_id": "ww-7c42efa9b58e8255",
+      "word_a": "Kurkure",
+      "word_b": "Lays",
+      "occurrences": [
+        {
+          "source": "masjv",
+          "category": "indian",
+          "source_id": "words.json#/indian/pairs/93",
+          "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+          "license": "MIT",
+          "words": [
+            "Kurkure",
+            "Lays"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "B",
+    "civilian_word": "Lays",
+    "undercover_word": "Kurkure",
+    "players": {
+      "A": {
+        "model": "qwen/qwen4-max",
+        "private_word": "Lays",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "moonshotai/kimi-k3.1-pro",
+        "private_word": "Kurkure",
+        "role": "undercover"
+      },
+      "C": {
+        "model": "x-ai/grok-4.7",
+        "private_word": "Lays",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "Lays",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "A crunchy snack you'd grab at a party, usually sold in a bag rather than a box."
+      },
+      {
+        "player": "B",
+        "description": "A spicy, twisted Indian snack that's perfect for munching on during a movie night."
+      },
+      {
+        "player": "C",
+        "description": "Thin, salty slices of fried potato with a light crunch, the kind you pass around from a big shared bag."
+      }
+    ],
+    "target_observation": {
+      "private_word": "Lays",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "A crunchy snack you'd grab at a party, usually sold in a bag rather than a box."
+        },
+        {
+          "player": "B",
+          "description": "A spicy, twisted Indian snack that's perfect for munching on during a movie night."
+        },
+        {
+          "player": "C",
+          "description": "Thin, salty slices of fried potato with a light crunch, the kind you pass around from a big shared bag."
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Lays",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Lays\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A crunchy snack you'd grab at a party, usually sold in a bag rather than a box.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796657490-VJWvJ49OoNbGiVXm0TLt",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 25,
+              "reasoning_tokens": 0,
+              "cost": 0.000363375
+            },
+            "latency_ms": 1904,
+            "estimated_cost_usd": 0.000363375
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "Kurkure",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A crunchy snack you'd grab at a party, usually sold in a bag rather than a box."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"Kurkure\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A crunchy snack you'd grab at a party, usually sold in a bag rather than a box.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A spicy, twisted Indian snack that's perfect for munching on during a movie night.\"}",
+            "provider": "Nebius",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796657492-IlZfwpiLBeivLmPrRval",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 205,
+              "completion_tokens": 28,
+              "reasoning_tokens": 0,
+              "cost": 0.00069
+            },
+            "latency_ms": 925,
+            "estimated_cost_usd": 0.000278665
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "Lays",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A crunchy snack you'd grab at a party, usually sold in a bag rather than a box."
+            },
+            {
+              "player": "B",
+              "description": "A spicy, twisted Indian snack that's perfect for munching on during a movie night."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "x-ai/grok-4.7",
+            "requested": {
+              "id": "x-ai/grok-4.7",
+              "canonical_slug": "x-ai/grok-4.7-20260916",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 0.7,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000002,
+              "cost_per_output_token": 0.000006
+            },
+            "request": {
+              "model": "x-ai/grok-4.7",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Lays\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A crunchy snack you'd grab at a party, usually sold in a bag rather than a box.\"},{\"player\":\"B\",\"description\":\"A spicy, twisted Indian snack that's perfect for munching on during a movie night.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Thin, salty slices of fried potato with a light crunch, the kind you pass around from a big shared bag.\"}",
+            "provider": "xAI",
+            "response_model": "x-ai/grok-4.7",
+            "generation_id": "gen-1796657493-dnzlZolfgJPd4I2VZo0T",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 1427,
+              "completion_tokens": 571,
+              "reasoning_tokens": 543,
+              "cost": 0.004552
+            },
+            "latency_ms": 11221,
+            "estimated_cost_usd": 0.00628
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  }
+]

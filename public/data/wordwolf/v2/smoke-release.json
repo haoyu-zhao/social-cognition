@@ -1,0 +1,39 @@
+{
+  "split": "smoke",
+  "diagnostic": false,
+  "requested_schedule_size": 3,
+  "expected": 3,
+  "completed": 3,
+  "failures": [],
+  "failures_by_model": {
+    "deepseek/deepseek-v4-pro-0813": [],
+    "deepseek/deepseek-v4.1-flash-1017": [],
+    "z-ai/glm-5.4": [],
+    "qwen/qwen4-max": [],
+    "moonshotai/kimi-k3.1-pro": [],
+    "xiaomi/mimo-v2.6-pro": [],
+    "tencent/hy4": [],
+    "tencent/hy4-flash": [],
+    "x-ai/grok-4.7": []
+  },
+  "charge_usd": 0.006702204999999999,
+  "actual_cost_covered": 9,
+  "requests": 9,
+  "valid_requests": 9,
+  "models_with_valid_description": [
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "moonshotai/kimi-k3.1-pro",
+    "qwen/qwen4-max",
+    "tencent/hy4",
+    "tencent/hy4-flash",
+    "x-ai/grok-4.7",
+    "xiaomi/mimo-v2.6-pro",
+    "z-ai/glm-5.4"
+  ],
+  "budget_stop_usd": 1,
+  "schedule_sha256": "241356ee52c3fd4311fb2efeb21ed7c0a2b8db654620f6cbd04f2c535d1a92d6",
+  "episodes_sha256": "fac29def24432c120888f72d9e6f92f5791087d61282be65ab0b36e765a3c4d7",
+  "frozen_at": "2026-12-07T15:31:44.637Z",
+  "protocol": "wordwolf-1.0.0"
+}

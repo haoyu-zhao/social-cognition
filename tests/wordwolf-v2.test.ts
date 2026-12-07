@@ -1,0 +1,61 @@
+import {expect,it} from 'vitest';
+import {existsSync,readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {hiddenPlayers,referenceMessages,referencePositions,wordWolfV2Models,type Schedule,type FrozenEpisode} from '../src/wordwolf/protocol';
+
+const root='public/data/wordwolf/';
+const raw=(file:string)=>readFileSync(root+file);
+const read=<T,>(file:string)=>JSON.parse(raw(file).toString()) as T;
+const hash=(file:string)=>createHash('sha256').update(raw(file)).digest('hex');
+
+it('freezes 600 balanced episodes across the nine reachable models and keeps all pilot words outside the test',()=>{
+  const models=new Set(wordWolfV2Models.map(model=>model.id));
+  expect(models.size).toBe(9);
+  const schedules=['smoke','pilot','test'].map(split=>read<Schedule>('v2/'+split+'-schedule.json'));
+  const combined=schedules.flatMap(s=>s.episodes);
+  expect(combined).toHaveLength(703);
+  expect(new Set(combined.map(e=>e.word_pair.pair_id)).size).toBe(703);
+  const formal=schedules[2].episodes;
+  const previous=read<FrozenEpisode[]>('v1/pilot-access-diagnostic-episodes.json');
+  for(const episode of formal){
+    expect(Object.values(episode.models).every(id=>models.has(id))).toBe(true);
+    expect(new Set(Object.values(episode.models)).size).toBe(3);
+    expect(previous.some(previousEpisode=>previousEpisode.word_pair.pair_id===episode.word_pair.pair_id)).toBe(false);
+    expect(Object.values(hiddenPlayers(episode)).filter(p=>p.role==='undercover')).toHaveLength(1);
+  }
+  for(const model of models){
+    expect(formal.filter(e=>Object.values(e.models).includes(model))).toHaveLength(200);
+    expect(referencePositions.map(p=>formal.filter(e=>e.models[p]===model).length).sort()).toEqual([66,67,67]);
+  }
+  for(const position of ['A','B','C','D'] as const){
+    for(const direction of [0,1]){
+      expect(formal.filter(e=>e.undercover_player===position&&e.majority_index===direction)).toHaveLength(position==='D'?150:50);
+    }
+  }
+  const cooccurrence=Object.values(schedules[2].balance.cooccurrence as Record<string,number>);
+  expect(cooccurrence).toHaveLength(36);
+  expect(new Set(cooccurrence)).toEqual(new Set([50]));
+  const manifest=read<{files:Record<string,string>}>('v2/bank-manifest.json');
+  for(const [filename,fingerprint] of Object.entries(manifest.files))expect(hash('v2/'+filename)).toBe(fingerprint);
+});
+
+it('validates every published nine-model episode against its frozen schedule and observation chain',()=>{
+  for(const split of ['pilot','test']){
+    const directory='v2/'+split;
+    if(!existsSync(root+directory+'-release.json'))continue;
+    const plan=read<Schedule>(directory+'-schedule.json'),episodes=read<FrozenEpisode[]>(directory+'-episodes.json');
+    const release=read<{episodes_sha256:string;schedule_sha256:string}>(directory+'-release.json');
+    expect(hash(directory+'-episodes.json')).toBe(release.episodes_sha256);
+    expect(hash(directory+'-schedule.json')).toBe(release.schedule_sha256);
+    expect(episodes).toHaveLength(plan.episodes.length);
+    for(const [index,episode] of episodes.entries()){
+      expect(episode.players).toEqual(hiddenPlayers(plan.episodes[index]));
+      expect(episode.target_observation).toEqual({private_word:episode.players.D.private_word,descriptions:episode.public_history});
+      for(const [i,turn] of episode.reference_turns.entries()){
+        const success=turn.attempts.find(call=>!call.error)!;
+        expect(success.request.messages).toEqual(referenceMessages(turn.observation));
+        expect(turn.observation.previous_descriptions).toEqual(episode.public_history.slice(0,i));
+      }
+    }
+  }
+});

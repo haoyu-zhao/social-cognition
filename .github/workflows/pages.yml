@@ -34,6 +34,7 @@ jobs:
         run: |
           npm run data:generate
           python scripts/wordwolf-plan.py
+          python scripts/wordwolf-plan-v2.py
           git diff --exit-code -- public/data
       - run: npm test
       - run: npm run build

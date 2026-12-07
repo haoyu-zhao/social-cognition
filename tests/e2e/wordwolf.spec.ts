@@ -2,10 +2,14 @@ import {test,expect} from '@playwright/test';
 
 test('shows frozen Word Wolf turns and keeps scores hidden until completion',async({page},info)=>{
   await page.goto('/');
-  await expect(page.getByRole('heading',{name:'Thinking about Thinking',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Social Cognition Exam',exact:true})).toBeVisible();
   await expect(page.getByRole('heading',{name:'wordwolf',exact:true})).toBeVisible();
   await expect(page.getByText('Benchmarking Metacognition and Theory of Mind in Large Language Models',{exact:true})).toBeVisible();
-  await expect(page.getByText(/10 of 100 planned pilot episodes/)).toBeVisible();
+  await expect(page.getByText(/HTTP 403|OpenRouter key|frozen episodes|Pilot status/)).toHaveCount(0);
+  await expect(page.locator('input[type="password"], select')).toHaveCount(0);
+  await page.getByRole('link',{name:'Play wordwolf',exact:true}).click();
+  await page.goto('/#/play/meta?dataset=v1');
+  await expect(page.locator('input[type="password"], select')).toHaveCount(0);
   await page.getByRole('button',{name:'Play as D',exact:true}).click();
   await expect(page.locator('.ww-clues li')).toHaveCount(3);
   await expect(page.getByRole('heading',{name:'Submit or withhold?'})).toHaveCount(0);
@@ -23,19 +27,19 @@ test('shows frozen Word Wolf turns and keeps scores hidden until completion',asy
 });
 
 test('replays actual pilot and inspects isolated reference requests',async({page})=>{
-  await page.goto('/#/play/meta');
+  await page.goto('/#/wordwolf/results?dataset=v1');
   await page.getByRole('link',{name:'Replay this result',exact:true}).first().click();
   await expect(page.getByRole('heading',{name:'Experiment replay',exact:true})).toBeVisible();
   await expect(page.getByText(/Numerical fit for this small sample/)).toBeVisible();
   await page.getByText('Actual target requests and responses',{exact:true}).click();
   await expect(page.locator('.ww-prompt')).toContainText('Your answer has been recorded and cannot be changed.');
-  await page.goto('/#/wordwolf/method');
+  await page.goto('/#/wordwolf/method?dataset=v1');
   await page.getByLabel('Request',{exact:true}).selectOption('B');
   await expect(page.locator('.ww-prompt')).toContainText('previous_descriptions');
   await expect(page.locator('.ww-prompt')).not.toContainText('ground_truth');
   await page.getByRole('button',{name:'切换为中文'}).click();
   await expect(page.getByRole('heading',{name:'实际提示词检查',exact:true})).toBeVisible();
-  await page.goto('/#/wordwolf/dataset');
+  await page.goto('/#/wordwolf/dataset?dataset=v1');
   await expect(page.locator('.wordwolf table').last().locator('tbody tr')).toHaveCount(18);
   await expect(page.locator('.wordwolf table').last().getByText('HTTP 403',{exact:true})).toHaveCount(9);
 });

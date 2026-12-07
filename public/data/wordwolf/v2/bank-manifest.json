@@ -1,0 +1,43 @@
+{
+  "version": "v2",
+  "counts": {
+    "smoke": {
+      "ck-arena": 2,
+      "masjv": 1
+    },
+    "pilot": {
+      "ck-arena": 72,
+      "masjv": 28
+    },
+    "test": {
+      "masjv": 159,
+      "ck-arena": 441
+    }
+  },
+  "size": 706,
+  "primary": 517,
+  "supplement": 189,
+  "structural_rejections": {
+    "ck-arena:unordered_duplicate": 14,
+    "masjv:unordered_duplicate": 77
+  },
+  "files": {
+    "smoke-schedule.json": "241356ee52c3fd4311fb2efeb21ed7c0a2b8db654620f6cbd04f2c535d1a92d6",
+    "pilot-schedule.json": "5c55101f1e37eef8c7b823eb2069156db6e27c8eec1ea4c1092d691c507064da",
+    "test-schedule.json": "b5bb13456d684f950b46b8103565d5f614a86e46422b015d559d9568d4ed121f",
+    "word-pairs.json": "0f9635db5494daa05613e226e0801e8c6f314e21244ea3a5faa3661182578dc0"
+  },
+  "roster_version": "wordwolf-roster-9",
+  "reference_models": [
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "z-ai/glm-5.4",
+    "qwen/qwen4-max",
+    "moonshotai/kimi-k3.1-pro",
+    "xiaomi/mimo-v2.6-pro",
+    "tencent/hy4",
+    "tencent/hy4-flash",
+    "x-ai/grok-4.7"
+  ],
+  "split_policy": "Preserve v1 pilot/test membership; select three v1 smoke pairs. The ten earlier diagnostic pairs remain pilot-only. The formal pairs have not been scored by targets."
+}

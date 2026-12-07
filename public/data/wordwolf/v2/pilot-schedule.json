@@ -1,0 +1,4008 @@
+{
+  "seed": 261210,
+  "split": "pilot",
+  "roster_version": "wordwolf-roster-9",
+  "balance": {
+    "episodes": 100,
+    "sources": {
+      "ck-arena": 72,
+      "masjv": 28
+    },
+    "categories": {
+      "adjective": 14,
+      "Sports": 1,
+      "adverb": 15,
+      "Natural_Disasters": 1,
+      "Artifacts": 3,
+      "verb": 14,
+      "Celestial_Objects": 1,
+      "indian": 4,
+      "Miscellaneous": 2,
+      "monuments": 4,
+      "countries": 4,
+      "popculture": 4,
+      "Tools": 2,
+      "american": 4,
+      "Clothing": 2,
+      "cinema": 4,
+      "Food": 5,
+      "Family_Relations": 1,
+      "Landforms": 2,
+      "places": 4,
+      "People_Social": 3,
+      "Plants": 1,
+      "Stationery": 1,
+      "Electronic Components": 1,
+      "Animals": 2,
+      "Materials": 1
+    },
+    "undercover_by_player": {
+      "A": 17,
+      "B": 17,
+      "D": 50,
+      "C": 16
+    },
+    "majority_direction_by_undercover": {
+      "B": {
+        "1": 8,
+        "0": 9
+      },
+      "C": {
+        "0": 8,
+        "1": 8
+      },
+      "D": {
+        "0": 25,
+        "1": 25
+      },
+      "A": {
+        "0": 9,
+        "1": 8
+      }
+    },
+    "appearances": {
+      "moonshotai/kimi-k3.1-pro": 34,
+      "xiaomi/mimo-v2.6-pro": 34,
+      "x-ai/grok-4.7": 33,
+      "tencent/hy4-flash": 33,
+      "deepseek/deepseek-v4-pro-0813": 34,
+      "z-ai/glm-5.4": 33,
+      "qwen/qwen4-max": 33,
+      "deepseek/deepseek-v4.1-flash-1017": 33,
+      "tencent/hy4": 33
+    },
+    "positions": {
+      "deepseek/deepseek-v4-pro-0813": {
+        "B": 11,
+        "A": 11,
+        "C": 12
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "B": 11,
+        "C": 11,
+        "A": 11
+      },
+      "z-ai/glm-5.4": {
+        "C": 11,
+        "B": 11,
+        "A": 11
+      },
+      "qwen/qwen4-max": {
+        "A": 11,
+        "B": 11,
+        "C": 11
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "A": 11,
+        "C": 11,
+        "B": 12
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "B": 11,
+        "A": 12,
+        "C": 11
+      },
+      "tencent/hy4": {
+        "C": 11,
+        "A": 11,
+        "B": 11
+      },
+      "tencent/hy4-flash": {
+        "A": 11,
+        "B": 11,
+        "C": 11
+      },
+      "x-ai/grok-4.7": {
+        "C": 11,
+        "B": 11,
+        "A": 11
+      }
+    },
+    "reference_undercover": {
+      "xiaomi/mimo-v2.6-pro": 5,
+      "z-ai/glm-5.4": 6,
+      "moonshotai/kimi-k3.1-pro": 5,
+      "x-ai/grok-4.7": 6,
+      "deepseek/deepseek-v4.1-flash-1017": 6,
+      "deepseek/deepseek-v4-pro-0813": 5,
+      "qwen/qwen4-max": 6,
+      "tencent/hy4": 5,
+      "tencent/hy4-flash": 6
+    },
+    "role_cross_table": {
+      "moonshotai/kimi-k3.1-pro": {
+        "B": 7,
+        "A": 7,
+        "D": 15,
+        "C": 5
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "B": 5,
+        "D": 19,
+        "C": 6,
+        "A": 4
+      },
+      "x-ai/grok-4.7": {
+        "B": 6,
+        "D": 15,
+        "A": 6,
+        "C": 6
+      },
+      "tencent/hy4-flash": {
+        "C": 4,
+        "B": 6,
+        "D": 17,
+        "A": 6
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "C": 7,
+        "D": 17,
+        "A": 5,
+        "B": 5
+      },
+      "z-ai/glm-5.4": {
+        "C": 6,
+        "D": 15,
+        "A": 6,
+        "B": 6
+      },
+      "qwen/qwen4-max": {
+        "D": 17,
+        "A": 6,
+        "B": 5,
+        "C": 5
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "C": 5,
+        "B": 6,
+        "D": 15,
+        "A": 7
+      },
+      "tencent/hy4": {
+        "D": 20,
+        "C": 4,
+        "B": 5,
+        "A": 4
+      }
+    },
+    "cooccurrence": {
+      "moonshotai/kimi-k3.1-pro | x-ai/grok-4.7": 6,
+      "moonshotai/kimi-k3.1-pro | xiaomi/mimo-v2.6-pro": 7,
+      "x-ai/grok-4.7 | xiaomi/mimo-v2.6-pro": 8,
+      "deepseek/deepseek-v4-pro-0813 | tencent/hy4-flash": 14,
+      "deepseek/deepseek-v4-pro-0813 | z-ai/glm-5.4": 7,
+      "tencent/hy4-flash | z-ai/glm-5.4": 6,
+      "qwen/qwen4-max | x-ai/grok-4.7": 5,
+      "qwen/qwen4-max | z-ai/glm-5.4": 8,
+      "x-ai/grok-4.7 | z-ai/glm-5.4": 8,
+      "moonshotai/kimi-k3.1-pro | qwen/qwen4-max": 7,
+      "deepseek/deepseek-v4-pro-0813 | x-ai/grok-4.7": 7,
+      "deepseek/deepseek-v4-pro-0813 | xiaomi/mimo-v2.6-pro": 10,
+      "deepseek/deepseek-v4.1-flash-1017 | x-ai/grok-4.7": 12,
+      "deepseek/deepseek-v4.1-flash-1017 | xiaomi/mimo-v2.6-pro": 7,
+      "deepseek/deepseek-v4.1-flash-1017 | tencent/hy4-flash": 10,
+      "tencent/hy4-flash | x-ai/grok-4.7": 9,
+      "deepseek/deepseek-v4-pro-0813 | tencent/hy4": 7,
+      "tencent/hy4 | tencent/hy4-flash": 5,
+      "moonshotai/kimi-k3.1-pro | tencent/hy4": 6,
+      "tencent/hy4 | x-ai/grok-4.7": 11,
+      "deepseek/deepseek-v4-pro-0813 | moonshotai/kimi-k3.1-pro": 12,
+      "moonshotai/kimi-k3.1-pro | tencent/hy4-flash": 9,
+      "deepseek/deepseek-v4-pro-0813 | deepseek/deepseek-v4.1-flash-1017": 5,
+      "deepseek/deepseek-v4.1-flash-1017 | tencent/hy4": 7,
+      "tencent/hy4 | xiaomi/mimo-v2.6-pro": 11,
+      "deepseek/deepseek-v4-pro-0813 | qwen/qwen4-max": 6,
+      "qwen/qwen4-max | tencent/hy4": 11,
+      "deepseek/deepseek-v4.1-flash-1017 | z-ai/glm-5.4": 8,
+      "xiaomi/mimo-v2.6-pro | z-ai/glm-5.4": 8,
+      "qwen/qwen4-max | tencent/hy4-flash": 8,
+      "qwen/qwen4-max | xiaomi/mimo-v2.6-pro": 12,
+      "tencent/hy4-flash | xiaomi/mimo-v2.6-pro": 5,
+      "moonshotai/kimi-k3.1-pro | z-ai/glm-5.4": 13,
+      "deepseek/deepseek-v4.1-flash-1017 | qwen/qwen4-max": 9,
+      "tencent/hy4 | z-ai/glm-5.4": 8,
+      "deepseek/deepseek-v4.1-flash-1017 | moonshotai/kimi-k3.1-pro": 8
+    },
+    "category_by_model": {
+      "adjective": {
+        "moonshotai/kimi-k3.1-pro": 5,
+        "xiaomi/mimo-v2.6-pro": 6,
+        "x-ai/grok-4.7": 8,
+        "deepseek/deepseek-v4-pro-0813": 5,
+        "deepseek/deepseek-v4.1-flash-1017": 4,
+        "tencent/hy4-flash": 5,
+        "z-ai/glm-5.4": 4,
+        "tencent/hy4": 3,
+        "qwen/qwen4-max": 2
+      },
+      "Sports": {
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "z-ai/glm-5.4": 1
+      },
+      "adverb": {
+        "qwen/qwen4-max": 3,
+        "x-ai/grok-4.7": 5,
+        "z-ai/glm-5.4": 7,
+        "deepseek/deepseek-v4-pro-0813": 5,
+        "tencent/hy4-flash": 6,
+        "moonshotai/kimi-k3.1-pro": 9,
+        "tencent/hy4": 4,
+        "xiaomi/mimo-v2.6-pro": 2,
+        "deepseek/deepseek-v4.1-flash-1017": 4
+      },
+      "Natural_Disasters": {
+        "moonshotai/kimi-k3.1-pro": 1,
+        "qwen/qwen4-max": 1,
+        "x-ai/grok-4.7": 1
+      },
+      "Artifacts": {
+        "xiaomi/mimo-v2.6-pro": 2,
+        "deepseek/deepseek-v4.1-flash-1017": 2,
+        "x-ai/grok-4.7": 3,
+        "tencent/hy4": 2
+      },
+      "verb": {
+        "tencent/hy4-flash": 6,
+        "deepseek/deepseek-v4.1-flash-1017": 6,
+        "x-ai/grok-4.7": 3,
+        "deepseek/deepseek-v4-pro-0813": 2,
+        "tencent/hy4": 4,
+        "z-ai/glm-5.4": 4,
+        "xiaomi/mimo-v2.6-pro": 7,
+        "qwen/qwen4-max": 6,
+        "moonshotai/kimi-k3.1-pro": 4
+      },
+      "Celestial_Objects": {
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "tencent/hy4-flash": 1,
+        "tencent/hy4": 1
+      },
+      "indian": {
+        "tencent/hy4": 1,
+        "x-ai/grok-4.7": 1,
+        "moonshotai/kimi-k3.1-pro": 2,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "tencent/hy4-flash": 3,
+        "qwen/qwen4-max": 2,
+        "xiaomi/mimo-v2.6-pro": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 1
+      },
+      "Miscellaneous": {
+        "xiaomi/mimo-v2.6-pro": 1,
+        "moonshotai/kimi-k3.1-pro": 1,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "tencent/hy4": 1,
+        "x-ai/grok-4.7": 1,
+        "qwen/qwen4-max": 1
+      },
+      "monuments": {
+        "tencent/hy4": 2,
+        "x-ai/grok-4.7": 1,
+        "xiaomi/mimo-v2.6-pro": 3,
+        "deepseek/deepseek-v4.1-flash-1017": 2,
+        "z-ai/glm-5.4": 2,
+        "qwen/qwen4-max": 1,
+        "moonshotai/kimi-k3.1-pro": 1
+      },
+      "countries": {
+        "qwen/qwen4-max": 4,
+        "deepseek/deepseek-v4-pro-0813": 3,
+        "tencent/hy4": 2,
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 2
+      },
+      "popculture": {
+        "deepseek/deepseek-v4.1-flash-1017": 1,
+        "qwen/qwen4-max": 2,
+        "deepseek/deepseek-v4-pro-0813": 2,
+        "z-ai/glm-5.4": 3,
+        "xiaomi/mimo-v2.6-pro": 1,
+        "moonshotai/kimi-k3.1-pro": 2,
+        "tencent/hy4-flash": 1
+      },
+      "Tools": {
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4-pro-0813": 2,
+        "qwen/qwen4-max": 1,
+        "moonshotai/kimi-k3.1-pro": 1,
+        "xiaomi/mimo-v2.6-pro": 1
+      },
+      "american": {
+        "xiaomi/mimo-v2.6-pro": 2,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "z-ai/glm-5.4": 2,
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 2,
+        "x-ai/grok-4.7": 2,
+        "tencent/hy4": 2
+      },
+      "Clothing": {
+        "deepseek/deepseek-v4.1-flash-1017": 2,
+        "tencent/hy4-flash": 1,
+        "tencent/hy4": 1,
+        "qwen/qwen4-max": 1,
+        "xiaomi/mimo-v2.6-pro": 1
+      },
+      "cinema": {
+        "z-ai/glm-5.4": 3,
+        "moonshotai/kimi-k3.1-pro": 1,
+        "tencent/hy4": 2,
+        "x-ai/grok-4.7": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 2,
+        "tencent/hy4-flash": 1,
+        "qwen/qwen4-max": 1,
+        "xiaomi/mimo-v2.6-pro": 1
+      },
+      "Food": {
+        "moonshotai/kimi-k3.1-pro": 4,
+        "tencent/hy4": 1,
+        "deepseek/deepseek-v4-pro-0813": 3,
+        "xiaomi/mimo-v2.6-pro": 1,
+        "z-ai/glm-5.4": 2,
+        "deepseek/deepseek-v4.1-flash-1017": 1,
+        "tencent/hy4-flash": 1,
+        "qwen/qwen4-max": 1,
+        "x-ai/grok-4.7": 1
+      },
+      "Family_Relations": {
+        "x-ai/grok-4.7": 1,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "z-ai/glm-5.4": 1
+      },
+      "Landforms": {
+        "z-ai/glm-5.4": 1,
+        "xiaomi/mimo-v2.6-pro": 1,
+        "qwen/qwen4-max": 1,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "x-ai/grok-4.7": 1,
+        "tencent/hy4-flash": 1
+      },
+      "places": {
+        "qwen/qwen4-max": 2,
+        "tencent/hy4": 1,
+        "xiaomi/mimo-v2.6-pro": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 2,
+        "x-ai/grok-4.7": 2,
+        "deepseek/deepseek-v4-pro-0813": 2,
+        "tencent/hy4-flash": 1,
+        "moonshotai/kimi-k3.1-pro": 1
+      },
+      "People_Social": {
+        "xiaomi/mimo-v2.6-pro": 1,
+        "tencent/hy4": 2,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 1,
+        "qwen/qwen4-max": 2,
+        "moonshotai/kimi-k3.1-pro": 1
+      },
+      "Plants": {
+        "z-ai/glm-5.4": 1,
+        "moonshotai/kimi-k3.1-pro": 1,
+        "deepseek/deepseek-v4-pro-0813": 1
+      },
+      "Stationery": {
+        "tencent/hy4": 1,
+        "qwen/qwen4-max": 1,
+        "xiaomi/mimo-v2.6-pro": 1
+      },
+      "Electronic Components": {
+        "x-ai/grok-4.7": 1,
+        "z-ai/glm-5.4": 1,
+        "tencent/hy4": 1
+      },
+      "Animals": {
+        "qwen/qwen4-max": 1,
+        "z-ai/glm-5.4": 1,
+        "tencent/hy4": 2,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "xiaomi/mimo-v2.6-pro": 1
+      },
+      "Materials": {
+        "x-ai/grok-4.7": 1,
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 1
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": "wordwolf_v2_pilot_000026",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/52",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-8f80cbc17d75f9f3",
+        "word_a": "flexible",
+        "word_b": "adaptable",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/52",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "flexible",
+              "adaptable"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000088",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Sports",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json#/5",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-f812bed15046fa4a",
+        "word_a": "boxing",
+        "word_b": "Taekwondo",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Sports",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json#/5",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "boxing",
+              "Taekwondo"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000073",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/77",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-da0d4868c17cc344",
+        "word_a": "tightly",
+        "word_b": "firmly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/77",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "tightly",
+              "firmly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "x-ai/grok-4.7",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000078",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Natural_Disasters",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json#/2",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-c6742816f6e6b244",
+        "word_a": "volcano",
+        "word_b": "earthquake",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Natural_Disasters",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json#/2",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "volcano",
+              "earthquake"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "qwen/qwen4-max",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000033",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/37",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-ae333a18762eaade",
+        "word_a": "complex",
+        "word_b": "intricate",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/37",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "complex",
+              "intricate"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000022",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Artifacts",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/3",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-33de224190152ae7",
+        "word_a": "car",
+        "word_b": "bus",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Artifacts",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/3",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "car",
+              "bus"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000075",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/51",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-4b9dc0e111603524",
+        "word_a": "hide",
+        "word_b": "conceal",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/51",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "hide",
+              "conceal"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000095",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Celestial_Objects",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json#/6",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-c5f481a545e8287a",
+        "word_a": "nebula",
+        "word_b": "sun",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Celestial_Objects",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json#/6",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "nebula",
+              "sun"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "tencent/hy4-flash",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000058",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "indian",
+        "source_id": "words.json#/indian/pairs/33",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-b49f6064b8c4245e",
+        "word_a": "Ola",
+        "word_b": "Rapido",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "indian",
+            "source_id": "words.json#/indian/pairs/33",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Ola",
+              "Rapido"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "x-ai/grok-4.7",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000039",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "indian",
+        "source_id": "words.json#/indian/pairs/92",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-c66fbddc78688137",
+        "word_a": "JEE",
+        "word_b": "NEET",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "indian",
+            "source_id": "words.json#/indian/pairs/92",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "JEE",
+              "NEET"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "tencent/hy4-flash",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000080",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Miscellaneous",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json#/9",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-c17153149c4f1a0d",
+        "word_a": "doctor",
+        "word_b": "nurse",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Miscellaneous",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json#/9",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "doctor",
+              "nurse"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000001",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/33",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-b39bc2feebff2c2b",
+        "word_a": "confidently",
+        "word_b": "assuredly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/33",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "confidently",
+              "assuredly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000065",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/4",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-d116cbaf967896a4",
+        "word_a": "look",
+        "word_b": "glance",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/4",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "look",
+              "glance"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "tencent/hy4",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000087",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "monuments",
+        "source_id": "words.json#/monuments/pairs/84",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-a2f713c30acd0f21",
+        "word_a": "Tokyo Skytree",
+        "word_b": "Tokyo Tower",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "monuments",
+            "source_id": "words.json#/monuments/pairs/84",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Tokyo Skytree",
+              "Tokyo Tower"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "x-ai/grok-4.7",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000063",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "countries",
+        "source_id": "words.json#/countries/pairs/40",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-281baa496ae11565",
+        "word_a": "Belgium",
+        "word_b": "Switzerland",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "countries",
+            "source_id": "words.json#/countries/pairs/40",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Belgium",
+              "Switzerland"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000015",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "monuments",
+        "source_id": "words.json#/monuments/pairs/40",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-26e4e059b12bb38f",
+        "word_a": "Angel Falls",
+        "word_b": "Niagara Falls",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "monuments",
+            "source_id": "words.json#/monuments/pairs/40",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Angel Falls",
+              "Niagara Falls"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000042",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "indian",
+        "source_id": "words.json#/indian/pairs/34",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-10ead12a7c2f0582",
+        "word_a": "Flipkart",
+        "word_b": "Meesho",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "indian",
+            "source_id": "words.json#/indian/pairs/34",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Flipkart",
+              "Meesho"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4-flash",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000045",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/56",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-d23db5f72499191c",
+        "word_a": "end",
+        "word_b": "terminate",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/56",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "end",
+              "terminate"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "z-ai/glm-5.4",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000086",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/5",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-48ede7f9b0dfa918",
+        "word_a": "slow",
+        "word_b": "sluggish",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/5",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "slow",
+              "sluggish"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "x-ai/grok-4.7",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000011",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/94",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-d1a8077891b35e2a",
+        "word_a": "receive",
+        "word_b": "obtain",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/94",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "receive",
+              "obtain"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4-flash",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000023",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/76",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-904060f6bc1ad13e",
+        "word_a": "chase",
+        "word_b": "pursue",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/76",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "chase",
+              "pursue"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000050",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/25",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-0f7d968a9cf69cdd",
+        "word_a": "roughly",
+        "word_b": "harshly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/25",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "roughly",
+              "harshly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "z-ai/glm-5.4",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000038",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "popculture",
+        "source_id": "words.json#/popculture/pairs/82",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-ca726fa1aa0a4ece",
+        "word_a": "Uber Eats",
+        "word_b": "DoorDash",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "popculture",
+            "source_id": "words.json#/popculture/pairs/82",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Uber Eats",
+              "DoorDash"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "qwen/qwen4-max",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000019",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Tools",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json#/9",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-553d3442d1446c8f",
+        "word_a": "scalpel",
+        "word_b": "scissors",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Tools",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json#/9",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "scalpel",
+              "scissors"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000025",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Miscellaneous",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json#/12",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-2ec66b8736e26161",
+        "word_a": "gouache",
+        "word_b": "watercoler",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Miscellaneous",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json#/12",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "gouache",
+              "watercoler"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "x-ai/grok-4.7",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000053",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/7",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-9aa0a8ea5e3f1244",
+        "word_a": "hot",
+        "word_b": "scorching",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/7",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "hot",
+              "scorching"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000084",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "american",
+        "source_id": "words.json#/american/pairs/111",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-8bcc63ac5deb22f3",
+        "word_a": "Cheerleader",
+        "word_b": "Mascot",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "american",
+            "source_id": "words.json#/american/pairs/111",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Cheerleader",
+              "Mascot"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000021",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Clothing",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json#/4",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-4618284142cfe7b8",
+        "word_a": "wool",
+        "word_b": "silk",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Clothing",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json#/4",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "wool",
+              "silk"
+            ]
+          },
+          {
+            "source": "ck-arena",
+            "category": "Textiles",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/6",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "wool",
+              "silk"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "tencent/hy4-flash",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000091",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/18",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-ded6a8a8ae089c2b",
+        "word_a": "drive",
+        "word_b": "cruise",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/18",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "drive",
+              "cruise"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000006",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "cinema",
+        "source_id": "words.json#/cinema/pairs/107",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-68e6858b6250d3d2",
+        "word_a": "Voldemort",
+        "word_b": "Sauron",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "cinema",
+            "source_id": "words.json#/cinema/pairs/107",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Voldemort",
+              "Sauron"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000083",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "indian",
+        "source_id": "words.json#/indian/pairs/113",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-d7d2690b6f7623cb",
+        "word_a": "Kulfi",
+        "word_b": "Ice Cream",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "indian",
+            "source_id": "words.json#/indian/pairs/113",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Kulfi",
+              "Ice Cream"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "qwen/qwen4-max",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000035",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Food",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/16",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-10dcb472579488ed",
+        "word_a": "beef",
+        "word_b": "pork",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Food",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/16",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "beef",
+              "pork"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "tencent/hy4",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000090",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Family_Relations",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json#/1",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-8df91622cbb5b6bb",
+        "word_a": "brother",
+        "word_b": "sister",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Family_Relations",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json#/1",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "brother",
+              "sister"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000092",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Landforms",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/4",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-5cdd5eeb6ea12434",
+        "word_a": "valley",
+        "word_b": "plain",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Landforms",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/4",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "valley",
+              "plain"
+            ]
+          },
+          {
+            "source": "ck-arena",
+            "category": "Landforms",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/12",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "valley",
+              "plain"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000040",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "american",
+        "source_id": "words.json#/american/pairs/89",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-09bab71c622df49b",
+        "word_a": "Mount Everest",
+        "word_b": "Mount Hood",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "american",
+            "source_id": "words.json#/american/pairs/89",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Mount Everest",
+              "Mount Hood"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000097",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Artifacts",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/0",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-884e646419bbdddb",
+        "word_a": "cup",
+        "word_b": "bowl",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Artifacts",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/0",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "cup",
+              "bowl"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "tencent/hy4",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000017",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "countries",
+        "source_id": "words.json#/countries/pairs/52",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-573ebbad87d2dd13",
+        "word_a": "Greece",
+        "word_b": "Cyprus",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "countries",
+            "source_id": "words.json#/countries/pairs/52",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Greece",
+              "Cyprus"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000014",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "places",
+        "source_id": "words.json#/places/pairs/103",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-bec5aadf65e84fb2",
+        "word_a": "Supermarket",
+        "word_b": "Mall",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "places",
+            "source_id": "words.json#/places/pairs/103",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Supermarket",
+              "Mall"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000066",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Food",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/11",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-9fbe4484f2a6b2ad",
+        "word_a": "cherry",
+        "word_b": "walnut",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Food",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/11",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "cherry",
+              "walnut"
+            ]
+          },
+          {
+            "source": "ck-arena",
+            "category": "Plants",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json#/5",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "cherry",
+              "walnut"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "z-ai/glm-5.4",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000077",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "popculture",
+        "source_id": "words.json#/popculture/pairs/96",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-8c78ffe341d474e6",
+        "word_a": "Oscar",
+        "word_b": "Grammy",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "popculture",
+            "source_id": "words.json#/popculture/pairs/96",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Oscar",
+              "Grammy"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000034",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Landforms",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/14",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-0a5f146afc121822",
+        "word_a": "desert",
+        "word_b": "sandbeach",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Landforms",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/14",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "desert",
+              "sandbeach"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "x-ai/grok-4.7",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000028",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Food",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/13",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-d040f0c7e1f2f474",
+        "word_a": "banana",
+        "word_b": "kiwi",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Food",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/13",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "banana",
+              "kiwi"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000048",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "popculture",
+        "source_id": "words.json#/popculture/pairs/79",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-039b03ecc409f6e7",
+        "word_a": "Dropbox",
+        "word_b": "Google Drive",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "popculture",
+            "source_id": "words.json#/popculture/pairs/79",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Dropbox",
+              "Google Drive"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "qwen/qwen4-max",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000100",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/73",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-7d7cfe4ecea4dc57",
+        "word_a": "travel",
+        "word_b": "journey",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/73",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "travel",
+              "journey"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000036",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/27",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-19040573aa69ec84",
+        "word_a": "warmly",
+        "word_b": "affectionately",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/27",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "warmly",
+              "affectionately"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "tencent/hy4",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000098",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/43",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-87a8edc816cab37d",
+        "word_a": "jovially",
+        "word_b": "merrily",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/43",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "jovially",
+              "merrily"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "tencent/hy4-flash",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000010",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/85",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-fa808cf716f09592",
+        "word_a": "turn",
+        "word_b": "rotate",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/85",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "turn",
+              "rotate"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000027",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "places",
+        "source_id": "words.json#/places/pairs/8",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-d70179528efa4a7b",
+        "word_a": "Cinema",
+        "word_b": "Theater",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "places",
+            "source_id": "words.json#/places/pairs/8",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Cinema",
+              "Theater"
+            ]
+          },
+          {
+            "source": "masjv",
+            "category": "places",
+            "source_id": "words.json#/places/pairs/101",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Cinema",
+              "Theater"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "x-ai/grok-4.7",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000008",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Food",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/30",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-fd363409d630afbb",
+        "word_a": "pizza",
+        "word_b": "lasagna",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Food",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/30",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "pizza",
+              "lasagna"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "x-ai/grok-4.7",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000046",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Tools",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json#/10",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-2ec54ed6a054aff4",
+        "word_a": "eraser",
+        "word_b": "sharpener",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Tools",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json#/10",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "eraser",
+              "sharpener"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000020",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "People_Social",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/6",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-3658f6b9c677d603",
+        "word_a": "bourgeoisie",
+        "word_b": "middleclass",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "People_Social",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/6",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "bourgeoisie",
+              "middleclass"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "tencent/hy4",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000057",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/2",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-22001ec0b24fb0ad",
+        "word_a": "happily",
+        "word_b": "joyfully",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/2",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "happily",
+              "joyfully"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000024",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Plants",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json#/0",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-e7e6fa243445f472",
+        "word_a": "fern",
+        "word_b": "palm",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Plants",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json#/0",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "fern",
+              "palm"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000005",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Artifacts",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/12",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-fe1cbfbc8de43e08",
+        "word_a": "isthmus",
+        "word_b": "wrench",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Artifacts",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/12",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "isthmus",
+              "wrench"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "tencent/hy4",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000004",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "monuments",
+        "source_id": "words.json#/monuments/pairs/33",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-4031947c869c7420",
+        "word_a": "Gibraltar",
+        "word_b": "Suez Canal",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "monuments",
+            "source_id": "words.json#/monuments/pairs/33",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Gibraltar",
+              "Suez Canal"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "tencent/hy4",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000059",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "cinema",
+        "source_id": "words.json#/cinema/pairs/37",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-3733f4973624622f",
+        "word_a": "Mystique",
+        "word_b": "Chameleon",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "cinema",
+            "source_id": "words.json#/cinema/pairs/37",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Mystique",
+              "Chameleon"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "z-ai/glm-5.4",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000047",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/14",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-15b6d04dfea12605",
+        "word_a": "laugh",
+        "word_b": "chuckle",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/14",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "laugh",
+              "chuckle"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000029",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/61",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-b02f4e72b3e9868c",
+        "word_a": "respectfully",
+        "word_b": "deferentially",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/61",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "respectfully",
+              "deferentially"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000060",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/80",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-7cdbe5dc5ce8067e",
+        "word_a": "scatter",
+        "word_b": "disperse",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/80",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "scatter",
+              "disperse"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000068",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Food",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/29",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-74803f08f4be375a",
+        "word_a": "Smoothie",
+        "word_b": "juice",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Food",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/29",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "Smoothie",
+              "juice"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "z-ai/glm-5.4",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000032",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/30",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-c510a16f30f635c2",
+        "word_a": "rough",
+        "word_b": "coarse",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/30",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "rough",
+              "coarse"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "x-ai/grok-4.7",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000037",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/77",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-741604bc131eecb3",
+        "word_a": "fancy",
+        "word_b": "ornate",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/77",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "fancy",
+              "ornate"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000076",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "countries",
+        "source_id": "words.json#/countries/pairs/30",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-c4e7106a508d88bf",
+        "word_a": "Morocco",
+        "word_b": "Egypt",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "countries",
+            "source_id": "words.json#/countries/pairs/30",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Morocco",
+              "Egypt"
+            ]
+          },
+          {
+            "source": "masjv",
+            "category": "countries",
+            "source_id": "words.json#/countries/pairs/113",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Egypt",
+              "Morocco"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "qwen/qwen4-max",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000074",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "american",
+        "source_id": "words.json#/american/pairs/92",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-708dff332c99c23a",
+        "word_a": "Black Friday",
+        "word_b": "Cyber Monday",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "american",
+            "source_id": "words.json#/american/pairs/92",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Black Friday",
+              "Cyber Monday"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000013",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/89",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-c6bef86068a4b513",
+        "word_a": "squeeze",
+        "word_b": "compress",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/89",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "squeeze",
+              "compress"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "xiaomi/mimo-v2.6-pro",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000003",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "cinema",
+        "source_id": "words.json#/cinema/pairs/72",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-2153361026ae8ef7",
+        "word_a": "Zac Efron",
+        "word_b": "Channing Tatum",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "cinema",
+            "source_id": "words.json#/cinema/pairs/72",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Zac Efron",
+              "Channing Tatum"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "tencent/hy4-flash",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000093",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/49",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-525710454051be98",
+        "word_a": "disloyal",
+        "word_b": "treacherous",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/49",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "disloyal",
+              "treacherous"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "x-ai/grok-4.7",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000007",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Stationery",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json#/3",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-9b3bdb0cf9a74309",
+        "word_a": "notepad",
+        "word_b": "notebook",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Stationery",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json#/3",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "notepad",
+              "notebook"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "qwen/qwen4-max",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000056",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/68",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-da9a716485f20370",
+        "word_a": "full",
+        "word_b": "satiated",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/68",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "full",
+              "satiated"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "tencent/hy4-flash",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000018",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "popculture",
+        "source_id": "words.json#/popculture/pairs/122",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-817dc3869a98e909",
+        "word_a": "Gryffindor",
+        "word_b": "Slytherin",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "popculture",
+            "source_id": "words.json#/popculture/pairs/122",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Gryffindor",
+              "Slytherin"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000054",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/44",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-d4999d7cdca3575f",
+        "word_a": "create",
+        "word_b": "invent",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/44",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "create",
+              "invent"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000079",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Clothing",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json#/7",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-9e4429d888242fdc",
+        "word_a": "sweater",
+        "word_b": "jumper",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Clothing",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json#/7",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "sweater",
+              "jumper"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "qwen/qwen4-max",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000043",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/52",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-e5daf0e757525c8d",
+        "word_a": "optimistically",
+        "word_b": "hopefully",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/52",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "optimistically",
+              "hopefully"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000089",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Electronic Components",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json#/7",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-df15412aa8e962b9",
+        "word_a": "inductor",
+        "word_b": "coil",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Electronic Components",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json#/7",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "inductor",
+              "coil"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "z-ai/glm-5.4",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000016",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Animals",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json#/7",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-db6844958460e492",
+        "word_a": "fox",
+        "word_b": "coyote",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Animals",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json#/7",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "fox",
+              "coyote"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "z-ai/glm-5.4",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000094",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/31",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-0e55c69ac5aaeed8",
+        "word_a": "young",
+        "word_b": "youthful",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/31",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "young",
+              "youthful"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "deepseek/deepseek-v4.1-flash-1017",
+        "B": "tencent/hy4",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000072",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/59",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-26cd95dd2f5b0e41",
+        "word_a": "creative",
+        "word_b": "imaginative",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/59",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "creative",
+              "imaginative"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "qwen/qwen4-max",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000081",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/32",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-929f3ace0137d09b",
+        "word_a": "old",
+        "word_b": "ancient",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/32",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "old",
+              "ancient"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000061",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "places",
+        "source_id": "words.json#/places/pairs/14",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-684cde848f055d2c",
+        "word_a": "Kitchen",
+        "word_b": "Bathroom",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "places",
+            "source_id": "words.json#/places/pairs/14",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Kitchen",
+              "Bathroom"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000012",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/34",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-671db6a95c225fc3",
+        "word_a": "curiously",
+        "word_b": "inquisitively",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/34",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "curiously",
+              "inquisitively"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "tencent/hy4-flash",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000069",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "american",
+        "source_id": "words.json#/american/pairs/110",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-7e61212a98424f84",
+        "word_a": "Prom",
+        "word_b": "Homecoming",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "american",
+            "source_id": "words.json#/american/pairs/110",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Prom",
+              "Homecoming"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "z-ai/glm-5.4",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000067",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/0",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-2b7cc3e7168318ba",
+        "word_a": "quickly",
+        "word_b": "swiftly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/0",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "quickly",
+              "swiftly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000009",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "People_Social",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/5",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-9b447b05f909373a",
+        "word_a": "middle-class",
+        "word_b": "upper-middle-class",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "People_Social",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/5",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "middle-class",
+              "upper-middle-class"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000052",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/39",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-e290a85fbc660e6e",
+        "word_a": "gratefully",
+        "word_b": "thankfully",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/39",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "gratefully",
+              "thankfully"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "x-ai/grok-4.7",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000055",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/87",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-6ba6c02fc44422cb",
+        "word_a": "judiciously",
+        "word_b": "sensibly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/87",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "judiciously",
+              "sensibly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000049",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/29",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-5c9446a34de30ed1",
+        "word_a": "briskly",
+        "word_b": "energetically",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/29",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "briskly",
+              "energetically"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000062",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "cinema",
+        "source_id": "words.json#/cinema/pairs/44",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-bfa17294bdc2afe2",
+        "word_a": "Gamora",
+        "word_b": "Nebula",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "cinema",
+            "source_id": "words.json#/cinema/pairs/44",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Gamora",
+              "Nebula"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "qwen/qwen4-max",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000096",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "monuments",
+        "source_id": "words.json#/monuments/pairs/61",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-e45b49bb530afcee",
+        "word_a": "Sistine Chapel",
+        "word_b": "St. Peter's Basilica",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "monuments",
+            "source_id": "words.json#/monuments/pairs/61",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Sistine Chapel",
+              "St. Peter's Basilica"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000041",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/82",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-e82ed06050e083d8",
+        "word_a": "separate",
+        "word_b": "divide",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/82",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "separate",
+              "divide"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "qwen/qwen4-max",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000031",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/107",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-691694937fe6edfe",
+        "word_a": "vigorously",
+        "word_b": "energetically",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/107",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "vigorously",
+              "energetically"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "z-ai/glm-5.4",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000044",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "countries",
+        "source_id": "words.json#/countries/pairs/3",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-df5636fd323ed4a8",
+        "word_a": "Italy",
+        "word_b": "Spain",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "countries",
+            "source_id": "words.json#/countries/pairs/3",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Italy",
+              "Spain"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "qwen/qwen4-max"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000082",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/90",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-c4a776455b2e0758",
+        "word_a": "short",
+        "word_b": "stubby",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/90",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "short",
+              "stubby"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "z-ai/glm-5.4",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000070",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "masjv",
+        "category": "places",
+        "source_id": "words.json#/places/pairs/105",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-de91f4fc147460fc",
+        "word_a": "Beach",
+        "word_b": "Swimming Pool",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "places",
+            "source_id": "words.json#/places/pairs/105",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Beach",
+              "Swimming Pool"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000071",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/50",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-cb1b52dc6e2261b6",
+        "word_a": "patient",
+        "word_b": "tolerant",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/50",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "patient",
+              "tolerant"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "z-ai/glm-5.4",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000085",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "People_Social",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/15",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-87b5fecb6683d890",
+        "word_a": "doctor",
+        "word_b": "physician",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "People_Social",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/15",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "doctor",
+              "physician"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "qwen/qwen4-max",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000051",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Materials",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json#/1",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-62776bc94ff4b227",
+        "word_a": "rayon",
+        "word_b": "polyester",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Materials",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json#/1",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "rayon",
+              "polyester"
+            ]
+          },
+          {
+            "source": "ck-arena",
+            "category": "Textiles",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/1",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "rayon",
+              "polyester"
+            ]
+          },
+          {
+            "source": "ck-arena",
+            "category": "Textiles",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/3",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "rayon",
+              "polyester"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "x-ai/grok-4.7",
+        "B": "tencent/hy4-flash",
+        "C": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000099",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/84",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-9fcabdf81bffc2b7",
+        "word_a": "cordially",
+        "word_b": "amicably",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/84",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "cordially",
+              "amicably"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4-flash"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000002",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/29",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-5de4265d0d88e2ae",
+        "word_a": "break",
+        "word_b": "smash",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/29",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "break",
+              "smash"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "z-ai/glm-5.4",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000064",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Animals",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json#/3",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-e082c9e6ff71afa4",
+        "word_a": "elephant",
+        "word_b": "giraffe",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Animals",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json#/3",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "elephant",
+              "giraffe"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "xiaomi/mimo-v2.6-pro"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_pilot_000030",
+      "dataset_version": "v2",
+      "split": "pilot",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/18",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-6f124d51fa1c9bfb",
+        "word_a": "soft",
+        "word_b": "fluffy",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/18",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "soft",
+              "fluffy"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "tencent/hy4-flash",
+        "C": "moonshotai/kimi-k3.1-pro"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-07T15:31:44.642Z",
+  "sequential_smoke_episodes_completed": 3,
+  "billed_cost_usd": 0.006702204999999999,
+  "checks": [
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "family": "DeepSeek",
+      "status": "passed"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "family": "DeepSeek",
+      "status": "passed"
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "family": "Zhipu",
+      "status": "passed"
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "family": "Alibaba",
+      "status": "passed"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "family": "Moonshot",
+      "status": "passed"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "family": "Xiaomi",
+      "status": "passed"
+    },
+    {
+      "id": "tencent/hy4",
+      "family": "Tencent",
+      "status": "passed"
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "family": "Tencent",
+      "status": "passed"
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "family": "xAI",
+      "status": "passed"
+    }
+  ]
+}

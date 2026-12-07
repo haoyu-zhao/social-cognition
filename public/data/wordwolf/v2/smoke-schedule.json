@@ -1,0 +1,241 @@
+{
+  "seed": 261209,
+  "split": "smoke",
+  "roster_version": "wordwolf-roster-9",
+  "balance": {
+    "episodes": 3,
+    "sources": {
+      "ck-arena": 2,
+      "masjv": 1
+    },
+    "categories": {
+      "adverb": 1,
+      "verb": 1,
+      "indian": 1
+    },
+    "undercover_by_player": {
+      "A": 1,
+      "D": 1,
+      "B": 1
+    },
+    "majority_direction_by_undercover": {
+      "D": {
+        "1": 1
+      },
+      "A": {
+        "1": 1
+      },
+      "B": {
+        "1": 1
+      }
+    },
+    "appearances": {
+      "tencent/hy4-flash": 1,
+      "deepseek/deepseek-v4-pro-0813": 1,
+      "tencent/hy4": 1,
+      "xiaomi/mimo-v2.6-pro": 1,
+      "deepseek/deepseek-v4.1-flash-1017": 1,
+      "z-ai/glm-5.4": 1,
+      "qwen/qwen4-max": 1,
+      "moonshotai/kimi-k3.1-pro": 1,
+      "x-ai/grok-4.7": 1
+    },
+    "positions": {
+      "deepseek/deepseek-v4-pro-0813": {
+        "B": 1
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "B": 1
+      },
+      "z-ai/glm-5.4": {
+        "C": 1
+      },
+      "qwen/qwen4-max": {
+        "A": 1
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "B": 1
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "A": 1
+      },
+      "tencent/hy4": {
+        "C": 1
+      },
+      "tencent/hy4-flash": {
+        "A": 1
+      },
+      "x-ai/grok-4.7": {
+        "C": 1
+      }
+    },
+    "reference_undercover": {
+      "xiaomi/mimo-v2.6-pro": 1,
+      "moonshotai/kimi-k3.1-pro": 1
+    },
+    "role_cross_table": {
+      "tencent/hy4-flash": {
+        "D": 1
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "D": 1
+      },
+      "tencent/hy4": {
+        "D": 1
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "A": 1
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "A": 1
+      },
+      "z-ai/glm-5.4": {
+        "A": 1
+      },
+      "qwen/qwen4-max": {
+        "B": 1
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "B": 1
+      },
+      "x-ai/grok-4.7": {
+        "B": 1
+      }
+    },
+    "cooccurrence": {
+      "deepseek/deepseek-v4-pro-0813 | tencent/hy4": 1,
+      "deepseek/deepseek-v4-pro-0813 | tencent/hy4-flash": 1,
+      "tencent/hy4 | tencent/hy4-flash": 1,
+      "deepseek/deepseek-v4.1-flash-1017 | xiaomi/mimo-v2.6-pro": 1,
+      "deepseek/deepseek-v4.1-flash-1017 | z-ai/glm-5.4": 1,
+      "xiaomi/mimo-v2.6-pro | z-ai/glm-5.4": 1,
+      "moonshotai/kimi-k3.1-pro | qwen/qwen4-max": 1,
+      "moonshotai/kimi-k3.1-pro | x-ai/grok-4.7": 1,
+      "qwen/qwen4-max | x-ai/grok-4.7": 1
+    },
+    "category_by_model": {
+      "adverb": {
+        "tencent/hy4-flash": 1,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "tencent/hy4": 1
+      },
+      "verb": {
+        "xiaomi/mimo-v2.6-pro": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 1,
+        "z-ai/glm-5.4": 1
+      },
+      "indian": {
+        "qwen/qwen4-max": 1,
+        "moonshotai/kimi-k3.1-pro": 1,
+        "x-ai/grok-4.7": 1
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": "wordwolf_v2_smoke_000002",
+      "dataset_version": "v2",
+      "split": "smoke",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/94",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-8386a9681d2f4a20",
+        "word_a": "hesitantly",
+        "word_b": "uncertainly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/94",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "hesitantly",
+              "uncertainly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_smoke_000001",
+      "dataset_version": "v2",
+      "split": "smoke",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/63",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-4b5b725bc72be25d",
+        "word_a": "worsen",
+        "word_b": "deteriorate",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/63",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "worsen",
+              "deteriorate"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_v2_smoke_000003",
+      "dataset_version": "v2",
+      "split": "smoke",
+      "word_pair": {
+        "source": "masjv",
+        "category": "indian",
+        "source_id": "words.json#/indian/pairs/93",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-7c42efa9b58e8255",
+        "word_a": "Kurkure",
+        "word_b": "Lays",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "indian",
+            "source_id": "words.json#/indian/pairs/93",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Kurkure",
+              "Lays"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 1,
+      "models": {
+        "A": "qwen/qwen4-max",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "x-ai/grok-4.7"
+      }
+    }
+  ]
+}

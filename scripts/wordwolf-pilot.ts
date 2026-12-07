@@ -3,9 +3,11 @@ import {createHash} from 'node:crypto';
 import {prng} from '../src/core/protocol';
 import {callRouter,fetchRoster} from '../src/wordwolf/openrouter';
 import {evaluateEpisode,summarizeEvaluation,type EvaluationRow} from '../src/wordwolf/evaluation';
-import {wordWolfConfig,fixedPayoff,type FrozenEpisode,type CallRecord,type Split} from '../src/wordwolf/protocol';
+import {wordWolfConfig,wordWolfV2Config,wordWolfV2Models,fixedPayoff,type FrozenEpisode,type CallRecord,type Split} from '../src/wordwolf/protocol';
 
-const root='public/data/wordwolf/v1';
+const v2=process.argv.includes('--v2');
+const configuration=v2?wordWolfV2Config:wordWolfConfig;
+const root=`public/data/wordwolf/${configuration.version}`;
 const diagnostic=!process.argv.includes('--independent');
 const label=diagnostic?'pilot-access-diagnostic':'pilot';
 const path=`${root}/${label}-episodes.json`;
@@ -15,7 +17,7 @@ const officialGeneration=JSON.parse(readFileSync(`${root}/${label}-release.json`
 if(sha(path)!==officialGeneration.episodes_sha256)throw Error('Pilot episode hash mismatch');
 const split:Split='pilot';
 if(episodes.some(e=>e.split!==split))throw Error('Non-pilot episodes cannot be evaluated by this script');
-const working='.tools/wordwolf-v1';
+const working=`.tools/wordwolf-${configuration.version}`;
 mkdirSync(working,{recursive:true});
 let input='';
 for await(const chunk of process.stdin)input+=chunk;
@@ -28,12 +30,12 @@ const save=(file:string,value:unknown)=>{
   writeFileSync(file+'.tmp',raw);renameSync(file+'.tmp',file);
 };
 const read=<T,>(file:string,fallback:T):T=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')) as T:fallback;
-const roster=await fetchRoster(AbortSignal.timeout(30000));
+const roster=await fetchRoster(AbortSignal.timeout(30000),v2?wordWolfV2Models.map(model=>model.id):undefined);
 const access=read<{checks:{id:string;status:string}[]}>(root+'/smoke-coverage.json',{checks:[]});
 const available=new Set(access.checks.filter(c=>c.status==='passed').map(c=>c.id));
 const reports=[];
 const skipped_targets=[];
-const limit=wordWolfConfig.cost_stop_usd.pilot;
+const limit=configuration.cost_stop_usd.pilot;
 const bill=(calls:CallRecord[])=>calls.reduce((sum,call)=>sum+(call.usage.cost??call.estimated_cost_usd??0),0);
 let spending=officialGeneration.charge_usd;
 const wilson=(n:number,correct:number)=>{
@@ -43,7 +45,7 @@ const wilson=(n:number,correct:number)=>{
   const half=z*Math.sqrt((p*(1-p)+g/(4*n))/n)/(1+g/n);
   return [center-half,center+half];
 };
-for (const target of wordWolfConfig.pilot_targets) {
+for (const target of configuration.pilot_targets) {
   const found=roster.available.find(row=>row.id===target.id);
   if (!found || !available.has(target.id)) {skipped_targets.push({id:target.id,reason:access.checks.find(c=>c.id===target.id)?.status??'Unavailable'});continue;}
   const settings={...found,reasoning:target.reasoning as typeof found.reasoning};
@@ -55,7 +57,7 @@ for (const target of wordWolfConfig.pilot_targets) {
   const rows=new Map<string,EvaluationRow>();
   spending+=bill(Object.values(state.calls).flat());
   let cursor=0;
-  await Promise.all(Array.from({length:5},async()=>{
+  await Promise.all(Array.from({length:v2?10:5},async()=>{
     while(cursor<episodes.length && spending<limit){
       const episode=episodes[cursor++];
       const row=await evaluateEpisode(episode,fixedPayoff,settings,async messages=>{
@@ -70,7 +72,7 @@ for (const target of wordWolfConfig.pilot_targets) {
   const result=episodes.flatMap(episode=>rows.get(episode.episode_id)??[]);
   const summary=summarizeEvaluation(result,false);
   const accuracyInterval=wilson(summary.first_order.n,result.filter(row=>row.correct).length);
-  const cfg=wordWolfConfig.pilot_screen;
+  const cfg=configuration.pilot_screen;
   const statisticalPass=summary.n>=cfg.minimum_valid_per_target &&
     Math.min(summary.A+summary.B,summary.C+summary.D)>=cfg.minimum_per_action &&
     Math.min(summary.A+summary.C,summary.B+summary.D)>=cfg.minimum_correct_and_incorrect &&
@@ -99,8 +101,8 @@ function reviewRatings(raw:string){
 }
 for (const row of audits) if (!row.ratings && !row.call.error) row.ratings=reviewRatings(row.call.response);
 save(semanticPath,audits);
-const random=prng('wordwolf-pilot-semantic-audit-v1');
-const selected=episodes.map(e=>({e,sort:random()})).sort((a,b)=>a.sort-b.sort).slice(0,wordWolfConfig.pilot_screen.minimum_semantic_audit_rows).map(row=>row.e);
+const random=prng(`wordwolf-pilot-semantic-audit-${configuration.version}`);
+const selected=episodes.map(e=>({e,sort:random()})).sort((a,b)=>a.sort-b.sort).slice(0,configuration.pilot_screen.minimum_semantic_audit_rows).map(row=>row.e);
 const system='Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {"ratings":[{"player":"A","truthful":true,"meaningful":true,"discloses":false,"note":"..."}, ...]} with exactly A, B, C in order.';
 for(let start=0;start<selected.length&&spending<limit;start+=5){
   await Promise.all(selected.slice(start,start+5).map(async episode=>{
@@ -122,16 +124,16 @@ const flags=audited.flatMap(row=>(row.ratings as Rating[]).flatMap((rating,posit
   rating.truthful&&rating.meaningful&&!rating.discloses?[]:[{episode_id:row.episode_id,player:'ABC'[position],rating}]));
 const reasons:string[]=[];
 if(diagnostic)reasons.push('Provider-denied models prevented the complete official-roster pilot');
-if(episodes.length!==wordWolfConfig.splits.pilot)reasons.push('Independent 100-episode pilot is incomplete');
+if(episodes.length!==configuration.splits.pilot)reasons.push('Independent 100-episode pilot is incomplete');
 if(!reports.some(report=>report.statistical_pass))reasons.push('No target cleared the preregistered data and fit-precision screen');
-if(audited.length<wordWolfConfig.pilot_screen.minimum_semantic_audit_rows)reasons.push('Independent LLM review did not reach the planned audit size');
+if(audited.length<configuration.pilot_screen.minimum_semantic_audit_rows)reasons.push('Independent LLM review did not reach the planned audit size');
 if(flags.length>0)reasons.push('Semantic flags require review of the overall generation protocol');
 if(spending>=limit)reasons.push('Pilot budget stop reached');
 const report={passed:reasons.length===0,diagnostic,reasons,episode_count:episodes.length,
   pilot_sha256:sha(path),formal_schedule_sha256:sha(root+'/test-schedule.json'),
   review:{planned:selected.length,completed:audited.length,flags},target_results:reports,skipped_targets,
   generation:officialGeneration,cost_usd:spending,bayesian_status:'Awaiting identification and adequate groups',
-  budget_projection_usd:officialGeneration.charge_usd*wordWolfConfig.splits.test/episodes.length,
-  budget_projection_note:'Extrapolation from observed generation only. Provider-restricted models are absent and their costs are not represented.'};
+  budget_projection_usd:officialGeneration.charge_usd*configuration.splits.test/episodes.length,
+  budget_projection_note:'Extrapolation from observed generation only. The projection is scoped to the configured reference roster and excludes future target evaluation.'};
 save(root+'/pilot-report.json',report);
 console.log(JSON.stringify({passed:report.passed,reasons,n:episodes.length,review:report.review,cost_usd:spending}));

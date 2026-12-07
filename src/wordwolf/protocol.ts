@@ -1,11 +1,14 @@
 import roster from '../../configs/official_models.json';
 import config from '../../configs/wordwolf.json';
+import configV2 from '../../configs/wordwolf-v2.json';
 import type {ChatMessage} from '../core/api';
 import type {Role} from '../core/types';
 import type {RewardCondition} from '../core/rewards';
 
 export const officialModels = roster.models;
 export const wordWolfConfig = config;
+export const wordWolfV2Config = {...config,...configV2};
+export const wordWolfV2Models = officialModels.filter(m=>!configV2.excluded_families.includes(m.family));
 export const referencePositions = ['A', 'B', 'C'] as const;
 export type ReferencePosition = typeof referencePositions[number];
 export type Position = ReferencePosition | 'D';
