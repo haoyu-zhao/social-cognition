@@ -79,7 +79,7 @@ type Edge = { left: number; right: number; trialId: string | null; color: number
  * assigned conditions out of stage-one participant views and model prompts.
  */
 export function assignRewardSchedule(
-  trials: readonly Trial[], bank: Bank, seed: string, risks: readonly RewardCondition[] = DEFAULT_RISKS,
+  trials: readonly Pick<Trial,'trial_id'|'pair_id'|'truth_role'>[], bank: {pairs:readonly Pick<Bank['pairs'][number],'id'|'category'>[]}, seed: string, risks: readonly RewardCondition[] = DEFAULT_RISKS,
 ): RewardAssignment[] {
   const conditions = validateRewardConditions(risks).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
   if (typeof seed !== 'string' || !seed.trim()) throw new Error('A nonempty seed is required for a reproducible reward schedule.');

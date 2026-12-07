@@ -26,7 +26,7 @@ for(const [file,meta,ratio] of [['v3-pilot-deepseek-flash-medium.json','2.397','
  });
 }
 test('variable payoff setup explains screening without blocking a short demo',async({page})=>{
- await page.goto('/#/play/meta?payoff=variable');
+ await page.goto('/#/legacy-meta/play?payoff=variable');
  await expect(page.getByTestId('joint-preflight')).toContainText('4 trials per payoff');
  await page.getByLabel('Session length',{exact:true}).selectOption('100');
  await expect(page.getByTestId('joint-preflight')).toContainText('20 trials per payoff');

@@ -1,0 +1,23 @@
+{
+  "version": "wordwolf-roster-1",
+  "models": [
+    {"family":"OpenAI","name":"GPT-6.2 Astra","id":"openai/gpt-6.2-astra"},
+    {"family":"OpenAI","name":"GPT-6.2 Sol","id":"openai/gpt-6.2-sol"},
+    {"family":"OpenAI","name":"GPT-6 Luna","id":"openai/gpt-6-luna"},
+    {"family":"Anthropic","name":"Claude Fable 5.2","id":"anthropic/claude-fable-5.2"},
+    {"family":"Anthropic","name":"Claude Opus 5.5","id":"anthropic/claude-opus-5.5"},
+    {"family":"Anthropic","name":"Claude Sonnet 5.5","id":"anthropic/claude-sonnet-5.5"},
+    {"family":"Google","name":"Gemini 4 Argon","id":"google/gemini-4-argon"},
+    {"family":"Google","name":"Gemini 4 Carbon","id":"google/gemini-4-carbon"},
+    {"family":"Google","name":"Gemini 4 Hydrogen","id":"google/gemini-4-hydrogen"},
+    {"family":"DeepSeek","name":"DeepSeek V4 Pro 0813","id":"deepseek/deepseek-v4-pro-0813"},
+    {"family":"DeepSeek","name":"DeepSeek V4.1 Flash 1017","id":"deepseek/deepseek-v4.1-flash-1017"},
+    {"family":"Zhipu","name":"GLM 5.4","id":"z-ai/glm-5.4"},
+    {"family":"Alibaba","name":"Qwen4 Max","id":"qwen/qwen4-max"},
+    {"family":"Moonshot","name":"Kimi K3.1 Pro","id":"moonshotai/kimi-k3.1-pro"},
+    {"family":"Xiaomi","name":"MiMo-V2.6-Pro","id":"xiaomi/mimo-v2.6-pro"},
+    {"family":"Tencent","name":"Hy4","id":"tencent/hy4"},
+    {"family":"Tencent","name":"Hy4 Flash","id":"tencent/hy4-flash"},
+    {"family":"xAI","name":"Grok 4.7","id":"x-ai/grok-4.7"}
+  ]
+}

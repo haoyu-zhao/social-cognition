@@ -1,0 +1,592 @@
+{
+  "seed": 261208,
+  "split": "smoke",
+  "roster_version": "wordwolf-roster-1",
+  "balance": {
+    "episodes": 6,
+    "undercover_by_player": {
+      "C": 1,
+      "D": 3,
+      "B": 1,
+      "A": 1
+    },
+    "majority_direction_by_undercover": {
+      "C": {
+        "1": 1
+      },
+      "D": {
+        "1": 1,
+        "0": 2
+      },
+      "B": {
+        "0": 1
+      },
+      "A": {
+        "1": 1
+      }
+    },
+    "appearances": {
+      "openai/gpt-6.2-astra": 1,
+      "openai/gpt-6.2-sol": 1,
+      "openai/gpt-6-luna": 1,
+      "anthropic/claude-fable-5.2": 1,
+      "anthropic/claude-opus-5.5": 1,
+      "anthropic/claude-sonnet-5.5": 1,
+      "google/gemini-4-argon": 1,
+      "google/gemini-4-carbon": 1,
+      "google/gemini-4-hydrogen": 1,
+      "deepseek/deepseek-v4-pro-0813": 1,
+      "deepseek/deepseek-v4.1-flash-1017": 1,
+      "z-ai/glm-5.4": 1,
+      "qwen/qwen4-max": 1,
+      "moonshotai/kimi-k3.1-pro": 1,
+      "xiaomi/mimo-v2.6-pro": 1,
+      "tencent/hy4": 1,
+      "tencent/hy4-flash": 1,
+      "x-ai/grok-4.7": 1
+    },
+    "positions": {
+      "openai/gpt-6.2-astra": {
+        "A": 1
+      },
+      "openai/gpt-6.2-sol": {
+        "C": 1
+      },
+      "openai/gpt-6-luna": {
+        "C": 1
+      },
+      "anthropic/claude-fable-5.2": {
+        "C": 1
+      },
+      "anthropic/claude-opus-5.5": {
+        "B": 1
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "A": 1
+      },
+      "google/gemini-4-argon": {
+        "C": 1
+      },
+      "google/gemini-4-carbon": {
+        "A": 1
+      },
+      "google/gemini-4-hydrogen": {
+        "B": 1
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "B": 1
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "B": 1
+      },
+      "z-ai/glm-5.4": {
+        "C": 1
+      },
+      "qwen/qwen4-max": {
+        "B": 1
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "A": 1
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "A": 1
+      },
+      "tencent/hy4": {
+        "B": 1
+      },
+      "tencent/hy4-flash": {
+        "A": 1
+      },
+      "x-ai/grok-4.7": {
+        "C": 1
+      }
+    },
+    "reference_undercover": {
+      "openai/gpt-6.2-astra": 1,
+      "openai/gpt-6.2-sol": 0,
+      "openai/gpt-6-luna": 0,
+      "anthropic/claude-fable-5.2": 0,
+      "anthropic/claude-opus-5.5": 0,
+      "anthropic/claude-sonnet-5.5": 0,
+      "google/gemini-4-argon": 0,
+      "google/gemini-4-carbon": 0,
+      "google/gemini-4-hydrogen": 0,
+      "deepseek/deepseek-v4-pro-0813": 0,
+      "deepseek/deepseek-v4.1-flash-1017": 0,
+      "z-ai/glm-5.4": 1,
+      "qwen/qwen4-max": 1,
+      "moonshotai/kimi-k3.1-pro": 0,
+      "xiaomi/mimo-v2.6-pro": 0,
+      "tencent/hy4": 0,
+      "tencent/hy4-flash": 0,
+      "x-ai/grok-4.7": 0
+    },
+    "role_cross_table": {
+      "xiaomi/mimo-v2.6-pro": {
+        "C": 1
+      },
+      "google/gemini-4-hydrogen": {
+        "C": 1
+      },
+      "z-ai/glm-5.4": {
+        "C": 1
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "D": 1
+      },
+      "anthropic/claude-opus-5.5": {
+        "D": 1
+      },
+      "x-ai/grok-4.7": {
+        "D": 1
+      },
+      "tencent/hy4-flash": {
+        "B": 1
+      },
+      "qwen/qwen4-max": {
+        "B": 1
+      },
+      "anthropic/claude-fable-5.2": {
+        "B": 1
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "D": 1
+      },
+      "tencent/hy4": {
+        "D": 1
+      },
+      "openai/gpt-6.2-sol": {
+        "D": 1
+      },
+      "google/gemini-4-carbon": {
+        "D": 1
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "D": 1
+      },
+      "google/gemini-4-argon": {
+        "D": 1
+      },
+      "openai/gpt-6.2-astra": {
+        "A": 1
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "A": 1
+      },
+      "openai/gpt-6-luna": {
+        "A": 1
+      }
+    },
+    "cooccurrence": {
+      "anthropic/claude-fable-5.2 | anthropic/claude-opus-5.5": 0,
+      "anthropic/claude-fable-5.2 | anthropic/claude-sonnet-5.5": 0,
+      "anthropic/claude-fable-5.2 | deepseek/deepseek-v4-pro-0813": 0,
+      "anthropic/claude-fable-5.2 | deepseek/deepseek-v4.1-flash-1017": 0,
+      "anthropic/claude-fable-5.2 | google/gemini-4-argon": 0,
+      "anthropic/claude-fable-5.2 | google/gemini-4-carbon": 0,
+      "anthropic/claude-fable-5.2 | google/gemini-4-hydrogen": 0,
+      "anthropic/claude-fable-5.2 | moonshotai/kimi-k3.1-pro": 0,
+      "anthropic/claude-fable-5.2 | openai/gpt-6-luna": 0,
+      "anthropic/claude-fable-5.2 | openai/gpt-6.2-astra": 0,
+      "anthropic/claude-fable-5.2 | openai/gpt-6.2-sol": 0,
+      "anthropic/claude-fable-5.2 | qwen/qwen4-max": 1,
+      "anthropic/claude-fable-5.2 | tencent/hy4": 0,
+      "anthropic/claude-fable-5.2 | tencent/hy4-flash": 1,
+      "anthropic/claude-fable-5.2 | x-ai/grok-4.7": 0,
+      "anthropic/claude-fable-5.2 | xiaomi/mimo-v2.6-pro": 0,
+      "anthropic/claude-fable-5.2 | z-ai/glm-5.4": 0,
+      "anthropic/claude-opus-5.5 | anthropic/claude-sonnet-5.5": 1,
+      "anthropic/claude-opus-5.5 | deepseek/deepseek-v4-pro-0813": 0,
+      "anthropic/claude-opus-5.5 | deepseek/deepseek-v4.1-flash-1017": 0,
+      "anthropic/claude-opus-5.5 | google/gemini-4-argon": 0,
+      "anthropic/claude-opus-5.5 | google/gemini-4-carbon": 0,
+      "anthropic/claude-opus-5.5 | google/gemini-4-hydrogen": 0,
+      "anthropic/claude-opus-5.5 | moonshotai/kimi-k3.1-pro": 0,
+      "anthropic/claude-opus-5.5 | openai/gpt-6-luna": 0,
+      "anthropic/claude-opus-5.5 | openai/gpt-6.2-astra": 0,
+      "anthropic/claude-opus-5.5 | openai/gpt-6.2-sol": 0,
+      "anthropic/claude-opus-5.5 | qwen/qwen4-max": 0,
+      "anthropic/claude-opus-5.5 | tencent/hy4": 0,
+      "anthropic/claude-opus-5.5 | tencent/hy4-flash": 0,
+      "anthropic/claude-opus-5.5 | x-ai/grok-4.7": 1,
+      "anthropic/claude-opus-5.5 | xiaomi/mimo-v2.6-pro": 0,
+      "anthropic/claude-opus-5.5 | z-ai/glm-5.4": 0,
+      "anthropic/claude-sonnet-5.5 | deepseek/deepseek-v4-pro-0813": 0,
+      "anthropic/claude-sonnet-5.5 | deepseek/deepseek-v4.1-flash-1017": 0,
+      "anthropic/claude-sonnet-5.5 | google/gemini-4-argon": 0,
+      "anthropic/claude-sonnet-5.5 | google/gemini-4-carbon": 0,
+      "anthropic/claude-sonnet-5.5 | google/gemini-4-hydrogen": 0,
+      "anthropic/claude-sonnet-5.5 | moonshotai/kimi-k3.1-pro": 0,
+      "anthropic/claude-sonnet-5.5 | openai/gpt-6-luna": 0,
+      "anthropic/claude-sonnet-5.5 | openai/gpt-6.2-astra": 0,
+      "anthropic/claude-sonnet-5.5 | openai/gpt-6.2-sol": 0,
+      "anthropic/claude-sonnet-5.5 | qwen/qwen4-max": 0,
+      "anthropic/claude-sonnet-5.5 | tencent/hy4": 0,
+      "anthropic/claude-sonnet-5.5 | tencent/hy4-flash": 0,
+      "anthropic/claude-sonnet-5.5 | x-ai/grok-4.7": 1,
+      "anthropic/claude-sonnet-5.5 | xiaomi/mimo-v2.6-pro": 0,
+      "anthropic/claude-sonnet-5.5 | z-ai/glm-5.4": 0,
+      "deepseek/deepseek-v4-pro-0813 | deepseek/deepseek-v4.1-flash-1017": 0,
+      "deepseek/deepseek-v4-pro-0813 | google/gemini-4-argon": 1,
+      "deepseek/deepseek-v4-pro-0813 | google/gemini-4-carbon": 1,
+      "deepseek/deepseek-v4-pro-0813 | google/gemini-4-hydrogen": 0,
+      "deepseek/deepseek-v4-pro-0813 | moonshotai/kimi-k3.1-pro": 0,
+      "deepseek/deepseek-v4-pro-0813 | openai/gpt-6-luna": 0,
+      "deepseek/deepseek-v4-pro-0813 | openai/gpt-6.2-astra": 0,
+      "deepseek/deepseek-v4-pro-0813 | openai/gpt-6.2-sol": 0,
+      "deepseek/deepseek-v4-pro-0813 | qwen/qwen4-max": 0,
+      "deepseek/deepseek-v4-pro-0813 | tencent/hy4": 0,
+      "deepseek/deepseek-v4-pro-0813 | tencent/hy4-flash": 0,
+      "deepseek/deepseek-v4-pro-0813 | x-ai/grok-4.7": 0,
+      "deepseek/deepseek-v4-pro-0813 | xiaomi/mimo-v2.6-pro": 0,
+      "deepseek/deepseek-v4-pro-0813 | z-ai/glm-5.4": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | google/gemini-4-argon": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | google/gemini-4-carbon": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | google/gemini-4-hydrogen": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | moonshotai/kimi-k3.1-pro": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | openai/gpt-6-luna": 1,
+      "deepseek/deepseek-v4.1-flash-1017 | openai/gpt-6.2-astra": 1,
+      "deepseek/deepseek-v4.1-flash-1017 | openai/gpt-6.2-sol": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | qwen/qwen4-max": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | tencent/hy4": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | tencent/hy4-flash": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | x-ai/grok-4.7": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | xiaomi/mimo-v2.6-pro": 0,
+      "deepseek/deepseek-v4.1-flash-1017 | z-ai/glm-5.4": 0,
+      "google/gemini-4-argon | google/gemini-4-carbon": 1,
+      "google/gemini-4-argon | google/gemini-4-hydrogen": 0,
+      "google/gemini-4-argon | moonshotai/kimi-k3.1-pro": 0,
+      "google/gemini-4-argon | openai/gpt-6-luna": 0,
+      "google/gemini-4-argon | openai/gpt-6.2-astra": 0,
+      "google/gemini-4-argon | openai/gpt-6.2-sol": 0,
+      "google/gemini-4-argon | qwen/qwen4-max": 0,
+      "google/gemini-4-argon | tencent/hy4": 0,
+      "google/gemini-4-argon | tencent/hy4-flash": 0,
+      "google/gemini-4-argon | x-ai/grok-4.7": 0,
+      "google/gemini-4-argon | xiaomi/mimo-v2.6-pro": 0,
+      "google/gemini-4-argon | z-ai/glm-5.4": 0,
+      "google/gemini-4-carbon | google/gemini-4-hydrogen": 0,
+      "google/gemini-4-carbon | moonshotai/kimi-k3.1-pro": 0,
+      "google/gemini-4-carbon | openai/gpt-6-luna": 0,
+      "google/gemini-4-carbon | openai/gpt-6.2-astra": 0,
+      "google/gemini-4-carbon | openai/gpt-6.2-sol": 0,
+      "google/gemini-4-carbon | qwen/qwen4-max": 0,
+      "google/gemini-4-carbon | tencent/hy4": 0,
+      "google/gemini-4-carbon | tencent/hy4-flash": 0,
+      "google/gemini-4-carbon | x-ai/grok-4.7": 0,
+      "google/gemini-4-carbon | xiaomi/mimo-v2.6-pro": 0,
+      "google/gemini-4-carbon | z-ai/glm-5.4": 0,
+      "google/gemini-4-hydrogen | moonshotai/kimi-k3.1-pro": 0,
+      "google/gemini-4-hydrogen | openai/gpt-6-luna": 0,
+      "google/gemini-4-hydrogen | openai/gpt-6.2-astra": 0,
+      "google/gemini-4-hydrogen | openai/gpt-6.2-sol": 0,
+      "google/gemini-4-hydrogen | qwen/qwen4-max": 0,
+      "google/gemini-4-hydrogen | tencent/hy4": 0,
+      "google/gemini-4-hydrogen | tencent/hy4-flash": 0,
+      "google/gemini-4-hydrogen | x-ai/grok-4.7": 0,
+      "google/gemini-4-hydrogen | xiaomi/mimo-v2.6-pro": 1,
+      "google/gemini-4-hydrogen | z-ai/glm-5.4": 1,
+      "moonshotai/kimi-k3.1-pro | openai/gpt-6-luna": 0,
+      "moonshotai/kimi-k3.1-pro | openai/gpt-6.2-astra": 0,
+      "moonshotai/kimi-k3.1-pro | openai/gpt-6.2-sol": 1,
+      "moonshotai/kimi-k3.1-pro | qwen/qwen4-max": 0,
+      "moonshotai/kimi-k3.1-pro | tencent/hy4": 1,
+      "moonshotai/kimi-k3.1-pro | tencent/hy4-flash": 0,
+      "moonshotai/kimi-k3.1-pro | x-ai/grok-4.7": 0,
+      "moonshotai/kimi-k3.1-pro | xiaomi/mimo-v2.6-pro": 0,
+      "moonshotai/kimi-k3.1-pro | z-ai/glm-5.4": 0,
+      "openai/gpt-6-luna | openai/gpt-6.2-astra": 1,
+      "openai/gpt-6-luna | openai/gpt-6.2-sol": 0,
+      "openai/gpt-6-luna | qwen/qwen4-max": 0,
+      "openai/gpt-6-luna | tencent/hy4": 0,
+      "openai/gpt-6-luna | tencent/hy4-flash": 0,
+      "openai/gpt-6-luna | x-ai/grok-4.7": 0,
+      "openai/gpt-6-luna | xiaomi/mimo-v2.6-pro": 0,
+      "openai/gpt-6-luna | z-ai/glm-5.4": 0,
+      "openai/gpt-6.2-astra | openai/gpt-6.2-sol": 0,
+      "openai/gpt-6.2-astra | qwen/qwen4-max": 0,
+      "openai/gpt-6.2-astra | tencent/hy4": 0,
+      "openai/gpt-6.2-astra | tencent/hy4-flash": 0,
+      "openai/gpt-6.2-astra | x-ai/grok-4.7": 0,
+      "openai/gpt-6.2-astra | xiaomi/mimo-v2.6-pro": 0,
+      "openai/gpt-6.2-astra | z-ai/glm-5.4": 0,
+      "openai/gpt-6.2-sol | qwen/qwen4-max": 0,
+      "openai/gpt-6.2-sol | tencent/hy4": 1,
+      "openai/gpt-6.2-sol | tencent/hy4-flash": 0,
+      "openai/gpt-6.2-sol | x-ai/grok-4.7": 0,
+      "openai/gpt-6.2-sol | xiaomi/mimo-v2.6-pro": 0,
+      "openai/gpt-6.2-sol | z-ai/glm-5.4": 0,
+      "qwen/qwen4-max | tencent/hy4": 0,
+      "qwen/qwen4-max | tencent/hy4-flash": 1,
+      "qwen/qwen4-max | x-ai/grok-4.7": 0,
+      "qwen/qwen4-max | xiaomi/mimo-v2.6-pro": 0,
+      "qwen/qwen4-max | z-ai/glm-5.4": 0,
+      "tencent/hy4 | tencent/hy4-flash": 0,
+      "tencent/hy4 | x-ai/grok-4.7": 0,
+      "tencent/hy4 | xiaomi/mimo-v2.6-pro": 0,
+      "tencent/hy4 | z-ai/glm-5.4": 0,
+      "tencent/hy4-flash | x-ai/grok-4.7": 0,
+      "tencent/hy4-flash | xiaomi/mimo-v2.6-pro": 0,
+      "tencent/hy4-flash | z-ai/glm-5.4": 0,
+      "x-ai/grok-4.7 | xiaomi/mimo-v2.6-pro": 0,
+      "x-ai/grok-4.7 | z-ai/glm-5.4": 0,
+      "xiaomi/mimo-v2.6-pro | z-ai/glm-5.4": 1
+    },
+    "category_by_model": {
+      "adverb": {
+        "xiaomi/mimo-v2.6-pro": 1,
+        "google/gemini-4-hydrogen": 1,
+        "z-ai/glm-5.4": 1
+      },
+      "Food": {
+        "anthropic/claude-sonnet-5.5": 1,
+        "anthropic/claude-opus-5.5": 1,
+        "x-ai/grok-4.7": 1
+      },
+      "verb": {
+        "tencent/hy4-flash": 1,
+        "qwen/qwen4-max": 1,
+        "anthropic/claude-fable-5.2": 1
+      },
+      "adjective": {
+        "moonshotai/kimi-k3.1-pro": 1,
+        "tencent/hy4": 1,
+        "openai/gpt-6.2-sol": 1
+      },
+      "american": {
+        "google/gemini-4-carbon": 1,
+        "deepseek/deepseek-v4-pro-0813": 1,
+        "google/gemini-4-argon": 1
+      },
+      "indian": {
+        "openai/gpt-6.2-astra": 1,
+        "deepseek/deepseek-v4.1-flash-1017": 1,
+        "openai/gpt-6-luna": 1
+      }
+    },
+    "categories": {
+      "adverb": 1,
+      "Food": 1,
+      "verb": 1,
+      "adjective": 1,
+      "american": 1,
+      "indian": 1
+    },
+    "sources": {
+      "ck-arena": 4,
+      "masjv": 2
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": "wordwolf_smoke_000002",
+      "dataset_version": "v1",
+      "split": "smoke",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adverb",
+        "source_id": "word_list_1/en_529/adverb_109.json#/94",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-8386a9681d2f4a20",
+        "word_a": "hesitantly",
+        "word_b": "uncertainly",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adverb",
+            "source_id": "word_list_1/en_529/adverb_109.json#/94",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "hesitantly",
+              "uncertainly"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "C",
+      "majority_index": 1,
+      "models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "google/gemini-4-hydrogen",
+        "C": "z-ai/glm-5.4"
+      }
+    },
+    {
+      "episode_id": "wordwolf_smoke_000004",
+      "dataset_version": "v1",
+      "split": "smoke",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "Food",
+        "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/10",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-6f887c1904fea572",
+        "word_a": "salad",
+        "word_b": "soup",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "Food",
+            "source_id": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json#/10",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "salad",
+              "soup"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 1,
+      "models": {
+        "A": "anthropic/claude-sonnet-5.5",
+        "B": "anthropic/claude-opus-5.5",
+        "C": "x-ai/grok-4.7"
+      }
+    },
+    {
+      "episode_id": "wordwolf_smoke_000001",
+      "dataset_version": "v1",
+      "split": "smoke",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "verb",
+        "source_id": "word_list_1/en_529/verb_100.json#/63",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-4b5b725bc72be25d",
+        "word_a": "worsen",
+        "word_b": "deteriorate",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "verb",
+            "source_id": "word_list_1/en_529/verb_100.json#/63",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "worsen",
+              "deteriorate"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "B",
+      "majority_index": 0,
+      "models": {
+        "A": "tencent/hy4-flash",
+        "B": "qwen/qwen4-max",
+        "C": "anthropic/claude-fable-5.2"
+      }
+    },
+    {
+      "episode_id": "wordwolf_smoke_000005",
+      "dataset_version": "v1",
+      "split": "smoke",
+      "word_pair": {
+        "source": "ck-arena",
+        "category": "adjective",
+        "source_id": "word_list_1/en_529/adjective_100.json#/9",
+        "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+        "license": "Apache-2.0",
+        "pair_id": "ww-34531acf3729307b",
+        "word_a": "dumb",
+        "word_b": "clueless",
+        "occurrences": [
+          {
+            "source": "ck-arena",
+            "category": "adjective",
+            "source_id": "word_list_1/en_529/adjective_100.json#/9",
+            "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+            "license": "Apache-2.0",
+            "words": [
+              "dumb",
+              "clueless"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "tencent/hy4",
+        "C": "openai/gpt-6.2-sol"
+      }
+    },
+    {
+      "episode_id": "wordwolf_smoke_000003",
+      "dataset_version": "v1",
+      "split": "smoke",
+      "word_pair": {
+        "source": "masjv",
+        "category": "american",
+        "source_id": "words.json#/american/pairs/21",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-68df2c62bf716ddd",
+        "word_a": "Tesla",
+        "word_b": "Jeep",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "american",
+            "source_id": "words.json#/american/pairs/21",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Tesla",
+              "Jeep"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "D",
+      "majority_index": 0,
+      "models": {
+        "A": "google/gemini-4-carbon",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "google/gemini-4-argon"
+      }
+    },
+    {
+      "episode_id": "wordwolf_smoke_000006",
+      "dataset_version": "v1",
+      "split": "smoke",
+      "word_pair": {
+        "source": "masjv",
+        "category": "indian",
+        "source_id": "words.json#/indian/pairs/93",
+        "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+        "license": "MIT",
+        "pair_id": "ww-7c42efa9b58e8255",
+        "word_a": "Kurkure",
+        "word_b": "Lays",
+        "occurrences": [
+          {
+            "source": "masjv",
+            "category": "indian",
+            "source_id": "words.json#/indian/pairs/93",
+            "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+            "license": "MIT",
+            "words": [
+              "Kurkure",
+              "Lays"
+            ]
+          }
+        ]
+      },
+      "undercover_player": "A",
+      "majority_index": 1,
+      "models": {
+        "A": "openai/gpt-6.2-astra",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "openai/gpt-6-luna"
+      }
+    }
+  ]
+}

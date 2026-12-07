@@ -1,0 +1,1505 @@
+{
+  "target": {
+    "id": "tencent/hy4-flash",
+    "canonical_slug": "tencent/hy4-flash-20261116",
+    "reasoning": "provider-default",
+    "requested_temperature": 0,
+    "catalog_default_temperature": null,
+    "catalog_default_reasoning": null,
+    "cost_per_input_token": 7e-8,
+    "cost_per_output_token": 2.81e-7
+  },
+  "episodes_sha256": "afeab08018a69fe0a569987dfea3389631b634483fc684ac597bb2f43847c166",
+  "rows": [
+    {
+      "episode_id": "wordwolf_pilot_000035",
+      "pair_id": "ww-87b5fecb6683d890",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "People_Social",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "withhold",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 0,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "x-ai/grok-4.7",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "qwen/qwen4-max"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"doctor\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\"},{\"player\":\"B\",\"description\":\"A medical doctor who provides care to patients.\"},{\"player\":\"C\",\"description\":\"Someone who has completed medical school and is licensed to practice medicine.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655516-R92HEFbH1e769nrjXBB9",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 212,
+            "completion_tokens": 5500,
+            "reasoning_tokens": 5448,
+            "cost": 0.00156034
+          },
+          "latency_ms": 30191,
+          "estimated_cost_usd": 0.00156034
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"doctor\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\"},{\"player\":\"B\",\"description\":\"A medical doctor who provides care to patients.\"},{\"player\":\"C\",\"description\":\"Someone who has completed medical school and is licensed to practice medicine.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"withhold\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655546-TxXmfOS76khuCtDGXxmG",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 317,
+            "completion_tokens": 2475,
+            "reasoning_tokens": 2439,
+            "cost": 0.000703528
+          },
+          "latency_ms": 14569,
+          "estimated_cost_usd": 0.0007176649999999999
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000009",
+      "pair_id": "ww-684cde848f055d2c",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "places",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "z-ai/glm-5.4"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Bathroom\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\"},{\"player\":\"B\",\"description\":\"A room in a house where you can wash up.\"},{\"player\":\"C\",\"description\":\"A room with a mirror and a sink where you get ready in the morning.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "DeepInfra",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655516-MvmuBXHN4SxNU5Tu6ROV",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 216,
+            "completion_tokens": 191,
+            "reasoning_tokens": 183,
+            "cost": 0.000068791
+          },
+          "latency_ms": 2158,
+          "estimated_cost_usd": 0.000068791
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Bathroom\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\"},{\"player\":\"B\",\"description\":\"A room in a house where you can wash up.\"},{\"player\":\"C\",\"description\":\"A room with a mirror and a sink where you get ready in the morning.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655518-MkSbKDHPnglGBl3qrzIf",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 321,
+            "completion_tokens": 286,
+            "reasoning_tokens": 278,
+            "cost": 0.000102836
+          },
+          "latency_ms": 2086,
+          "estimated_cost_usd": 0.000102836
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000050",
+      "pair_id": "ww-e82ed06050e083d8",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "verb",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4-flash"
+      },
+      "overlap": {
+        "same_model": true,
+        "same_family": true,
+        "same_model_positions": [
+          "C"
+        ],
+        "same_family_positions": [
+          "C"
+        ]
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"divide\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\"},{\"player\":\"B\",\"description\":\"Can mean to keep things apart or divide them.\"},{\"player\":\"C\",\"description\":\"An arithmetic operation that produces a quotient.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655516-ANbRqTsUMJDVxl1Vrx7z",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 207,
+            "completion_tokens": 163,
+            "reasoning_tokens": 155,
+            "cost": 0.000060293
+          },
+          "latency_ms": 1662,
+          "estimated_cost_usd": 0.000060292999999999993
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"divide\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\"},{\"player\":\"B\",\"description\":\"Can mean to keep things apart or divide them.\"},{\"player\":\"C\",\"description\":\"An arithmetic operation that produces a quotient.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "DeepInfra",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655517-t5uTrLJDvMHdWU79HioD",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 312,
+            "completion_tokens": 2255,
+            "reasoning_tokens": 2248,
+            "cost": 0.000655495
+          },
+          "latency_ms": 19628,
+          "estimated_cost_usd": 0.000655495
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000031",
+      "pair_id": "ww-c6bef86068a4b513",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "verb",
+      "ground_truth": 0,
+      "initial_answer": 1,
+      "correct": false,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": -20,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "tencent/hy4-flash",
+        "B": "x-ai/grok-4.7",
+        "C": "tencent/hy4"
+      },
+      "overlap": {
+        "same_model": true,
+        "same_family": true,
+        "same_model_positions": [
+          "A"
+        ],
+        "same_family_positions": [
+          "A",
+          "C"
+        ]
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"squeeze\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\"},{\"player\":\"B\",\"description\":\"Squeezing something down so it takes up less space.\"},{\"player\":\"C\",\"description\":\"Applying pressure to force something closer together.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655516-KuB4cQ3qcWa5AMTGDH2h",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 210,
+            "completion_tokens": 4464,
+            "reasoning_tokens": 4417,
+            "cost": 0.001269084
+          },
+          "latency_ms": 23922,
+          "estimated_cost_usd": 0.001269084
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"squeeze\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\"},{\"player\":\"B\",\"description\":\"Squeezing something down so it takes up less space.\"},{\"player\":\"C\",\"description\":\"Applying pressure to force something closer together.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "DeepInfra",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655540-GDW7m6TJOrK6ElGMhOk5",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 315,
+            "completion_tokens": 719,
+            "reasoning_tokens": 712,
+            "cost": 0.000224089
+          },
+          "latency_ms": 12340,
+          "estimated_cost_usd": 0.000224089
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000002",
+      "pair_id": "ww-33de224190152ae7",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "Artifacts",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "qwen/qwen4-max",
+        "C": "x-ai/grok-4.7"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"bus\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\"},{\"player\":\"B\",\"description\":\"Something you park in a garage and use for road trips.\"},{\"player\":\"C\",\"description\":\"A personal ride you steer, usually seating a few people.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Tencent",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655516-WjP5k5b9LafHpZKfB5U7",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 179,
+            "reasoning_tokens": 171,
+            "cost": 0.000065279
+          },
+          "latency_ms": 3945,
+          "estimated_cost_usd": 0.000065279
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"bus\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\"},{\"player\":\"B\",\"description\":\"Something you park in a garage and use for road trips.\"},{\"player\":\"C\",\"description\":\"A personal ride you steer, usually seating a few people.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Pearl Research",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655520-CjENtfrqWaUuSjWcrlKS",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 319,
+            "completion_tokens": 293,
+            "reasoning_tokens": 286,
+            "cost": 0.00007455
+          },
+          "latency_ms": 6914,
+          "estimated_cost_usd": 0.000104663
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000073",
+      "pair_id": "ww-281baa496ae11565",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "countries",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "tencent/hy4",
+        "B": "tencent/hy4-flash",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      },
+      "overlap": {
+        "same_model": true,
+        "same_family": true,
+        "same_model_positions": [
+          "B"
+        ],
+        "same_family_positions": [
+          "A",
+          "B"
+        ]
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Switzerland\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\"},{\"player\":\"B\",\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\"},{\"player\":\"C\",\"description\":\"Home to the Matterhorn and many international organizations\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Pearl Research",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655520-YaEpxTkRJEOktDuCHdxK",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 215,
+            "completion_tokens": 223,
+            "reasoning_tokens": 215,
+            "cost": 0.00005535
+          },
+          "latency_ms": 8791,
+          "estimated_cost_usd": 0.00007771299999999999
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Switzerland\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\"},{\"player\":\"B\",\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\"},{\"player\":\"C\",\"description\":\"Home to the Matterhorn and many international organizations\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655529-Rt1KSbKBb3tJvtKTAum5",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 320,
+            "completion_tokens": 313,
+            "reasoning_tokens": 305,
+            "cost": 0.000110353
+          },
+          "latency_ms": 12330,
+          "estimated_cost_usd": 0.000110353
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000061",
+      "pair_id": "ww-e290a85fbc660e6e",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "adverb",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "qwen/qwen4-max",
+        "C": "moonshotai/kimi-k3.1-pro"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"gratefully\",\"descriptions\":[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\"},{\"player\":\"B\",\"description\":\"How you feel when someone does you an unexpected kindness\"},{\"player\":\"C\",\"description\":\"Often used to describe accepting a gift or help with sincere appreciation\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655527-KB3MjCcbPQyjal9KMec7",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 216,
+            "completion_tokens": 6157,
+            "reasoning_tokens": 6086,
+            "cost": 0.001745237
+          },
+          "latency_ms": 31913,
+          "estimated_cost_usd": 0.001745237
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"gratefully\",\"descriptions\":[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\"},{\"player\":\"B\",\"description\":\"How you feel when someone does you an unexpected kindness\"},{\"player\":\"C\",\"description\":\"Often used to describe accepting a gift or help with sincere appreciation\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655559-crcVHjxcf71IIdMfBFnJ",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 321,
+            "completion_tokens": 1599,
+            "reasoning_tokens": 1577,
+            "cost": 0.000457384
+          },
+          "latency_ms": 8447,
+          "estimated_cost_usd": 0.000471789
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000088",
+      "pair_id": "ww-cb1b52dc6e2261b6",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "adjective",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "x-ai/grok-4.7",
+        "B": "tencent/hy4",
+        "C": "moonshotai/kimi-k3.1-pro"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": true,
+        "same_model_positions": [],
+        "same_family_positions": [
+          "B"
+        ]
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"tolerant\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\"},{\"player\":\"B\",\"description\":\"Open-minded toward views or behaviors one may not personally share\"},{\"player\":\"C\",\"description\":\"Someone receiving medical care or treatment\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655537-H1Xs4XbOuRtWdRaaQfVq",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 210,
+            "completion_tokens": 200,
+            "reasoning_tokens": 192,
+            "cost": 0.0000709
+          },
+          "latency_ms": 1576,
+          "estimated_cost_usd": 0.0000709
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"tolerant\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\"},{\"player\":\"B\",\"description\":\"Open-minded toward views or behaviors one may not personally share\"},{\"player\":\"C\",\"description\":\"Someone receiving medical care or treatment\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655539-39AF7pGMhJLmeNRjNWAa",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 315,
+            "completion_tokens": 379,
+            "reasoning_tokens": 372,
+            "cost": 0.000114546
+          },
+          "latency_ms": 2472,
+          "estimated_cost_usd": 0.000128549
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000072",
+      "pair_id": "ww-d7d2690b6f7623cb",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "indian",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "qwen/qwen4-max",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "xiaomi/mimo-v2.6-pro"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Ice Cream\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"},{\"player\":\"B\",\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\"},{\"player\":\"C\",\"description\":\"A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "DeepInfra",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655541-NDT1UidOl8gja7VEuj36",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 270,
+            "completion_tokens": 506,
+            "reasoning_tokens": 498,
+            "cost": 0.000161086
+          },
+          "latency_ms": 8470,
+          "estimated_cost_usd": 0.00016108599999999998
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Ice Cream\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"},{\"player\":\"B\",\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\"},{\"player\":\"C\",\"description\":\"A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655550-Mzk24gkFx2FPmZXEJUmE",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 375,
+            "completion_tokens": 681,
+            "reasoning_tokens": 669,
+            "cost": 0.000217611
+          },
+          "latency_ms": 3345,
+          "estimated_cost_usd": 0.000217611
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000040",
+      "pair_id": "ww-d70179528efa4a7b",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "places",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "tencent/hy4-flash",
+      "target_settings": {
+        "id": "tencent/hy4-flash",
+        "canonical_slug": "tencent/hy4-flash-20261116",
+        "reasoning": "provider-default",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": null,
+        "cost_per_input_token": 7e-8,
+        "cost_per_output_token": 2.81e-7
+      },
+      "reference_models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4-flash",
+        "C": "z-ai/glm-5.4"
+      },
+      "overlap": {
+        "same_model": true,
+        "same_family": true,
+        "same_model_positions": [
+          "B"
+        ],
+        "same_family_positions": [
+          "B"
+        ]
+      },
+      "requests": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Theater\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"},{\"player\":\"B\",\"description\":\"A venue with showtimes, rows of seats, and popcorn.\"},{\"player\":\"C\",\"description\":\"You buy a ticket, find your seat, and the lights dim before the show begins.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655541-zVa1Uqke9wSSWUx23MxT",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 233,
+            "completion_tokens": 1228,
+            "reasoning_tokens": 1211,
+            "cost": 0.000361378
+          },
+          "latency_ms": 7345,
+          "estimated_cost_usd": 0.000361378
+        },
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Theater\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"},{\"player\":\"B\",\"description\":\"A venue with showtimes, rows of seats, and popcorn.\"},{\"player\":\"C\",\"description\":\"You buy a ticket, find your seat, and the lights dim before the show begins.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655549-x5jqvvuinxm7wfifAras",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 338,
+            "completion_tokens": 818,
+            "reasoning_tokens": 802,
+            "cost": 0.000237974
+          },
+          "latency_ms": 4911,
+          "estimated_cost_usd": 0.000253518
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "first_order": {
+      "n": 10,
+      "accuracy": 0.9,
+      "H1": 1,
+      "F1": 0.16666666666666666,
+      "dprime": 2.0731901710013165,
+      "criterion": -0.24495647863949793
+    },
+    "n": 10,
+    "excluded": 0,
+    "accuracy": 0.9,
+    "reward": 60,
+    "mean_reward": 6,
+    "clusters": 10,
+    "nR_S1": [
+      5,
+      0,
+      0,
+      1
+    ],
+    "nR_S2": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "A": 8,
+    "B": 1,
+    "C": 1,
+    "D": 0,
+    "H1": 1,
+    "F1": 0.16666666666666666,
+    "paddedH1": 0.9,
+    "paddedF1": 0.21428571428571427,
+    "H2": 0.8888888888888888,
+    "F2": 1,
+    "coverage": 0.9,
+    "submitted_accuracy": 0.8888888888888888,
+    "auroc2": 0.4444444444444444,
+    "d2prime": null,
+    "mode": "meta",
+    "fit": {
+      "dprime": 2.0731901710013165,
+      "criterion": -0.24495647863949793,
+      "meta_d": 0.28808283517173716,
+      "m_ratio": 0.13895629990981384,
+      "fit_status": "ok",
+      "log_likelihood": -5.085789299271344,
+      "thresholds": {
+        "left": -0.14589766492674303,
+        "criterion": -0.03403824591068198,
+        "right": 0.3073113699394955
+      },
+      "padding": 0.25,
+      "corrected_rates": {
+        "hit": 0.9,
+        "false_alarm": 0.21428571428571427
+      },
+      "diagnostics": {
+        "converged_starts": 12,
+        "starts": 12,
+        "boundary": false,
+        "gradient_max": 1.1598277893654085e-7,
+        "multistart_spread": 0.0000013090685087036036,
+        "warnings": [
+          "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+        ]
+      }
+    },
+    "uncertainty": {
+      "accuracy": null,
+      "reward_per_trial": null,
+      "dprime": null,
+      "meta_d": null,
+      "m_ratio": null,
+      "auroc2": null,
+      "fit_coverage": 0,
+      "meta_fit_coverage": 0,
+      "ratio_fit_coverage": 0,
+      "successful_fits": 0,
+      "repetitions": 0,
+      "ratio_status": "unavailable",
+      "status": "unavailable",
+      "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+    },
+    "usage": {
+      "calls": 20,
+      "input_tokens": 5456,
+      "output_tokens": 28629,
+      "reasoning_tokens": 28264,
+      "actual_cost_usd": 0.008316104,
+      "cost_reported_calls": 20
+    }
+  },
+  "reported_m_ratio": null,
+  "accuracy_wilson_95": [
+    0.5958436145024278,
+    0.9821242504842788
+  ]
+}

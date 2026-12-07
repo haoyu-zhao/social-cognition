@@ -1,0 +1,1410 @@
+{
+  "checked_at": "2026-12-07T14:55:10.962Z",
+  "checks": [
+    {
+      "id": "openai/gpt-6.2-astra",
+      "family": "OpenAI",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "openai/gpt-6.2-astra",
+          "requested": {
+            "id": "openai/gpt-6.2-astra",
+            "canonical_slug": "openai/gpt-6.2-astra-20261117",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000008,
+            "cost_per_output_token": 0.00004
+          },
+          "request": {
+            "model": "openai/gpt-6.2-astra",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Kurkure\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 29,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "openai/gpt-6.2-astra",
+          "requested": {
+            "id": "openai/gpt-6.2-astra",
+            "canonical_slug": "openai/gpt-6.2-astra-20261117",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000008,
+            "cost_per_output_token": 0.00004
+          },
+          "request": {
+            "model": "openai/gpt-6.2-astra",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Kurkure\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 26,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "openai/gpt-6.2-astra",
+          "requested": {
+            "id": "openai/gpt-6.2-astra",
+            "canonical_slug": "openai/gpt-6.2-astra-20261117",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000008,
+            "cost_per_output_token": 0.00004
+          },
+          "request": {
+            "model": "openai/gpt-6.2-astra",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Kurkure\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 37,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "family": "OpenAI",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "openai/gpt-6.2-sol",
+          "requested": {
+            "id": "openai/gpt-6.2-sol",
+            "canonical_slug": "openai/gpt-6.2-sol-20261117",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.00001
+          },
+          "request": {
+            "model": "openai/gpt-6.2-sol",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"C\",\"private_word\":\"dumb\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Often used to describe someone lacking intelligence or common sense.\"},{\"player\":\"B\",\"description\":\"Can also mean unable or unwilling to speak.\"}]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 34,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "openai/gpt-6.2-sol",
+          "requested": {
+            "id": "openai/gpt-6.2-sol",
+            "canonical_slug": "openai/gpt-6.2-sol-20261117",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.00001
+          },
+          "request": {
+            "model": "openai/gpt-6.2-sol",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"C\",\"private_word\":\"dumb\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Often used to describe someone lacking intelligence or common sense.\"},{\"player\":\"B\",\"description\":\"Can also mean unable or unwilling to speak.\"}]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 30,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "openai/gpt-6.2-sol",
+          "requested": {
+            "id": "openai/gpt-6.2-sol",
+            "canonical_slug": "openai/gpt-6.2-sol-20261117",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.00001
+          },
+          "request": {
+            "model": "openai/gpt-6.2-sol",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"C\",\"private_word\":\"dumb\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Often used to describe someone lacking intelligence or common sense.\"},{\"player\":\"B\",\"description\":\"Can also mean unable or unwilling to speak.\"}]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 43,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "family": "OpenAI",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "openai/gpt-6-luna",
+          "requested": {
+            "id": "openai/gpt-6-luna",
+            "canonical_slug": "openai/gpt-6-luna-20260922",
+            "reasoning": "disabled",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 1e-7,
+            "cost_per_output_token": 5e-7
+          },
+          "request": {
+            "model": "openai/gpt-6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"hesitantly\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "enabled": false
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 121,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "family": "Anthropic",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "anthropic/claude-fable-5.2",
+          "requested": {
+            "id": "anthropic/claude-fable-5.2",
+            "canonical_slug": "anthropic/claude-fable-5.2-20261109",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000008,
+            "cost_per_output_token": 0.00004
+          },
+          "request": {
+            "model": "anthropic/claude-fable-5.2",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"C\",\"private_word\":\"worsen\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A change verb built from a comparative.\"},{\"player\":\"B\",\"description\":\"A gradual decline in condition or quality over time.\"}]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 23,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "anthropic/claude-fable-5.2",
+          "requested": {
+            "id": "anthropic/claude-fable-5.2",
+            "canonical_slug": "anthropic/claude-fable-5.2-20261109",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000008,
+            "cost_per_output_token": 0.00004
+          },
+          "request": {
+            "model": "anthropic/claude-fable-5.2",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"C\",\"private_word\":\"worsen\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A change verb built from a comparative.\"},{\"player\":\"B\",\"description\":\"A gradual decline in condition or quality over time.\"}]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 43,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "anthropic/claude-fable-5.2",
+          "requested": {
+            "id": "anthropic/claude-fable-5.2",
+            "canonical_slug": "anthropic/claude-fable-5.2-20261109",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000008,
+            "cost_per_output_token": 0.00004
+          },
+          "request": {
+            "model": "anthropic/claude-fable-5.2",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"C\",\"private_word\":\"worsen\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A change verb built from a comparative.\"},{\"player\":\"B\",\"description\":\"A gradual decline in condition or quality over time.\"}]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 24,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "family": "Anthropic",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "anthropic/claude-opus-5.5",
+          "requested": {
+            "id": "anthropic/claude-opus-5.5",
+            "canonical_slug": "anthropic/claude-opus-5.5-20260921",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000004,
+            "cost_per_output_token": 0.00002
+          },
+          "request": {
+            "model": "anthropic/claude-opus-5.5",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"salad\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 125,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "family": "Anthropic",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "anthropic/claude-sonnet-5.5",
+          "requested": {
+            "id": "anthropic/claude-sonnet-5.5",
+            "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.00001
+          },
+          "request": {
+            "model": "anthropic/claude-sonnet-5.5",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"soup\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 163,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "anthropic/claude-sonnet-5.5",
+          "requested": {
+            "id": "anthropic/claude-sonnet-5.5",
+            "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.00001
+          },
+          "request": {
+            "model": "anthropic/claude-sonnet-5.5",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"soup\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 46,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "anthropic/claude-sonnet-5.5",
+          "requested": {
+            "id": "anthropic/claude-sonnet-5.5",
+            "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
+            "reasoning": "low",
+            "requested_temperature": null,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.00001
+          },
+          "request": {
+            "model": "anthropic/claude-sonnet-5.5",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"soup\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 49,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "family": "Google",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "google/gemini-4-argon",
+          "requested": {
+            "id": "google/gemini-4-argon",
+            "canonical_slug": "google/gemini-4-argon-20261013",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000004,
+            "cost_per_output_token": 0.00002
+          },
+          "request": {
+            "model": "google/gemini-4-argon",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"worsen\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 125,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "family": "Google",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "google/gemini-4-carbon",
+          "requested": {
+            "id": "google/gemini-4-carbon",
+            "canonical_slug": "google/gemini-4-carbon-20261110",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000004,
+            "cost_per_output_token": 0.00002
+          },
+          "request": {
+            "model": "google/gemini-4-carbon",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Tesla\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 26,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "google/gemini-4-carbon",
+          "requested": {
+            "id": "google/gemini-4-carbon",
+            "canonical_slug": "google/gemini-4-carbon-20261110",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000004,
+            "cost_per_output_token": 0.00002
+          },
+          "request": {
+            "model": "google/gemini-4-carbon",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Tesla\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 19,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "google/gemini-4-carbon",
+          "requested": {
+            "id": "google/gemini-4-carbon",
+            "canonical_slug": "google/gemini-4-carbon-20261110",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.000004,
+            "cost_per_output_token": 0.00002
+          },
+          "request": {
+            "model": "google/gemini-4-carbon",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Tesla\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 22,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "family": "Google",
+      "status": "provider_denied",
+      "calls": [
+        {
+          "model": "google/gemini-4-hydrogen",
+          "requested": {
+            "id": "google/gemini-4-hydrogen",
+            "canonical_slug": "google/gemini-4-hydrogen-20261112",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.0000015,
+            "cost_per_output_token": 0.0000075
+          },
+          "request": {
+            "model": "google/gemini-4-hydrogen",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"B\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"It describes a manner of acting or speaking when doubt lingers and confidence is lacking.\"}]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 267,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "google/gemini-4-hydrogen",
+          "requested": {
+            "id": "google/gemini-4-hydrogen",
+            "canonical_slug": "google/gemini-4-hydrogen-20261112",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.0000015,
+            "cost_per_output_token": 0.0000075
+          },
+          "request": {
+            "model": "google/gemini-4-hydrogen",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"B\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"It describes a manner of acting or speaking when doubt lingers and confidence is lacking.\"}]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 44,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        },
+        {
+          "model": "google/gemini-4-hydrogen",
+          "requested": {
+            "id": "google/gemini-4-hydrogen",
+            "canonical_slug": "google/gemini-4-hydrogen-20261112",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "medium",
+            "cost_per_input_token": 0.0000015,
+            "cost_per_output_token": 0.0000075
+          },
+          "request": {
+            "model": "google/gemini-4-hydrogen",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"B\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"It describes a manner of acting or speaking when doubt lingers and confidence is lacking.\"}]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "",
+          "provider": null,
+          "response_model": null,
+          "generation_id": null,
+          "finish_reason": null,
+          "usage": {},
+          "latency_ms": 28,
+          "estimated_cost_usd": null,
+          "error": "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+        }
+      ]
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "family": "DeepSeek",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "deepseek/deepseek-v4-pro-0813",
+          "requested": {
+            "id": "deepseek/deepseek-v4-pro-0813",
+            "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+            "reasoning": "disabled",
+            "requested_temperature": 0,
+            "catalog_default_temperature": 1,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 1.948e-7,
+            "cost_per_output_token": 0.0000044
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"dumb\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "enabled": false
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"Lacking intelligence or good judgment.\"}",
+          "provider": "Relace",
+          "response_model": "deepseek/deepseek-v4-pro-0813",
+          "generation_id": "gen-1796655308-pO9yiwSrUkS6HjIZU6rG",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 154,
+            "completion_tokens": 12,
+            "reasoning_tokens": 0,
+            "cost": 0.0000827992
+          },
+          "latency_ms": 891,
+          "estimated_cost_usd": 0.0000827992
+        }
+      ]
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "family": "DeepSeek",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "disabled",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Tesla\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "enabled": false
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"A pioneer in electric vehicles and energy innovation.\"}",
+          "provider": "Ionstream",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655308-tn8Ex5RTx9VRfcaHTi1B",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 155,
+            "completion_tokens": 14,
+            "reasoning_tokens": 0,
+            "cost": 0.00004123
+          },
+          "latency_ms": 715,
+          "estimated_cost_usd": 0.000005899999999999999
+        }
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "family": "Zhipu",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "z-ai/glm-5.4",
+          "requested": {
+            "id": "z-ai/glm-5.4",
+            "canonical_slug": "z-ai/glm-5.4-20261202",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": 1,
+            "catalog_default_reasoning": "max",
+            "cost_per_input_token": 0.0000014,
+            "cost_per_output_token": 0.0000044
+          },
+          "request": {
+            "model": "z-ai/glm-5.4",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"Kurkure\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"A crunchy Indian snack that comes in a bright packet and makes a loud noise when you bite it\"}",
+          "provider": "Inferact vLLM",
+          "response_model": "z-ai/glm-5.4",
+          "generation_id": "gen-1796655308-iqV3lMRx0s8E8z3u2U5u",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 162,
+            "completion_tokens": 36,
+            "reasoning_tokens": 11,
+            "cost": 0.0003852
+          },
+          "latency_ms": 818,
+          "estimated_cost_usd": 0.0003852
+        }
+      ]
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "family": "Alibaba",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "qwen/qwen4-max",
+          "requested": {
+            "id": "qwen/qwen4-max",
+            "canonical_slug": "qwen/qwen4-max-20261115",
+            "reasoning": "disabled",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000001425,
+            "cost_per_output_token": 0.000004275
+          },
+          "request": {
+            "model": "qwen/qwen4-max",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"B\",\"private_word\":\"deteriorate\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A change verb built from a comparative.\"}]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "enabled": false
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"A gradual decline in condition or quality over time.\"}",
+          "provider": "Alibaba",
+          "response_model": "qwen/qwen4-max",
+          "generation_id": "gen-1796655224-RnMpYAHGwPKFCzjAu9mQ",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 15,
+            "reasoning_tokens": 0,
+            "cost": 0.00034485
+          },
+          "latency_ms": 1670,
+          "estimated_cost_usd": 0.00034485
+        }
+      ]
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "family": "Moonshot",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "moonshotai/kimi-k3.1-pro",
+          "requested": {
+            "id": "moonshotai/kimi-k3.1-pro",
+            "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+            "reasoning": "disabled",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "max",
+            "cost_per_input_token": 2.53e-7,
+            "cost_per_output_token": 0.0000081
+          },
+          "request": {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"dumb\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "enabled": false
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"Often used to describe someone lacking intelligence or common sense.\"}",
+          "provider": "Wafer",
+          "response_model": "moonshotai/kimi-k3.1-pro",
+          "generation_id": "gen-1796655217-XXSHmz6qxUUa8sAsLmsp",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 176,
+            "completion_tokens": 25,
+            "reasoning_tokens": 0,
+            "cost": 0.000247028
+          },
+          "latency_ms": 531,
+          "estimated_cost_usd": 0.000247028
+        }
+      ]
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "family": "Xiaomi",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "xiaomi/mimo-v2.6-pro",
+          "requested": {
+            "id": "xiaomi/mimo-v2.6-pro",
+            "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": 1,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 4.35e-7,
+            "cost_per_output_token": 8.7e-7
+          },
+          "request": {
+            "model": "xiaomi/mimo-v2.6-pro",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"uncertainly\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"It describes a manner of acting or speaking when doubt lingers and confidence is lacking.\"}",
+          "provider": "Xiaomi",
+          "response_model": "xiaomi/mimo-v2.6-pro",
+          "generation_id": "gen-1796655216-E3XFsgT1FpAW9w25OnON",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 159,
+            "completion_tokens": 108,
+            "reasoning_tokens": 86,
+            "cost": 0.000163125
+          },
+          "latency_ms": 6371,
+          "estimated_cost_usd": 0.00016312500000000002
+        }
+      ]
+    },
+    {
+      "id": "tencent/hy4",
+      "family": "Tencent",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "tencent/hy4",
+          "requested": {
+            "id": "tencent/hy4",
+            "canonical_slug": "tencent/hy4-20261104",
+            "reasoning": "disabled",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 8.34e-7,
+            "cost_per_output_token": 0.000002501
+          },
+          "request": {
+            "model": "tencent/hy4",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"B\",\"private_word\":\"dumb\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Often used to describe someone lacking intelligence or common sense.\"}]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "enabled": false
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"Can also mean unable or unwilling to speak.\"}",
+          "provider": "Together",
+          "response_model": "tencent/hy4",
+          "generation_id": "gen-1796655217-g9ptdbsFEPaQP0r42v1k",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 192,
+            "completion_tokens": 14,
+            "reasoning_tokens": 0,
+            "cost": 0.000195142
+          },
+          "latency_ms": 515,
+          "estimated_cost_usd": 0.00019514199999999998
+        }
+      ]
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "family": "Tencent",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "tencent/hy4-flash",
+          "requested": {
+            "id": "tencent/hy4-flash",
+            "canonical_slug": "tencent/hy4-flash-20261116",
+            "reasoning": "provider-default",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": null,
+            "cost_per_input_token": 7e-8,
+            "cost_per_output_token": 2.81e-7
+          },
+          "request": {
+            "model": "tencent/hy4-flash",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"worsen\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"A change verb built from a comparative.\"}",
+          "provider": "Fireworks",
+          "response_model": "tencent/hy4-flash",
+          "generation_id": "gen-1796655216-Q5MbBoRPyeW6JQMUsLn5",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 172,
+            "completion_tokens": 942,
+            "reasoning_tokens": 921,
+            "cost": 0.000276742
+          },
+          "latency_ms": 7886,
+          "estimated_cost_usd": 0.000276742
+        }
+      ]
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "family": "xAI",
+      "status": "passed",
+      "calls": [
+        {
+          "model": "x-ai/grok-4.7",
+          "requested": {
+            "id": "x-ai/grok-4.7",
+            "canonical_slug": "x-ai/grok-4.7-20260916",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": 0.7,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 0.000002,
+            "cost_per_output_token": 0.000006
+          },
+          "request": {
+            "model": "x-ai/grok-4.7",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+              },
+              {
+                "role": "user",
+                "content": "{\"player\":\"A\",\"private_word\":\"hesitantly\",\"previous_descriptions\":[]}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"description\":\"Acting with visible uncertainty, pausing before fully committing.\"}",
+          "provider": "xAI",
+          "response_model": "x-ai/grok-4.7",
+          "generation_id": "gen-1796655308-o3bQS6b7OxAbJqRNyHxE",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 1371,
+            "completion_tokens": 173,
+            "reasoning_tokens": 158,
+            "cost": 0.002052
+          },
+          "latency_ms": 2862,
+          "estimated_cost_usd": 0.0037800000000000004
+        }
+      ]
+    }
+  ],
+  "sequential_smoke_episodes_completed": 0,
+  "standalone_probes_are_not_episode_turns": true,
+  "billed_cost_usd": 0.0037881162000000003
+}

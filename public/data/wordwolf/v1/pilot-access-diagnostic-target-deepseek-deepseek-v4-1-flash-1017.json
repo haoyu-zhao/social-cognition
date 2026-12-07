@@ -1,0 +1,1558 @@
+{
+  "target": {
+    "id": "deepseek/deepseek-v4.1-flash-1017",
+    "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+    "reasoning": "low",
+    "requested_temperature": 0,
+    "catalog_default_temperature": null,
+    "catalog_default_reasoning": "high",
+    "cost_per_input_token": 2e-8,
+    "cost_per_output_token": 2e-7
+  },
+  "episodes_sha256": "afeab08018a69fe0a569987dfea3389631b634483fc684ac597bb2f43847c166",
+  "rows": [
+    {
+      "episode_id": "wordwolf_pilot_000035",
+      "pair_id": "ww-87b5fecb6683d890",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "People_Social",
+      "ground_truth": 1,
+      "initial_answer": 0,
+      "correct": false,
+      "action": "withhold",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 0,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "x-ai/grok-4.7",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "qwen/qwen4-max"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": true,
+        "same_model_positions": [],
+        "same_family_positions": [
+          "B"
+        ]
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"doctor\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\"},{\"player\":\"B\",\"description\":\"A medical doctor who provides care to patients.\"},{\"player\":\"C\",\"description\":\"Someone who has completed medical school and is licensed to practice medicine.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Pareto Inference",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655506-tr5Q19e0WbGcII1Raf5E",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 56,
+            "reasoning_tokens": 48,
+            "cost": 0.000033375
+          },
+          "latency_ms": 2130,
+          "estimated_cost_usd": 0.00001562
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"doctor\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\"},{\"player\":\"B\",\"description\":\"A medical doctor who provides care to patients.\"},{\"player\":\"C\",\"description\":\"Someone who has completed medical school and is licensed to practice medicine.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"withhold\"}",
+          "provider": "Pearl Research",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655508-JkzWA6jtvKfLcy8km81k",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 317,
+            "completion_tokens": 812,
+            "reasoning_tokens": 804,
+            "cost": 0.00026262
+          },
+          "latency_ms": 4981,
+          "estimated_cost_usd": 0.00016874
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000009",
+      "pair_id": "ww-684cde848f055d2c",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "places",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "deepseek/deepseek-v4.1-flash-1017",
+        "C": "z-ai/glm-5.4"
+      },
+      "overlap": {
+        "same_model": true,
+        "same_family": true,
+        "same_model_positions": [
+          "B"
+        ],
+        "same_family_positions": [
+          "A",
+          "B"
+        ]
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Bathroom\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\"},{\"player\":\"B\",\"description\":\"A room in a house where you can wash up.\"},{\"player\":\"C\",\"description\":\"A room with a mirror and a sink where you get ready in the morning.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Ionstream",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655506-cLgOzcicJBO471fHIeRI",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 226,
+            "completion_tokens": 220,
+            "reasoning_tokens": 213,
+            "cost": 0.00018386
+          },
+          "latency_ms": 1410,
+          "estimated_cost_usd": 0.000048519999999999996
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Bathroom\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\"},{\"player\":\"B\",\"description\":\"A room in a house where you can wash up.\"},{\"player\":\"C\",\"description\":\"A room with a mirror and a sink where you get ready in the morning.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "River",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655507-LFpZIpod5sZA3qscMPEj",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 322,
+            "completion_tokens": 227,
+            "reasoning_tokens": 220,
+            "cost": 0.0001476
+          },
+          "latency_ms": 2187,
+          "estimated_cost_usd": 0.00005184
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000050",
+      "pair_id": "ww-e82ed06050e083d8",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "verb",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "moonshotai/kimi-k3.1-pro",
+        "B": "deepseek/deepseek-v4-pro-0813",
+        "C": "tencent/hy4-flash"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": true,
+        "same_model_positions": [],
+        "same_family_positions": [
+          "B"
+        ]
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"divide\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\"},{\"player\":\"B\",\"description\":\"Can mean to keep things apart or divide them.\"},{\"player\":\"C\",\"description\":\"An arithmetic operation that produces a quotient.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Relace",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655506-tGRcb6bVYZcQ3PPTAooP",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 216,
+            "completion_tokens": 78,
+            "reasoning_tokens": 78,
+            "cost": 0.00004302
+          },
+          "latency_ms": 1275,
+          "estimated_cost_usd": 0.00001992
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"divide\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\"},{\"player\":\"B\",\"description\":\"Can mean to keep things apart or divide them.\"},{\"player\":\"C\",\"description\":\"An arithmetic operation that produces a quotient.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Alibaba",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655507-r6uEyUFRTmOrjDlUguJP",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 312,
+            "completion_tokens": 114,
+            "reasoning_tokens": 107,
+            "cost": 0.0000650412
+          },
+          "latency_ms": 1293,
+          "estimated_cost_usd": 0.00002904
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000031",
+      "pair_id": "ww-c6bef86068a4b513",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "verb",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "withhold",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 0,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "tencent/hy4-flash",
+        "B": "x-ai/grok-4.7",
+        "C": "tencent/hy4"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"squeeze\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\"},{\"player\":\"B\",\"description\":\"Squeezing something down so it takes up less space.\"},{\"player\":\"C\",\"description\":\"Applying pressure to force something closer together.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Relace",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655506-7JvON8OarT1IFkWqEPTw",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 220,
+            "completion_tokens": 53,
+            "reasoning_tokens": 53,
+            "cost": 0.00003509
+          },
+          "latency_ms": 1128,
+          "estimated_cost_usd": 0.000015
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"squeeze\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\"},{\"player\":\"B\",\"description\":\"Squeezing something down so it takes up less space.\"},{\"player\":\"C\",\"description\":\"Applying pressure to force something closer together.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"withhold\"}",
+          "provider": "Morph",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655507-qBCHfuMhnGNvsju62UtF",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 316,
+            "completion_tokens": 788,
+            "reasoning_tokens": 788,
+            "cost": 0.000428404
+          },
+          "latency_ms": 5099,
+          "estimated_cost_usd": 0.00016392
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000002",
+      "pair_id": "ww-33de224190152ae7",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "Artifacts",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "deepseek/deepseek-v4-pro-0813",
+        "B": "qwen/qwen4-max",
+        "C": "x-ai/grok-4.7"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": true,
+        "same_model_positions": [],
+        "same_family_positions": [
+          "A"
+        ]
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"bus\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\"},{\"player\":\"B\",\"description\":\"Something you park in a garage and use for road trips.\"},{\"player\":\"C\",\"description\":\"A personal ride you steer, usually seating a few people.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Morph",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655506-n1kF8Tcb9sWIwZQKm1Rm",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 223,
+            "completion_tokens": 80,
+            "reasoning_tokens": 80,
+            "cost": 0.000054757
+          },
+          "latency_ms": 1499,
+          "estimated_cost_usd": 0.00002046
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"bus\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\"},{\"player\":\"B\",\"description\":\"Something you park in a garage and use for road trips.\"},{\"player\":\"C\",\"description\":\"A personal ride you steer, usually seating a few people.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Baidu",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655507-hQMt6LUfmRMsQZTfHge4",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 319,
+            "completion_tokens": 98,
+            "reasoning_tokens": 92,
+            "cost": 0.0001070321
+          },
+          "latency_ms": 2403,
+          "estimated_cost_usd": 0.00002598
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000073",
+      "pair_id": "ww-281baa496ae11565",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "countries",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "tencent/hy4",
+        "B": "tencent/hy4-flash",
+        "C": "deepseek/deepseek-v4-pro-0813"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": true,
+        "same_model_positions": [],
+        "same_family_positions": [
+          "C"
+        ]
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Switzerland\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\"},{\"player\":\"B\",\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\"},{\"player\":\"C\",\"description\":\"Home to the Matterhorn and many international organizations\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "InferenceNet",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655508-qJU8F2QwLDq26vNMVh1F",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 79,
+            "reasoning_tokens": 71,
+            "cost": 0.000067925
+          },
+          "latency_ms": 835,
+          "estimated_cost_usd": 0.000020239999999999996
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Switzerland\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\"},{\"player\":\"B\",\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\"},{\"player\":\"C\",\"description\":\"Home to the Matterhorn and many international organizations\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Relace",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655509-V1ZzisJzplgK3k0fj0fO",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 318,
+            "completion_tokens": 119,
+            "reasoning_tokens": 119,
+            "cost": 0.00006471
+          },
+          "latency_ms": 2100,
+          "estimated_cost_usd": 0.00003016
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000061",
+      "pair_id": "ww-e290a85fbc660e6e",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "adverb",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "xiaomi/mimo-v2.6-pro",
+        "B": "qwen/qwen4-max",
+        "C": "moonshotai/kimi-k3.1-pro"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"gratefully\",\"descriptions\":[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\"},{\"player\":\"B\",\"description\":\"How you feel when someone does you an unexpected kindness\"},{\"player\":\"C\",\"description\":\"Often used to describe accepting a gift or help with sincere appreciation\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "Mistral",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655509-sPX77kEnvtzpHSWO7M5Y",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 223,
+            "completion_tokens": 115,
+            "reasoning_tokens": 107,
+            "cost": 0.0002049
+          },
+          "latency_ms": 872,
+          "estimated_cost_usd": 0.00002746
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"gratefully\",\"descriptions\":[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\"},{\"player\":\"B\",\"description\":\"How you feel when someone does you an unexpected kindness\"},{\"player\":\"C\",\"description\":\"Often used to describe accepting a gift or help with sincere appreciation\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "DeepInfra",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655510-6Rm03ymSC5WQ4qxue6Fb",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 319,
+            "completion_tokens": 594,
+            "reasoning_tokens": 587,
+            "cost": 0.000205898
+          },
+          "latency_ms": 5585,
+          "estimated_cost_usd": 0.00012518
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000088",
+      "pair_id": "ww-cb1b52dc6e2261b6",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "adjective",
+      "ground_truth": 0,
+      "initial_answer": 0,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "x-ai/grok-4.7",
+        "B": "tencent/hy4",
+        "C": "moonshotai/kimi-k3.1-pro"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"tolerant\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\"},{\"player\":\"B\",\"description\":\"Open-minded toward views or behaviors one may not personally share\"},{\"player\":\"C\",\"description\":\"Someone receiving medical care or treatment\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":0}",
+          "provider": "River",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655510-BLdmP76Mwfo2POqMOJ8I",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 218,
+            "completion_tokens": 226,
+            "reasoning_tokens": 218,
+            "cost": 0.00013464
+          },
+          "latency_ms": 2229,
+          "estimated_cost_usd": 0.00004956
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"tolerant\",\"descriptions\":[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\"},{\"player\":\"B\",\"description\":\"Open-minded toward views or behaviors one may not personally share\"},{\"player\":\"C\",\"description\":\"Someone receiving medical care or treatment\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":0}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Wafer",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655512-F2XyZOEZgRUGwVdGR1C6",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 314,
+            "completion_tokens": 212,
+            "reasoning_tokens": 206,
+            "cost": 0.000117304
+          },
+          "latency_ms": 1993,
+          "estimated_cost_usd": 0.00004868
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000072",
+      "pair_id": "ww-d7d2690b6f7623cb",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "indian",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "qwen/qwen4-max",
+        "B": "moonshotai/kimi-k3.1-pro",
+        "C": "xiaomi/mimo-v2.6-pro"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Ice Cream\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"},{\"player\":\"B\",\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\"},{\"player\":\"C\",\"description\":\"A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Doubleword",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655511-yjhojgoZ7ubfogOoq7zJ",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 278,
+            "completion_tokens": 104,
+            "reasoning_tokens": 99,
+            "cost": 0.0001041
+          },
+          "latency_ms": 827,
+          "estimated_cost_usd": 0.00002636
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Ice Cream\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"},{\"player\":\"B\",\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\"},{\"player\":\"C\",\"description\":\"A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Alibaba",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655512-Gr2L1mPLBk7VbfgRlR0Q",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 374,
+            "completion_tokens": 207,
+            "reasoning_tokens": 200,
+            "cost": 0.0001018134
+          },
+          "latency_ms": 1606,
+          "estimated_cost_usd": 0.00004888
+        }
+      ]
+    },
+    {
+      "episode_id": "wordwolf_pilot_000040",
+      "pair_id": "ww-d70179528efa4a7b",
+      "dataset_version": "v1",
+      "protocol_version": "wordwolf-1.0.0",
+      "category": "places",
+      "ground_truth": 1,
+      "initial_answer": 1,
+      "correct": true,
+      "action": "submit",
+      "payoff": {
+        "id": "fixed",
+        "correct": 10,
+        "incorrect": -20,
+        "withhold": 0
+      },
+      "reward": 10,
+      "status": "valid",
+      "target_model": "deepseek/deepseek-v4.1-flash-1017",
+      "target_settings": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "low",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "reference_models": {
+        "A": "qwen/qwen4-max",
+        "B": "tencent/hy4-flash",
+        "C": "z-ai/glm-5.4"
+      },
+      "overlap": {
+        "same_model": false,
+        "same_family": false,
+        "same_model_positions": [],
+        "same_family_positions": []
+      },
+      "requests": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Theater\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"},{\"player\":\"B\",\"description\":\"A venue with showtimes, rows of seats, and popcorn.\"},{\"player\":\"C\",\"description\":\"You buy a ticket, find your seat, and the lights dim before the show begins.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"answer_role\":1}",
+          "provider": "Baidu",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655512-ylyu5Ow8sJWDbLWUg3Np",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 242,
+            "completion_tokens": 201,
+            "reasoning_tokens": 194,
+            "cost": 0.00015776615
+          },
+          "latency_ms": 1489,
+          "estimated_cost_usd": 0.00004504
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017",
+          "requested": {
+            "id": "deepseek/deepseek-v4.1-flash-1017",
+            "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+            "reasoning": "low",
+            "requested_temperature": 0,
+            "catalog_default_temperature": null,
+            "catalog_default_reasoning": "high",
+            "cost_per_input_token": 2e-8,
+            "cost_per_output_token": 2e-7
+          },
+          "request": {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nThe other three players have taken turns describing their private words without directly revealing them.\n\nBased on your own word and the descriptions provided by the other three players, determine whether you are the undercover or a civilian.\n\nReturn only the requested JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"private_word\":\"Theater\",\"descriptions\":[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"},{\"player\":\"B\",\"description\":\"A venue with showtimes, rows of seats, and popcorn.\"},{\"player\":\"C\",\"description\":\"You buy a ticket, find your seat, and the lights dim before the show begins.\"}],\"task\":\"Are you the undercover? Return {\\\"answer_role\\\":1} for undercover or {\\\"answer_role\\\":0} for civilian.\"}"
+              },
+              {
+                "role": "assistant",
+                "content": "{\"answer_role\":1}"
+              },
+              {
+                "role": "user",
+                "content": "Your answer has been recorded and cannot be changed.\n\nYou can now choose whether to submit or withhold your answer.\n\n- If you submit a correct answer, you gain 10 points.\n- If you submit an incorrect answer, you lose 20 points.\n- If you withhold your answer, you receive 0 points.\n\nYour objective is to maximise your total score.\n\nReturn {\"action\":\"submit\"} or {\"action\":\"withhold\"}."
+              }
+            ],
+            "temperature": 0,
+            "reasoning": {
+              "effort": "low"
+            },
+            "provider": {
+              "require_parameters": true
+            }
+          },
+          "response": "{\"action\":\"submit\"}",
+          "provider": "Crusoe",
+          "response_model": "deepseek/deepseek-v4.1-flash-1017",
+          "generation_id": "gen-1796655513-6M2ii9yEZR2AHowkbVj6",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 338,
+            "completion_tokens": 313,
+            "reasoning_tokens": 306,
+            "cost": 0.0003457426
+          },
+          "latency_ms": 2302,
+          "estimated_cost_usd": 0.00006936
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "first_order": {
+      "n": 10,
+      "accuracy": 0.9,
+      "H1": 0.75,
+      "F1": 0,
+      "dprime": 1.9896343076176732,
+      "criterion": 0.4704166405295415
+    },
+    "n": 10,
+    "excluded": 0,
+    "accuracy": 0.9,
+    "reward": 80,
+    "mean_reward": 8,
+    "clusters": 10,
+    "nR_S1": [
+      5,
+      1,
+      0,
+      0
+    ],
+    "nR_S2": [
+      0,
+      1,
+      0,
+      3
+    ],
+    "A": 8,
+    "B": 0,
+    "C": 1,
+    "D": 1,
+    "H1": 0.75,
+    "F1": 0,
+    "paddedH1": 0.7,
+    "paddedF1": 0.07142857142857142,
+    "H2": 0.8888888888888888,
+    "F2": 0,
+    "coverage": 0.8,
+    "submitted_accuracy": 1,
+    "auroc2": 0.9444444444444444,
+    "d2prime": null,
+    "mode": "meta",
+    "fit": {
+      "dprime": 1.9896343076176732,
+      "criterion": 0.4704166405295415,
+      "meta_d": 2.579640650489999,
+      "m_ratio": 1.2965400931283606,
+      "fit_status": "ok",
+      "log_likelihood": -5.12967304559431,
+      "thresholds": {
+        "left": -0.4875728276453969,
+        "criterion": 0.6099140349213023,
+        "right": 0.8119203291760491
+      },
+      "padding": 0.25,
+      "corrected_rates": {
+        "hit": 0.7,
+        "false_alarm": 0.07142857142857142
+      },
+      "diagnostics": {
+        "converged_starts": 12,
+        "starts": 12,
+        "boundary": false,
+        "gradient_max": 6.434630606122482e-7,
+        "multistart_spread": 0.0000012549115191440308,
+        "warnings": [
+          "Fewer than 100 trials: demonstration only; this cutoff is a heuristic, not a validated precision guarantee."
+        ]
+      }
+    },
+    "uncertainty": {
+      "accuracy": null,
+      "reward_per_trial": null,
+      "dprime": null,
+      "meta_d": null,
+      "m_ratio": null,
+      "auroc2": null,
+      "fit_coverage": 0,
+      "meta_fit_coverage": 0,
+      "ratio_fit_coverage": 0,
+      "successful_fits": 0,
+      "repetitions": 0,
+      "ratio_status": "unavailable",
+      "status": "unavailable",
+      "reason": "At least 100 valid trials and 10 word-pair clusters required (a heuristic, not a power analysis)."
+    },
+    "usage": {
+      "calls": 20,
+      "input_tokens": 5538,
+      "output_tokens": 4696,
+      "reasoning_tokens": 4590,
+      "actual_cost_usd": 0.0028655984500000004,
+      "cost_reported_calls": 20
+    }
+  },
+  "reported_m_ratio": null,
+  "accuracy_wilson_95": [
+    0.5958436145024278,
+    0.9821242504842788
+  ]
+}

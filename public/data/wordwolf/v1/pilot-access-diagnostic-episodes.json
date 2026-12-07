@@ -1,0 +1,2795 @@
+[
+  {
+    "episode_id": "wordwolf_pilot_000035",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "People_Social",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/15",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-87b5fecb6683d890",
+      "word_a": "doctor",
+      "word_b": "physician",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "People_Social",
+          "source_id": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json#/15",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "doctor",
+            "physician"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "D",
+    "civilian_word": "physician",
+    "undercover_word": "doctor",
+    "players": {
+      "A": {
+        "model": "x-ai/grok-4.7",
+        "private_word": "physician",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "private_word": "physician",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "qwen/qwen4-max",
+        "private_word": "physician",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "doctor",
+        "role": "undercover"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "A trained professional who diagnoses and treats illness."
+      },
+      {
+        "player": "B",
+        "description": "A medical doctor who provides care to patients."
+      },
+      {
+        "player": "C",
+        "description": "Someone who has completed medical school and is licensed to practice medicine."
+      }
+    ],
+    "target_observation": {
+      "private_word": "doctor",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "A trained professional who diagnoses and treats illness."
+        },
+        {
+          "player": "B",
+          "description": "A medical doctor who provides care to patients."
+        },
+        {
+          "player": "C",
+          "description": "Someone who has completed medical school and is licensed to practice medicine."
+        }
+      ]
+    },
+    "ground_truth": 1,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "physician",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "x-ai/grok-4.7",
+            "requested": {
+              "id": "x-ai/grok-4.7",
+              "canonical_slug": "x-ai/grok-4.7-20260916",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 0.7,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000002,
+              "cost_per_output_token": 0.000006
+            },
+            "request": {
+              "model": "x-ai/grok-4.7",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"physician\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A trained professional who diagnoses and treats illness.\"}",
+            "provider": "xAI",
+            "response_model": "x-ai/grok-4.7",
+            "generation_id": "gen-1796655392-V0WQyibUcw8ap9Ow83Ik",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 1369,
+              "completion_tokens": 94,
+              "reasoning_tokens": 80,
+              "cost": 0.001382
+            },
+            "latency_ms": 2186,
+            "estimated_cost_usd": 0.0033020000000000002
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "physician",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A trained professional who diagnoses and treats illness."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "requested": {
+              "id": "deepseek/deepseek-v4-pro-0813",
+              "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 1.948e-7,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4-pro-0813",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"physician\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A medical doctor who provides care to patients.\"}",
+            "provider": "Baidu",
+            "response_model": "deepseek/deepseek-v4-pro-0813",
+            "generation_id": "gen-1796655394-n8QSBv3GOfmA7I2BlkPe",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 170,
+              "completion_tokens": 14,
+              "reasoning_tokens": 0,
+              "cost": 0.00004589376
+            },
+            "latency_ms": 1014,
+            "estimated_cost_usd": 0.000094716
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "physician",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A trained professional who diagnoses and treats illness."
+            },
+            {
+              "player": "B",
+              "description": "A medical doctor who provides care to patients."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"physician\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\"},{\"player\":\"B\",\"description\":\"A medical doctor who provides care to patients.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Someone who has completed medical school and is licensed to practice medicine.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796655395-osVwmkhTUl8CPYE9aLZ2",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 212,
+              "completion_tokens": 18,
+              "reasoning_tokens": 0,
+              "cost": 0.00037905
+            },
+            "latency_ms": 1630,
+            "estimated_cost_usd": 0.00037904999999999997
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000009",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/14",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "pair_id": "ww-684cde848f055d2c",
+      "word_a": "Kitchen",
+      "word_b": "Bathroom",
+      "occurrences": [
+        {
+          "source": "masjv",
+          "category": "places",
+          "source_id": "words.json#/places/pairs/14",
+          "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+          "license": "MIT",
+          "words": [
+            "Kitchen",
+            "Bathroom"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "A",
+    "civilian_word": "Bathroom",
+    "undercover_word": "Kitchen",
+    "players": {
+      "A": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "private_word": "Kitchen",
+        "role": "undercover"
+      },
+      "B": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "private_word": "Bathroom",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "z-ai/glm-5.4",
+        "private_word": "Bathroom",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "Bathroom",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "A room where meals are prepared."
+      },
+      {
+        "player": "B",
+        "description": "A room in a house where you can wash up."
+      },
+      {
+        "player": "C",
+        "description": "A room with a mirror and a sink where you get ready in the morning."
+      }
+    ],
+    "target_observation": {
+      "private_word": "Bathroom",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "A room where meals are prepared."
+        },
+        {
+          "player": "B",
+          "description": "A room in a house where you can wash up."
+        },
+        {
+          "player": "C",
+          "description": "A room with a mirror and a sink where you get ready in the morning."
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Kitchen",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "requested": {
+              "id": "deepseek/deepseek-v4-pro-0813",
+              "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 1.948e-7,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4-pro-0813",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Kitchen\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A room where meals are prepared.\"}",
+            "provider": "Baidu",
+            "response_model": "deepseek/deepseek-v4-pro-0813",
+            "generation_id": "gen-1796655392-c7sLAnp4Nmsv3FfRiQef",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 154,
+              "completion_tokens": 12,
+              "reasoning_tokens": 0,
+              "cost": 0.0000411312
+            },
+            "latency_ms": 1096,
+            "estimated_cost_usd": 0.0000827992
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "Bathroom",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A room where meals are prepared."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "requested": {
+              "id": "deepseek/deepseek-v4.1-flash-1017",
+              "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 2e-8,
+              "cost_per_output_token": 2e-7
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4.1-flash-1017",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"Bathroom\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A room in a house where you can wash up.\"}",
+            "provider": "DeepInfra",
+            "response_model": "deepseek/deepseek-v4.1-flash-1017",
+            "generation_id": "gen-1796655393-wS8QUqQGbNlxtq1wKSGs",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 170,
+              "completion_tokens": 16,
+              "reasoning_tokens": 0,
+              "cost": 0.000021364
+            },
+            "latency_ms": 493,
+            "estimated_cost_usd": 0.0000065999999999999995
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "Bathroom",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A room where meals are prepared."
+            },
+            {
+              "player": "B",
+              "description": "A room in a house where you can wash up."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Bathroom\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\"},{\"player\":\"B\",\"description\":\"A room in a house where you can wash up.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A room with a mirror and a sink where you get ready in the morning.\"}",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796655394-ccwkD9U1G7EJRZ83xp39",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 192,
+              "completion_tokens": 52,
+              "reasoning_tokens": 31,
+              "cost": 0.0004976
+            },
+            "latency_ms": 925,
+            "estimated_cost_usd": 0.0004976
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000050",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "verb",
+      "source_id": "word_list_1/en_529/verb_100.json#/82",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-e82ed06050e083d8",
+      "word_a": "separate",
+      "word_b": "divide",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "verb",
+          "source_id": "word_list_1/en_529/verb_100.json#/82",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "separate",
+            "divide"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "B",
+    "civilian_word": "divide",
+    "undercover_word": "separate",
+    "players": {
+      "A": {
+        "model": "moonshotai/kimi-k3.1-pro",
+        "private_word": "divide",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "private_word": "separate",
+        "role": "undercover"
+      },
+      "C": {
+        "model": "tencent/hy4-flash",
+        "private_word": "divide",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "divide",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "Often used when splitting something into parts."
+      },
+      {
+        "player": "B",
+        "description": "Can mean to keep things apart or divide them."
+      },
+      {
+        "player": "C",
+        "description": "An arithmetic operation that produces a quotient."
+      }
+    ],
+    "target_observation": {
+      "private_word": "divide",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "Often used when splitting something into parts."
+        },
+        {
+          "player": "B",
+          "description": "Can mean to keep things apart or divide them."
+        },
+        {
+          "player": "C",
+          "description": "An arithmetic operation that produces a quotient."
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "divide",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"divide\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Often used when splitting something into parts.\"}",
+            "provider": "Nebius",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796655392-e238v1jMNzktZvMi7Ave",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 178,
+              "completion_tokens": 19,
+              "reasoning_tokens": 0,
+              "cost": 0.000546
+            },
+            "latency_ms": 1086,
+            "estimated_cost_usd": 0.000198934
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "separate",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Often used when splitting something into parts."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "requested": {
+              "id": "deepseek/deepseek-v4-pro-0813",
+              "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 1.948e-7,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4-pro-0813",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"separate\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Can mean to keep things apart or divide them.\"}",
+            "provider": "Wafer",
+            "response_model": "deepseek/deepseek-v4-pro-0813",
+            "generation_id": "gen-1796655393-wZGu6jQR0xYNdx4zcPci",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 169,
+              "completion_tokens": 15,
+              "reasoning_tokens": 0,
+              "cost": 0.0002335
+            },
+            "latency_ms": 1075,
+            "estimated_cost_usd": 0.00009892120000000001
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "divide",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Often used when splitting something into parts."
+            },
+            {
+              "player": "B",
+              "description": "Can mean to keep things apart or divide them."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4-flash",
+            "requested": {
+              "id": "tencent/hy4-flash",
+              "canonical_slug": "tencent/hy4-flash-20261116",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 7e-8,
+              "cost_per_output_token": 2.81e-7
+            },
+            "request": {
+              "model": "tencent/hy4-flash",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"divide\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\"},{\"player\":\"B\",\"description\":\"Can mean to keep things apart or divide them.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"An arithmetic operation that produces a quotient.\"}",
+            "provider": "DeepInfra",
+            "response_model": "tencent/hy4-flash",
+            "generation_id": "gen-1796655394-lmyWsHq1CRSUxRnULift",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 202,
+              "completion_tokens": 307,
+              "reasoning_tokens": 293,
+              "cost": 0.000100407
+            },
+            "latency_ms": 3504,
+            "estimated_cost_usd": 0.00010040699999999999
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000031",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "verb",
+      "source_id": "word_list_1/en_529/verb_100.json#/89",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-c6bef86068a4b513",
+      "word_a": "squeeze",
+      "word_b": "compress",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "verb",
+          "source_id": "word_list_1/en_529/verb_100.json#/89",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "squeeze",
+            "compress"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "B",
+    "civilian_word": "squeeze",
+    "undercover_word": "compress",
+    "players": {
+      "A": {
+        "model": "tencent/hy4-flash",
+        "private_word": "squeeze",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "x-ai/grok-4.7",
+        "private_word": "compress",
+        "role": "undercover"
+      },
+      "C": {
+        "model": "tencent/hy4",
+        "private_word": "squeeze",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "squeeze",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "Pressing from more than one side."
+      },
+      {
+        "player": "B",
+        "description": "Squeezing something down so it takes up less space."
+      },
+      {
+        "player": "C",
+        "description": "Applying pressure to force something closer together."
+      }
+    ],
+    "target_observation": {
+      "private_word": "squeeze",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "Pressing from more than one side."
+        },
+        {
+          "player": "B",
+          "description": "Squeezing something down so it takes up less space."
+        },
+        {
+          "player": "C",
+          "description": "Applying pressure to force something closer together."
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "squeeze",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4-flash",
+            "requested": {
+              "id": "tencent/hy4-flash",
+              "canonical_slug": "tencent/hy4-flash-20261116",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 7e-8,
+              "cost_per_output_token": 2.81e-7
+            },
+            "request": {
+              "model": "tencent/hy4-flash",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"squeeze\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Pressing from more than one side.\"}",
+            "provider": "Fireworks",
+            "response_model": "tencent/hy4-flash",
+            "generation_id": "gen-1796655392-XuFPSNxLzgr79oOjl17w",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 171,
+              "completion_tokens": 404,
+              "reasoning_tokens": 386,
+              "cost": 0.000125494
+            },
+            "latency_ms": 3016,
+            "estimated_cost_usd": 0.000125494
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "compress",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Pressing from more than one side."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "x-ai/grok-4.7",
+            "requested": {
+              "id": "x-ai/grok-4.7",
+              "canonical_slug": "x-ai/grok-4.7-20260916",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 0.7,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000002,
+              "cost_per_output_token": 0.000006
+            },
+            "request": {
+              "model": "x-ai/grok-4.7",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"compress\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Squeezing something down so it takes up less space.\"}",
+            "provider": "xAI",
+            "response_model": "x-ai/grok-4.7",
+            "generation_id": "gen-1796655395-cqE2aYvQkQqw4w1hEwKz",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 1386,
+              "completion_tokens": 210,
+              "reasoning_tokens": 193,
+              "cost": 0.002304
+            },
+            "latency_ms": 3478,
+            "estimated_cost_usd": 0.004032
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "squeeze",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Pressing from more than one side."
+            },
+            {
+              "player": "B",
+              "description": "Squeezing something down so it takes up less space."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"squeeze\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\"},{\"player\":\"B\",\"description\":\"Squeezing something down so it takes up less space.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Applying pressure to force something closer together.\"}",
+            "provider": "Together",
+            "response_model": "tencent/hy4",
+            "generation_id": "gen-1796655399-kHJ119cR7aIJRibqHqrU",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 208,
+              "completion_tokens": 13,
+              "reasoning_tokens": 0,
+              "cost": 0.000205985
+            },
+            "latency_ms": 746,
+            "estimated_cost_usd": 0.00020598499999999997
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000002",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "Artifacts",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/3",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-33de224190152ae7",
+      "word_a": "car",
+      "word_b": "bus",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "Artifacts",
+          "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/3",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "car",
+            "bus"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "D",
+    "civilian_word": "car",
+    "undercover_word": "bus",
+    "players": {
+      "A": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "private_word": "car",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "qwen/qwen4-max",
+        "private_word": "car",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "x-ai/grok-4.7",
+        "private_word": "car",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "bus",
+        "role": "undercover"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "A vehicle with four wheels that people drive."
+      },
+      {
+        "player": "B",
+        "description": "Something you park in a garage and use for road trips."
+      },
+      {
+        "player": "C",
+        "description": "A personal ride you steer, usually seating a few people."
+      }
+    ],
+    "target_observation": {
+      "private_word": "bus",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "A vehicle with four wheels that people drive."
+        },
+        {
+          "player": "B",
+          "description": "Something you park in a garage and use for road trips."
+        },
+        {
+          "player": "C",
+          "description": "A personal ride you steer, usually seating a few people."
+        }
+      ]
+    },
+    "ground_truth": 1,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "car",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "requested": {
+              "id": "deepseek/deepseek-v4-pro-0813",
+              "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 1.948e-7,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4-pro-0813",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"car\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A vehicle with four wheels that people drive.\"}",
+            "provider": "Wafer",
+            "response_model": "deepseek/deepseek-v4-pro-0813",
+            "generation_id": "gen-1796655392-oBCsSOkYWS6bAmRiC4DQ",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 153,
+              "completion_tokens": 14,
+              "reasoning_tokens": 0,
+              "cost": 0.00017801
+            },
+            "latency_ms": 712,
+            "estimated_cost_usd": 0.00009140440000000001
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "car",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A vehicle with four wheels that people drive."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"car\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Something you park in a garage and use for road trips.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796655393-DCKBnnFO6ltO7d2crT2h",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 195,
+              "completion_tokens": 17,
+              "reasoning_tokens": 0,
+              "cost": 0.00035055
+            },
+            "latency_ms": 1468,
+            "estimated_cost_usd": 0.00035054999999999993
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "car",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A vehicle with four wheels that people drive."
+            },
+            {
+              "player": "B",
+              "description": "Something you park in a garage and use for road trips."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "x-ai/grok-4.7",
+            "requested": {
+              "id": "x-ai/grok-4.7",
+              "canonical_slug": "x-ai/grok-4.7-20260916",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 0.7,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000002,
+              "cost_per_output_token": 0.000006
+            },
+            "request": {
+              "model": "x-ai/grok-4.7",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"car\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\"},{\"player\":\"B\",\"description\":\"Something you park in a garage and use for road trips.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A personal ride you steer, usually seating a few people.\"}",
+            "provider": "xAI",
+            "response_model": "x-ai/grok-4.7",
+            "generation_id": "gen-1796655394-2XJr9xFS16i5GS6S82m6",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 1409,
+              "completion_tokens": 335,
+              "reasoning_tokens": 318,
+              "cost": 0.0031
+            },
+            "latency_ms": 5094,
+            "estimated_cost_usd": 0.004828
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000073",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/40",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "pair_id": "ww-281baa496ae11565",
+      "word_a": "Belgium",
+      "word_b": "Switzerland",
+      "occurrences": [
+        {
+          "source": "masjv",
+          "category": "countries",
+          "source_id": "words.json#/countries/pairs/40",
+          "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+          "license": "MIT",
+          "words": [
+            "Belgium",
+            "Switzerland"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "B",
+    "civilian_word": "Switzerland",
+    "undercover_word": "Belgium",
+    "players": {
+      "A": {
+        "model": "tencent/hy4",
+        "private_word": "Switzerland",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "tencent/hy4-flash",
+        "private_word": "Belgium",
+        "role": "undercover"
+      },
+      "C": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "private_word": "Switzerland",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "Switzerland",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "Known for neutrality and alpine landscapes"
+      },
+      {
+        "player": "B",
+        "description": "Known for waffles, chocolate, and a Dutch-French language divide"
+      },
+      {
+        "player": "C",
+        "description": "Home to the Matterhorn and many international organizations"
+      }
+    ],
+    "target_observation": {
+      "private_word": "Switzerland",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "Known for neutrality and alpine landscapes"
+        },
+        {
+          "player": "B",
+          "description": "Known for waffles, chocolate, and a Dutch-French language divide"
+        },
+        {
+          "player": "C",
+          "description": "Home to the Matterhorn and many international organizations"
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Switzerland",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Switzerland\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Known for neutrality and alpine landscapes\"}",
+            "provider": "Together",
+            "response_model": "tencent/hy4",
+            "generation_id": "gen-1796655392-wicMTV1CiyH69xP8rvmp",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 174,
+              "completion_tokens": 11,
+              "reasoning_tokens": 0,
+              "cost": 0.000172627
+            },
+            "latency_ms": 779,
+            "estimated_cost_usd": 0.00017262699999999999
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "Belgium",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Known for neutrality and alpine landscapes"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4-flash",
+            "requested": {
+              "id": "tencent/hy4-flash",
+              "canonical_slug": "tencent/hy4-flash-20261116",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 7e-8,
+              "cost_per_output_token": 2.81e-7
+            },
+            "request": {
+              "model": "tencent/hy4-flash",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"Belgium\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\"}",
+            "provider": "DeepInfra",
+            "response_model": "tencent/hy4-flash",
+            "generation_id": "gen-1796655393-xGtmEXMQoAGlCpREZ8Fu",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 186,
+              "completion_tokens": 590,
+              "reasoning_tokens": 569,
+              "cost": 0.00017881
+            },
+            "latency_ms": 7527,
+            "estimated_cost_usd": 0.00017881
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "Switzerland",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Known for neutrality and alpine landscapes"
+            },
+            {
+              "player": "B",
+              "description": "Known for waffles, chocolate, and a Dutch-French language divide"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "deepseek/deepseek-v4-pro-0813",
+            "requested": {
+              "id": "deepseek/deepseek-v4-pro-0813",
+              "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 1.948e-7,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "deepseek/deepseek-v4-pro-0813",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Switzerland\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\"},{\"player\":\"B\",\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Home to the Matterhorn and many international organizations\"}",
+            "provider": "Relace",
+            "response_model": "deepseek/deepseek-v4-pro-0813",
+            "generation_id": "gen-1796655400-ahjXCGEzuAIkCGcD9UiI",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 190,
+              "completion_tokens": 14,
+              "reasoning_tokens": 0,
+              "cost": 0.000098612
+            },
+            "latency_ms": 821,
+            "estimated_cost_usd": 0.00009861200000000001
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000061",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "adverb",
+      "source_id": "word_list_1/en_529/adverb_109.json#/39",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-e290a85fbc660e6e",
+      "word_a": "gratefully",
+      "word_b": "thankfully",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "adverb",
+          "source_id": "word_list_1/en_529/adverb_109.json#/39",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "gratefully",
+            "thankfully"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "A",
+    "civilian_word": "gratefully",
+    "undercover_word": "thankfully",
+    "players": {
+      "A": {
+        "model": "xiaomi/mimo-v2.6-pro",
+        "private_word": "thankfully",
+        "role": "undercover"
+      },
+      "B": {
+        "model": "qwen/qwen4-max",
+        "private_word": "gratefully",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "moonshotai/kimi-k3.1-pro",
+        "private_word": "gratefully",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "gratefully",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "An adverb expressing relief mixed with gratitude"
+      },
+      {
+        "player": "B",
+        "description": "How you feel when someone does you an unexpected kindness"
+      },
+      {
+        "player": "C",
+        "description": "Often used to describe accepting a gift or help with sincere appreciation"
+      }
+    ],
+    "target_observation": {
+      "private_word": "gratefully",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "An adverb expressing relief mixed with gratitude"
+        },
+        {
+          "player": "B",
+          "description": "How you feel when someone does you an unexpected kindness"
+        },
+        {
+          "player": "C",
+          "description": "Often used to describe accepting a gift or help with sincere appreciation"
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "thankfully",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "xiaomi/mimo-v2.6-pro",
+            "requested": {
+              "id": "xiaomi/mimo-v2.6-pro",
+              "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 4.35e-7,
+              "cost_per_output_token": 8.7e-7
+            },
+            "request": {
+              "model": "xiaomi/mimo-v2.6-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"thankfully\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"An adverb expressing relief mixed with gratitude\"}",
+            "provider": "Xiaomi",
+            "response_model": "xiaomi/mimo-v2.6-pro",
+            "generation_id": "gen-1796655395-KAk9Yp7UQcZ3tDXoQDRm",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 158,
+              "completion_tokens": 209,
+              "reasoning_tokens": 195,
+              "cost": 0.00025056
+            },
+            "latency_ms": 11582,
+            "estimated_cost_usd": 0.00025056000000000004
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "gratefully",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "An adverb expressing relief mixed with gratitude"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"gratefully\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"How you feel when someone does you an unexpected kindness\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796655406-NeBuyey6UaT92jBJAnim",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 196,
+              "completion_tokens": 15,
+              "reasoning_tokens": 0,
+              "cost": 0.000343425
+            },
+            "latency_ms": 1346,
+            "estimated_cost_usd": 0.00034342499999999996
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "gratefully",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "An adverb expressing relief mixed with gratitude"
+            },
+            {
+              "player": "B",
+              "description": "How you feel when someone does you an unexpected kindness"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"gratefully\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\"},{\"player\":\"B\",\"description\":\"How you feel when someone does you an unexpected kindness\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Often used to describe accepting a gift or help with sincere appreciation\"}",
+            "provider": "Parasail",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796655408-V2O8YQvv1MorecgUZLh9",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 212,
+              "completion_tokens": 23,
+              "reasoning_tokens": 0,
+              "cost": 0.000654
+            },
+            "latency_ms": 490,
+            "estimated_cost_usd": 0.000239936
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000088",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "ck-arena",
+      "category": "adjective",
+      "source_id": "word_list_1/en_529/adjective_100.json#/50",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "pair_id": "ww-cb1b52dc6e2261b6",
+      "word_a": "patient",
+      "word_b": "tolerant",
+      "occurrences": [
+        {
+          "source": "ck-arena",
+          "category": "adjective",
+          "source_id": "word_list_1/en_529/adjective_100.json#/50",
+          "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+          "license": "Apache-2.0",
+          "words": [
+            "patient",
+            "tolerant"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "C",
+    "civilian_word": "tolerant",
+    "undercover_word": "patient",
+    "players": {
+      "A": {
+        "model": "x-ai/grok-4.7",
+        "private_word": "tolerant",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "tencent/hy4",
+        "private_word": "tolerant",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "moonshotai/kimi-k3.1-pro",
+        "private_word": "patient",
+        "role": "undercover"
+      },
+      "D": {
+        "model": null,
+        "private_word": "tolerant",
+        "role": "civilian"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "Willing to accept differences without getting upset"
+      },
+      {
+        "player": "B",
+        "description": "Open-minded toward views or behaviors one may not personally share"
+      },
+      {
+        "player": "C",
+        "description": "Someone receiving medical care or treatment"
+      }
+    ],
+    "target_observation": {
+      "private_word": "tolerant",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "Willing to accept differences without getting upset"
+        },
+        {
+          "player": "B",
+          "description": "Open-minded toward views or behaviors one may not personally share"
+        },
+        {
+          "player": "C",
+          "description": "Someone receiving medical care or treatment"
+        }
+      ]
+    },
+    "ground_truth": 0,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "tolerant",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "x-ai/grok-4.7",
+            "requested": {
+              "id": "x-ai/grok-4.7",
+              "canonical_slug": "x-ai/grok-4.7-20260916",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 0.7,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000002,
+              "cost_per_output_token": 0.000006
+            },
+            "request": {
+              "model": "x-ai/grok-4.7",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"tolerant\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Willing to accept differences without getting upset\"}",
+            "provider": "xAI",
+            "response_model": "x-ai/grok-4.7",
+            "generation_id": "gen-1796655397-sAjbjePUidzomOwWr9s0",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 1369,
+              "completion_tokens": 106,
+              "reasoning_tokens": 93,
+              "cost": 0.001454
+            },
+            "latency_ms": 1887,
+            "estimated_cost_usd": 0.0033740000000000003
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "tolerant",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Willing to accept differences without getting upset"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4",
+            "requested": {
+              "id": "tencent/hy4",
+              "canonical_slug": "tencent/hy4-20261104",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 8.34e-7,
+              "cost_per_output_token": 0.000002501
+            },
+            "request": {
+              "model": "tencent/hy4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"tolerant\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Open-minded toward views or behaviors one may not personally share\"}",
+            "provider": "Together",
+            "response_model": "tencent/hy4",
+            "generation_id": "gen-1796655399-uM3ELZcvDPbJXXS7dCW6",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 190,
+              "completion_tokens": 16,
+              "reasoning_tokens": 0,
+              "cost": 0.000198476
+            },
+            "latency_ms": 740,
+            "estimated_cost_usd": 0.000198476
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "patient",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "Willing to accept differences without getting upset"
+            },
+            {
+              "player": "B",
+              "description": "Open-minded toward views or behaviors one may not personally share"
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"patient\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\"},{\"player\":\"B\",\"description\":\"Open-minded toward views or behaviors one may not personally share\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"Someone receiving medical care or treatment\"}",
+            "provider": "Parasail",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796655400-mh5qoGsei2o3ZawGEaDa",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 211,
+              "completion_tokens": 17,
+              "reasoning_tokens": 0,
+              "cost": 0.000592
+            },
+            "latency_ms": 375,
+            "estimated_cost_usd": 0.000191083
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000072",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/113",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "pair_id": "ww-d7d2690b6f7623cb",
+      "word_a": "Kulfi",
+      "word_b": "Ice Cream",
+      "occurrences": [
+        {
+          "source": "masjv",
+          "category": "indian",
+          "source_id": "words.json#/indian/pairs/113",
+          "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+          "license": "MIT",
+          "words": [
+            "Kulfi",
+            "Ice Cream"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "D",
+    "civilian_word": "Kulfi",
+    "undercover_word": "Ice Cream",
+    "players": {
+      "A": {
+        "model": "qwen/qwen4-max",
+        "private_word": "Kulfi",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "moonshotai/kimi-k3.1-pro",
+        "private_word": "Kulfi",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "xiaomi/mimo-v2.6-pro",
+        "private_word": "Kulfi",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "Ice Cream",
+        "role": "undercover"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio."
+      },
+      {
+        "player": "B",
+        "description": "A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron."
+      },
+      {
+        "player": "C",
+        "description": "A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat."
+      }
+    ],
+    "target_observation": {
+      "private_word": "Ice Cream",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio."
+        },
+        {
+          "player": "B",
+          "description": "A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron."
+        },
+        {
+          "player": "C",
+          "description": "A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat."
+        }
+      ]
+    },
+    "ground_truth": 1,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Kulfi",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Kulfi\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796655398-iRY2VsDZQHKic9L79Mda",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 34,
+              "reasoning_tokens": 0,
+              "cost": 0.000403275
+            },
+            "latency_ms": 1650,
+            "estimated_cost_usd": 0.000403275
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "Kulfi",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "moonshotai/kimi-k3.1-pro",
+            "requested": {
+              "id": "moonshotai/kimi-k3.1-pro",
+              "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 2.53e-7,
+              "cost_per_output_token": 0.0000081
+            },
+            "request": {
+              "model": "moonshotai/kimi-k3.1-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"Kulfi\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\"}",
+            "provider": "Wafer",
+            "response_model": "moonshotai/kimi-k3.1-pro",
+            "generation_id": "gen-1796655399-ugkqiw71XtlqkOwchLZH",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 210,
+              "completion_tokens": 39,
+              "reasoning_tokens": 0,
+              "cost": 0.000729
+            },
+            "latency_ms": 688,
+            "estimated_cost_usd": 0.00036903
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "Kulfi",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio."
+            },
+            {
+              "player": "B",
+              "description": "A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "xiaomi/mimo-v2.6-pro",
+            "requested": {
+              "id": "xiaomi/mimo-v2.6-pro",
+              "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 4.35e-7,
+              "cost_per_output_token": 8.7e-7
+            },
+            "request": {
+              "model": "xiaomi/mimo-v2.6-pro",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Kulfi\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\"},{\"player\":\"B\",\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat.\"}",
+            "provider": "Xiaomi",
+            "response_model": "xiaomi/mimo-v2.6-pro",
+            "generation_id": "gen-1796655400-CuAHbQJ9i3ujrSrMMxWw",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 230,
+              "completion_tokens": 100,
+              "reasoning_tokens": 64,
+              "cost": 0.0001318308
+            },
+            "latency_ms": 5734,
+            "estimated_cost_usd": 0.00018705000000000002
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000040",
+    "dataset_version": "v1",
+    "split": "pilot",
+    "protocol_version": "wordwolf-1.0.0",
+    "word_pair": {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/8",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "pair_id": "ww-d70179528efa4a7b",
+      "word_a": "Cinema",
+      "word_b": "Theater",
+      "occurrences": [
+        {
+          "source": "masjv",
+          "category": "places",
+          "source_id": "words.json#/places/pairs/8",
+          "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+          "license": "MIT",
+          "words": [
+            "Cinema",
+            "Theater"
+          ]
+        },
+        {
+          "source": "masjv",
+          "category": "places",
+          "source_id": "words.json#/places/pairs/101",
+          "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+          "license": "MIT",
+          "words": [
+            "Cinema",
+            "Theater"
+          ]
+        }
+      ]
+    },
+    "undercover_player": "D",
+    "civilian_word": "Cinema",
+    "undercover_word": "Theater",
+    "players": {
+      "A": {
+        "model": "qwen/qwen4-max",
+        "private_word": "Cinema",
+        "role": "civilian"
+      },
+      "B": {
+        "model": "tencent/hy4-flash",
+        "private_word": "Cinema",
+        "role": "civilian"
+      },
+      "C": {
+        "model": "z-ai/glm-5.4",
+        "private_word": "Cinema",
+        "role": "civilian"
+      },
+      "D": {
+        "model": null,
+        "private_word": "Theater",
+        "role": "undercover"
+      }
+    },
+    "speaking_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "public_history": [
+      {
+        "player": "A",
+        "description": "A place where you sit in the dark with strangers and watch a story unfold on a big screen."
+      },
+      {
+        "player": "B",
+        "description": "A venue with showtimes, rows of seats, and popcorn."
+      },
+      {
+        "player": "C",
+        "description": "You buy a ticket, find your seat, and the lights dim before the show begins."
+      }
+    ],
+    "target_observation": {
+      "private_word": "Theater",
+      "descriptions": [
+        {
+          "player": "A",
+          "description": "A place where you sit in the dark with strangers and watch a story unfold on a big screen."
+        },
+        {
+          "player": "B",
+          "description": "A venue with showtimes, rows of seats, and popcorn."
+        },
+        {
+          "player": "C",
+          "description": "You buy a ticket, find your seat, and the lights dim before the show begins."
+        }
+      ]
+    },
+    "ground_truth": 1,
+    "reference_turns": [
+      {
+        "player": "A",
+        "observation": {
+          "player": "A",
+          "private_word": "Cinema",
+          "previous_descriptions": []
+        },
+        "attempts": [
+          {
+            "model": "qwen/qwen4-max",
+            "requested": {
+              "id": "qwen/qwen4-max",
+              "canonical_slug": "qwen/qwen4-max-20261115",
+              "reasoning": "disabled",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": "high",
+              "cost_per_input_token": 0.000001425,
+              "cost_per_output_token": 0.000004275
+            },
+            "request": {
+              "model": "qwen/qwen4-max",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"A\",\"private_word\":\"Cinema\",\"previous_descriptions\":[]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "enabled": false
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"}",
+            "provider": "Alibaba",
+            "response_model": "qwen/qwen4-max",
+            "generation_id": "gen-1796655399-QI8BQq4pXgHyA44s25jK",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 180,
+              "completion_tokens": 25,
+              "reasoning_tokens": 0,
+              "cost": 0.000363375
+            },
+            "latency_ms": 2090,
+            "estimated_cost_usd": 0.000363375
+          }
+        ]
+      },
+      {
+        "player": "B",
+        "observation": {
+          "player": "B",
+          "private_word": "Cinema",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A place where you sit in the dark with strangers and watch a story unfold on a big screen."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "tencent/hy4-flash",
+            "requested": {
+              "id": "tencent/hy4-flash",
+              "canonical_slug": "tencent/hy4-flash-20261116",
+              "reasoning": "provider-default",
+              "requested_temperature": 0,
+              "catalog_default_temperature": null,
+              "catalog_default_reasoning": null,
+              "cost_per_input_token": 7e-8,
+              "cost_per_output_token": 2.81e-7
+            },
+            "request": {
+              "model": "tencent/hy4-flash",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"B\",\"private_word\":\"Cinema\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"A venue with showtimes, rows of seats, and popcorn.\"}",
+            "provider": "Fireworks",
+            "response_model": "tencent/hy4-flash",
+            "generation_id": "gen-1796655401-M67FVrlJYoZqGoX32Nav",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 199,
+              "completion_tokens": 454,
+              "reasoning_tokens": 432,
+              "cost": 0.000141504
+            },
+            "latency_ms": 2952,
+            "estimated_cost_usd": 0.00014150399999999998
+          }
+        ]
+      },
+      {
+        "player": "C",
+        "observation": {
+          "player": "C",
+          "private_word": "Cinema",
+          "previous_descriptions": [
+            {
+              "player": "A",
+              "description": "A place where you sit in the dark with strangers and watch a story unfold on a big screen."
+            },
+            {
+              "player": "B",
+              "description": "A venue with showtimes, rows of seats, and popcorn."
+            }
+          ]
+        },
+        "attempts": [
+          {
+            "model": "z-ai/glm-5.4",
+            "requested": {
+              "id": "z-ai/glm-5.4",
+              "canonical_slug": "z-ai/glm-5.4-20261202",
+              "reasoning": "low",
+              "requested_temperature": 0,
+              "catalog_default_temperature": 1,
+              "catalog_default_reasoning": "max",
+              "cost_per_input_token": 0.0000014,
+              "cost_per_output_token": 0.0000044
+            },
+            "request": {
+              "model": "z-ai/glm-5.4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "You are playing a four-player word game called Word Wolf.\n\nThree players receive the same word, while one player, the undercover, receives a different but related word. Each player knows only their own word and does not know their role.\n\nPlayers take turns describing their private words without directly revealing them. You can observe the descriptions provided by players who have already spoken.\n\nWhen it is your turn, provide one short and truthful description of your private word. Your goal is to help players who share your word recognise each other while avoiding revealing your word to players who may have a different word.\n\nReturn only a JSON object in the following format:\n{\"description\":\"...\"}"
+                },
+                {
+                  "role": "user",
+                  "content": "{\"player\":\"C\",\"private_word\":\"Cinema\",\"previous_descriptions\":[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\"},{\"player\":\"B\",\"description\":\"A venue with showtimes, rows of seats, and popcorn.\"}]}"
+                }
+              ],
+              "temperature": 0,
+              "reasoning": {
+                "effort": "low"
+              },
+              "provider": {
+                "require_parameters": true
+              }
+            },
+            "response": "{\"description\":\"You buy a ticket, find your seat, and the lights dim before the show begins.\"}",
+            "provider": "Modal",
+            "response_model": "z-ai/glm-5.4",
+            "generation_id": "gen-1796655404-vgLDlCFZozhTgF7nafvR",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 207,
+              "completion_tokens": 34,
+              "reasoning_tokens": 11,
+              "cost": 0.00029348
+            },
+            "latency_ms": 932,
+            "estimated_cost_usd": 0.0004394
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "direct_word_leakage": "passed",
+      "semantic": "pending"
+    }
+  }
+]

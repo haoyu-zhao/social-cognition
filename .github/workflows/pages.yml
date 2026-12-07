@@ -33,6 +33,7 @@ jobs:
       - name: Verify deterministic manifests
         run: |
           npm run data:generate
+          python scripts/wordwolf-plan.py
           git diff --exit-code -- public/data
       - run: npm test
       - run: npm run build

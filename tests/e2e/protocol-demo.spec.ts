@@ -18,7 +18,7 @@ for (const language of ['en', 'zh'] as const) {
    await page.addInitScript(lang => localStorage.setItem('mindfold-language', lang), language);
    const inferenceCalls: string[] = [];
    page.on('request', request => {if (request.method() === 'POST' && /\/chat\/completions|\/responses(?:\?|$)/.test(request.url())) inferenceCalls.push(request.url());});
-   await page.goto('/');
+   await page.goto('/#/archive');
    const demo = page.locator('.protocol-demo');
    await expect(demo).toHaveCount(1);
    const modeLabel = mode === 'fixed' ? (language === 'en' ? 'Fixed payoff' : '固定奖惩') : (language === 'en' ? 'Variable payoff' : '可变奖惩');
@@ -57,7 +57,7 @@ for (const language of ['en', 'zh'] as const) {
 
 test('language changes preserve decisions; switching protocol resets the illustration', async ({page}) => {
  await page.addInitScript(() => localStorage.setItem('mindfold-language', 'en'));
- await page.goto('/');
+ await page.goto('/#/archive');
  const demo = page.locator('.protocol-demo');
  await demo.getByRole('button', {name: 'No', exact: true}).click();
  await page.getByRole('button', {name: '切换为中文', exact: true}).click();
@@ -76,7 +76,7 @@ test('language changes preserve decisions; switching protocol resets the illustr
 
 test('home, human pre-session, and Method each expose the same accessible five-stage flow', async ({page}) => {
  await page.addInitScript(() => localStorage.setItem('mindfold-language', 'en'));
- for (const path of ['/', '/#/play/meta', '/#/method']) {
+ for (const path of ['/#/archive', '/#/legacy-meta/play', '/#/method']) {
   await page.goto(path);
   const demo = page.locator('.protocol-demo');
   await expect(demo).toHaveCount(1);
@@ -96,7 +96,7 @@ test('home, human pre-session, and Method each expose the same accessible five-s
 
 test('responsive protocol layout and downloadable editable SVG render cleanly', async ({page, request}, info) => {
  await page.addInitScript(() => localStorage.setItem('mindfold-language', 'en'));
- await page.goto('/');
+ await page.goto('/#/archive');
  const demo = page.locator('.protocol-demo');
  await demo.getByRole('button', {name: 'Yes', exact: true}).click();
  await demo.locator('.mpd-commitment button').last().click();

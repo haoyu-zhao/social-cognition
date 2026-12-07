@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "protocol": "wordwolf-1.0.0",
+  "seed": 261207,
+  "splits": {"smoke":6,"pilot":100,"test":600},
+  "pilot_targets": [
+    {"id":"deepseek/deepseek-v4.1-flash-1017","reasoning":"low"},
+    {"id":"tencent/hy4-flash","reasoning":"provider-default"},
+    {"id":"openai/gpt-6-luna","reasoning":"low"}
+  ],
+  "generation": {"temperature":0,"max_output_tokens":null,"max_structural_attempts":3},
+  "cost_stop_usd": {"smoke":1,"pilot":5,"test":20},
+  "pilot_screen": {"minimum_valid_per_target":95,"minimum_per_action":10,"minimum_correct_and_incorrect":10,"minimum_accuracy_wilson_lower":0.5,"minimum_bootstrap_fit_fraction":0.8,"maximum_m_interval_width":2,"minimum_semantic_audit_rows":30}
+}

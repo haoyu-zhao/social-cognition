@@ -1,0 +1,16 @@
+Word Wolf v1 source attribution and modifications
+
+CK-Arena (Shuhang Xu, Weijian Deng, Yixuan Zhou and Fangwei Zhong).
+Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark.
+https://arxiv.org/abs/2505.17512
+Word-pair source: https://huggingface.co/datasets/Xushuhaha/CK-Arena
+Revision e5d86a966c0a74890641ebce699e53ec217fe4f8, Apache-2.0.
+See LICENSE-CK-Arena.txt. Changes: English source rows structurally
+validated and deduplicated with provenance, and assigned to frozen splits.
+
+MASJV/undercover-game, copyright (c) 2026 Jaiveer Trivedi.
+https://github.com/MASJV/undercover-game/tree/f6401081721c74ccc131e551ffeea4f0e0b0fd38
+Licensed under the MIT license, see LICENSE-MASJV.txt. Changes: word
+strings and category/source locators are selected into supplementary splits.
+
+A/B/C game descriptions are newly elicited model outputs, not source hints.

@@ -70,3 +70,12 @@ Heavy builds, Python fits and Chromium runs were performed on `huawei-uk:~/under
 ## Prompt and clue diagnosis
 
 The [behavior-log investigation](docs/PROMPT_AND_CLUE_DIAGNOSIS.md) documents actual paired API comparisons, the clear-rule and disjoint-example prompt, and why improved task accuracy does not by itself identify M-ratio. Main stimuli and scoring remain frozen; development materials and historical prompt versions are explicit.
+
+## Word Wolf · v1
+
+The current homepage is the four-player Word Wolf metacognition protocol.
+[Method, source versions and pilot results](docs/WORD_WOLF.md) document the
+licensed original word-pair import, balanced schedules, elicited sequential
+transcripts, access restrictions and reproducible metrics. Historical MINDFOLD
+experiments remain available at `#/archive`; existing published result links
+continue to identify their original datasets and protocols.

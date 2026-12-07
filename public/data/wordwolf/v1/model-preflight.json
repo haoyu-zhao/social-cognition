@@ -1,0 +1,186 @@
+{
+  "checked_at": "2026-12-07T14:56:32.567Z",
+  "available": [
+    {
+      "id": "openai/gpt-6.2-astra",
+      "canonical_slug": "openai/gpt-6.2-astra-20261117",
+      "reasoning": "low",
+      "requested_temperature": null,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "medium",
+      "cost_per_input_token": 0.000008,
+      "cost_per_output_token": 0.00004
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "canonical_slug": "openai/gpt-6.2-sol-20261117",
+      "reasoning": "low",
+      "requested_temperature": null,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "medium",
+      "cost_per_input_token": 0.000002,
+      "cost_per_output_token": 0.00001
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "canonical_slug": "openai/gpt-6-luna-20260922",
+      "reasoning": "disabled",
+      "requested_temperature": null,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "medium",
+      "cost_per_input_token": 1e-7,
+      "cost_per_output_token": 5e-7
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "canonical_slug": "anthropic/claude-fable-5.2-20261109",
+      "reasoning": "low",
+      "requested_temperature": null,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 0.000008,
+      "cost_per_output_token": 0.00004
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "canonical_slug": "anthropic/claude-opus-5.5-20260921",
+      "reasoning": "low",
+      "requested_temperature": null,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 0.000004,
+      "cost_per_output_token": 0.00002
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
+      "reasoning": "low",
+      "requested_temperature": null,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 0.000002,
+      "cost_per_output_token": 0.00001
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "canonical_slug": "google/gemini-4-argon-20261013",
+      "reasoning": "low",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "medium",
+      "cost_per_input_token": 0.000004,
+      "cost_per_output_token": 0.00002
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "canonical_slug": "google/gemini-4-carbon-20261110",
+      "reasoning": "low",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "medium",
+      "cost_per_input_token": 0.000004,
+      "cost_per_output_token": 0.00002
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "canonical_slug": "google/gemini-4-hydrogen-20261112",
+      "reasoning": "low",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "medium",
+      "cost_per_input_token": 0.0000015,
+      "cost_per_output_token": 0.0000075
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+      "reasoning": "disabled",
+      "requested_temperature": 0,
+      "catalog_default_temperature": 1,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 1.948e-7,
+      "cost_per_output_token": 0.0000044
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "reasoning": "disabled",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 2e-8,
+      "cost_per_output_token": 2e-7
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "reasoning": "low",
+      "requested_temperature": 0,
+      "catalog_default_temperature": 1,
+      "catalog_default_reasoning": "max",
+      "cost_per_input_token": 0.0000014,
+      "cost_per_output_token": 0.0000044
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "canonical_slug": "qwen/qwen4-max-20261115",
+      "reasoning": "disabled",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 0.000001425,
+      "cost_per_output_token": 0.000004275
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "reasoning": "disabled",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "max",
+      "cost_per_input_token": 2.53e-7,
+      "cost_per_output_token": 0.0000081
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
+      "reasoning": "provider-default",
+      "requested_temperature": 0,
+      "catalog_default_temperature": 1,
+      "catalog_default_reasoning": null,
+      "cost_per_input_token": 4.35e-7,
+      "cost_per_output_token": 8.7e-7
+    },
+    {
+      "id": "tencent/hy4",
+      "canonical_slug": "tencent/hy4-20261104",
+      "reasoning": "disabled",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 8.34e-7,
+      "cost_per_output_token": 0.000002501
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "canonical_slug": "tencent/hy4-flash-20261116",
+      "reasoning": "provider-default",
+      "requested_temperature": 0,
+      "catalog_default_temperature": null,
+      "catalog_default_reasoning": null,
+      "cost_per_input_token": 7e-8,
+      "cost_per_output_token": 2.81e-7
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "canonical_slug": "x-ai/grok-4.7-20260916",
+      "reasoning": "low",
+      "requested_temperature": 0,
+      "catalog_default_temperature": 0.7,
+      "catalog_default_reasoning": "high",
+      "cost_per_input_token": 0.000002,
+      "cost_per_output_token": 0.000006
+    }
+  ],
+  "unsupported": []
+}

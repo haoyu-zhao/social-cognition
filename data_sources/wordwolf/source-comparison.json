@@ -1,0 +1,27 @@
+{
+  "github": {
+    "repo": "xushuhang1122/CK-Arena",
+    "revision": "5f8e514b013740870d8624fcb2423608604ce6f6",
+    "path": "data/word_list_1/en_628",
+    "license_declared": false,
+    "structurally_unique_pairs": 510,
+    "files": 21,
+    "parsing": [
+      "removed JSON line comments",
+      "interpreted trailing commas for inspection only"
+    ],
+    "redistributed": false
+  },
+  "hugging_face": {
+    "repo": "Xushuhaha/CK-Arena",
+    "revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+    "path": "word_list_1/en_529",
+    "license": "Apache-2.0",
+    "structurally_unique_pairs": 517,
+    "redistributed": true
+  },
+  "common_pairs": 509,
+  "github_only": 1,
+  "hugging_face_only": 8,
+  "comparison": "NFKC, casefold, whitespace collapse and unordered pair equality; no semantic curation"
+}

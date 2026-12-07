@@ -1,0 +1,1232 @@
+{
+  "source_files": [
+    {
+      "path": "word_list_1/en_529/adjective_100.json",
+      "source": "ck-arena",
+      "rows": 99,
+      "sha256": "f6f707dfa4b28a7ef41f1d9a9d58510383c0273a01778ae40a7ff0a080f53b41"
+    },
+    {
+      "path": "word_list_1/en_529/adverb_109.json",
+      "source": "ck-arena",
+      "rows": 109,
+      "sha256": "b2c47cde3d9b08fec980e60863b82510d96c98c717ce6f0408ae15f215d660fb"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json",
+      "source": "ck-arena",
+      "rows": 15,
+      "sha256": "b7138288829ba91bb29165661acfc48736efc996712c672a31b57491ade230ae"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json",
+      "source": "ck-arena",
+      "rows": 25,
+      "sha256": "7b65ba4836363ecf36037f152f373611077a3700bc7b41518f89db50f040c93a"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Celestial_Objects_9.json",
+      "source": "ck-arena",
+      "rows": 9,
+      "sha256": "de573bd55e7084d50a102f51b051dc2b49e2968738d2009f835b1a6c51486ac9"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Clothing_12.json",
+      "source": "ck-arena",
+      "rows": 11,
+      "sha256": "5c40c8ae572f4b1bffceec309224112a6cedf7748fdd1129380ed89f764fbe43"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Electronic Components_10.json",
+      "source": "ck-arena",
+      "rows": 10,
+      "sha256": "c50e1780fd72df5b4229a2e2259905ec636c4d49d54c99dddb0af5e9cd661531"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Family_Relations_7.json",
+      "source": "ck-arena",
+      "rows": 7,
+      "sha256": "0b63db61f8dbc297f617aa4020cb12f0976383a80862202448b6104c158b52cf"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Food_33_.json",
+      "source": "ck-arena",
+      "rows": 33,
+      "sha256": "1f60915b3cb3823d8d99704de7459a869d9c3723233c7ec0508032b38216e1d0"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json",
+      "source": "ck-arena",
+      "rows": 15,
+      "sha256": "b5d609b32c30ba0b3ac743bf75885ed84d2a0d319bfb91aa5deba69cfbdfa96c"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json",
+      "source": "ck-arena",
+      "rows": 11,
+      "sha256": "76d137301da34ebe13914edeea6c57954c2feb901afb180b4277d8d62d75022e"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Miscellaneous_12.json",
+      "source": "ck-arena",
+      "rows": 13,
+      "sha256": "d67b03f0bac9223569baef9a9da80f0fd1de447d3477d51f64b0e5ce4fb32161"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Natural_Disasters_5.json",
+      "source": "ck-arena",
+      "rows": 5,
+      "sha256": "de45899a24e054ba624f4a19c367ff1cdaf570cfbce8bfd943e6f82cd18d0322"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/People_Social_18.json",
+      "source": "ck-arena",
+      "rows": 18,
+      "sha256": "54c8bd4ef7b9465d04379ede6b1dfe5d8226f0d12383f31e7e08f5fd595eae22"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json",
+      "source": "ck-arena",
+      "rows": 8,
+      "sha256": "322db0911ed98d9b0d63913ece7bbdfbea2d0870329a717c5553c02d575cb0da"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Sports_8.json",
+      "source": "ck-arena",
+      "rows": 8,
+      "sha256": "597c53ec883723db779e0519639c42d9979bc4e566be07de836a1c6ab36aa433"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Stationery_7.json",
+      "source": "ck-arena",
+      "rows": 6,
+      "sha256": "2204b87dfaa261bc5c66c33a3c601bcbfdbb4aa3cb2cfc3ae32a4e4248110b90"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json",
+      "source": "ck-arena",
+      "rows": 8,
+      "sha256": "1c945378aee92bb8f9094a223038fa74b71b83155b53a947ffa6523e842b0b46"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json",
+      "source": "ck-arena",
+      "rows": 18,
+      "sha256": "84da7454081bf827e8820dd0b6bbf3c6609753f36efdf36abf677541a6ef9a48"
+    },
+    {
+      "path": "word_list_1/en_529/en_substaintive_noun_220/Toys_3.json",
+      "source": "ck-arena",
+      "rows": 3,
+      "sha256": "72df9a6f812262260e9a91e24698077bbdc843f084e3bec56b3c7ec3310ce077"
+    },
+    {
+      "path": "word_list_1/en_529/verb_100.json",
+      "source": "ck-arena",
+      "rows": 100,
+      "sha256": "741c0edd1a86839a22c1d08a9bb2029b50435089797c93471ae7f6e78196e472"
+    }
+  ],
+  "structural_rejections": {
+    "ck-arena:unordered_duplicate": 14,
+    "masjv:unordered_duplicate": 77
+  },
+  "excluded": [
+    {
+      "source": "ck-arena",
+      "category": "adverb",
+      "source_id": "word_list_1/en_529/adverb_109.json#/93",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "gracefully",
+        "elegantly"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Animals",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Animals_16.json#/5",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "tiger",
+        "lion"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Artifacts",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Artifacts_22.json#/21",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "cabinet",
+        "wardrobe"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Landforms",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/11",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "valley",
+        "canyon"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Landforms",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Landforms_15_.json#/12",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "valley",
+        "plain"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Materials",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Materials_11.json#/9",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "copper",
+        "brass"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Plants",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Plants_8.json#/5",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "cherry",
+        "walnut"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Textiles",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/1",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "rayon",
+        "polyester"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Textiles",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/2",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "denim",
+        "twill"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Textiles",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/3",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "rayon",
+        "polyester"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Textiles",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/4",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "velvet",
+        "satin"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Textiles",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/5",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "cotton",
+        "linen"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Textiles",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Textiles_8.json#/6",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "wool",
+        "silk"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "ck-arena",
+      "category": "Tools",
+      "source_id": "word_list_1/en_529/en_substaintive_noun_220/Tools_19.json#/11",
+      "source_revision": "e5d86a966c0a74890641ebce699e53ec217fe4f8",
+      "license": "Apache-2.0",
+      "words": [
+        "file",
+        "grinder"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/101",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Baseball",
+        "Softball"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/105",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Pancake",
+        "Waffle"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/116",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Milkshake",
+        "Smoothie"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/118",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Super Bowl",
+        "World Series"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/119",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Skateboard",
+        "Rollerblades"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/122",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Marshmallow",
+        "S'mores"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "american",
+      "source_id": "words.json#/american/pairs/125",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Broadway",
+        "Hollywood"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/93",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "South Korea",
+        "Japan"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/96",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Brazil",
+        "Portugal"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/100",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Australia",
+        "New Zealand"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/101",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Canada",
+        "USA"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/102",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Brazil",
+        "Argentina"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/103",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "India",
+        "Pakistan"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/104",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Japan",
+        "South Korea"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/106",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "UK",
+        "Ireland"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/107",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Spain",
+        "Portugal"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/109",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Germany",
+        "Austria"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/111",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Sweden",
+        "Norway"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/113",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Egypt",
+        "Morocco"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/114",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "South Africa",
+        "Kenya"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/116",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Thailand",
+        "Vietnam"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/121",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Saudi Arabia",
+        "UAE"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/123",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Peru",
+        "Chile"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/124",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Nigeria",
+        "Ghana"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "countries",
+      "source_id": "words.json#/countries/pairs/126",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Finland",
+        "Denmark"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/100",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Lassi",
+        "Chaas"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/101",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Jalebi",
+        "Imarti"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/102",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Pulao",
+        "Biryani"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/107",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Roti",
+        "Naan"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/108",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Rajma",
+        "Chole"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/112",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Gulab Jamun",
+        "Rasgulla"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/116",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Dosa",
+        "Uttapam"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "indian",
+      "source_id": "words.json#/indian/pairs/120",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Bhel Puri",
+        "Sev Puri"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/99",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Panama Canal",
+        "Suez Canal"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/101",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Eiffel Tower",
+        "Leaning Tower of Pisa"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/102",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Statue of Liberty",
+        "Christ the Redeemer"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/107",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Stonehenge",
+        "Easter Island Moai"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/111",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Burj Khalifa",
+        "Empire State Building"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/112",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Golden Gate Bridge",
+        "Brooklyn Bridge"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/113",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Tower Bridge",
+        "London Bridge"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/114",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Alcatraz",
+        "Tower of London"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/115",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Acropolis",
+        "Parthenon"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/118",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Niagara Falls",
+        "Victoria Falls"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/119",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Buckingham Palace",
+        "White House"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "monuments",
+      "source_id": "words.json#/monuments/pairs/120",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Vatican City",
+        "Mecca"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/1",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Mountain",
+        "Hill"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/44",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Playground",
+        "Park"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/45",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Subway Station",
+        "Bus Stop"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/46",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Library",
+        "Bookstore"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/47",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Pharmacy",
+        "Hospital"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/94",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Attic",
+        "Basement"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/100",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Library",
+        "Bookstore"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/101",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Cinema",
+        "Theater"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/102",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Hospital",
+        "Clinic"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/106",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Airport",
+        "Train Station"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/108",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Zoo",
+        "Aquarium"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/110",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Hotel",
+        "Resort"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/111",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Cafe",
+        "Restaurant"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/112",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Bar",
+        "Nightclub"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/116",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Post Office",
+        "Bank"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/121",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Prison",
+        "Police Station"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/123",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Farm",
+        "Ranch"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/125",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Skatepark",
+        "Playground"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "places",
+      "source_id": "words.json#/places/pairs/126",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Cemetery",
+        "Mausoleum"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/32",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Godzilla",
+        "King Kong"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/54",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Wolverine",
+        "Deadpool"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/90",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Dumbledore",
+        "Gandalf"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/98",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Amazon",
+        "eBay"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/100",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Harry Potter",
+        "Lord of the Rings"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/101",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Star Wars",
+        "Star Trek"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/102",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Marvel",
+        "DC"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/103",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Batman",
+        "Superman"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/106",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Instagram",
+        "TikTok"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/107",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "iPhone",
+        "Android"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/108",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Playstation",
+        "Xbox"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/109",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Mario",
+        "Sonic"
+      ],
+      "reason": "unordered_duplicate"
+    },
+    {
+      "source": "masjv",
+      "category": "popculture",
+      "source_id": "words.json#/popculture/pairs/126",
+      "source_revision": "f6401081721c74ccc131e551ffeea4f0e0b0fd38",
+      "license": "MIT",
+      "words": [
+        "Spotify",
+        "Apple Music"
+      ],
+      "reason": "unordered_duplicate"
+    }
+  ],
+  "primary_eligible": 517,
+  "supplement_eligible": 804,
+  "supplement_source_sha256": "26a90b2db6533ba0691d3886f2a7ea07f645bdbe0d855af17821fb361467727a",
+  "bank_size": 706
+}

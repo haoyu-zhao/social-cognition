@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "counts": {
+    "smoke": {
+      "ck-arena": 4,
+      "masjv": 2
+    },
+    "pilot": {
+      "ck-arena": 72,
+      "masjv": 28
+    },
+    "test": {
+      "ck-arena": 441,
+      "masjv": 159
+    }
+  },
+  "size": 706,
+  "primary": 517,
+  "supplement": 189,
+  "structural_rejections": {
+    "ck-arena:unordered_duplicate": 14,
+    "masjv:unordered_duplicate": 77
+  },
+  "files": {
+    "pilot-schedule.json": "204a383b83508ea56ec83b2315d4c28511af677d1c3f0c77477b0acf847ca8a8",
+    "smoke-schedule.json": "be2449b3d57878dc4f02deb8680716cf67b538828aa5dc848f8392762c08b3b4",
+    "test-schedule.json": "fd48805988d0030bc75e4f4ce6369712d76f3b03a95a800085a20752281f284f",
+    "word-pairs.json": "0f9635db5494daa05613e226e0801e8c6f314e21244ea3a5faa3661182578dc0"
+  }
+}

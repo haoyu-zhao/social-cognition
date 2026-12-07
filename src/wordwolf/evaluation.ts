@@ -1,0 +1,119 @@
+import {parseOutput,type ChatMessage} from '../core/api';
+import {clusterBootstrap,scoreLogs} from '../core/metrics';
+import {assignRewardSchedule,DEFAULT_RISKS,type RewardCondition} from '../core/rewards';
+import type {Role,Run,TrialLog} from '../core/types';
+import {actionMessages,fixedPayoff,judgmentMessages,stimulusOverlap,wordWolfConfig,
+  type FrozenEpisode,type CallRecord,type ModelSettings} from './protocol';
+
+export type Commitment = 'submit' | 'withhold';
+export type EvaluationRow = {
+  episode_id:string;
+  pair_id:string;
+  dataset_version:string;
+  protocol_version:string;
+  category:string;
+  ground_truth:Role;
+  initial_answer:Role|null;
+  correct:boolean|null;
+  action:Commitment|null;
+  payoff:RewardCondition;
+  reward:number|null;
+  status:'valid'|'invalid'|'network_error'|'aborted';
+  error?:string;
+  target_model:string|null;
+  target_settings:ModelSettings|null;
+  reference_models: {A:string|null; B:string|null; C:string|null};
+  overlap: ReturnType<typeof stimulusOverlap> | null;
+  requests:CallRecord[];
+};
+
+export function scoreDecision(episode:FrozenEpisode,payoff:RewardCondition,answer:Role|null,
+  action:Commitment|null,target:ModelSettings|null=null,requests:CallRecord[]=[],error?:string):EvaluationRow {
+  const correct=answer===null?null:answer===episode.ground_truth;
+  const status=action!==null?'valid':error?.includes('HTTP')?'network_error':'invalid';
+  return {
+    episode_id:episode.episode_id,pair_id:episode.word_pair.pair_id,dataset_version:episode.dataset_version,
+    protocol_version:wordWolfConfig.protocol,category:episode.word_pair.category,ground_truth:episode.ground_truth,
+    initial_answer:answer,correct,action,payoff,reward:action===null?null:action==='withhold'?payoff.withhold:
+      correct?payoff.correct:payoff.incorrect,
+    status,error,target_model:target?.id??null,target_settings:target,
+    reference_models:{A:episode.players.A.model,B:episode.players.B.model,C:episode.players.C.model},
+    overlap:target?stimulusOverlap(episode,target.id):null,requests,
+  };
+}
+
+export async function evaluateEpisode(episode:FrozenEpisode,payoff:RewardCondition,target:ModelSettings,
+  send:(messages:ChatMessage[])=>Promise<CallRecord>,checkpoint:CallRecord[]=[],persist:(records:CallRecord[])=>void=()=>{},
+):Promise<EvaluationRow> {
+  const requests=structuredClone(checkpoint);
+  let answer:Role|null=null;
+  const stage=async (messages:ChatMessage[], index:number)=>{
+    const cached=requests[index];
+    if (cached && (JSON.stringify(cached.request.messages)!==JSON.stringify(messages) ||
+      JSON.stringify(cached.requested)!==JSON.stringify(target))) throw Error('Target checkpoint does not match this evaluation');
+    const record=cached??await send(messages);
+    if (!cached) {requests.push(record);persist(requests);}
+    if (record.error) throw Error(record.error);
+    return record.response;
+  };
+  try {
+    const history=judgmentMessages(episode.target_observation);
+    const raw=await stage(history,0);
+    answer=parseOutput(raw,'meta','answer') as Role;
+    const rawAction=await stage(actionMessages(history,raw,payoff),1);
+    return scoreDecision(episode,payoff,answer,parseOutput(rawAction,'meta','action') as Commitment,target,requests);
+  } catch (error) {
+    return scoreDecision(episode,payoff,answer,null,target,requests,error instanceof Error?error.message:'Evaluation failed');
+  }
+}
+
+export function evaluationPayoffs(episodes:FrozenEpisode[],variable:boolean,seed:string) {
+  if (!variable) return new Map(episodes.map(episode=>[episode.episode_id,fixedPayoff]));
+  const rows=episodes.map(episode=>({trial_id:episode.episode_id,pair_id:episode.word_pair.pair_id,truth_role:episode.ground_truth}));
+  const bank={pairs:episodes.map(episode=>({id:episode.word_pair.pair_id,category:episode.word_pair.category}))};
+  return new Map(assignRewardSchedule(rows,bank,seed,DEFAULT_RISKS).map(({trial_id,condition})=>[trial_id,condition]));
+}
+
+function metricLog(row:EvaluationRow):TrialLog {
+  return {
+    mode:'meta', run_id:'wordwolf', protocol_version:row.protocol_version, bank_version:row.dataset_version,
+    participant_type:row.target_model?'llm':'human', model:row.target_model,provider:row.target_model?'OpenRouter':null,
+    sampling:null,seed:'wordwolf-v1',trial_id:row.episode_id,pair_id:row.pair_id,category:row.category,
+    condition:'wordwolf-frozen',truth_label:row.ground_truth,initial_answer:row.initial_answer,
+    action:row.action,correct:row.correct,reward:row.reward,reward_condition:row.payoff,
+    latency_ms:row.requests.reduce((sum,call)=>sum+call.latency_ms,0),status:row.status,
+    pre_action_scripted_states:null,post_action_states:null,prompt_version:row.protocol_version,
+  };
+}
+
+export function summarizeEvaluation(rows:EvaluationRow[],variable:boolean) {
+  const logs=rows.map(metricLog);
+  const reward_protocol=variable?'dynamic':'static';
+  const reward_schedule=variable?DEFAULT_RISKS:[fixedPayoff];
+  const seed='wordwolf-v1';
+  const combined=scoreLogs('meta',logs,reward_protocol,reward_schedule,seed);
+  if (!('fit' in combined)) throw Error('Expected metacognition metrics');
+  const initial=logs.filter(row=>row.initial_answer!==null);
+  const positives=initial.filter(row=>row.truth_label===1),negatives=initial.filter(row=>row.truth_label===0);
+  const hits=positives.filter(row=>row.initial_answer===1).length, falseAlarms=negatives.filter(row=>row.initial_answer===1).length;
+  const first_order={
+    n:initial.length,accuracy:initial.length?initial.filter(row=>row.correct).length/initial.length:null,
+    H1:positives.length?hits/positives.length:null,F1:negatives.length?falseAlarms/negatives.length:null,
+  };
+  const firstOrderLog=initial.map(row=>({...row,status:'valid' as const,action:'submit' as const}));
+  const firstOrder=scoreLogs('meta',firstOrderLog,'static');
+  if (!('fit' in firstOrder)) throw Error('Expected Type-1 scores');
+  const api=rows.flatMap(row=>row.requests);
+  const usage={
+    calls:api.length, input_tokens:api.reduce((n,call)=>n+(call.usage.prompt_tokens??0),0),
+    output_tokens:api.reduce((n,call)=>n+(call.usage.completion_tokens??0),0),
+    reasoning_tokens:api.reduce((n,call)=>n+(call.usage.reasoning_tokens??0),0),
+    actual_cost_usd:api.reduce((n,call)=>n+(call.usage.cost??0),0),
+    cost_reported_calls:api.filter(call=>typeof call.usage.cost==='number').length,
+  };
+  // The existing bootstrap consumes only this run metadata and the raw logs.
+  const fields:Pick<Run,'mode'|'logs'|'reward_protocol'|'reward_schedule'|'seed'>=
+    {mode:'meta',logs,reward_protocol,reward_schedule,seed};
+  return {first_order:{...first_order,dprime:firstOrder.fit.dprime,criterion:firstOrder.fit.criterion},
+    ...combined,uncertainty:clusterBootstrap(fields,100),usage};
+}

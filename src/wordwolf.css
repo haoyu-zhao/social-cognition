@@ -1,0 +1,26 @@
+.wordwolf{max-width:1080px;margin-inline:auto}
+.ww-header{padding:clamp(1.5rem,5vw,4rem) 0 1rem}
+.ww-header h1{font-size:clamp(3rem,9vw,6rem);line-height:.95;margin:.5em 0 .25em;letter-spacing:-.065em}
+.ww-header>p:last-child{max-width:42rem;font-size:1.18rem;color:var(--muted);line-height:1.65}
+.ww-tabs{display:flex;gap:.4rem 1.3rem;flex-wrap:wrap;border-block:1px solid var(--border,#ccc);margin-bottom:2rem;padding:.75rem 0}
+.ww-tabs a,.ww-lock{display:inline-flex;align-items:center;gap:.4rem}
+.ww-tabs a{padding:.4rem .2rem}
+.ww-tabs a[aria-current]{font-weight:650;text-decoration:underline;text-underline-offset:.35em}
+.ww-status{border-block-start:1px solid var(--border,#ccc);padding:1rem 0;margin:1.2rem 0}
+.ww-setup,.ww-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1rem;margin:1.5rem 0}
+.ww-setup label,.ww-filters label{display:flex;flex-direction:column;gap:.4rem;font-weight:600;min-width:0}
+.ww-setup .button-row,.ww-setup >p{grid-column:1/-1}
+.ww-round{max-width:720px;margin:2rem auto}
+.ww-round-header{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.ww-word{background:var(--surface-raised,transparent);border:1px solid var(--border,#ccc);padding:1.2rem;display:grid;gap:.3rem;text-align:center;border-radius:14px}
+.ww-word strong{font-size:clamp(1.8rem,6vw,3rem);overflow-wrap:anywhere}
+.ww-clues{list-style:none;padding:0;display:grid;gap:.8rem;margin:1.6rem 0}
+.ww-clues li{display:flex;align-items:center;gap:.8rem;border-bottom:1px solid var(--border,#ccc);padding:0 0 .75rem}
+.ww-clues b{border:1px solid var(--border,#ccc);border-radius:50%;width:2rem;height:2rem;display:grid;place-items:center;flex-shrink:0}
+.ww-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:0;margin:1.6rem 0}
+.ww-metrics div{padding:.55rem;border-block-start:1px solid var(--border,#ccc)}
+.ww-metrics dt{font-size:.82rem;color:var(--muted)}
+.ww-metrics dd{margin:0;font-size:1.35rem;font-variant-numeric:tabular-nums}
+.ww-prompt,.wordwolf details pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.ww-method{display:grid;gap:.65rem;padding-left:1.5rem}
+@media(max-width:460px){.ww-round-header select{width:100%}.ww-header h1{font-size:3.3rem}}

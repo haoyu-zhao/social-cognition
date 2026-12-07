@@ -1,0 +1,88 @@
+{
+  "split": "smoke",
+  "expected": 6,
+  "completed": 0,
+  "failures": [
+    {
+      "episode_id": "wordwolf_smoke_000004",
+      "error": "wordwolf_smoke_000004 A exhausted structural attempts"
+    },
+    {
+      "episode_id": "wordwolf_smoke_000005",
+      "error": "wordwolf_smoke_000005 C exhausted structural attempts"
+    },
+    {
+      "episode_id": "wordwolf_smoke_000003",
+      "error": "wordwolf_smoke_000003 A exhausted structural attempts"
+    },
+    {
+      "episode_id": "wordwolf_smoke_000006",
+      "error": "wordwolf_smoke_000006 A exhausted structural attempts"
+    },
+    {
+      "episode_id": "wordwolf_smoke_000002",
+      "error": "wordwolf_smoke_000002 B exhausted structural attempts"
+    },
+    {
+      "episode_id": "wordwolf_smoke_000001",
+      "error": "wordwolf_smoke_000001 C exhausted structural attempts"
+    }
+  ],
+  "failures_by_model": {
+    "openai/gpt-6.2-astra": [
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+    ],
+    "openai/gpt-6.2-sol": [
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+    ],
+    "openai/gpt-6-luna": [],
+    "anthropic/claude-fable-5.2": [
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+    ],
+    "anthropic/claude-opus-5.5": [],
+    "anthropic/claude-sonnet-5.5": [
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"},{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+    ],
+    "google/gemini-4-argon": [],
+    "google/gemini-4-carbon": [
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+    ],
+    "google/gemini-4-hydrogen": [
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}",
+      "OpenRouter HTTP 403: {\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":403,\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\"}]}}"
+    ],
+    "deepseek/deepseek-v4-pro-0813": [],
+    "deepseek/deepseek-v4.1-flash-1017": [],
+    "z-ai/glm-5.4": [],
+    "qwen/qwen4-max": [],
+    "moonshotai/kimi-k3.1-pro": [],
+    "xiaomi/mimo-v2.6-pro": [],
+    "tencent/hy4": [],
+    "tencent/hy4-flash": [],
+    "x-ai/grok-4.7": []
+  },
+  "charge_usd": 0.001226887,
+  "actual_cost_covered": 5,
+  "requests": 23,
+  "valid_requests": 5,
+  "models_with_valid_description": [
+    "moonshotai/kimi-k3.1-pro",
+    "qwen/qwen4-max",
+    "tencent/hy4",
+    "tencent/hy4-flash",
+    "xiaomi/mimo-v2.6-pro"
+  ],
+  "budget_stop_usd": 1,
+  "schedule_sha256": "be2449b3d57878dc4f02deb8680716cf67b538828aa5dc848f8392762c08b3b4"
+}

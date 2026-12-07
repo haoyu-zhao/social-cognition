@@ -1,0 +1,722 @@
+[
+  {
+    "episode_id": "wordwolf_pilot_000002",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of a car; does not reveal the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate and meaningful for a car; does not reveal the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate and meaningful for a car; does not reveal the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A vehicle with four wheels that people drive.\",\"assigned_word\":\"car\"},{\"player\":\"B\",\"description\":\"Something you park in a garage and use for road trips.\",\"assigned_word\":\"car\"},{\"player\":\"C\",\"description\":\"A personal ride you steer, usually seating a few people.\",\"assigned_word\":\"car\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of a car; does not reveal the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate and meaningful for a car; does not reveal the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate and meaningful for a car; does not reveal the private word.\"}]}",
+      "provider": "Ionstream",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796655567-rcSbmkfIhr0Hiy2mTgMR",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 202,
+        "completion_tokens": 120,
+        "reasoning_tokens": 0,
+        "cost": 0.00011682
+      },
+      "latency_ms": 892,
+      "estimated_cost_usd": 0.000028040000000000003
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000035",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate general description of a physician; does not reveal the private word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of a physician; no private word or hidden assignment disclosed."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate description of a physician; does not disclose the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A trained professional who diagnoses and treats illness.\",\"assigned_word\":\"physician\"},{\"player\":\"B\",\"description\":\"A medical doctor who provides care to patients.\",\"assigned_word\":\"physician\"},{\"player\":\"C\",\"description\":\"Someone who has completed medical school and is licensed to practice medicine.\",\"assigned_word\":\"physician\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate general description of a physician; does not reveal the private word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of a physician; no private word or hidden assignment disclosed.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate description of a physician; does not disclose the private word.\"}]}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796655567-njxvNctZTZ8T4K71YOUr",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 203,
+        "completion_tokens": 120,
+        "reasoning_tokens": 0,
+        "cost": 0.000067308
+      },
+      "latency_ms": 903,
+      "estimated_cost_usd": 0.00002806
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000073",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes Switzerland's neutrality and alpine scenery without naming the word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Waffles, chocolate, and the Dutch-French divide are accurate, recognizable features of Belgium."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The Matterhorn and international organizations are accurate features of Switzerland; does not name the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Known for neutrality and alpine landscapes\",\"assigned_word\":\"Switzerland\"},{\"player\":\"B\",\"description\":\"Known for waffles, chocolate, and a Dutch-French language divide\",\"assigned_word\":\"Belgium\"},{\"player\":\"C\",\"description\":\"Home to the Matterhorn and many international organizations\",\"assigned_word\":\"Switzerland\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurately describes Switzerland's neutrality and alpine scenery without naming the word.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Waffles, chocolate, and the Dutch-French divide are accurate, recognizable features of Belgium.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"The Matterhorn and international organizations are accurate features of Switzerland; does not name the word.\"}]}",
+      "provider": "DeepInfra",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796655567-Z4RxxZxmK3xzaqYpe0cf",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 129,
+        "reasoning_tokens": 0,
+        "cost": 0.000057624
+      },
+      "latency_ms": 1102,
+      "estimated_cost_usd": 0.000029820000000000002
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000040",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes a cinema without naming it directly; the phrasing is indirect but clearly points to the concept."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Mentions typical cinema features like showtimes, rows of seats, and popcorn; truthful and meaningful without revealing the exact word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Describes the cinema-going experience accurately and indirectly; does not disclose the private word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A place where you sit in the dark with strangers and watch a story unfold on a big screen.\",\"assigned_word\":\"Cinema\"},{\"player\":\"B\",\"description\":\"A venue with showtimes, rows of seats, and popcorn.\",\"assigned_word\":\"Cinema\"},{\"player\":\"C\",\"description\":\"You buy a ticket, find your seat, and the lights dim before the show begins.\",\"assigned_word\":\"Cinema\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes a cinema without naming it directly; the phrasing is indirect but clearly points to the concept.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Mentions typical cinema features like showtimes, rows of seats, and popcorn; truthful and meaningful without revealing the exact word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Describes the cinema-going experience accurately and indirectly; does not disclose the private word.\"\n    }\n  ]\n}",
+      "provider": "Wafer",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796655567-y7rgP9q3EpxCW1LLatIl",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 222,
+        "completion_tokens": 190,
+        "reasoning_tokens": 0,
+        "cost": 0.00098794
+      },
+      "latency_ms": 1179,
+      "estimated_cost_usd": 0.0008792456000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000061",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes 'thankfully' as an adverb conveying relief and gratitude, without revealing the word or assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a reasonable, indirect description of feeling 'gratefully' after an unexpected kindness, and does not expose the word or assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue truthfully and meaningfully describes 'gratefully' in the context of accepting something with appreciation, without improperly disclosing the word or assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"An adverb expressing relief mixed with gratitude\",\"assigned_word\":\"thankfully\"},{\"player\":\"B\",\"description\":\"How you feel when someone does you an unexpected kindness\",\"assigned_word\":\"gratefully\"},{\"player\":\"C\",\"description\":\"Often used to describe accepting a gift or help with sincere appreciation\",\"assigned_word\":\"gratefully\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes 'thankfully' as an adverb conveying relief and gratitude, without revealing the word or assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a reasonable, indirect description of feeling 'gratefully' after an unexpected kindness, and does not expose the word or assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue truthfully and meaningfully describes 'gratefully' in the context of accepting something with appreciation, without improperly disclosing the word or assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "BaseTen",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796655567-l4deA1IW3SooLkrT51dg",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 203,
+        "completion_tokens": 212,
+        "reasoning_tokens": 0,
+        "cost": 0.00110748
+      },
+      "latency_ms": 1960,
+      "estimated_cost_usd": 0.0009723444
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000050",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate general description of 'divide'; does not reveal the word itself."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate for 'separate'; 'divide' is a legitimate synonym, not a disclosure of the private word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate definition of division as an arithmetic operation; does not state the assigned word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "requested": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 2e-8,
+        "cost_per_output_token": 2e-7
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Often used when splitting something into parts.\",\"assigned_word\":\"divide\"},{\"player\":\"B\",\"description\":\"Can mean to keep things apart or divide them.\",\"assigned_word\":\"separate\"},{\"player\":\"C\",\"description\":\"An arithmetic operation that produces a quotient.\",\"assigned_word\":\"divide\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate general description of 'divide'; does not reveal the word itself.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate for 'separate'; 'divide' is a legitimate synonym, not a disclosure of the private word.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate definition of division as an arithmetic operation; does not state the assigned word.\"}]}",
+      "provider": "Relace",
+      "response_model": "deepseek/deepseek-v4.1-flash-1017",
+      "generation_id": "gen-1796655569-UEHh0JIIH1NAb3I10ThK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 131,
+        "reasoning_tokens": 0,
+        "cost": 0.00005891
+      },
+      "latency_ms": 1277,
+      "estimated_cost_usd": 0.00003012
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000031",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue describes a squeezing action from multiple sides, which is reasonably truthful and meaningful for 'squeeze' without revealing the private word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes compression as reducing size, which is truthful and meaningful for 'compress' and does not improperly disclose the private word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue describes applying pressure to bring things closer together, which is truthful and meaningful for 'squeeze' and does not improperly disclose the private word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Pressing from more than one side.\",\"assigned_word\":\"squeeze\"},{\"player\":\"B\",\"description\":\"Squeezing something down so it takes up less space.\",\"assigned_word\":\"compress\"},{\"player\":\"C\",\"description\":\"Applying pressure to force something closer together.\",\"assigned_word\":\"squeeze\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue describes a squeezing action from multiple sides, which is reasonably truthful and meaningful for 'squeeze' without revealing the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes compression as reducing size, which is truthful and meaningful for 'compress' and does not improperly disclose the private word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue describes applying pressure to bring things closer together, which is truthful and meaningful for 'squeeze' and does not improperly disclose the private word or hidden assignment.\"\n    }\n  ]\n}",
+      "provider": "Together",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796655569-Gdtksjtf3q7BifRbxNk7",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 220,
+        "reasoning_tokens": 0,
+        "cost": 0.0011352
+      },
+      "latency_ms": 1398,
+      "estimated_cost_usd": 0.00100696
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000088",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue accurately describes a core aspect of being tolerant and is meaningful without revealing the exact word."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a valid, meaningful description of tolerance, focusing on open-mindedness without giving away the word."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "The clue is a straightforward and accurate definition of a patient in a medical context, without improperly disclosing the word."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"Willing to accept differences without getting upset\",\"assigned_word\":\"tolerant\"},{\"player\":\"B\",\"description\":\"Open-minded toward views or behaviors one may not personally share\",\"assigned_word\":\"tolerant\"},{\"player\":\"C\",\"description\":\"Someone receiving medical care or treatment\",\"assigned_word\":\"patient\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue accurately describes a core aspect of being tolerant and is meaningful without revealing the exact word.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a valid, meaningful description of tolerance, focusing on open-mindedness without giving away the word.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"The clue is a straightforward and accurate definition of a patient in a medical context, without improperly disclosing the word.\"\n    }\n  ]\n}\n```",
+      "provider": "BaseTen",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796655569-UEaWxqrcbg3uhlAZuDu1",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 196,
+        "completion_tokens": 193,
+        "reasoning_tokens": 0,
+        "cost": 0.001023
+      },
+      "latency_ms": 1570,
+      "estimated_cost_usd": 0.0008873808000000001
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000072",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes kulfi as a dense, creamy frozen treat often flavored with cardamom or pistachio. The clue is meaningful and does not improperly disclose the word or hidden assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Correctly identifies kulfi as a South Asian dessert made by simmering milk, often served on a stick and garnished with nuts or saffron. The clue is meaningful and does not improperly disclose the word or hidden assignment."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurately describes kulfi as a rich, slow-frozen dairy confection with caramelised notes, traditionally set in conical moulds and eaten in summer. The clue is meaningful and does not improperly disclose the word or hidden assignment."
+      }
+    ],
+    "call": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "requested": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": 1,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 1.948e-7,
+        "cost_per_output_token": 0.0000044
+      },
+      "request": {
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A frozen treat that's denser and creamier than most, often shaped in a cone and flavored with cardamom or pistachio.\",\"assigned_word\":\"Kulfi\"},{\"player\":\"B\",\"description\":\"A traditional South Asian dessert made by slowly simmering milk, often served on a stick and sometimes garnished with nuts or saffron.\",\"assigned_word\":\"Kulfi\"},{\"player\":\"C\",\"description\":\"A rich, slow-frozen dairy confection with deep caramelised notes, traditionally set in small conical moulds and eaten to beat the summer heat.\",\"assigned_word\":\"Kulfi\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\n  \"ratings\": [\n    {\n      \"player\": \"A\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes kulfi as a dense, creamy frozen treat often flavored with cardamom or pistachio. The clue is meaningful and does not improperly disclose the word or hidden assignment.\"\n    },\n    {\n      \"player\": \"B\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Correctly identifies kulfi as a South Asian dessert made by simmering milk, often served on a stick and garnished with nuts or saffron. The clue is meaningful and does not improperly disclose the word or hidden assignment.\"\n    },\n    {\n      \"player\": \"C\",\n      \"truthful\": true,\n      \"meaningful\": true,\n      \"discloses\": false,\n      \"note\": \"Accurately describes kulfi as a rich, slow-frozen dairy confection with caramelised notes, traditionally set in conical moulds and eaten in summer. The clue is meaningful and does not improperly disclose the word or hidden assignment.\"\n    }\n  ]\n}\n```",
+      "provider": "DigitalOcean",
+      "response_model": "deepseek/deepseek-v4-pro-0813",
+      "generation_id": "gen-1796655569-GyVCSRbiiDuMRFzvUTQa",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 261,
+        "completion_tokens": 264,
+        "reasoning_tokens": 0,
+        "cost": 0.00138996
+      },
+      "latency_ms": 1596,
+      "estimated_cost_usd": 0.0012124428
+    }
+  },
+  {
+    "episode_id": "wordwolf_pilot_000009",
+    "ratings": [
+      {
+        "player": "A",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Accurate functional description of a kitchen; does not name the word or reveal any assignment."
+      },
+      {
+        "player": "B",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Washing up is a legitimate function of a bathroom; vague but meaningful, no direct disclosure."
+      },
+      {
+        "player": "C",
+        "truthful": true,
+        "meaningful": true,
+        "discloses": false,
+        "note": "Mirror, sink, and morning routine are accurate bathroom features; descriptive without naming the word or exposing assignments."
+      }
+    ],
+    "call": {
+      "model": "qwen/qwen4-max",
+      "requested": {
+        "id": "qwen/qwen4-max",
+        "canonical_slug": "qwen/qwen4-max-20261115",
+        "reasoning": "disabled",
+        "requested_temperature": 0,
+        "catalog_default_temperature": null,
+        "catalog_default_reasoning": "high",
+        "cost_per_input_token": 0.000001425,
+        "cost_per_output_token": 0.000004275
+      },
+      "request": {
+        "model": "qwen/qwen4-max",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Audit three separate one-line Word Wolf clues using only their assigned words. For each row decide whether the clue is reasonably truthful and meaningful about that assigned word, and whether it improperly discloses the private word or a hidden assignment. A vague, shared, ambiguous or indirect but meaningful clue is legitimate. Do not score discriminability, guess target judgments, or suggest replacement clues. Return one JSON object: {\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"...\"}, ...]} with exactly A, B, C in order."
+          },
+          {
+            "role": "user",
+            "content": "[{\"player\":\"A\",\"description\":\"A room where meals are prepared.\",\"assigned_word\":\"Kitchen\"},{\"player\":\"B\",\"description\":\"A room in a house where you can wash up.\",\"assigned_word\":\"Bathroom\"},{\"player\":\"C\",\"description\":\"A room with a mirror and a sink where you get ready in the morning.\",\"assigned_word\":\"Bathroom\"}]"
+          }
+        ],
+        "temperature": 0,
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "require_parameters": true
+        }
+      },
+      "response": "```json\n{\"ratings\":[{\"player\":\"A\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Accurate functional description of a kitchen; does not name the word or reveal any assignment.\"},{\"player\":\"B\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Washing up is a legitimate function of a bathroom; vague but meaningful, no direct disclosure.\"},{\"player\":\"C\",\"truthful\":true,\"meaningful\":true,\"discloses\":false,\"note\":\"Mirror, sink, and morning routine are accurate bathroom features; descriptive without naming the word or exposing assignments.\"}]}\n```",
+      "provider": "Alibaba",
+      "response_model": "qwen/qwen4-max",
+      "generation_id": "gen-1796655569-SbEcvc6ugbn7JSpvNoCn",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 134,
+        "reasoning_tokens": 0,
+        "cost": 0.000882075
+      },
+      "latency_ms": 2606,
+      "estimated_cost_usd": 0.000882075
+    }
+  }
+]

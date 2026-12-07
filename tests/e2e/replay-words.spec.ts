@@ -31,7 +31,7 @@ test('civilian replay separates candidate pair from actual identical word assign
 
 test('the result reveal stays absent during both locked and unlocked human judgments',async({page})=>{
  const run=createRun(bank,'meta',4,'arena-2026');
- await page.goto('/#/play/meta');await page.locator('.setup-advanced summary').click();await page.getByLabel('Custom question count',{exact:true}).fill('4');await page.getByRole('button',{name:'Begin scored session',exact:true}).click();
+ await page.goto('/#/legacy-meta/play');await page.locator('.setup-advanced summary').click();await page.getByLabel('Custom question count',{exact:true}).fill('4');await page.getByRole('button',{name:'Begin scored session',exact:true}).click();
  for(let i=0;i<4;i++){
   const trial=run.trials[i],view=participantView(trial);await expect(page.locator('.private-word strong')).toHaveText(view.private_word!);await expect(page.getByTestId('replay-word-reveal')).toHaveCount(0);await expect(page.locator('.replay-clues')).toHaveCount(0);
   if(trial.truth_role===1)await expect(page.locator('.session')).not.toContainText(trial.words[trial.reference_index]);

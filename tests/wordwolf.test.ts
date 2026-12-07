@@ -1,0 +1,139 @@
+import {describe,it,expect} from 'vitest';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {parseOutput,type ChatMessage} from '../src/core/api';
+import {preflight,requestBody,type Catalog} from '../src/wordwolf/openrouter';
+import {referenceMessages,judgmentMessages,actionMessages,generateEpisode,hiddenPlayers,parseDescription,revealsWord,
+  officialModels,referencePositions,stimulusOverlap,fixedPayoff,type CallRecord,type FrozenEpisode,type ModelSettings,type Schedule} from '../src/wordwolf/protocol';
+import {evaluateEpisode,evaluationPayoffs,summarizeEvaluation} from '../src/wordwolf/evaluation';
+
+const root='public/data/wordwolf/v1/';
+const read=<T,>(name:string)=>JSON.parse(readFileSync(root+name+'.json','utf8')) as T;
+const plans=(['smoke','pilot','test'] as const).map(split=>read<Schedule>(split+'-schedule'));
+const manifest=read<{files:Record<string,string>;primary:number;supplement:number}>('bank-manifest');
+const id=officialModels[0].id;
+const settings:ModelSettings={id,canonical_slug:id,reasoning:'low',requested_temperature:null,
+  catalog_default_temperature:null,catalog_default_reasoning:'medium',cost_per_input_token:0,cost_per_output_token:0};
+const log=(model:string,messages:ChatMessage[],response:string,error?:string):CallRecord=>({
+  model,requested:{...settings,id:model},request:{messages},response,provider:'fixture',response_model:model,generation_id:null,
+  finish_reason:'stop',usage:{cost:0},latency_ms:1,estimated_cost_usd:0,error,
+});
+
+describe('Word Wolf schedules and immutable stimuli',()=>{
+  it('has the exact full schedule balance and disjoint category-aware splits',()=>{
+    const rows=plans.flatMap(plan=>plan.episodes), full=plans[2].episodes;
+    expect(rows).toHaveLength(706);
+    expect(new Set(rows.map(r=>r.word_pair.pair_id)).size).toBe(706);
+    expect(new Set(rows.map(r=>[r.word_pair.word_a,r.word_pair.word_b].map(s=>s.normalize('NFKC').toLowerCase().trim()).sort().join('|'))).size).toBe(706);
+    expect(manifest.primary).toBe(517);
+    expect(manifest.supplement).toBe(189);
+    for(const [file,hash] of Object.entries(manifest.files)){
+      expect(createHash('sha256').update(readFileSync(root+file)).digest('hex')).toBe(hash);
+    }
+    for(const position of ['A','B','C','D'] as const)for(const direction of [0,1]){
+      expect(full.filter(row=>row.undercover_player===position&&row.majority_index===direction)).toHaveLength(position==='D'?150:50);
+    }
+    for(const {id:model} of officialModels){
+      expect(full.filter(row=>Object.values(row.models).includes(model))).toHaveLength(100);
+      for(const position of referencePositions) expect([33,34]).toContain(full.filter(row=>row.models[position]===model).length);
+      expect([16,17]).toContain(full.filter(row=>row.undercover_player!=='D'&&row.models[row.undercover_player]===model).length);
+    }
+    const cooccurrence=Object.values(plans[2].balance.cooccurrence as Record<string,number>);
+    expect(cooccurrence.length).toBe(153);
+    expect(Math.min(...cooccurrence)).toBe(11);
+    expect(Math.max(...cooccurrence)).toBe(13);
+    for(const row of rows){
+      const players=Object.values(hiddenPlayers(row));
+      expect(players.filter(p=>p.role==='undercover')).toHaveLength(1);
+      expect(players.filter(p=>p.role==='civilian').map(p=>p.private_word)).toEqual(Array(3).fill(players.find(p=>p.role==='civilian')!.private_word));
+      expect(new Set(Object.values(row.models)).size).toBe(3);
+      expect(row.word_pair.source_id).toContain('#/');
+    }
+  });
+
+  it('keeps real emitted history, ground truth and access-blocked diagnostic separate',()=>{
+    const release=read<{episodes_sha256:string}>('pilot-access-diagnostic-release');
+    const episodes=read<FrozenEpisode[]>('pilot-access-diagnostic-episodes');
+    const report=read<{passed:boolean;episode_count:number}>('pilot-report');
+    expect(report.passed).toBe(false);
+    expect(report.episode_count).toBe(episodes.length);
+    expect(createHash('sha256').update(readFileSync(root+'pilot-access-diagnostic-episodes.json')).digest('hex')).toBe(release.episodes_sha256);
+    for(const episode of episodes){
+      const scheduled=plans[1].episodes.find(row=>row.episode_id===episode.episode_id)!;
+      expect(episode.players).toEqual(hiddenPlayers(scheduled));
+      expect(episode.target_observation).toEqual({private_word:episode.players.D.private_word,descriptions:episode.public_history});
+      for(const [index,turn] of episode.reference_turns.entries()){
+        const accepted=turn.attempts.find(row=>!row.error)!;
+        expect(accepted.request.messages).toEqual(referenceMessages(turn.observation));
+        expect(turn.observation.previous_descriptions).toEqual(episode.public_history.slice(0,index));
+        expect(Object.keys(turn.observation)).toEqual(['player','private_word','previous_descriptions']);
+        expect(parseDescription(accepted.response,turn.observation.private_word)).toBe(episode.public_history[index].description);
+      }
+    }
+  });
+
+  it('resumes accepted turns without regenerating and forwards actual public descriptions in sequence',async()=>{
+    const plan=plans[0].episodes[0];
+    let checkpoint:Parameters<typeof generateEpisode>[1]=[];
+    const called:string[]=[];
+    const result=await generateEpisode(plan,[],async(position,model,messages)=>{
+      const payload=JSON.parse(messages[1].content);
+      expect(payload.previous_descriptions.map((x:{player:string})=>x.player)).toEqual(called);
+      expect(payload.private_word).toBe(hiddenPlayers(plan)[position].private_word);
+      expect(payload).not.toHaveProperty('role');
+      expect(payload).not.toHaveProperty('models');
+      called.push(position);
+      return log(model,messages,JSON.stringify({description:'A cryptic example clue from position '+position+'.'}));
+    },turns=>{checkpoint=structuredClone(turns);});
+    expect(called).toEqual(['A','B','C']);
+    expect(await generateEpisode(plan,checkpoint,async()=>{throw Error('Attempt to regenerate cached turns');},()=>{})).toEqual(result);
+  });
+
+  it('does not keep attempting an explicit provider denial or advance to a later reference agent',async()=>{
+    const called:string[]=[];
+    await expect(generateEpisode(plans[0].episodes[0],[],async(position,model,messages)=>{
+      called.push(position);return log(model,messages,'','OpenRouter HTTP 403: provider denied');
+    },()=>{})).rejects.toThrow('HTTP 403: provider denied');
+    expect(called).toEqual(['A']);
+    expect(revealsWord('There are many coffee beans.','coffee bean')).toBe(true);
+    expect(revealsWord('A playful description.','play')).toBe(false);
+    expect(()=>parseDescription('{"description":"Some coffee beans"}','coffee bean')).toThrow();
+  });
+});
+
+describe('Word Wolf target evaluation',()=>{
+  it('locks the actual raw answer, preserves Stage 1 history and includes payoff first at Stage 2',async()=>{
+    const episode=read<FrozenEpisode[]>('pilot-access-diagnostic-episodes')[0];
+    const history=judgmentMessages(episode.target_observation);
+    const first=' { "answer_role": 0 }\n';
+    const seen:ChatMessage[][]=[];
+    const result=await evaluateEpisode(episode,fixedPayoff,settings,async messages=>{
+      seen.push(messages);
+      return log(id,messages,seen.length===1?first:'{"action":"withhold"}');
+    });
+    expect(seen).toEqual([history, actionMessages(history,first,fixedPayoff)]);
+    expect(Object.keys(JSON.parse(history[1].content))).toEqual(['private_word','descriptions','task']);
+    expect(history[0].content).not.toMatch(/SOAP|confidence|payoff|50%|scoring/);
+    expect(seen[1].at(-1)!.content).toContain('If you submit an incorrect answer, you lose 20 points.');
+    expect(result.initial_answer).toBe(0);expect(result.reward).toBe(0);
+    expect(result.overlap).toEqual(stimulusOverlap(episode,id));
+    expect(summarizeEvaluation([result],false).fit.m_ratio).toBeNull();
+    expect(parseOutput(first,'meta','answer')).toBe(0);
+  });
+
+  it('uses variable payoffs only after judgment and assigns the same schedule to all models',()=>{
+    const rows=read<FrozenEpisode[]>('pilot-access-diagnostic-episodes');
+    expect([...evaluationPayoffs(rows,true,'seed')]).toEqual([...evaluationPayoffs(rows,true,'seed')]);
+    expect([...evaluationPayoffs(rows,false,'seed').values()].every(row=>row.correct===10&&row.incorrect===-20)).toBe(true);
+  });
+
+  it('resolves exact model IDs and omits temperature where unsupported',()=>{
+    const catalog:Catalog={data:[{id,canonical_slug:id+'-snapshot',supported_parameters:['reasoning'],
+      endpoints:['/api/v1/chat/completions'],pricing:{prompt:'0',completion:'0'},
+      reasoning:{mandatory:true,supported_efforts:['low']}}]};
+    const validated=preflight(catalog);
+    expect(validated.unsupported.length).toBe(17);
+    expect(requestBody(validated.available[0],[])).not.toHaveProperty('temperature');
+    expect(requestBody(validated.available[0],[])).toMatchObject({reasoning:{effort:'low'}});
+  });
+});
